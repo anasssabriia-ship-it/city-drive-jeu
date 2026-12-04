@@ -1,0 +1,35 @@
+MATÉRIAU PBR - TROTTOIR BÉTON GRIS | CASASTREETS
+
+Référence : photo fournie par l'utilisateur (425 × 129 px).
+Matériau : béton / trottoir urbain gris légèrement brun, lisse et usé, sans joints.
+Résolution : 2048 × 2048 px. Les textures sont réalisées pour être répétables (tileable).
+
+FICHIERS :
+ - T_Trottoir_Beton_BaseColor.png : Base Color, sRGB ON
+ - T_Trottoir_Beton_Normal.png : Tangent Normal, sRGB OFF, compression Normalmap
+ - T_Trottoir_Beton_ORM.png : R=Ambient Occlusion, G=Roughness, B=Metallic (0), sRGB OFF, compression Masks
+ - T_Trottoir_Beton_Roughness.png : Roughness (carte séparée, facultative), sRGB OFF
+ - T_Trottoir_Beton_AO.png : Ambient Occlusion (carte séparée, facultative), sRGB OFF
+ - T_Trottoir_Beton_Height.png : Height 16 bits (carte facultative, non branchée automatiquement)
+
+IMPORT AUTOMATIQUE UE5 :
+ 1. Décompresser le ZIP dans un dossier permanent.
+ 2. Dans Unreal Engine 5, activer Python Editor Script Plugin (et Editor Scripting Utilities si nécessaire), redémarrer si demandé.
+ 3. Menu Tools > Execute Python Script, choisir Importer_Dans_Unreal_Engine_5.py.
+ 4. Dans Content Browser : /Game/CasaStreets/Materials/Trottoir_Beton_Gris
+ 5. Appliquer MI_Trottoir_Beton_Gris à un mesh de trottoir / sol.
+ 6. Modifier UV_Tiling dans l'instance pour adapter la répétition au maillage.
+
+GRAPH DU MATÉRIAU :
+ UVs -> Multiply(UV_Tiling) -> 3 Texture Sample Parameters
+ BaseColor.RGB -> Base Color
+ Normal.RGB -> Normal
+ ORM.R -> Ambient Occlusion
+ ORM.G -> Roughness
+ ORM.B -> Metallic
+
+RÉGLAGES : Roughness moyenne ≈ 0.875 ; Metallic=0 ; AO proche de 1 ; normal discret.
+
+NOTE : ce pack comprend des TEXTURES PNG réelles et un script qui crée les assets UE dans l'éditeur.
+Ce ZIP ne contient pas de fichier .uasset précompilé. La faible définition de la référence
+limite la fidélité des détails microscopiques : de légères variations ont été synthétisées.

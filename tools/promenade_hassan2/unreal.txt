@@ -1,0 +1,11 @@
+matériau M_Role_gc_beton
+matériau M_Role_gc_metal
+matériau M_Prom_Terre
+matériau M_St_Enduit
+matériau M_St_Chaperon
+matériau M_St_Vegetal
+prom_pave : Material
+matériau M_Prom_Pave
+/Game/Casa/Reperes/SM_promenade réimporté=["/Script/Engine.StaticMesh'/Game/Casa/Reperes/SM_promenade.SM_promenade'"] emplacements=['prom_pave', 'prom_lawn', 'prom_bike', 'prom_white', 'prom_curb', 'prom_bench'] manque=[] bornes=<Struct 'Box' (0x000001E784BCB100) {min: {x: -147950.000000, y: -34200.000000, z: -10.000001}, max: {x: -13550.000000, y: 5697.515625, z: 516.997009}, is_valid: True}>
+prom_pave -> M_Prom_Pave
+/Game/Casa/Reperes/SM_elhank_station réimporté=["/Script/Engine.StaticMesh'/Game/Casa/Reperes/SM_elhank_station.SM_elhank_station'"] emplacements=['st_bars', 'st_iron', 'st_enduit', 'st_pier', 'st_tiles', 'st_chaperon', 'st_board', 'st_grey', 'st_vegetal'] manque=[] bornes=<Struct 'Box' (0x000001E784C96F00) {min: {x: -8859.051758, y: -10180.760742, z: -30.000002}, max: {x: 7680.741211, y: 11328.210938, z: 605.000000}, is_valid: True}>

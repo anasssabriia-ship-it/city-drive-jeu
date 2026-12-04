@@ -1,0 +1,127 @@
+{
+ "_doc": "tools/build_wall_runs.py: the villa quarter garden walls (one mesh a run), by 500 m cell",
+ "cells": [
+  {
+   "url": "assets/villas/anfa2/walls/walls_-7_2.glb",
+   "world": [
+    -3250.0,
+    0.0,
+    1250.0
+   ]
+  },
+  {
+   "url": "assets/villas/anfa2/walls/walls_-7_1.glb",
+   "world": [
+    -3250.0,
+    0.0,
+    750.0
+   ]
+  },
+  {
+   "url": "assets/villas/anfa2/walls/walls_-6_1.glb",
+   "world": [
+    -2750.0,
+    0.0,
+    750.0
+   ]
+  },
+  {
+   "url": "assets/villas/anfa2/walls/walls_-6_0.glb",
+   "world": [
+    -2750.0,
+    0.0,
+    250.0
+   ]
+  },
+  {
+   "url": "assets/villas/anfa2/walls/walls_-6_2.glb",
+   "world": [
+    -2750.0,
+    0.0,
+    1250.0
+   ]
+  },
+  {
+   "url": "assets/villas/anfa2/walls/walls_-5_2.glb",
+   "world": [
+    -2250.0,
+    0.0,
+    1250.0
+   ]
+  },
+  {
+   "url": "assets/villas/anfa2/walls/walls_-5_-1.glb",
+   "world": [
+    -2250.0,
+    0.0,
+    -250.0
+   ]
+  },
+  {
+   "url": "assets/villas/anfa2/walls/walls_-4_1.glb",
+   "world": [
+    -1750.0,
+    0.0,
+    750.0
+   ]
+  },
+  {
+   "url": "assets/villas/anfa2/walls/walls_-4_2.glb",
+   "world": [
+    -1750.0,
+    0.0,
+    1250.0
+   ]
+  },
+  {
+   "url": "assets/villas/anfa2/walls/walls_-5_1.glb",
+   "world": [
+    -2250.0,
+    0.0,
+    750.0
+   ]
+  },
+  {
+   "url": "assets/villas/anfa2/walls/walls_-3_2.glb",
+   "world": [
+    -1250.0,
+    0.0,
+    1250.0
+   ]
+  },
+  {
+   "url": "assets/villas/anfa2/walls/walls_-5_0.glb",
+   "world": [
+    -2250.0,
+    0.0,
+    250.0
+   ]
+  },
+  {
+   "url": "assets/villas/anfa2/walls/walls_-4_0.glb",
+   "world": [
+    -1750.0,
+    0.0,
+    250.0
+   ]
+  },
+  {
+   "url": "assets/villas/anfa2/walls/walls_-4_3.glb",
+   "world": [
+    -1750.0,
+    0.0,
+    1750.0
+   ]
+  },
+  {
+   "url": "assets/villas/anfa2/walls/walls_-3_0.glb",
+   "world": [
+    -1250.0,
+    0.0,
+    250.0
+   ]
+  }
+ ],
+ "replace": [],
+ "props": "assets/villas/anfa2/walls/walls_zone.props.json"
+}

@@ -1,0 +1,29 @@
+=== 1. dependances declarees par la registry ===
+   (options indisponibles: call() 'include_soft_object_references' is an invalid keyword argument for this function)
+   M_Veh_CarPaint : list_dependencies en echec (type object 'EditorAssetLibrary' has no attribute 'list_dependencies')
+-- M_Veh_CarPaint : 0 dependances, 0 citent une fonction
+   (options indisponibles: call() 'include_soft_object_references' is an invalid keyword argument for this function)
+   M_Veh_Opaque : list_dependencies en echec (type object 'EditorAssetLibrary' has no attribute 'list_dependencies')
+-- M_Veh_Opaque : 0 dependances, 0 citent une fonction
+   (options indisponibles: call() 'include_soft_object_references' is an invalid keyword argument for this function)
+   M_Veh_FullTexture : list_dependencies en echec (type object 'EditorAssetLibrary' has no attribute 'list_dependencies')
+-- M_Veh_FullTexture : 0 dependances, 0 citent une fonction
+   (options indisponibles: call() 'include_soft_object_references' is an invalid keyword argument for this function)
+   VehicleImperfection : list_dependencies en echec (type object 'EditorAssetLibrary' has no attribute 'list_dependencies')
+-- VehicleImperfection : 0 dependances, 0 citent une fonction
+   (options indisponibles: call() 'include_soft_object_references' is an invalid keyword argument for this function)
+   VehicleEmissive : list_dependencies en echec (type object 'EditorAssetLibrary' has no attribute 'list_dependencies')
+-- VehicleEmissive : 0 dependances, 0 citent une fonction
+   (options indisponibles: call() 'include_soft_object_references' is an invalid keyword argument for this function)
+   DynamicVehicleDamage : list_dependencies en echec (type object 'EditorAssetLibrary' has no attribute 'list_dependencies')
+-- DynamicVehicleDamage : 0 dependances, 0 citent une fonction
+
+=== 2. proprietes reelles d un noeud MaterialFunctionCall ===
+attributs candidats : set_material_function
+accesseurs de la classe : acquire_editor_element_handle, call_method, cast, get_class, get_default_object, get_editor_property, get_fname, get_full_name, get_name, get_outer, get_outermost, get_package, get_path_name, get_typed_outer, get_world, is_editor_property_overridden, is_package_external, material_expression_editor_x, material_expression_editor_y, modify, rename, reset_editor_property, set_editor_properties, set_editor_property, set_material_function, static_class
+   propriete function           -> indisponible
+   propriete called_function    -> indisponible
+   propriete function_asset     -> indisponible
+   propriete function_info      -> indisponible
+   propriete function_input     -> indisponible
+   propriete function_outputs   -> indisponible

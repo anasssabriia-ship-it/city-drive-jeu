@@ -1,0 +1,5976 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-05-31T22:37:44Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1464276480,
+  "lat": 33.5930570,
+  "lon": -7.5985250,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:ar": "شل",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "fuel:GTL_diesel": "no",
+    "fuel:HGV_diesel": "no",
+    "fuel:biodiesel": "no",
+    "fuel:biogas": "no",
+    "fuel:cng": "no",
+    "fuel:diesel": "yes",
+    "fuel:electricity": "no",
+    "fuel:lpg": "no",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "node",
+  "id": 1464579523,
+  "lat": 33.5892298,
+  "lon": -7.5965419,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:ar": "شل",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "node",
+  "id": 1464579563,
+  "lat": 33.5880813,
+  "lon": -7.6037302,
+  "tags": {
+    "addr:city": "Casablanca",
+    "addr:street": "Rue des Quinconces",
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "brand:wikipedia": "en:Oilibya",
+    "name": "Oilibya",
+    "name:ar": "أويليبيا",
+    "operator": "Oilibya"
+  }
+},
+{
+  "type": "node",
+  "id": 1464579595,
+  "lat": 33.5888428,
+  "lon": -7.5973879,
+  "tags": {
+    "addr:street": "Rue Mohammed ben radi slaoui",
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "brand:wikipedia": "en:Oilibya",
+    "name": "Oilibya",
+    "name:ar": "أويليبيا",
+    "name:en": "Oilibya",
+    "operator": "Oilibya"
+  }
+},
+{
+  "type": "node",
+  "id": 1746921480,
+  "lat": 33.5974373,
+  "lon": -7.6290061,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "node",
+  "id": 1746923047,
+  "lat": 33.5960900,
+  "lon": -7.6309387,
+  "tags": {
+    "amenity": "fuel",
+    "compressed_air": "yes",
+    "name": "Somap"
+  }
+},
+{
+  "type": "node",
+  "id": 2146499640,
+  "lat": 33.5212361,
+  "lon": -7.5574575,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Afriquia",
+    "brand:wikidata": "Q2829178",
+    "name": "Afriquia"
+  }
+},
+{
+  "type": "node",
+  "id": 2428391666,
+  "lat": 33.5825408,
+  "lon": -7.6021553,
+  "tags": {
+    "addr:city": "Casablanca",
+    "addr:street": "Boulevard Moulay Idriss I",
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "node",
+  "id": 2428391681,
+  "lat": 33.5827681,
+  "lon": -7.6039363,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 2428391692,
+  "lat": 33.5835667,
+  "lon": -7.5981966,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "brand:wikipedia": "fr:TotalEnergies",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "node",
+  "id": 2428391732,
+  "lat": 33.5869146,
+  "lon": -7.5949272,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 2428391734,
+  "lat": 33.5876079,
+  "lon": -7.5988170,
+  "tags": {
+    "addr:street": "Boulevard Youssef Ben Tachfine",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "node",
+  "id": 2428391736,
+  "lat": 33.5880346,
+  "lon": -7.6020860,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 2428391774,
+  "lat": 33.5948903,
+  "lon": -7.6037693,
+  "tags": {
+    "addr:city": "Casablanca ⵜⴰⴷⴷⴰⵔⵜ ⵜⵓⵎⵍⵉⵍⵜ الدار البيضاء",
+    "addr:street": "Boulevard Al Moqawama",
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "brand:wikipedia": "en:Oilibya",
+    "name": "Oilibya",
+    "name:ar": "أويليبيا",
+    "name:en": "Oilibya",
+    "operator": "Oilibya"
+  }
+},
+{
+  "type": "node",
+  "id": 2428391775,
+  "lat": 33.5951462,
+  "lon": -7.5944075,
+  "tags": {
+    "addr:street": "Boulevard Emile Zola",
+    "amenity": "fuel",
+    "brand": "Total",
+    "brand:wikidata": "Q154037",
+    "name": "station total alamal"
+  }
+},
+{
+  "type": "node",
+  "id": 2428391777,
+  "lat": 33.5963947,
+  "lon": -7.5986993,
+  "tags": {
+    "addr:street": "Avenue Pasteur",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:en": "Shell",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 2428404622,
+  "lat": 33.5284272,
+  "lon": -7.6797646,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 2428404642,
+  "lat": 33.5470132,
+  "lon": -7.7442477,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 2508629561,
+  "lat": 33.5992711,
+  "lon": -7.6352132,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "node",
+  "id": 2880345530,
+  "lat": 33.5076307,
+  "lon": -7.6313093,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Somap",
+    "name": "Somap Bouskoura",
+    "operator": "Somap"
+  }
+},
+{
+  "type": "node",
+  "id": 2951687867,
+  "lat": 33.5460644,
+  "lon": -7.5840928,
+  "tags": {
+    "addr:street": "Boulevard Mohammed VI",
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "brand:wikipedia": "en:Oilibya",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 2951687949,
+  "lat": 33.5454093,
+  "lon": -7.5835536,
+  "tags": {
+    "addr:street": "Boulevard Mohammed VI",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 2951688143,
+  "lat": 33.5627036,
+  "lon": -7.5934349,
+  "tags": {
+    "amenity": "fuel",
+    "compressed_air": "yes",
+    "name": "Afriquia",
+    "name:ar": "افريقيا",
+    "name:fr": "Afriquia"
+  }
+},
+{
+  "type": "node",
+  "id": 2951711842,
+  "lat": 33.5721450,
+  "lon": -7.5977452,
+  "tags": {
+    "amenity": "fuel",
+    "compressed_air": "yes",
+    "name": "Afriquia",
+    "name:ar": "أفريقيا",
+    "name:fr": "Afriquia"
+  }
+},
+{
+  "type": "node",
+  "id": 3049352057,
+  "lat": 33.5885145,
+  "lon": -7.4987502,
+  "tags": {
+    "amenity": "fuel",
+    "name": "محطة افريقيا",
+    "name:ar": "محطة افريقيا",
+    "name:fr": "Station Afriquia"
+  }
+},
+{
+  "type": "node",
+  "id": 3118803983,
+  "lat": 33.5934905,
+  "lon": -7.5821275,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "name": "Winxo"
+  }
+},
+{
+  "type": "node",
+  "id": 3227963331,
+  "lat": 33.6016747,
+  "lon": -7.6331732,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "fuel:1_25": "yes",
+    "fuel:1_50": "yes",
+    "fuel:diesel": "yes",
+    "name": "Station d'essence Shell",
+    "name:ar": "شل",
+    "name:en": "Shell",
+    "opening_hours": "24/7",
+    "shop": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3330956949,
+  "lat": 33.5101583,
+  "lon": -7.6081449,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 3665631183,
+  "lat": 33.5947842,
+  "lon": -7.5873788,
+  "tags": {
+    "amenity": "fuel",
+    "name": "La Pompe Diesel (77)"
+  }
+},
+{
+  "type": "node",
+  "id": 3948759289,
+  "lat": 33.4869556,
+  "lon": -7.6735251,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 3948759290,
+  "lat": 33.4850515,
+  "lon": -7.6711922,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 3976720781,
+  "lat": 33.5482425,
+  "lon": -7.5732862,
+  "tags": {
+    "addr:city": "Casablanca",
+    "addr:street": "Boulevard Commandant Driss Al Harti",
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "node",
+  "id": 4000899101,
+  "lat": 33.5371836,
+  "lon": -7.6425542,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "E.Leclerc",
+    "brand:wikidata": "Q1273376",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "name": "Station Service E.Leclerc",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "node",
+  "id": 4188238480,
+  "lat": 33.5748590,
+  "lon": -7.6101748,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "brand:wikipedia": "fr:TotalEnergies",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "node",
+  "id": 4203236826,
+  "lat": 33.5538978,
+  "lon": -7.5628193,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 4203236981,
+  "lat": 33.5675533,
+  "lon": -7.5832292,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 4213195816,
+  "lat": 33.5317175,
+  "lon": -7.6746083,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 4215514571,
+  "lat": 33.4996267,
+  "lon": -7.5419767,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "name": "Oilibya",
+    "name:ar": "أويليبيا"
+  }
+},
+{
+  "type": "node",
+  "id": 4215515946,
+  "lat": 33.5118639,
+  "lon": -7.5480767,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Ziz",
+    "brand:wikidata": "Q88393228",
+    "name": "Ziz"
+  }
+},
+{
+  "type": "node",
+  "id": 4226935554,
+  "lat": 33.5447978,
+  "lon": -7.5830327,
+  "tags": {
+    "addr:street": "Boulevard Mohammed VI",
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "brand:wikipedia": "en:Oilibya",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 4335454889,
+  "lat": 33.6039884,
+  "lon": -7.4925820,
+  "tags": {
+    "addr:postcode": "20000",
+    "addr:street": "Boulevard Mbarek Ben Boubker Hamadi",
+    "amenity": "fuel",
+    "name": "station Afriquia al azhar",
+    "operator": "Afriquia"
+  }
+},
+{
+  "type": "node",
+  "id": 4617180987,
+  "lat": 33.5282171,
+  "lon": -7.4941711,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 4650112600,
+  "lat": 33.5047862,
+  "lon": -7.7440845,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 5081987821,
+  "lat": 33.5380991,
+  "lon": -7.7176864,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q56300032",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "node",
+  "id": 5291826284,
+  "lat": 33.5781090,
+  "lon": -7.5528897,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 5291827951,
+  "lat": 33.5738358,
+  "lon": -7.5541675,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:ar": "شل",
+    "brand:de": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "compressed_air": "yes",
+    "name": "Shell",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "node",
+  "id": 5542854912,
+  "lat": 33.5402019,
+  "lon": -7.6003164,
+  "tags": {
+    "addr:street": "Avenue 2 Mars",
+    "amenity": "fuel",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 5551251276,
+  "lat": 33.5097981,
+  "lon": -7.6307589,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Petrom",
+    "brand:ar": "بتروم",
+    "brand:wikidata": "Q110028558",
+    "brand:wikipedia": "ar:بتروم",
+    "name": "Petrom بتروم",
+    "name:ar": "بتروم",
+    "name:en": "Petrom",
+    "name:fr": "Petrom",
+    "operator": "بتروم",
+    "operator:ar": "بتروم",
+    "operator:wikidata": "Q1755034"
+  }
+},
+{
+  "type": "node",
+  "id": 5581600705,
+  "lat": 33.5675851,
+  "lon": -7.5823165,
+  "tags": {
+    "addr:street": "Rue 17 زنقة",
+    "addr:street:ar": "17 زنقة",
+    "addr:street:es": "Calle 17",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:ar": "شل",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "node",
+  "id": 5625470387,
+  "lat": 33.5771499,
+  "lon": -7.5878003,
+  "tags": {
+    "addr:street": "Avenue Abdelkrim Al-Khatib",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "operator": "Shell",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 5627642655,
+  "lat": 33.5897715,
+  "lon": -7.5965725,
+  "tags": {
+    "addr:street": "Rue Mohammed Ben Radi Slaoui",
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "brand:wikipedia": "en:Oilibya",
+    "building": "roof",
+    "name": "Oilibya",
+    "name:ar": "أويليبيا",
+    "operator": "Oilibya",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 5633937655,
+  "lat": 33.5878069,
+  "lon": -7.6159032,
+  "tags": {
+    "addr:street": "Boulevard Rahal El Meskini",
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "name": "Winxo",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 5635622767,
+  "lat": 33.5858200,
+  "lon": -7.5843591,
+  "tags": {
+    "addr:street": "Boulevard Youssef Ibn Tachfine",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:ar": "شل",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "node",
+  "id": 5638416375,
+  "lat": 33.5716067,
+  "lon": -7.5996778,
+  "tags": {
+    "addr:street": "Boulevard el Fida",
+    "amenity": "fuel",
+    "name": "Winxo",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 5640585943,
+  "lat": 33.5771600,
+  "lon": -7.6155920,
+  "tags": {
+    "addr:street": "Rue Tariq Ibn Ziad",
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "name": "Oilibya",
+    "name:ar": "أويليبيا",
+    "name:en": "Oilibya",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 5640585944,
+  "lat": 33.5734283,
+  "lon": -7.6150353,
+  "tags": {
+    "addr:street": "Rue Alyazidi Mohamed",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "node",
+  "id": 5640585945,
+  "lat": 33.5722190,
+  "lon": -7.6141208,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "brand:wikipedia": "fr:TotalEnergies",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "node",
+  "id": 5641864368,
+  "lat": 33.5835911,
+  "lon": -7.6050094,
+  "tags": {
+    "addr:street": "Boulevard Mohammed VI",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:ar": "شل",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "node",
+  "id": 5648539786,
+  "lat": 33.5033322,
+  "lon": -7.6591383,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 5670372144,
+  "lat": 33.5667090,
+  "lon": -7.6766458,
+  "tags": {
+    "addr:street": "Boulevard Oued Laou",
+    "amenity": "fuel",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q56300032",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "node",
+  "id": 5683397713,
+  "lat": 33.5341064,
+  "lon": -7.7238849,
+  "tags": {
+    "amenity": "fuel",
+    "name": "Petromin Oils",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 5732872739,
+  "lat": 33.5123915,
+  "lon": -7.7015790,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 6411404062,
+  "lat": 33.5958156,
+  "lon": -7.6006599,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:ar": "شل",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "node",
+  "id": 6474152133,
+  "lat": 33.5194105,
+  "lon": -7.6933359,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 6474152379,
+  "lat": 33.4851447,
+  "lon": -7.6722805,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 6593075832,
+  "lat": 33.5063662,
+  "lon": -7.6314428,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:ar": "شل",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "node",
+  "id": 6593094659,
+  "lat": 33.5134999,
+  "lon": -7.6316073,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q56300032",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "node",
+  "id": 6593094660,
+  "lat": 33.4874825,
+  "lon": -7.6338318,
+  "tags": {
+    "amenity": "fuel",
+    "name": "Petromine Bouskoura"
+  }
+},
+{
+  "type": "node",
+  "id": 7171037485,
+  "lat": 33.5536408,
+  "lon": -7.5916834,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 8391233250,
+  "lat": 33.5661757,
+  "lon": -7.5059259,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 10169627382,
+  "lat": 33.6206902,
+  "lon": -7.4572487,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 10169627390,
+  "lat": 33.6021731,
+  "lon": -7.4675277,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 10169627398,
+  "lat": 33.6222385,
+  "lon": -7.4549535,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 10628065655,
+  "lat": 33.4908342,
+  "lon": -7.5825205,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 10628127912,
+  "lat": 33.5178460,
+  "lon": -7.6102363,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 10709086430,
+  "lat": 33.4980671,
+  "lon": -7.5039893,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 10871648105,
+  "lat": 33.5058597,
+  "lon": -7.7106339,
+  "tags": {
+    "amenity": "fuel",
+    "name:en": "PetrominOils"
+  }
+},
+{
+  "type": "node",
+  "id": 11935246567,
+  "lat": 33.4840618,
+  "lon": -7.6255091,
+  "tags": {
+    "amenity": "fuel",
+    "name": "FastVolt Charging Station"
+  }
+},
+{
+  "type": "node",
+  "id": 11935252674,
+  "lat": 33.5101238,
+  "lon": -7.6078073,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "fuel:electricity": "yes",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "node",
+  "id": 12691612176,
+  "lat": 33.5928952,
+  "lon": -7.6537852,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Afriquia افريقيا",
+    "brand:ar": "افريقيا",
+    "brand:fr": "Afriquia",
+    "brand:wikidata": "Q56300032",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:fr": "Afriquia"
+  }
+},
+{
+  "type": "node",
+  "id": 12909601283,
+  "lat": 33.5871792,
+  "lon": -7.6326481,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "check_date": "2025-06-12",
+    "name": "Winxo"
+  }
+},
+{
+  "type": "node",
+  "id": 12909601284,
+  "lat": 33.5893951,
+  "lon": -7.6487636,
+  "tags": {
+    "amenity": "fuel",
+    "branch": "Vélodrome",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "check_date": "2025-06-12",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "node",
+  "id": 12909601288,
+  "lat": 33.5908868,
+  "lon": -7.6544266,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "name": "Winxo"
+  }
+},
+{
+  "type": "node",
+  "id": 12909722009,
+  "lat": 33.5859836,
+  "lon": -7.6295492,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Petrom",
+    "brand:wikidata": "Q110028558",
+    "name": "Petrom"
+  }
+},
+{
+  "type": "node",
+  "id": 12909744915,
+  "lat": 33.5947001,
+  "lon": -7.6403767,
+  "tags": {
+    "addr:street": "Boulevard Ain Taoujtate عين تاوجطات",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "check_date": "2025-06-12",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "node",
+  "id": 12915229855,
+  "lat": 33.5788843,
+  "lon": -7.6548925,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "name": "Winxo"
+  }
+},
+{
+  "type": "node",
+  "id": 12917656221,
+  "lat": 33.5849640,
+  "lon": -7.6503707,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "name": "Oilibya",
+    "name:ar": "أويليبيا",
+    "name:en": "Oilibya"
+  }
+},
+{
+  "type": "node",
+  "id": 12917671801,
+  "lat": 33.5866569,
+  "lon": -7.6492541,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:en": "Shell"
+  }
+},
+{
+  "type": "node",
+  "id": 12927390317,
+  "lat": 33.5572335,
+  "lon": -7.6449281,
+  "tags": {
+    "addr:street": "Route Al Jamiaa",
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "mapillary": "518957405794301",
+    "name": "Winxo"
+  }
+},
+{
+  "type": "node",
+  "id": 12927405165,
+  "lat": 33.5583886,
+  "lon": -7.6449607,
+  "tags": {
+    "addr:street": "Route Al Jamiaa",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:en": "Shell"
+  }
+},
+{
+  "type": "node",
+  "id": 13079053228,
+  "lat": 33.5682134,
+  "lon": -7.6447384,
+  "tags": {
+    "amenity": "fuel",
+    "branch": "Riviera",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "node",
+  "id": 13079053243,
+  "lat": 33.5676224,
+  "lon": -7.6446721,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Petrom",
+    "brand:wikidata": "Q110028558",
+    "name": "Petrom"
+  }
+},
+{
+  "type": "node",
+  "id": 13079167472,
+  "lat": 33.5666297,
+  "lon": -7.6446747,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:en": "Shell"
+  }
+},
+{
+  "type": "node",
+  "id": 13079615733,
+  "lat": 33.5732463,
+  "lon": -7.6558785,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:en": "Shell"
+  }
+},
+{
+  "type": "node",
+  "id": 13079622201,
+  "lat": 33.5652539,
+  "lon": -7.6448191,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "name": "Winxo"
+  }
+},
+{
+  "type": "node",
+  "id": 13080332131,
+  "lat": 33.5812925,
+  "lon": -7.6528463,
+  "tags": {
+    "amenity": "fuel",
+    "branch": "Chantilly",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:en": "Afriquia",
+    "brand:wikidata": "Q56300032",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia"
+  }
+},
+{
+  "type": "node",
+  "id": 13082782998,
+  "lat": 33.5793602,
+  "lon": -7.6363595,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "name": "Winxo"
+  }
+},
+{
+  "type": "node",
+  "id": 13082835508,
+  "lat": 33.5777302,
+  "lon": -7.6376695,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:en": "Shell"
+  }
+},
+{
+  "type": "node",
+  "id": 13082879349,
+  "lat": 33.5860710,
+  "lon": -7.6490514,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Petrom",
+    "brand:wikidata": "Q110028558",
+    "name": "Petrom"
+  }
+},
+{
+  "type": "node",
+  "id": 13083739163,
+  "lat": 33.5870781,
+  "lon": -7.6413118,
+  "tags": {
+    "addr:street": "Boulevard Al Massira Al Khadra شارع المسيرة الخضراء",
+    "amenity": "fuel",
+    "branch": "Al Massira",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "name": "TotalEnergies",
+    "self_service": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13093061084,
+  "lat": 33.5714069,
+  "lon": -7.6687764,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:en": "Shell"
+  }
+},
+{
+  "type": "node",
+  "id": 13093103105,
+  "lat": 33.5824232,
+  "lon": -7.6241383,
+  "tags": {
+    "addr:street": "Boulevard Abdelmoumen شارع عبد المومن",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:en": "Shell"
+  }
+},
+{
+  "type": "node",
+  "id": 13093103106,
+  "lat": 33.5829573,
+  "lon": -7.6232996,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "name": "Winxo"
+  }
+},
+{
+  "type": "node",
+  "id": 13093103109,
+  "lat": 33.5739847,
+  "lon": -7.6157376,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "name": "Winxo"
+  }
+},
+{
+  "type": "node",
+  "id": 13093103110,
+  "lat": 33.5743610,
+  "lon": -7.6156227,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Ziz",
+    "brand:wikidata": "Q88393228",
+    "name": "Ziz"
+  }
+},
+{
+  "type": "node",
+  "id": 13094966008,
+  "lat": 33.5695933,
+  "lon": -7.6117378,
+  "tags": {
+    "addr:street": "Avenue 2 Mars شارع 2 مارس",
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "name": "Winxo"
+  }
+},
+{
+  "type": "node",
+  "id": 13104112519,
+  "lat": 33.6064737,
+  "lon": -7.6267572,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "SOMAP",
+    "name": "SOMAP"
+  }
+},
+{
+  "type": "node",
+  "id": 13104112520,
+  "lat": 33.6066170,
+  "lon": -7.6271100,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:en": "Shell"
+  }
+},
+{
+  "type": "node",
+  "id": 13105118121,
+  "lat": 33.5534601,
+  "lon": -7.6907870,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "name": "Winxo"
+  }
+},
+{
+  "type": "node",
+  "id": 13107599827,
+  "lat": 33.5835237,
+  "lon": -7.6297748,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:en": "Shell"
+  }
+},
+{
+  "type": "node",
+  "id": 13115042155,
+  "lat": 33.5730090,
+  "lon": -7.6261320,
+  "tags": {
+    "addr:street": "Boulevard Abdelmoumen شارع عبد المومن",
+    "amenity": "fuel",
+    "branch": "Abdelmoumen",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "node",
+  "id": 13138318151,
+  "lat": 33.5579739,
+  "lon": -7.6441792,
+  "tags": {
+    "addr:street": "Route Al Jamiaa",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:de": "Shell",
+    "brand:en": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "node",
+  "id": 13158416140,
+  "lat": 33.5573563,
+  "lon": -7.6340302,
+  "tags": {
+    "addr:street": "Rue Immam Mouslim",
+    "amenity": "fuel",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 13167613105,
+  "lat": 33.5741329,
+  "lon": -7.6407553,
+  "tags": {
+    "addr:street": "Boulevard Brahim Roudani شارع ابراهيم الروداني",
+    "amenity": "fuel",
+    "name": "Samir Oil",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 13171850808,
+  "lat": 33.5721726,
+  "lon": -7.6422625,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "brand:wikipedia": "fr:TotalEnergies",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "node",
+  "id": 13173181526,
+  "lat": 33.5515612,
+  "lon": -7.6104452,
+  "tags": {
+    "addr:street": "Avenue de Nador",
+    "amenity": "fuel",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:en": "Afriquia",
+    "brand:wikidata": "Q56300032",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "node",
+  "id": 13175181559,
+  "lat": 33.5589783,
+  "lon": -7.6450510,
+  "tags": {
+    "addr:street": "Route Al Jamiaa",
+    "amenity": "fuel",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:en": "Afriquia",
+    "brand:wikidata": "Q56300032",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "node",
+  "id": 13179271202,
+  "lat": 33.5561380,
+  "lon": -7.6242723,
+  "tags": {
+    "addr:street": "Route de Taddart",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:en": "Shell",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 13186892479,
+  "lat": 33.5660249,
+  "lon": -7.6377180,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "brand:wikipedia": "fr:TotalEnergies",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "node",
+  "id": 13186962656,
+  "lat": 33.5680584,
+  "lon": -7.6413710,
+  "tags": {
+    "addr:street": "Boulevard Ghandi",
+    "amenity": "fuel",
+    "brand": "Petrom",
+    "brand:wikidata": "Q110028558",
+    "name": "Petrom",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 13195505728,
+  "lat": 33.5055174,
+  "lon": -7.6780122,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:en": "Afriquia",
+    "brand:wikidata": "Q56300032",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia"
+  }
+},
+{
+  "type": "node",
+  "id": 13235327163,
+  "lat": 33.5330921,
+  "lon": -7.6815331,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Petromin",
+    "name": "Petromin",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 13235356540,
+  "lat": 33.5447787,
+  "lon": -7.6384071,
+  "tags": {
+    "addr:street": "Route de Marrakech",
+    "amenity": "fuel",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:en": "Afriquia",
+    "brand:wikidata": "Q56300032",
+    "compressed_air": "yes",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "source": "local knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 13280685927,
+  "lat": 33.5636025,
+  "lon": -7.6338212,
+  "tags": {
+    "addr:street": "Boulevard Ghandi شارع غاندي",
+    "amenity": "fuel",
+    "brand": "Ziz",
+    "brand:wikidata": "Q88393228",
+    "name": "Ziz",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 13302093110,
+  "lat": 33.6108890,
+  "lon": -7.5634762,
+  "tags": {
+    "addr:street": "Route de Zenata",
+    "amenity": "fuel",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:en": "Afriquia",
+    "brand:wikidata": "Q56300032",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "source": "Kaart Ground Survey 2018",
+    "wall": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13321924955,
+  "lat": 33.5748006,
+  "lon": -7.6820913,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 13322000394,
+  "lat": 33.5771322,
+  "lon": -7.6745162,
+  "tags": {
+    "addr:street": "Boulevard Abdelhadi Boutaleb شارع عبد الهادي بوطالب",
+    "amenity": "fuel",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:en": "Afriquia",
+    "brand:wikidata": "Q56300032",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia"
+  }
+},
+{
+  "type": "node",
+  "id": 13325287384,
+  "lat": 33.5985295,
+  "lon": -7.6312042,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "landuse": "retail",
+    "name": "Winxo"
+  }
+},
+{
+  "type": "node",
+  "id": 13336224931,
+  "lat": 33.5807950,
+  "lon": -7.6318180,
+  "tags": {
+    "addr:street": "Boulevard du 9 Avril شارع 9 أبريل",
+    "amenity": "fuel",
+    "branch": "Palmiers",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "node",
+  "id": 13360659549,
+  "lat": 33.5112170,
+  "lon": -7.6100373,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:en": "Afriquia",
+    "brand:wikidata": "Q56300032",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "node",
+  "id": 13362551306,
+  "lat": 33.5851808,
+  "lon": -7.5753656,
+  "tags": {
+    "addr:street": "Boulevard Youssef Ibn Tachfine",
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "name": "Winxo",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 13365516787,
+  "lat": 33.5773589,
+  "lon": -7.6097341,
+  "tags": {
+    "addr:street": "Rue Constantinople",
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "name": "Winxo",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "node",
+  "id": 13378214038,
+  "lat": 33.5521053,
+  "lon": -7.5301918,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 13616986679,
+  "lat": 33.5911212,
+  "lon": -7.6575427,
+  "tags": {
+    "addr:street": "Boulevard Franklin Roosevelt",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "node",
+  "id": 13621816801,
+  "lat": 33.5333059,
+  "lon": -7.4939330,
+  "tags": {
+    "addr:housenumber": "lot 123",
+    "addr:postcode": "29460",
+    "addr:street": "Zone industrielle tit mellil",
+    "amenity": "fuel",
+    "internet_access": "wlan",
+    "name": "Total energies Zi Tit mellil",
+    "opening_hours": "Mo-Su 06:45-00:30",
+    "operator": "Total energies"
+  }
+},
+{
+  "type": "node",
+  "id": 13759122268,
+  "lat": 33.5660332,
+  "lon": -7.6262181,
+  "tags": {
+    "addr:street": "Boulevard Abdelmoumen شارع عبد المومن",
+    "amenity": "fuel",
+    "brand": "Afriquia افريقيا",
+    "brand:ar": "افريقيا",
+    "brand:fr": "Afriquia",
+    "brand:wikidata": "Q56300032",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "node",
+  "id": 13759122269,
+  "lat": 33.5661626,
+  "lon": -7.6267111,
+  "tags": {
+    "addr:street": "Boulevard Abdelmoumen",
+    "amenity": "fuel",
+    "brand": "Afriquia افريقيا",
+    "brand:ar": "افريقيا",
+    "brand:fr": "Afriquia",
+    "brand:wikidata": "Q56300032",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "way",
+  "id": 222803733,
+  "bounds": {
+    "minlat": 33.5616305,
+    "minlon": -7.6187367,
+    "maxlat": 33.5618767,
+    "maxlon": -7.6184565
+  },
+  "geometry": [
+    { "lat": 33.5617237, "lon": -7.6187350 },
+    { "lat": 33.5617222, "lon": -7.6186051 },
+    { "lat": 33.5618216, "lon": -7.6186034 },
+    { "lat": 33.5618767, "lon": -7.6186024 },
+    { "lat": 33.5618700, "lon": -7.6184994 },
+    { "lat": 33.5618182, "lon": -7.6184972 },
+    { "lat": 33.5617138, "lon": -7.6184929 },
+    { "lat": 33.5617138, "lon": -7.6184647 },
+    { "lat": 33.5616305, "lon": -7.6184565 },
+    { "lat": 33.5616361, "lon": -7.6187367 },
+    { "lat": 33.5617237, "lon": -7.6187350 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Modibo Keita",
+    "amenity": "fuel",
+    "brand": "Petrom",
+    "building": "roof",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 244163581,
+  "bounds": {
+    "minlat": 33.5648843,
+    "minlon": -7.5572225,
+    "maxlat": 33.5656190,
+    "maxlon": -7.5562437
+  },
+  "geometry": [
+    { "lat": 33.5648843, "lon": -7.5568879 },
+    { "lat": 33.5649750, "lon": -7.5567089 },
+    { "lat": 33.5650933, "lon": -7.5564781 },
+    { "lat": 33.5651375, "lon": -7.5563939 },
+    { "lat": 33.5651661, "lon": -7.5563371 },
+    { "lat": 33.5651894, "lon": -7.5562938 },
+    { "lat": 33.5652126, "lon": -7.5562437 },
+    { "lat": 33.5656190, "lon": -7.5566377 },
+    { "lat": 33.5653715, "lon": -7.5570817 },
+    { "lat": 33.5652960, "lon": -7.5572225 },
+    { "lat": 33.5650563, "lon": -7.5569285 },
+    { "lat": 33.5650247, "lon": -7.5569211 },
+    { "lat": 33.5648843, "lon": -7.5568879 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Petromin",
+    "name": "Station Al Wifak",
+    "operator": "Petromin",
+    "shop": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 284293875,
+  "bounds": {
+    "minlat": 33.5095711,
+    "minlon": -7.6307897,
+    "maxlat": 33.5097281,
+    "maxlon": -7.6305094
+  },
+  "geometry": [
+    { "lat": 33.5096859, "lon": -7.6307897 },
+    { "lat": 33.5097123, "lon": -7.6306316 },
+    { "lat": 33.5097205, "lon": -7.6305822 },
+    { "lat": 33.5097281, "lon": -7.6305370 },
+    { "lat": 33.5096132, "lon": -7.6305094 },
+    { "lat": 33.5095979, "lon": -7.6306020 },
+    { "lat": 33.5095711, "lon": -7.6307622 },
+    { "lat": 33.5096859, "lon": -7.6307897 }
+  ],
+  "tags": {
+    "addr:street": "Autoroute Casablanca-Agadir",
+    "amenity": "fuel",
+    "brand": "بتروم",
+    "brand:ar": "بتروم",
+    "brand:wikidata": "Q1755034",
+    "brand:wikipedia": "ar:بتروم",
+    "building": "roof",
+    "name": "Petrom بتروم",
+    "name:ar": "بتروم",
+    "name:en": "Petrom",
+    "name:fr": "Petrom",
+    "operator": "بتروم",
+    "operator:ar": "بتروم",
+    "operator:wikidata": "Q1755034",
+    "shop": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 286371857,
+  "bounds": {
+    "minlat": 33.5100577,
+    "minlon": -7.6082062,
+    "maxlat": 33.5102445,
+    "maxlon": -7.6080825
+  },
+  "geometry": [
+    { "lat": 33.5102295, "lon": -7.6082062 },
+    { "lat": 33.5100577, "lon": -7.6081554 },
+    { "lat": 33.5100727, "lon": -7.6080825 },
+    { "lat": 33.5102445, "lon": -7.6081333 },
+    { "lat": 33.5102295, "lon": -7.6082062 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "brand:wikipedia": "fr:TotalEnergies",
+    "building": "roof",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "name": "TotalEnergies",
+    "shop": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 583592173,
+  "bounds": {
+    "minlat": 33.5931587,
+    "minlon": -7.6034249,
+    "maxlat": 33.5933011,
+    "maxlon": -7.6032706
+  },
+  "geometry": [
+    { "lat": 33.5932615, "lon": -7.6034249 },
+    { "lat": 33.5933011, "lon": -7.6033565 },
+    { "lat": 33.5931983, "lon": -7.6032706 },
+    { "lat": 33.5931587, "lon": -7.6033391 },
+    { "lat": 33.5932615, "lon": -7.6034249 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard de la Résistance",
+    "addr:street:fr": "Boulevard de la Résistance",
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:fr": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "building": "roof",
+    "name": "Oilibya",
+    "name:ar": "أويليبيا",
+    "name:fr": "Oilibya"
+  }
+},
+{
+  "type": "way",
+  "id": 583602967,
+  "bounds": {
+    "minlat": 33.5879237,
+    "minlon": -7.6021475,
+    "maxlat": 33.5880212,
+    "maxlon": -7.6020367
+  },
+  "geometry": [
+    { "lat": 33.5879907, "lon": -7.6021475 },
+    { "lat": 33.5880212, "lon": -7.6020810 },
+    { "lat": 33.5879541, "lon": -7.6020367 },
+    { "lat": 33.5879237, "lon": -7.6021032 },
+    { "lat": 33.5879907, "lon": -7.6021475 }
+  ],
+  "tags": {
+    "addr:street": "Rue Barathon",
+    "amenity": "fuel",
+    "brand": "بتروم",
+    "brand:ar": "بتروم",
+    "brand:wikidata": "Q1755034",
+    "brand:wikipedia": "ar:بتروم",
+    "building": "roof",
+    "name": "Petrom بتروم",
+    "name:ar": "بتروم",
+    "name:en": "Petrom",
+    "name:fr": "Petrom",
+    "operator": "بتروم",
+    "operator:ar": "بتروم",
+    "operator:wikidata": "Q1755034"
+  }
+},
+{
+  "type": "way",
+  "id": 583602970,
+  "bounds": {
+    "minlat": 33.5880365,
+    "minlon": -7.6020388,
+    "maxlat": 33.5881020,
+    "maxlon": -7.6019466
+  },
+  "geometry": [
+    { "lat": 33.5880980, "lon": -7.6020388 },
+    { "lat": 33.5881020, "lon": -7.6019506 },
+    { "lat": 33.5880405, "lon": -7.6019466 },
+    { "lat": 33.5880365, "lon": -7.6020348 },
+    { "lat": 33.5880980, "lon": -7.6020388 }
+  ],
+  "tags": {
+    "addr:street": "Rue Barathon",
+    "amenity": "fuel",
+    "brand": "بتروم",
+    "brand:ar": "بتروم",
+    "brand:wikidata": "Q1755034",
+    "brand:wikipedia": "ar:بتروم",
+    "building": "roof",
+    "name": "Petrom بتروم",
+    "name:ar": "بتروم",
+    "name:en": "Petrom",
+    "name:fr": "Petrom",
+    "operator": "بتروم",
+    "operator:ar": "بتروم",
+    "operator:wikidata": "Q1755034"
+  }
+},
+{
+  "type": "way",
+  "id": 583602973,
+  "bounds": {
+    "minlat": 33.5879896,
+    "minlon": -7.6037997,
+    "maxlat": 33.5881453,
+    "maxlon": -7.6036400
+  },
+  "geometry": [
+    { "lat": 33.5881103, "lon": -7.6037997 },
+    { "lat": 33.5881453, "lon": -7.6037366 },
+    { "lat": 33.5880247, "lon": -7.6036400 },
+    { "lat": 33.5879896, "lon": -7.6037031 },
+    { "lat": 33.5881103, "lon": -7.6037997 }
+  ],
+  "tags": {
+    "addr:street": "Rue Barathon",
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "brand:wikipedia": "en:Oilibya",
+    "building": "roof",
+    "name": "Oilibya",
+    "name:ar": "أويليبيا",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 583602980,
+  "bounds": {
+    "minlat": 33.5898285,
+    "minlon": -7.6040921,
+    "maxlat": 33.5898933,
+    "maxlon": -7.6039616
+  },
+  "geometry": [
+    { "lat": 33.5898329, "lon": -7.6040921 },
+    { "lat": 33.5898933, "lon": -7.6040890 },
+    { "lat": 33.5898888, "lon": -7.6039616 },
+    { "lat": 33.5898285, "lon": -7.6039647 },
+    { "lat": 33.5898329, "lon": -7.6040921 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard de la Résistance",
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "brand:wikipedia": "en:Oilibya",
+    "building": "roof",
+    "name": "Oilibya",
+    "name:ar": "أويليبيا",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 583603013,
+  "bounds": {
+    "minlat": 33.5947169,
+    "minlon": -7.6037762,
+    "maxlat": 33.5947738,
+    "maxlon": -7.6036744
+  },
+  "geometry": [
+    { "lat": 33.5947195, "lon": -7.6037762 },
+    { "lat": 33.5947738, "lon": -7.6037742 },
+    { "lat": 33.5947713, "lon": -7.6036744 },
+    { "lat": 33.5947169, "lon": -7.6036764 },
+    { "lat": 33.5947195, "lon": -7.6037762 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard de la Résistance",
+    "amenity": "fuel",
+    "building": "roof",
+    "name": "Al MouQawama",
+    "operator": "Total",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 583608363,
+  "bounds": {
+    "minlat": 33.5868705,
+    "minlon": -7.5949677,
+    "maxlat": 33.5869707,
+    "maxlon": -7.5948545
+  },
+  "geometry": [
+    { "lat": 33.5869707, "lon": -7.5949109 },
+    { "lat": 33.5869037, "lon": -7.5948545 },
+    { "lat": 33.5868705, "lon": -7.5949114 },
+    { "lat": 33.5869375, "lon": -7.5949677 },
+    { "lat": 33.5869707, "lon": -7.5949109 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Youssef Ben Tachfine",
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "brand:wikipedia": "en:Oilibya",
+    "building": "yes",
+    "name": "Oilibya",
+    "name:ar": "أويليبيا",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 583608364,
+  "bounds": {
+    "minlat": 33.5825470,
+    "minlon": -7.6021516,
+    "maxlat": 33.5826062,
+    "maxlon": -7.6020603
+  },
+  "geometry": [
+    { "lat": 33.5826062, "lon": -7.6021421 },
+    { "lat": 33.5825951, "lon": -7.6020603 },
+    { "lat": 33.5825470, "lon": -7.6020697 },
+    { "lat": 33.5825582, "lon": -7.6021516 },
+    { "lat": 33.5826062, "lon": -7.6021421 }
+  ],
+  "tags": {
+    "addr:street": "Rue Bachir Ibrahimi",
+    "amenity": "fuel",
+    "building": "yes",
+    "name": "Mamounia",
+    "operator": "Total",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 583608365,
+  "bounds": {
+    "minlat": 33.5824989,
+    "minlon": -7.6022183,
+    "maxlat": 33.5825582,
+    "maxlon": -7.6021260
+  },
+  "geometry": [
+    { "lat": 33.5825582, "lon": -7.6022098 },
+    { "lat": 33.5825481, "lon": -7.6021260 },
+    { "lat": 33.5825311, "lon": -7.6021287 },
+    { "lat": 33.5824989, "lon": -7.6021345 },
+    { "lat": 33.5825089, "lon": -7.6022183 },
+    { "lat": 33.5825413, "lon": -7.6022123 },
+    { "lat": 33.5825582, "lon": -7.6022098 }
+  ],
+  "tags": {
+    "addr:street": "Rue Bachir Ibrahimi",
+    "amenity": "fuel",
+    "building": "yes",
+    "name": "Mamounia",
+    "operator": "Total",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 583617861,
+  "bounds": {
+    "minlat": 33.5663408,
+    "minlon": -7.6096138,
+    "maxlat": 33.5664636,
+    "maxlon": -7.6094571
+  },
+  "geometry": [
+    { "lat": 33.5664056, "lon": -7.6094571 },
+    { "lat": 33.5663725, "lon": -7.6095109 },
+    { "lat": 33.5663408, "lon": -7.6095624 },
+    { "lat": 33.5663988, "lon": -7.6096138 },
+    { "lat": 33.5664313, "lon": -7.6095611 },
+    { "lat": 33.5664636, "lon": -7.6095086 },
+    { "lat": 33.5664056, "lon": -7.6094571 }
+  ],
+  "tags": {
+    "addr:street": "Avenue 2 Mars",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:en": "Shell",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 583805621,
+  "bounds": {
+    "minlat": 33.5826828,
+    "minlon": -7.6040430,
+    "maxlat": 33.5828860,
+    "maxlon": -7.6038077
+  },
+  "geometry": [
+    { "lat": 33.5828258, "lon": -7.6038077 },
+    { "lat": 33.5827721, "lon": -7.6038661 },
+    { "lat": 33.5826828, "lon": -7.6039633 },
+    { "lat": 33.5827429, "lon": -7.6040430 },
+    { "lat": 33.5828205, "lon": -7.6039586 },
+    { "lat": 33.5828860, "lon": -7.6038874 },
+    { "lat": 33.5828258, "lon": -7.6038077 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Mohammed VI",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:ar": "شل",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "yes",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 583805624,
+  "bounds": {
+    "minlat": 33.5663402,
+    "minlon": -7.5850391,
+    "maxlat": 33.5664712,
+    "maxlon": -7.5848908
+  },
+  "geometry": [
+    { "lat": 33.5664290, "lon": -7.5850391 },
+    { "lat": 33.5664712, "lon": -7.5849754 },
+    { "lat": 33.5663823, "lon": -7.5848908 },
+    { "lat": 33.5663402, "lon": -7.5849545 },
+    { "lat": 33.5664290, "lon": -7.5850391 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "brand:wikipedia": "fr:TotalEnergies",
+    "building": "yes",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "way",
+  "id": 583812534,
+  "bounds": {
+    "minlat": 33.5664267,
+    "minlon": -7.6090374,
+    "maxlat": 33.5665587,
+    "maxlon": -7.6088630
+  },
+  "geometry": [
+    { "lat": 33.5665587, "lon": -7.6089120 },
+    { "lat": 33.5664831, "lon": -7.6088630 },
+    { "lat": 33.5664423, "lon": -7.6089538 },
+    { "lat": 33.5664267, "lon": -7.6089884 },
+    { "lat": 33.5665022, "lon": -7.6090374 },
+    { "lat": 33.5665205, "lon": -7.6089967 },
+    { "lat": 33.5665587, "lon": -7.6089120 }
+  ],
+  "tags": {
+    "addr:street": "Avenue 2 Mars",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "building": "roof",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 583836336,
+  "bounds": {
+    "minlat": 33.5674487,
+    "minlon": -7.5833425,
+    "maxlat": 33.5676503,
+    "maxlon": -7.5831185
+  },
+  "geometry": [
+    { "lat": 33.5675918, "lon": -7.5833425 },
+    { "lat": 33.5676503, "lon": -7.5832526 },
+    { "lat": 33.5675072, "lon": -7.5831185 },
+    { "lat": 33.5674487, "lon": -7.5832084 },
+    { "lat": 33.5675918, "lon": -7.5833425 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Gaza",
+    "amenity": "fuel",
+    "building": "yes",
+    "name": "CMH",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 583836341,
+  "bounds": {
+    "minlat": 33.5663056,
+    "minlon": -7.5842388,
+    "maxlat": 33.5664632,
+    "maxlon": -7.5840385
+  },
+  "geometry": [
+    { "lat": 33.5663056, "lon": -7.5841901 },
+    { "lat": 33.5664174, "lon": -7.5842388 },
+    { "lat": 33.5664632, "lon": -7.5840872 },
+    { "lat": 33.5663514, "lon": -7.5840385 },
+    { "lat": 33.5663056, "lon": -7.5841901 }
+  ],
+  "tags": {
+    "addr:street": "Rue 9",
+    "amenity": "fuel",
+    "building": "yes",
+    "name": "WinAuto",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 583836345,
+  "bounds": {
+    "minlat": 33.5680919,
+    "minlon": -7.5962949,
+    "maxlat": 33.5682011,
+    "maxlon": -7.5961215
+  },
+  "geometry": [
+    { "lat": 33.5681840, "lon": -7.5962949 },
+    { "lat": 33.5682011, "lon": -7.5961358 },
+    { "lat": 33.5681090, "lon": -7.5961215 },
+    { "lat": 33.5680919, "lon": -7.5962806 },
+    { "lat": 33.5681840, "lon": -7.5962949 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Mohammed VI",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 583836346,
+  "bounds": {
+    "minlat": 33.5684616,
+    "minlon": -7.5963686,
+    "maxlat": 33.5685606,
+    "maxlon": -7.5962014
+  },
+  "geometry": [
+    { "lat": 33.5685394, "lon": -7.5963686 },
+    { "lat": 33.5685606, "lon": -7.5962171 },
+    { "lat": 33.5684829, "lon": -7.5962014 },
+    { "lat": 33.5684616, "lon": -7.5963530 },
+    { "lat": 33.5685394, "lon": -7.5963686 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "brand:wikipedia": "fr:TotalEnergies",
+    "building": "roof",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "way",
+  "id": 583836347,
+  "bounds": {
+    "minlat": 33.5720963,
+    "minlon": -7.5978170,
+    "maxlat": 33.5722392,
+    "maxlon": -7.5976011
+  },
+  "geometry": [
+    { "lat": 33.5721855, "lon": -7.5978170 },
+    { "lat": 33.5722392, "lon": -7.5976400 },
+    { "lat": 33.5721500, "lon": -7.5976011 },
+    { "lat": 33.5720963, "lon": -7.5977781 },
+    { "lat": 33.5721855, "lon": -7.5978170 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Mohammed VI",
+    "amenity": "fuel",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q56300032",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "building": "roof",
+    "compressed_air": "yes",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "way",
+  "id": 583857064,
+  "bounds": {
+    "minlat": 33.5417635,
+    "minlon": -7.6012637,
+    "maxlat": 33.5418654,
+    "maxlon": -7.6011475
+  },
+  "geometry": [
+    { "lat": 33.5418340, "lon": -7.6012637 },
+    { "lat": 33.5418654, "lon": -7.6011917 },
+    { "lat": 33.5417950, "lon": -7.6011475 },
+    { "lat": 33.5417635, "lon": -7.6012194 },
+    { "lat": 33.5418340, "lon": -7.6012637 }
+  ],
+  "tags": {
+    "addr:street": "Avenue 2 Mars",
+    "amenity": "fuel",
+    "brand": "أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q2829178",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "building": "roof",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "way",
+  "id": 584749479,
+  "bounds": {
+    "minlat": 33.5375802,
+    "minlon": -7.5852317,
+    "maxlat": 33.5377018,
+    "maxlon": -7.5851054
+  },
+  "geometry": [
+    { "lat": 33.5377018, "lon": -7.5851742 },
+    { "lat": 33.5376103, "lon": -7.5851054 },
+    { "lat": 33.5375802, "lon": -7.5851629 },
+    { "lat": 33.5376718, "lon": -7.5852317 },
+    { "lat": 33.5377018, "lon": -7.5851742 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard d'Amgala",
+    "amenity": "fuel",
+    "building": "roof"
+  }
+},
+{
+  "type": "way",
+  "id": 584981984,
+  "bounds": {
+    "minlat": 33.5966854,
+    "minlon": -7.5230116,
+    "maxlat": 33.5968653,
+    "maxlon": -7.5227237
+  },
+  "geometry": [
+    { "lat": 33.5967546, "lon": -7.5230116 },
+    { "lat": 33.5968653, "lon": -7.5227693 },
+    { "lat": 33.5967960, "lon": -7.5227237 },
+    { "lat": 33.5966854, "lon": -7.5229660 },
+    { "lat": 33.5967546, "lon": -7.5230116 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard de Makro",
+    "amenity": "fuel",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q56300032",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "building": "roof",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "way",
+  "id": 585510433,
+  "bounds": {
+    "minlat": 33.5537778,
+    "minlon": -7.5629510,
+    "maxlat": 33.5540416,
+    "maxlon": -7.5626828
+  },
+  "geometry": [
+    { "lat": 33.5539946, "lon": -7.5629510 },
+    { "lat": 33.5540416, "lon": -7.5628746 },
+    { "lat": 33.5539275, "lon": -7.5627736 },
+    { "lat": 33.5538248, "lon": -7.5626828 },
+    { "lat": 33.5537778, "lon": -7.5627592 },
+    { "lat": 33.5538870, "lon": -7.5628558 },
+    { "lat": 33.5539946, "lon": -7.5629510 }
+  ],
+  "tags": {
+    "addr:street": "Avenue du Commandant Idriss Elharti",
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "brand:wikipedia": "en:Oilibya",
+    "building": "roof",
+    "name": "Oilibya",
+    "name:ar": "أويليبيا",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 586441065,
+  "bounds": {
+    "minlat": 33.5436809,
+    "minlon": -7.5733043,
+    "maxlat": 33.5438851,
+    "maxlon": -7.5730144
+  },
+  "geometry": [
+    { "lat": 33.5437476, "lon": -7.5733043 },
+    { "lat": 33.5438851, "lon": -7.5730710 },
+    { "lat": 33.5438570, "lon": -7.5730471 },
+    { "lat": 33.5438184, "lon": -7.5730144 },
+    { "lat": 33.5436809, "lon": -7.5732478 },
+    { "lat": 33.5437236, "lon": -7.5732840 },
+    { "lat": 33.5437476, "lon": -7.5733043 }
+  ],
+  "tags": {
+    "addr:street": "Avenue de Saquia-el-Hamra",
+    "amenity": "fuel",
+    "building": "roof",
+    "name": "Petromin Oils",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 586734359,
+  "bounds": {
+    "minlat": 33.5481546,
+    "minlon": -7.5733970,
+    "maxlat": 33.5482889,
+    "maxlon": -7.5731364
+  },
+  "geometry": [
+    { "lat": 33.5481941, "lon": -7.5733970 },
+    { "lat": 33.5482889, "lon": -7.5731591 },
+    { "lat": 33.5482494, "lon": -7.5731364 },
+    { "lat": 33.5481546, "lon": -7.5733743 },
+    { "lat": 33.5481941, "lon": -7.5733970 }
+  ],
+  "tags": {
+    "addr:street": "Avenue du Commandant Driss Harti",
+    "amenity": "fuel",
+    "building": "roof",
+    "name": "Cite Djemaa",
+    "operator": "Total",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 587030404,
+  "bounds": {
+    "minlat": 33.5990409,
+    "minlon": -7.5903595,
+    "maxlat": 33.5992519,
+    "maxlon": -7.5901497
+  },
+  "geometry": [
+    { "lat": 33.5992062, "lon": -7.5903595 },
+    { "lat": 33.5992519, "lon": -7.5902651 },
+    { "lat": 33.5990866, "lon": -7.5901497 },
+    { "lat": 33.5990409, "lon": -7.5902441 },
+    { "lat": 33.5992062, "lon": -7.5903595 }
+  ],
+  "tags": {
+    "addr:street": "Avenue de l'Ambassadeur Ben Aicha",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:ar": "شل",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 587030408,
+  "bounds": {
+    "minlat": 33.5967267,
+    "minlon": -7.5956874,
+    "maxlat": 33.5968385,
+    "maxlon": -7.5955806
+  },
+  "geometry": [
+    { "lat": 33.5968194, "lon": -7.5956874 },
+    { "lat": 33.5968385, "lon": -7.5956169 },
+    { "lat": 33.5967458, "lon": -7.5955806 },
+    { "lat": 33.5967267, "lon": -7.5956512 },
+    { "lat": 33.5968194, "lon": -7.5956874 }
+  ],
+  "tags": {
+    "addr:street": "Avenue Pasteur",
+    "amenity": "fuel",
+    "building": "roof",
+    "name": "Winxo",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 587033256,
+  "bounds": {
+    "minlat": 33.5997758,
+    "minlon": -7.5887547,
+    "maxlat": 33.5999553,
+    "maxlon": -7.5885166
+  },
+  "geometry": [
+    { "lat": 33.5998846, "lon": -7.5887547 },
+    { "lat": 33.5999553, "lon": -7.5885800 },
+    { "lat": 33.5998464, "lon": -7.5885166 },
+    { "lat": 33.5997758, "lon": -7.5886912 },
+    { "lat": 33.5998846, "lon": -7.5887547 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "brand:wikipedia": "fr:TotalEnergies",
+    "building": "roof",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "way",
+  "id": 587040846,
+  "bounds": {
+    "minlat": 33.6040105,
+    "minlon": -7.5783659,
+    "maxlat": 33.6041981,
+    "maxlon": -7.5781663
+  },
+  "geometry": [
+    { "lat": 33.6041496, "lon": -7.5783659 },
+    { "lat": 33.6041981, "lon": -7.5782508 },
+    { "lat": 33.6041321, "lon": -7.5782107 },
+    { "lat": 33.6040589, "lon": -7.5781663 },
+    { "lat": 33.6040105, "lon": -7.5782814 },
+    { "lat": 33.6040835, "lon": -7.5783258 },
+    { "lat": 33.6041496, "lon": -7.5783659 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Moulay Slimane",
+    "amenity": "fuel",
+    "building": "roof",
+    "name": "Oilibya",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 587040847,
+  "bounds": {
+    "minlat": 33.6030190,
+    "minlon": -7.5811297,
+    "maxlat": 33.6031165,
+    "maxlon": -7.5810360
+  },
+  "geometry": [
+    { "lat": 33.6030972, "lon": -7.5811297 },
+    { "lat": 33.6031165, "lon": -7.5810789 },
+    { "lat": 33.6030383, "lon": -7.5810360 },
+    { "lat": 33.6030190, "lon": -7.5810868 },
+    { "lat": 33.6030972, "lon": -7.5811297 }
+  ],
+  "tags": {
+    "addr:street": "Avenue de l'Ambassadeur Ben Aicha",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:ar": "شل",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 587041126,
+  "bounds": {
+    "minlat": 33.5591257,
+    "minlon": -7.5762540,
+    "maxlat": 33.5593150,
+    "maxlon": -7.5760379
+  },
+  "geometry": [
+    { "lat": 33.5593150, "lon": -7.5761456 },
+    { "lat": 33.5591913, "lon": -7.5760379 },
+    { "lat": 33.5591257, "lon": -7.5761463 },
+    { "lat": 33.5592494, "lon": -7.5762540 },
+    { "lat": 33.5593150, "lon": -7.5761456 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Abou Horaira",
+    "amenity": "fuel",
+    "brand": "أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q2829178",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "building": "roof",
+    "layer": "1",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "way",
+  "id": 587041145,
+  "bounds": {
+    "minlat": 33.5538994,
+    "minlon": -7.5913376,
+    "maxlat": 33.5540493,
+    "maxlon": -7.5911455
+  },
+  "geometry": [
+    { "lat": 33.5540493, "lon": -7.5912077 },
+    { "lat": 33.5539762, "lon": -7.5911455 },
+    { "lat": 33.5538994, "lon": -7.5912753 },
+    { "lat": 33.5539726, "lon": -7.5913376 },
+    { "lat": 33.5540493, "lon": -7.5912077 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Mohammed VI",
+    "amenity": "fuel",
+    "building": "roof",
+    "layer": "1",
+    "name": "Somap",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 587050564,
+  "bounds": {
+    "minlat": 33.6184969,
+    "minlon": -7.5411782,
+    "maxlat": 33.6186367,
+    "maxlon": -7.5410769
+  },
+  "geometry": [
+    { "lat": 33.6186276, "lon": -7.5411782 },
+    { "lat": 33.6186367, "lon": -7.5410983 },
+    { "lat": 33.6186134, "lon": -7.5410945 },
+    { "lat": 33.6185060, "lon": -7.5410769 },
+    { "lat": 33.6184969, "lon": -7.5411567 },
+    { "lat": 33.6186052, "lon": -7.5411745 },
+    { "lat": 33.6186276, "lon": -7.5411782 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "brand:wikipedia": "fr:TotalEnergies",
+    "building": "roof",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "way",
+  "id": 587055618,
+  "bounds": {
+    "minlat": 33.5558137,
+    "minlon": -7.5729221,
+    "maxlat": 33.5559282,
+    "maxlon": -7.5727744
+  },
+  "geometry": [
+    { "lat": 33.5558759, "lon": -7.5727744 },
+    { "lat": 33.5558137, "lon": -7.5728759 },
+    { "lat": 33.5558659, "lon": -7.5729221 },
+    { "lat": 33.5559282, "lon": -7.5728205 },
+    { "lat": 33.5558759, "lon": -7.5727744 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard du Golan",
+    "amenity": "fuel",
+    "building": "roof",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 587057824,
+  "bounds": {
+    "minlat": 33.6218840,
+    "minlon": -7.5283634,
+    "maxlat": 33.6220617,
+    "maxlon": -7.5281329
+  },
+  "geometry": [
+    { "lat": 33.6219863, "lon": -7.5283634 },
+    { "lat": 33.6220617, "lon": -7.5282016 },
+    { "lat": 33.6220094, "lon": -7.5281665 },
+    { "lat": 33.6219594, "lon": -7.5281329 },
+    { "lat": 33.6218840, "lon": -7.5282947 },
+    { "lat": 33.6219341, "lon": -7.5283284 },
+    { "lat": 33.6219863, "lon": -7.5283634 }
+  ],
+  "tags": {
+    "addr:street": "Route de Zenata",
+    "amenity": "fuel",
+    "building": "roof",
+    "name": "Petromin Oils",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 587057832,
+  "bounds": {
+    "minlat": 33.6193255,
+    "minlon": -7.5351271,
+    "maxlat": 33.6194098,
+    "maxlon": -7.5350153
+  },
+  "geometry": [
+    { "lat": 33.6193970, "lon": -7.5351271 },
+    { "lat": 33.6194098, "lon": -7.5350288 },
+    { "lat": 33.6193383, "lon": -7.5350153 },
+    { "lat": 33.6193255, "lon": -7.5351137 },
+    { "lat": 33.6193970, "lon": -7.5351271 }
+  ],
+  "tags": {
+    "addr:street": "Route de Zenata",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:ar": "شل",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 587266056,
+  "bounds": {
+    "minlat": 33.6207638,
+    "minlon": -7.5318523,
+    "maxlat": 33.6209164,
+    "maxlon": -7.5316940
+  },
+  "geometry": [
+    { "lat": 33.6208788, "lon": -7.5318523 },
+    { "lat": 33.6209164, "lon": -7.5317664 },
+    { "lat": 33.6208013, "lon": -7.5316940 },
+    { "lat": 33.6207638, "lon": -7.5317798 },
+    { "lat": 33.6208788, "lon": -7.5318523 }
+  ],
+  "tags": {
+    "addr:street": "Route de Zenata",
+    "amenity": "fuel",
+    "building": "roof",
+    "name": "Petromin Oils",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 587280957,
+  "bounds": {
+    "minlat": 33.6207807,
+    "minlon": -7.5115585,
+    "maxlat": 33.6209045,
+    "maxlon": -7.5114466
+  },
+  "geometry": [
+    { "lat": 33.6208834, "lon": -7.5115585 },
+    { "lat": 33.6209045, "lon": -7.5114989 },
+    { "lat": 33.6208018, "lon": -7.5114466 },
+    { "lat": 33.6207807, "lon": -7.5115062 },
+    { "lat": 33.6208834, "lon": -7.5115585 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Chefchaouni",
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "building": "roof",
+    "name": "Oilibya",
+    "name:ar": "أويليبيا",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 587288329,
+  "bounds": {
+    "minlat": 33.5981655,
+    "minlon": -7.5759758,
+    "maxlat": 33.5983565,
+    "maxlon": -7.5758511
+  },
+  "geometry": [
+    { "lat": 33.5981711, "lon": -7.5758511 },
+    { "lat": 33.5981655, "lon": -7.5759624 },
+    { "lat": 33.5983509, "lon": -7.5759758 },
+    { "lat": 33.5983565, "lon": -7.5758645 },
+    { "lat": 33.5981711, "lon": -7.5758511 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Emile Zola",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:de": "Shell",
+    "brand:en": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 587288332,
+  "bounds": {
+    "minlat": 33.5980554,
+    "minlon": -7.5819459,
+    "maxlat": 33.5981778,
+    "maxlon": -7.5818659
+  },
+  "geometry": [
+    { "lat": 33.5981778, "lon": -7.5818726 },
+    { "lat": 33.5980582, "lon": -7.5818659 },
+    { "lat": 33.5980554, "lon": -7.5819392 },
+    { "lat": 33.5981749, "lon": -7.5819459 },
+    { "lat": 33.5981778, "lon": -7.5818726 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Moulay Ismail",
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "building": "roof",
+    "name": "Oilibya",
+    "name:ar": "أويليبيا",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 587288334,
+  "bounds": {
+    "minlat": 33.5969524,
+    "minlon": -7.5916150,
+    "maxlat": 33.5971177,
+    "maxlon": -7.5914226
+  },
+  "geometry": [
+    { "lat": 33.5971177, "lon": -7.5915112 },
+    { "lat": 33.5970138, "lon": -7.5914226 },
+    { "lat": 33.5969524, "lon": -7.5915265 },
+    { "lat": 33.5970563, "lon": -7.5916150 },
+    { "lat": 33.5971177, "lon": -7.5915112 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Emile Zola",
+    "amenity": "fuel",
+    "building": "roof",
+    "name": "Somap",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 587333370,
+  "bounds": {
+    "minlat": 33.5957321,
+    "minlon": -7.6014551,
+    "maxlat": 33.5958721,
+    "maxlon": -7.6013200
+  },
+  "geometry": [
+    { "lat": 33.5958721, "lon": -7.6014394 },
+    { "lat": 33.5958621, "lon": -7.6013200 },
+    { "lat": 33.5957321, "lon": -7.6013358 },
+    { "lat": 33.5957422, "lon": -7.6014551 },
+    { "lat": 33.5958721, "lon": -7.6014394 }
+  ],
+  "tags": {
+    "addr:street": "Avenue Pasteur",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 587334285,
+  "bounds": {
+    "minlat": 33.5937893,
+    "minlon": -7.5878370,
+    "maxlat": 33.5939200,
+    "maxlon": -7.5876716
+  },
+  "geometry": [
+    { "lat": 33.5939200, "lon": -7.5877822 },
+    { "lat": 33.5938468, "lon": -7.5876716 },
+    { "lat": 33.5937893, "lon": -7.5877264 },
+    { "lat": 33.5938625, "lon": -7.5878370 },
+    { "lat": 33.5939200, "lon": -7.5877822 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Bahmad",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 587338677,
+  "bounds": {
+    "minlat": 33.6152961,
+    "minlon": -7.5043380,
+    "maxlat": 33.6153880,
+    "maxlon": -7.5041875
+  },
+  "geometry": [
+    { "lat": 33.6153709, "lon": -7.5043380 },
+    { "lat": 33.6153880, "lon": -7.5042009 },
+    { "lat": 33.6153131, "lon": -7.5041875 },
+    { "lat": 33.6152961, "lon": -7.5043246 },
+    { "lat": 33.6153709, "lon": -7.5043380 }
+  ],
+  "tags": {
+    "addr:street": "Route de Rabat",
+    "amenity": "fuel",
+    "building": "roof",
+    "name": "Petromin Oils",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 587345448,
+  "bounds": {
+    "minlat": 33.6154178,
+    "minlon": -7.5057542,
+    "maxlat": 33.6155679,
+    "maxlon": -7.5056059
+  },
+  "geometry": [
+    { "lat": 33.6155362, "lon": -7.5057542 },
+    { "lat": 33.6155679, "lon": -7.5056703 },
+    { "lat": 33.6155137, "lon": -7.5056408 },
+    { "lat": 33.6154495, "lon": -7.5056059 },
+    { "lat": 33.6154178, "lon": -7.5056899 },
+    { "lat": 33.6154826, "lon": -7.5057259 },
+    { "lat": 33.6155362, "lon": -7.5057542 }
+  ],
+  "tags": {
+    "addr:street": "Route de Rabat",
+    "amenity": "fuel",
+    "brand": "أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q2829178",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "building": "roof",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "way",
+  "id": 587345451,
+  "bounds": {
+    "minlat": 33.6089600,
+    "minlon": -7.5216645,
+    "maxlat": 33.6091081,
+    "maxlon": -7.5214706
+  },
+  "geometry": [
+    { "lat": 33.6091081, "lon": -7.5215149 },
+    { "lat": 33.6090657, "lon": -7.5214939 },
+    { "lat": 33.6090187, "lon": -7.5214706 },
+    { "lat": 33.6089600, "lon": -7.5216414 },
+    { "lat": 33.6090066, "lon": -7.5216645 },
+    { "lat": 33.6090385, "lon": -7.5215717 },
+    { "lat": 33.6090496, "lon": -7.5215772 },
+    { "lat": 33.6090813, "lon": -7.5215929 },
+    { "lat": 33.6091081, "lon": -7.5215149 }
+  ],
+  "tags": {
+    "addr:street": "Route de Rabat",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 587549448,
+  "bounds": {
+    "minlat": 33.5947773,
+    "minlon": -7.6037872,
+    "maxlat": 33.5948714,
+    "maxlon": -7.6036623
+  },
+  "geometry": [
+    { "lat": 33.5948714, "lon": -7.6037845 },
+    { "lat": 33.5948644, "lon": -7.6036623 },
+    { "lat": 33.5947773, "lon": -7.6036691 },
+    { "lat": 33.5947776, "lon": -7.6037872 },
+    { "lat": 33.5948243, "lon": -7.6037849 },
+    { "lat": 33.5948714, "lon": -7.6037845 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "brand:wikipedia": "fr:TotalEnergies",
+    "building": "roof",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "way",
+  "id": 587549455,
+  "bounds": {
+    "minlat": 33.5838034,
+    "minlon": -7.6118493,
+    "maxlat": 33.5839473,
+    "maxlon": -7.6116762
+  },
+  "geometry": [
+    { "lat": 33.5838770, "lon": -7.6118493 },
+    { "lat": 33.5839473, "lon": -7.6117687 },
+    { "lat": 33.5838737, "lon": -7.6116762 },
+    { "lat": 33.5838034, "lon": -7.6117568 },
+    { "lat": 33.5838770, "lon": -7.6118493 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard de la Résistance",
+    "amenity": "fuel",
+    "atm": "yes",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:en": "Afriquia",
+    "brand:wikidata": "Q56300032",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "building": "roof",
+    "car_wash": "yes",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "way",
+  "id": 588216484,
+  "bounds": {
+    "minlat": 33.5964967,
+    "minlon": -7.5309143,
+    "maxlat": 33.5965909,
+    "maxlon": -7.5306447
+  },
+  "geometry": [
+    { "lat": 33.5964967, "lon": -7.5309121 },
+    { "lat": 33.5965864, "lon": -7.5309143 },
+    { "lat": 33.5965898, "lon": -7.5307102 },
+    { "lat": 33.5965909, "lon": -7.5306469 },
+    { "lat": 33.5965013, "lon": -7.5306447 },
+    { "lat": 33.5964997, "lon": -7.5307363 },
+    { "lat": 33.5964967, "lon": -7.5309121 }
+  ],
+  "tags": {
+    "addr:street": "Route de Chabbou",
+    "amenity": "fuel",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q56300032",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "building": "roof",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "way",
+  "id": 588223313,
+  "bounds": {
+    "minlat": 33.6348364,
+    "minlon": -7.4502903,
+    "maxlat": 33.6349658,
+    "maxlon": -7.4501601
+  },
+  "geometry": [
+    { "lat": 33.6349658, "lon": -7.4502312 },
+    { "lat": 33.6349368, "lon": -7.4501601 },
+    { "lat": 33.6349023, "lon": -7.4501804 },
+    { "lat": 33.6348364, "lon": -7.4502192 },
+    { "lat": 33.6348654, "lon": -7.4502903 },
+    { "lat": 33.6349339, "lon": -7.4502500 },
+    { "lat": 33.6349658, "lon": -7.4502312 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "brand:wikipedia": "fr:TotalEnergies",
+    "building": "roof",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "way",
+  "id": 588223314,
+  "bounds": {
+    "minlat": 33.6341460,
+    "minlon": -7.4539567,
+    "maxlat": 33.6343898,
+    "maxlon": -7.4537703
+  },
+  "geometry": [
+    { "lat": 33.6343627, "lon": -7.4539567 },
+    { "lat": 33.6343898, "lon": -7.4538479 },
+    { "lat": 33.6342964, "lon": -7.4538145 },
+    { "lat": 33.6341730, "lon": -7.4537703 },
+    { "lat": 33.6341460, "lon": -7.4538790 },
+    { "lat": 33.6342686, "lon": -7.4539230 },
+    { "lat": 33.6343627, "lon": -7.4539567 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q2829178",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "building": "roof",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "way",
+  "id": 588223317,
+  "bounds": {
+    "minlat": 33.6333368,
+    "minlon": -7.4582326,
+    "maxlat": 33.6334766,
+    "maxlon": -7.4581129
+  },
+  "geometry": [
+    { "lat": 33.6334766, "lon": -7.4581146 },
+    { "lat": 33.6333378, "lon": -7.4581129 },
+    { "lat": 33.6333368, "lon": -7.4582310 },
+    { "lat": 33.6334756, "lon": -7.4582326 },
+    { "lat": 33.6334766, "lon": -7.4581146 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "building": "roof",
+    "layer": "1",
+    "name": "Petromin Oils",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 588233139,
+  "bounds": {
+    "minlat": 33.5581901,
+    "minlon": -7.6803848,
+    "maxlat": 33.5585757,
+    "maxlon": -7.6801649
+  },
+  "geometry": [
+    { "lat": 33.5585399, "lon": -7.6803137 },
+    { "lat": 33.5585757, "lon": -7.6802199 },
+    { "lat": 33.5585176, "lon": -7.6801877 },
+    { "lat": 33.5584416, "lon": -7.6801649 },
+    { "lat": 33.5583153, "lon": -7.6801877 },
+    { "lat": 33.5582471, "lon": -7.6802520 },
+    { "lat": 33.5581901, "lon": -7.6803392 },
+    { "lat": 33.5582851, "lon": -7.6803848 },
+    { "lat": 33.5583522, "lon": -7.6803017 },
+    { "lat": 33.5584606, "lon": -7.6802802 },
+    { "lat": 33.5585399, "lon": -7.6803137 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "brand:wikipedia": "fr:TotalEnergies",
+    "building": "roof",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "way",
+  "id": 588233515,
+  "bounds": {
+    "minlat": 33.5826745,
+    "minlon": -7.5588693,
+    "maxlat": 33.5828039,
+    "maxlon": -7.5587500
+  },
+  "geometry": [
+    { "lat": 33.5827895, "lon": -7.5588693 },
+    { "lat": 33.5828039, "lon": -7.5587755 },
+    { "lat": 33.5826889, "lon": -7.5587500 },
+    { "lat": 33.5826745, "lon": -7.5588438 },
+    { "lat": 33.5827895, "lon": -7.5588693 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard de la Grande Ceinture",
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "building": "roof",
+    "name": "TotalEnergies",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 588234318,
+  "bounds": {
+    "minlat": 33.6352539,
+    "minlon": -7.4506429,
+    "maxlat": 33.6353166,
+    "maxlon": -7.4505635
+  },
+  "geometry": [
+    { "lat": 33.6353131, "lon": -7.4506429 },
+    { "lat": 33.6353166, "lon": -7.4505676 },
+    { "lat": 33.6352574, "lon": -7.4505635 },
+    { "lat": 33.6352539, "lon": -7.4506389 },
+    { "lat": 33.6353131, "lon": -7.4506429 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "building": "roof",
+    "name": "Oilibya",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 588433630,
+  "bounds": {
+    "minlat": 33.5532353,
+    "minlon": -7.6893944,
+    "maxlat": 33.5533956,
+    "maxlon": -7.6892168
+  },
+  "geometry": [
+    { "lat": 33.5533576, "lon": -7.6893944 },
+    { "lat": 33.5533956, "lon": -7.6892710 },
+    { "lat": 33.5532733, "lon": -7.6892168 },
+    { "lat": 33.5532353, "lon": -7.6893401 },
+    { "lat": 33.5533576, "lon": -7.6893944 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Oued Oum Rabia",
+    "amenity": "fuel",
+    "brand": "Oilibya",
+    "brand:wikidata": "Q7081491",
+    "building": "roof",
+    "name": "Oilibya",
+    "name:ar": "أويليبيا",
+    "source": "KaartGroundSurvey2018"
+  }
+},
+{
+  "type": "way",
+  "id": 588459083,
+  "bounds": {
+    "minlat": 33.5849112,
+    "minlon": -7.5605705,
+    "maxlat": 33.5849441,
+    "maxlon": -7.5605194
+  },
+  "geometry": [
+    { "lat": 33.5849374, "lon": -7.5605705 },
+    { "lat": 33.5849441, "lon": -7.5605249 },
+    { "lat": 33.5849180, "lon": -7.5605194 },
+    { "lat": 33.5849112, "lon": -7.5605650 },
+    { "lat": 33.5849374, "lon": -7.5605705 }
+  ],
+  "tags": {
+    "addr:street": "Avenue Zouhar Med. Najjar",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "yes",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:en": "Shell",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 588460877,
+  "bounds": {
+    "minlat": 33.5573484,
+    "minlon": -7.4849443,
+    "maxlat": 33.5574737,
+    "maxlon": -7.4847983
+  },
+  "geometry": [
+    { "lat": 33.5574737, "lon": -7.4848665 },
+    { "lat": 33.5574266, "lon": -7.4847983 },
+    { "lat": 33.5573484, "lon": -7.4848761 },
+    { "lat": 33.5573955, "lon": -7.4849443 },
+    { "lat": 33.5574737, "lon": -7.4848665 }
+  ],
+  "tags": {
+    "addr:city": "Casablanca",
+    "addr:street": "Boulevard Okba Bnou Nafie",
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "building": "yes",
+    "name": "Station Winxo Tit Mellil",
+    "operator": "WINXO",
+    "phone": "+212 661151219",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 588460905,
+  "bounds": {
+    "minlat": 33.5722487,
+    "minlon": -7.5294314,
+    "maxlat": 33.5724235,
+    "maxlon": -7.5292019
+  },
+  "geometry": [
+    { "lat": 33.5724235, "lon": -7.5293845 },
+    { "lat": 33.5723772, "lon": -7.5292019 },
+    { "lat": 33.5723001, "lon": -7.5292301 },
+    { "lat": 33.5722487, "lon": -7.5292489 },
+    { "lat": 33.5722950, "lon": -7.5294314 },
+    { "lat": 33.5723555, "lon": -7.5294093 },
+    { "lat": 33.5724235, "lon": -7.5293845 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "brand:wikipedia": "fr:TotalEnergies",
+    "building": "roof",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "way",
+  "id": 588460906,
+  "bounds": {
+    "minlat": 33.5724433,
+    "minlon": -7.5301230,
+    "maxlat": 33.5725422,
+    "maxlon": -7.5299872
+  },
+  "geometry": [
+    { "lat": 33.5725422, "lon": -7.5300935 },
+    { "lat": 33.5725092, "lon": -7.5299872 },
+    { "lat": 33.5724726, "lon": -7.5300036 },
+    { "lat": 33.5724433, "lon": -7.5300167 },
+    { "lat": 33.5724763, "lon": -7.5301230 },
+    { "lat": 33.5725124, "lon": -7.5301068 },
+    { "lat": 33.5725422, "lon": -7.5300935 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Okba Bnou Nafie",
+    "amenity": "fuel",
+    "brand": "أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q2829178",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "building": "roof",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "way",
+  "id": 588460907,
+  "bounds": {
+    "minlat": 33.5723932,
+    "minlon": -7.5299813,
+    "maxlat": 33.5724923,
+    "maxlon": -7.5298455
+  },
+  "geometry": [
+    { "lat": 33.5724923, "lon": -7.5299518 },
+    { "lat": 33.5724592, "lon": -7.5298455 },
+    { "lat": 33.5724210, "lon": -7.5298626 },
+    { "lat": 33.5723932, "lon": -7.5298750 },
+    { "lat": 33.5724263, "lon": -7.5299813 },
+    { "lat": 33.5724572, "lon": -7.5299675 },
+    { "lat": 33.5724923, "lon": -7.5299518 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Okba Bnou Nafie",
+    "amenity": "fuel",
+    "brand": "أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q2829178",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "building": "roof",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "way",
+  "id": 588466958,
+  "bounds": {
+    "minlat": 33.6039371,
+    "minlon": -7.5295280,
+    "maxlat": 33.6040459,
+    "maxlon": -7.5293948
+  },
+  "geometry": [
+    { "lat": 33.6039907, "lon": -7.5295280 },
+    { "lat": 33.6040459, "lon": -7.5294485 },
+    { "lat": 33.6040306, "lon": -7.5294332 },
+    { "lat": 33.6039923, "lon": -7.5293948 },
+    { "lat": 33.6039371, "lon": -7.5294743 },
+    { "lat": 33.6039781, "lon": -7.5295154 },
+    { "lat": 33.6039907, "lon": -7.5295280 }
+  ],
+  "tags": {
+    "addr:street": "Route de Rabat",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 588466959,
+  "bounds": {
+    "minlat": 33.6036230,
+    "minlon": -7.5295025,
+    "maxlat": 33.6038098,
+    "maxlon": -7.5292672
+  },
+  "geometry": [
+    { "lat": 33.6038098, "lon": -7.5294623 },
+    { "lat": 33.6037894, "lon": -7.5293561 },
+    { "lat": 33.6037123, "lon": -7.5293775 },
+    { "lat": 33.6036911, "lon": -7.5292672 },
+    { "lat": 33.6036513, "lon": -7.5292782 },
+    { "lat": 33.6036230, "lon": -7.5292861 },
+    { "lat": 33.6036646, "lon": -7.5295025 },
+    { "lat": 33.6036940, "lon": -7.5294944 },
+    { "lat": 33.6038098, "lon": -7.5294623 }
+  ],
+  "tags": {
+    "addr:street": "Route Continentale",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 588494553,
+  "bounds": {
+    "minlat": 33.5659329,
+    "minlon": -7.5045137,
+    "maxlat": 33.5661698,
+    "maxlon": -7.5043256
+  },
+  "geometry": [
+    { "lat": 33.5661698, "lon": -7.5044601 },
+    { "lat": 33.5661463, "lon": -7.5043256 },
+    { "lat": 33.5660487, "lon": -7.5043501 },
+    { "lat": 33.5659329, "lon": -7.5043792 },
+    { "lat": 33.5659564, "lon": -7.5045137 },
+    { "lat": 33.5660659, "lon": -7.5044876 },
+    { "lat": 33.5661698, "lon": -7.5044601 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Okba Bnou Nafie",
+    "amenity": "fuel",
+    "brand": "بتروم",
+    "brand:ar": "بتروم",
+    "brand:wikidata": "Q1755034",
+    "brand:wikipedia": "ar:بتروم",
+    "building": "roof",
+    "name": "Petrom بتروم",
+    "name:ar": "بتروم",
+    "name:en": "Petrom",
+    "name:fr": "Petrom",
+    "operator": "بتروم",
+    "operator:ar": "بتروم",
+    "operator:wikidata": "Q1755034"
+  }
+},
+{
+  "type": "way",
+  "id": 588494554,
+  "bounds": {
+    "minlat": 33.5701932,
+    "minlon": -7.5226414,
+    "maxlat": 33.5704042,
+    "maxlon": -7.5224201
+  },
+  "geometry": [
+    { "lat": 33.5703563, "lon": -7.5226414 },
+    { "lat": 33.5704042, "lon": -7.5225623 },
+    { "lat": 33.5702410, "lon": -7.5224201 },
+    { "lat": 33.5701932, "lon": -7.5224993 },
+    { "lat": 33.5703563, "lon": -7.5226414 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Okba Bnou Nafie",
+    "amenity": "fuel",
+    "brand": "بتروم",
+    "brand:ar": "بتروم",
+    "brand:wikidata": "Q1755034",
+    "brand:wikipedia": "ar:بتروم",
+    "building": "roof",
+    "name": "Petrom بتروم",
+    "name:ar": "بتروم",
+    "name:en": "Petrom",
+    "name:fr": "Petrom",
+    "operator": "بتروم",
+    "operator:ar": "بتروم",
+    "operator:wikidata": "Q1755034"
+  }
+},
+{
+  "type": "way",
+  "id": 588501871,
+  "bounds": {
+    "minlat": 33.6020662,
+    "minlon": -7.5251855,
+    "maxlat": 33.6022404,
+    "maxlon": -7.5250705
+  },
+  "geometry": [
+    { "lat": 33.6022404, "lon": -7.5251587 },
+    { "lat": 33.6022304, "lon": -7.5250705 },
+    { "lat": 33.6020662, "lon": -7.5250973 },
+    { "lat": 33.6020762, "lon": -7.5251855 },
+    { "lat": 33.6022404, "lon": -7.5251587 }
+  ],
+  "tags": {
+    "addr:street": "Route Continentale",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 588501875,
+  "bounds": {
+    "minlat": 33.6013002,
+    "minlon": -7.5176606,
+    "maxlat": 33.6014306,
+    "maxlon": -7.5175625
+  },
+  "geometry": [
+    { "lat": 33.6014306, "lon": -7.5176471 },
+    { "lat": 33.6014242, "lon": -7.5175625 },
+    { "lat": 33.6013002, "lon": -7.5175759 },
+    { "lat": 33.6013066, "lon": -7.5176606 },
+    { "lat": 33.6014306, "lon": -7.5176471 }
+  ],
+  "tags": {
+    "addr:street": "Route Continentale",
+    "amenity": "fuel",
+    "building": "roof",
+    "name": "Oilibya",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 588501876,
+  "bounds": {
+    "minlat": 33.6008866,
+    "minlon": -7.5145224,
+    "maxlat": 33.6011554,
+    "maxlon": -7.5142589
+  },
+  "geometry": [
+    { "lat": 33.6011524, "lon": -7.5145224 },
+    { "lat": 33.6011554, "lon": -7.5144165 },
+    { "lat": 33.6011250, "lon": -7.5144152 },
+    { "lat": 33.6011293, "lon": -7.5142631 },
+    { "lat": 33.6010248, "lon": -7.5142589 },
+    { "lat": 33.6010205, "lon": -7.5144122 },
+    { "lat": 33.6008895, "lon": -7.5144069 },
+    { "lat": 33.6008866, "lon": -7.5145116 },
+    { "lat": 33.6011524, "lon": -7.5145224 }
+  ],
+  "tags": {
+    "addr:street": "Route Continentale",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:ar": "شل",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 588792124,
+  "bounds": {
+    "minlat": 33.6107407,
+    "minlon": -7.5623971,
+    "maxlat": 33.6108398,
+    "maxlon": -7.5622679
+  },
+  "geometry": [
+    { "lat": 33.6107974, "lon": -7.5623971 },
+    { "lat": 33.6108398, "lon": -7.5623059 },
+    { "lat": 33.6107832, "lon": -7.5622679 },
+    { "lat": 33.6107407, "lon": -7.5623591 },
+    { "lat": 33.6107974, "lon": -7.5623971 }
+  ],
+  "tags": {
+    "addr:street": "Route de Zenata",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "building": "roof",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 588806856,
+  "bounds": {
+    "minlat": 33.6015905,
+    "minlon": -7.5455582,
+    "maxlat": 33.6019154,
+    "maxlon": -7.5451406
+  },
+  "geometry": [
+    { "lat": 33.6016853, "lon": -7.5455582 },
+    { "lat": 33.6019154, "lon": -7.5452390 },
+    { "lat": 33.6018657, "lon": -7.5451847 },
+    { "lat": 33.6018206, "lon": -7.5451406 },
+    { "lat": 33.6015905, "lon": -7.5454598 },
+    { "lat": 33.6016335, "lon": -7.5455061 },
+    { "lat": 33.6016853, "lon": -7.5455582 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard de la Grande Ceinture",
+    "amenity": "fuel",
+    "brand": "Petromin Oils",
+    "building": "roof",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 588806857,
+  "bounds": {
+    "minlat": 33.6039352,
+    "minlon": -7.5449248,
+    "maxlat": 33.6040645,
+    "maxlon": -7.5448367
+  },
+  "geometry": [
+    { "lat": 33.6040645, "lon": -7.5449199 },
+    { "lat": 33.6040622, "lon": -7.5448367 },
+    { "lat": 33.6040009, "lon": -7.5448391 },
+    { "lat": 33.6039352, "lon": -7.5448416 },
+    { "lat": 33.6039374, "lon": -7.5449248 },
+    { "lat": 33.6039996, "lon": -7.5449224 },
+    { "lat": 33.6040645, "lon": -7.5449199 }
+  ],
+  "tags": {
+    "addr:street": "Route de Rabat",
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "building": "roof",
+    "name": "TotalEnergies",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 589046992,
+  "bounds": {
+    "minlat": 33.5558543,
+    "minlon": -7.4867360,
+    "maxlat": 33.5559627,
+    "maxlon": -7.4865649
+  },
+  "geometry": [
+    { "lat": 33.5558812, "lon": -7.4867360 },
+    { "lat": 33.5559627, "lon": -7.4867151 },
+    { "lat": 33.5559359, "lon": -7.4865649 },
+    { "lat": 33.5558543, "lon": -7.4865858 },
+    { "lat": 33.5558812, "lon": -7.4867360 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "building": "roof",
+    "layer": "1",
+    "name": "Inov",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 589061908,
+  "bounds": {
+    "minlat": 33.5941204,
+    "minlon": -7.5452969,
+    "maxlat": 33.5942434,
+    "maxlon": -7.5450271
+  },
+  "geometry": [
+    { "lat": 33.5942434, "lon": -7.5452900 },
+    { "lat": 33.5942322, "lon": -7.5450271 },
+    { "lat": 33.5941204, "lon": -7.5450340 },
+    { "lat": 33.5941316, "lon": -7.5452969 },
+    { "lat": 33.5942434, "lon": -7.5452900 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard de la Grande Ceinture",
+    "amenity": "fuel",
+    "brand": "Afriquia",
+    "brand:wikidata": "Q2829178",
+    "building": "roof",
+    "layer": "1",
+    "name": "Afriquia",
+    "source": "Kaart Ground Survey 2018",
+    "wall": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 589061912,
+  "bounds": {
+    "minlat": 33.5947470,
+    "minlon": -7.5461840,
+    "maxlat": 33.5948630,
+    "maxlon": -7.5457984
+  },
+  "geometry": [
+    { "lat": 33.5948548, "lon": -7.5461840 },
+    { "lat": 33.5948630, "lon": -7.5458018 },
+    { "lat": 33.5947552, "lon": -7.5457984 },
+    { "lat": 33.5947470, "lon": -7.5461806 },
+    { "lat": 33.5948548, "lon": -7.5461840 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard de la Grande Ceinture",
+    "amenity": "fuel",
+    "brand": "Afriquia",
+    "brand:wikidata": "Q2829178",
+    "building": "roof",
+    "layer": "1",
+    "name": "Afriquia",
+    "source": "Kaart Ground Survey 2018",
+    "wall": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 589076628,
+  "bounds": {
+    "minlat": 33.5891190,
+    "minlon": -7.5732306,
+    "maxlat": 33.5893124,
+    "maxlon": -7.5731132
+  },
+  "geometry": [
+    { "lat": 33.5893057, "lon": -7.5732306 },
+    { "lat": 33.5893124, "lon": -7.5731313 },
+    { "lat": 33.5891257, "lon": -7.5731132 },
+    { "lat": 33.5891190, "lon": -7.5732124 },
+    { "lat": 33.5893057, "lon": -7.5732306 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Ibnou Adara Al Marrakechi",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:ar": "شل",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 589251550,
+  "bounds": {
+    "minlat": 33.5383548,
+    "minlon": -7.5536048,
+    "maxlat": 33.5384481,
+    "maxlon": -7.5534879
+  },
+  "geometry": [
+    { "lat": 33.5384481, "lon": -7.5535740 },
+    { "lat": 33.5384197, "lon": -7.5534879 },
+    { "lat": 33.5383548, "lon": -7.5535187 },
+    { "lat": 33.5383833, "lon": -7.5536048 },
+    { "lat": 33.5384481, "lon": -7.5535740 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard du Golan",
+    "amenity": "fuel",
+    "building": "roof",
+    "layer": "1",
+    "name": "Station Salmia 2",
+    "opening_hours": "Mo-Su 08:00-23:00",
+    "operator": "Petrom",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 589254949,
+  "bounds": {
+    "minlat": 33.5383959,
+    "minlon": -7.5534622,
+    "maxlat": 33.5384892,
+    "maxlon": -7.5533452
+  },
+  "geometry": [
+    { "lat": 33.5384892, "lon": -7.5534313 },
+    { "lat": 33.5384607, "lon": -7.5533452 },
+    { "lat": 33.5383959, "lon": -7.5533760 },
+    { "lat": 33.5384243, "lon": -7.5534622 },
+    { "lat": 33.5384892, "lon": -7.5534313 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard du Golan",
+    "amenity": "fuel",
+    "building": "roof",
+    "layer": "1",
+    "name": "Station Salmia 2",
+    "opening_hours": "Mo-Su 08:00-23:00",
+    "operator": "Petrom",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 589278909,
+  "bounds": {
+    "minlat": 33.5508037,
+    "minlon": -7.5517407,
+    "maxlat": 33.5510197,
+    "maxlon": -7.5515342
+  },
+  "geometry": [
+    { "lat": 33.5509781, "lon": -7.5515342 },
+    { "lat": 33.5509225, "lon": -7.5515718 },
+    { "lat": 33.5508037, "lon": -7.5516522 },
+    { "lat": 33.5508454, "lon": -7.5517407 },
+    { "lat": 33.5509629, "lon": -7.5516612 },
+    { "lat": 33.5510197, "lon": -7.5516227 },
+    { "lat": 33.5509781, "lon": -7.5515342 }
+  ],
+  "tags": {
+    "addr:street": "Avenue du 10 Mars 1982",
+    "amenity": "fuel",
+    "brand": "أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q2829178",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "building": "roof",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "way",
+  "id": 589310968,
+  "bounds": {
+    "minlat": 33.5621631,
+    "minlon": -7.5331369,
+    "maxlat": 33.5624312,
+    "maxlon": -7.5328361
+  },
+  "geometry": [
+    { "lat": 33.5623530, "lon": -7.5331369 },
+    { "lat": 33.5624312, "lon": -7.5330216 },
+    { "lat": 33.5622413, "lon": -7.5328361 },
+    { "lat": 33.5621631, "lon": -7.5329514 },
+    { "lat": 33.5623530, "lon": -7.5331369 }
+  ],
+  "tags": {
+    "addr:street": "Avenue Abdelkader Sahraoui",
+    "amenity": "fuel",
+    "brand": "Petrofib",
+    "building": "roof",
+    "layer": "1",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 589327219,
+  "bounds": {
+    "minlat": 33.5956247,
+    "minlon": -7.5638569,
+    "maxlat": 33.5956561,
+    "maxlon": -7.5637755
+  },
+  "geometry": [
+    { "lat": 33.5956504, "lon": -7.5638569 },
+    { "lat": 33.5956561, "lon": -7.5637782 },
+    { "lat": 33.5956304, "lon": -7.5637755 },
+    { "lat": 33.5956247, "lon": -7.5638542 },
+    { "lat": 33.5956504, "lon": -7.5638569 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Ibn Al Ouannane",
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "building": "roof",
+    "name": "TotalEnergies",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 589327221,
+  "bounds": {
+    "minlat": 33.5950209,
+    "minlon": -7.5692086,
+    "maxlat": 33.5951087,
+    "maxlon": -7.5690893
+  },
+  "geometry": [
+    { "lat": 33.5950812, "lon": -7.5692086 },
+    { "lat": 33.5951087, "lon": -7.5691148 },
+    { "lat": 33.5950484, "lon": -7.5690893 },
+    { "lat": 33.5950209, "lon": -7.5691831 },
+    { "lat": 33.5950812, "lon": -7.5692086 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Ibn Al Ouannane",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "building": "roof",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 589913912,
+  "bounds": {
+    "minlat": 33.5995487,
+    "minlon": -7.5700827,
+    "maxlat": 33.5997061,
+    "maxlon": -7.5699161
+  },
+  "geometry": [
+    { "lat": 33.5996915, "lon": -7.5700827 },
+    { "lat": 33.5997061, "lon": -7.5699365 },
+    { "lat": 33.5996071, "lon": -7.5699224 },
+    { "lat": 33.5995632, "lon": -7.5699161 },
+    { "lat": 33.5995487, "lon": -7.5700623 },
+    { "lat": 33.5995901, "lon": -7.5700682 },
+    { "lat": 33.5996915, "lon": -7.5700827 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Moulay Ismail",
+    "amenity": "fuel",
+    "brand": "E.Leclerc",
+    "brand:wikidata": "Q1273376",
+    "building": "roof",
+    "name": "Station Service Afriqia",
+    "operator": "Afriqia",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 589913915,
+  "bounds": {
+    "minlat": 33.6037599,
+    "minlon": -7.5411434,
+    "maxlat": 33.6039810,
+    "maxlon": -7.5408631
+  },
+  "geometry": [
+    { "lat": 33.6037797, "lon": -7.5411434 },
+    { "lat": 33.6039251, "lon": -7.5411014 },
+    { "lat": 33.6039810, "lon": -7.5410853 },
+    { "lat": 33.6039606, "lon": -7.5409834 },
+    { "lat": 33.6039434, "lon": -7.5409883 },
+    { "lat": 33.6039313, "lon": -7.5409278 },
+    { "lat": 33.6039183, "lon": -7.5408631 },
+    { "lat": 33.6038339, "lon": -7.5408875 },
+    { "lat": 33.6038596, "lon": -7.5410156 },
+    { "lat": 33.6037599, "lon": -7.5410444 },
+    { "lat": 33.6037797, "lon": -7.5411434 }
+  ],
+  "tags": {
+    "addr:street": "Route de Rabat",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:en": "Shell",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 589913922,
+  "bounds": {
+    "minlat": 33.6028986,
+    "minlon": -7.5498873,
+    "maxlat": 33.6030296,
+    "maxlon": -7.5497755
+  },
+  "geometry": [
+    { "lat": 33.6030128, "lon": -7.5498873 },
+    { "lat": 33.6030296, "lon": -7.5498122 },
+    { "lat": 33.6029154, "lon": -7.5497755 },
+    { "lat": 33.6028986, "lon": -7.5498506 },
+    { "lat": 33.6030128, "lon": -7.5498873 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Moulay Ismail",
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "building": "roof",
+    "layer": "1",
+    "name": "TotalEnergies",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 589922897,
+  "bounds": {
+    "minlat": 33.5851105,
+    "minlon": -7.5760755,
+    "maxlat": 33.5852278,
+    "maxlon": -7.5759946
+  },
+  "geometry": [
+    { "lat": 33.5852256, "lon": -7.5760755 },
+    { "lat": 33.5852278, "lon": -7.5759994 },
+    { "lat": 33.5851585, "lon": -7.5759965 },
+    { "lat": 33.5851127, "lon": -7.5759946 },
+    { "lat": 33.5851105, "lon": -7.5760708 },
+    { "lat": 33.5851571, "lon": -7.5760727 },
+    { "lat": 33.5852256, "lon": -7.5760755 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Youssef Ibn Tachfine",
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "building": "yes",
+    "layer": "1",
+    "name": "TotalEnergies",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 589938791,
+  "bounds": {
+    "minlat": 33.5741277,
+    "minlon": -7.6262393,
+    "maxlat": 33.5741966,
+    "maxlon": -7.6261221
+  },
+  "geometry": [
+    { "lat": 33.5741284, "lon": -7.6262393 },
+    { "lat": 33.5741966, "lon": -7.6262388 },
+    { "lat": 33.5741959, "lon": -7.6261221 },
+    { "lat": 33.5741277, "lon": -7.6261227 },
+    { "lat": 33.5741284, "lon": -7.6262393 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Abdelmoumen",
+    "amenity": "fuel",
+    "building": "roof",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 589947396,
+  "bounds": {
+    "minlat": 33.5807700,
+    "minlon": -7.5644162,
+    "maxlat": 33.5809177,
+    "maxlon": -7.5643216
+  },
+  "geometry": [
+    { "lat": 33.5807700, "lon": -7.5643981 },
+    { "lat": 33.5808296, "lon": -7.5644056 },
+    { "lat": 33.5809104, "lon": -7.5644162 },
+    { "lat": 33.5809177, "lon": -7.5643394 },
+    { "lat": 33.5808852, "lon": -7.5643353 },
+    { "lat": 33.5808655, "lon": -7.5643328 },
+    { "lat": 33.5807767, "lon": -7.5643216 },
+    { "lat": 33.5807700, "lon": -7.5643981 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Okba Bnou Nafie",
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "building": "roof",
+    "name": "TotalEnergies",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 589973177,
+  "bounds": {
+    "minlat": 33.5818123,
+    "minlon": -7.5946375,
+    "maxlat": 33.5819531,
+    "maxlon": -7.5944734
+  },
+  "geometry": [
+    { "lat": 33.5819531, "lon": -7.5945452 },
+    { "lat": 33.5819015, "lon": -7.5944734 },
+    { "lat": 33.5818123, "lon": -7.5945658 },
+    { "lat": 33.5818638, "lon": -7.5946375 },
+    { "lat": 33.5819531, "lon": -7.5945452 }
+  ],
+  "tags": {
+    "addr:street": "Avenue Abdelkrim al-Khatib",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:ar": "شل",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 589978280,
+  "bounds": {
+    "minlat": 33.5626293,
+    "minlon": -7.5934759,
+    "maxlat": 33.5628063,
+    "maxlon": -7.5933081
+  },
+  "geometry": [
+    { "lat": 33.5627735, "lon": -7.5934759 },
+    { "lat": 33.5628063, "lon": -7.5933771 },
+    { "lat": 33.5626621, "lon": -7.5933081 },
+    { "lat": 33.5626293, "lon": -7.5934070 },
+    { "lat": 33.5627735, "lon": -7.5934759 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Bouchaib Doukkali",
+    "amenity": "fuel",
+    "brand": "أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q2829178",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "building": "roof",
+    "compressed_air": "yes",
+    "layer": "1",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "way",
+  "id": 590233951,
+  "bounds": {
+    "minlat": 33.5804804,
+    "minlon": -7.5637570,
+    "maxlat": 33.5806851,
+    "maxlon": -7.5635870
+  },
+  "geometry": [
+    { "lat": 33.5806851, "lon": -7.5636953 },
+    { "lat": 33.5806591, "lon": -7.5635870 },
+    { "lat": 33.5806120, "lon": -7.5636032 },
+    { "lat": 33.5804804, "lon": -7.5636486 },
+    { "lat": 33.5805063, "lon": -7.5637570 },
+    { "lat": 33.5805782, "lon": -7.5637322 },
+    { "lat": 33.5806851, "lon": -7.5636953 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Okba Bnou Nafie",
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "building": "roof",
+    "name": "Winxo",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 590233952,
+  "bounds": {
+    "minlat": 33.5804393,
+    "minlon": -7.5640172,
+    "maxlat": 33.5806555,
+    "maxlon": -7.5637883
+  },
+  "geometry": [
+    { "lat": 33.5806024, "lon": -7.5640172 },
+    { "lat": 33.5806555, "lon": -7.5639278 },
+    { "lat": 33.5805503, "lon": -7.5638379 },
+    { "lat": 33.5804923, "lon": -7.5637883 },
+    { "lat": 33.5804393, "lon": -7.5638777 },
+    { "lat": 33.5805212, "lon": -7.5639478 },
+    { "lat": 33.5806024, "lon": -7.5640172 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Okba Bnou Nafie",
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "brand:wikidata": "Q88389320",
+    "building": "roof",
+    "name": "Winxo",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 590233953,
+  "bounds": {
+    "minlat": 33.5803499,
+    "minlon": -7.5632621,
+    "maxlat": 33.5805745,
+    "maxlon": -7.5630691
+  },
+  "geometry": [
+    { "lat": 33.5805745, "lon": -7.5631844 },
+    { "lat": 33.5805421, "lon": -7.5630691 },
+    { "lat": 33.5804686, "lon": -7.5630988 },
+    { "lat": 33.5803499, "lon": -7.5631468 },
+    { "lat": 33.5803823, "lon": -7.5632621 },
+    { "lat": 33.5804990, "lon": -7.5632149 },
+    { "lat": 33.5805745, "lon": -7.5631844 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Okba Bnou Nafie",
+    "amenity": "fuel",
+    "brand": "Petrom",
+    "brand:ar": "بتروم",
+    "brand:wikidata": "Q110028558",
+    "brand:wikipedia": "ar:بتروم",
+    "building": "yes",
+    "name": "Petrom بتروم",
+    "name:ar": "بتروم",
+    "name:en": "Petrom",
+    "name:fr": "Petrom",
+    "operator": "بتروم",
+    "operator:ar": "بتروم",
+    "operator:wikidata": "Q1755034"
+  }
+},
+{
+  "type": "way",
+  "id": 590233954,
+  "bounds": {
+    "minlat": 33.5771086,
+    "minlon": -7.5517910,
+    "maxlat": 33.5772438,
+    "maxlon": -7.5516623
+  },
+  "geometry": [
+    { "lat": 33.5772438, "lon": -7.5517320 },
+    { "lat": 33.5772176, "lon": -7.5516623 },
+    { "lat": 33.5771626, "lon": -7.5516920 },
+    { "lat": 33.5771086, "lon": -7.5517213 },
+    { "lat": 33.5771349, "lon": -7.5517910 },
+    { "lat": 33.5772172, "lon": -7.5517464 },
+    { "lat": 33.5772438, "lon": -7.5517320 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Okba Bnou Nafie",
+    "amenity": "fuel",
+    "brand": "OiLibya",
+    "building": "yes",
+    "operator": "OiLibya",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 590233955,
+  "bounds": {
+    "minlat": 33.5763494,
+    "minlon": -7.5484577,
+    "maxlat": 33.5764695,
+    "maxlon": -7.5483602
+  },
+  "geometry": [
+    { "lat": 33.5764695, "lon": -7.5484322 },
+    { "lat": 33.5764577, "lon": -7.5483602 },
+    { "lat": 33.5763494, "lon": -7.5483857 },
+    { "lat": 33.5763611, "lon": -7.5484577 },
+    { "lat": 33.5764695, "lon": -7.5484322 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Okba Bnou Nafie",
+    "amenity": "fuel",
+    "brand": "Total",
+    "building": "roof",
+    "operator": "Total",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 590233956,
+  "bounds": {
+    "minlat": 33.5696939,
+    "minlon": -7.5220918,
+    "maxlat": 33.5700017,
+    "maxlon": -7.5217654
+  },
+  "geometry": [
+    { "lat": 33.5697607, "lon": -7.5220918 },
+    { "lat": 33.5700017, "lon": -7.5218699 },
+    { "lat": 33.5699348, "lon": -7.5217654 },
+    { "lat": 33.5696939, "lon": -7.5219872 },
+    { "lat": 33.5697607, "lon": -7.5220918 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Okba Bnou Nafie",
+    "amenity": "fuel",
+    "brand": "أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q2829178",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "building": "roof",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "way",
+  "id": 590233965,
+  "bounds": {
+    "minlat": 33.5803777,
+    "minlon": -7.5614516,
+    "maxlat": 33.5804728,
+    "maxlon": -7.5613212
+  },
+  "geometry": [
+    { "lat": 33.5804728, "lon": -7.5614235 },
+    { "lat": 33.5804414, "lon": -7.5613212 },
+    { "lat": 33.5803777, "lon": -7.5613494 },
+    { "lat": 33.5804091, "lon": -7.5614516 },
+    { "lat": 33.5804728, "lon": -7.5614235 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Okba Bnou Nafie",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 590233970,
+  "bounds": {
+    "minlat": 33.5780159,
+    "minlon": -7.5530389,
+    "maxlat": 33.5781705,
+    "maxlon": -7.5528032
+  },
+  "geometry": [
+    { "lat": 33.5781242, "lon": -7.5530389 },
+    { "lat": 33.5781705, "lon": -7.5528394 },
+    { "lat": 33.5780621, "lon": -7.5528032 },
+    { "lat": 33.5780159, "lon": -7.5530027 },
+    { "lat": 33.5781242, "lon": -7.5530389 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Okba Bnou Nafie",
+    "amenity": "fuel",
+    "building": "roof",
+    "name": "Petromin Oiis",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 590256763,
+  "bounds": {
+    "minlat": 33.5535548,
+    "minlon": -7.5917538,
+    "maxlat": 33.5536795,
+    "maxlon": -7.5916004
+  },
+  "geometry": [
+    { "lat": 33.5536468, "lon": -7.5917115 },
+    { "lat": 33.5536635, "lon": -7.5916850 },
+    { "lat": 33.5536795, "lon": -7.5916596 },
+    { "lat": 33.5536141, "lon": -7.5916004 },
+    { "lat": 33.5536002, "lon": -7.5916225 },
+    { "lat": 33.5535548, "lon": -7.5916946 },
+    { "lat": 33.5536202, "lon": -7.5917538 },
+    { "lat": 33.5536468, "lon": -7.5917115 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Mohammed VI",
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "building": "retail",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 590256765,
+  "bounds": {
+    "minlat": 33.5536202,
+    "minlon": -7.5917950,
+    "maxlat": 33.5536923,
+    "maxlon": -7.5917115
+  },
+  "geometry": [
+    { "lat": 33.5536657, "lon": -7.5917950 },
+    { "lat": 33.5536923, "lon": -7.5917527 },
+    { "lat": 33.5536468, "lon": -7.5917115 },
+    { "lat": 33.5536202, "lon": -7.5917538 },
+    { "lat": 33.5536657, "lon": -7.5917950 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Mohammed VI",
+    "amenity": "fuel",
+    "brand": "Winxo",
+    "building": "roof",
+    "layer": "1",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 590273128,
+  "bounds": {
+    "minlat": 33.5850532,
+    "minlon": -7.5928474,
+    "maxlat": 33.5852316,
+    "maxlon": -7.5926700
+  },
+  "geometry": [
+    { "lat": 33.5852316, "lon": -7.5927504 },
+    { "lat": 33.5850920, "lon": -7.5926700 },
+    { "lat": 33.5850532, "lon": -7.5927669 },
+    { "lat": 33.5851928, "lon": -7.5928474 },
+    { "lat": 33.5852316, "lon": -7.5927504 }
+  ],
+  "tags": {
+    "addr:street": "Rue du Sergent Azdamdriss",
+    "amenity": "fuel",
+    "brand": "Afriquia",
+    "brand:wikidata": "Q2829178",
+    "building": "roof",
+    "layer": "1",
+    "name": "Afriquia",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 590292122,
+  "bounds": {
+    "minlat": 33.5718900,
+    "minlon": -7.6256570,
+    "maxlat": 33.5719803,
+    "maxlon": -7.6255524
+  },
+  "geometry": [
+    { "lat": 33.5719799, "lon": -7.6256570 },
+    { "lat": 33.5719803, "lon": -7.6256192 },
+    { "lat": 33.5719799, "lon": -7.6255524 },
+    { "lat": 33.5718916, "lon": -7.6255524 },
+    { "lat": 33.5718900, "lon": -7.6256364 },
+    { "lat": 33.5718916, "lon": -7.6256570 },
+    { "lat": 33.5719799, "lon": -7.6256570 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Abdelmoumen",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:de": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 590293805,
+  "bounds": {
+    "minlat": 33.5530452,
+    "minlon": -7.6050023,
+    "maxlat": 33.5531335,
+    "maxlon": -7.6048911
+  },
+  "geometry": [
+    { "lat": 33.5530665, "lon": -7.6048911 },
+    { "lat": 33.5531335, "lon": -7.6049145 },
+    { "lat": 33.5531122, "lon": -7.6050023 },
+    { "lat": 33.5530452, "lon": -7.6049789 },
+    { "lat": 33.5530665, "lon": -7.6048911 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Petrom",
+    "brand:wikidata": "Q1755034",
+    "building": "roof",
+    "layer": "1",
+    "name": "Petrom",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 590293806,
+  "bounds": {
+    "minlat": 33.5530524,
+    "minlon": -7.6048406,
+    "maxlat": 33.5531403,
+    "maxlon": -7.6047262
+  },
+  "geometry": [
+    { "lat": 33.5530730, "lon": -7.6047262 },
+    { "lat": 33.5531403, "lon": -7.6047477 },
+    { "lat": 33.5531197, "lon": -7.6048406 },
+    { "lat": 33.5530524, "lon": -7.6048191 },
+    { "lat": 33.5530730, "lon": -7.6047262 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Petrom",
+    "brand:wikidata": "Q1755034",
+    "building": "roof",
+    "layer": "1",
+    "name": "Petrom",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 590293807,
+  "bounds": {
+    "minlat": 33.5531245,
+    "minlon": -7.6046966,
+    "maxlat": 33.5532117,
+    "maxlon": -7.6045826
+  },
+  "geometry": [
+    { "lat": 33.5531472, "lon": -7.6045826 },
+    { "lat": 33.5532117, "lon": -7.6046057 },
+    { "lat": 33.5531891, "lon": -7.6046966 },
+    { "lat": 33.5531245, "lon": -7.6046734 },
+    { "lat": 33.5531472, "lon": -7.6045826 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Petrom",
+    "brand:wikidata": "Q1755034",
+    "building": "roof",
+    "layer": "1",
+    "name": "Petrom",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 590553857,
+  "bounds": {
+    "minlat": 33.6043172,
+    "minlon": -7.4927222,
+    "maxlat": 33.6045227,
+    "maxlon": -7.4924179
+  },
+  "geometry": [
+    { "lat": 33.6045227, "lon": -7.4924808 },
+    { "lat": 33.6044245, "lon": -7.4924179 },
+    { "lat": 33.6043172, "lon": -7.4926593 },
+    { "lat": 33.6044154, "lon": -7.4927222 },
+    { "lat": 33.6045227, "lon": -7.4924808 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Al Azhar",
+    "amenity": "fuel",
+    "brand": "Afriquia",
+    "building": "roof",
+    "layer": "1",
+    "source": "Kaart Ground Survey 2018",
+    "wall": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 590847757,
+  "bounds": {
+    "minlat": 33.5691036,
+    "minlon": -7.6033748,
+    "maxlat": 33.5692390,
+    "maxlon": -7.6032114
+  },
+  "geometry": [
+    { "lat": 33.5691850, "lon": -7.6033748 },
+    { "lat": 33.5691432, "lon": -7.6033423 },
+    { "lat": 33.5691036, "lon": -7.6033115 },
+    { "lat": 33.5691576, "lon": -7.6032114 },
+    { "lat": 33.5692174, "lon": -7.6032579 },
+    { "lat": 33.5692390, "lon": -7.6032747 },
+    { "lat": 33.5691850, "lon": -7.6033748 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard el Fida",
+    "amenity": "fuel",
+    "brand": "Shell",
+    "building": "roof",
+    "name": "Shell",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 590885820,
+  "bounds": {
+    "minlat": 33.5988163,
+    "minlon": -7.5009812,
+    "maxlat": 33.5989508,
+    "maxlon": -7.5008663
+  },
+  "geometry": [
+    { "lat": 33.5989508, "lon": -7.5009786 },
+    { "lat": 33.5989492, "lon": -7.5008663 },
+    { "lat": 33.5988163, "lon": -7.5008689 },
+    { "lat": 33.5988178, "lon": -7.5009812 },
+    { "lat": 33.5989508, "lon": -7.5009786 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Ahl Loghlam",
+    "amenity": "fuel",
+    "brand": "Petrofib",
+    "building": "roof",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 591040510,
+  "bounds": {
+    "minlat": 33.6061191,
+    "minlon": -7.5192370,
+    "maxlat": 33.6063341,
+    "maxlon": -7.5189891
+  },
+  "geometry": [
+    { "lat": 33.6063286, "lon": -7.5192370 },
+    { "lat": 33.6061191, "lon": -7.5190479 },
+    { "lat": 33.6061504, "lon": -7.5190017 },
+    { "lat": 33.6062152, "lon": -7.5189891 },
+    { "lat": 33.6063341, "lon": -7.5191130 },
+    { "lat": 33.6063286, "lon": -7.5192370 }
+  ],
+  "tags": {
+    "addr:street": "Avenue Moulay Mohamed Baamrani",
+    "amenity": "fuel",
+    "building": "roof",
+    "name": "Petromin Oils",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 591051666,
+  "bounds": {
+    "minlat": 33.5133615,
+    "minlon": -7.6313724,
+    "maxlat": 33.5134848,
+    "maxlon": -7.6312882
+  },
+  "geometry": [
+    { "lat": 33.5134848, "lon": -7.6313654 },
+    { "lat": 33.5134816, "lon": -7.6312882 },
+    { "lat": 33.5133615, "lon": -7.6312952 },
+    { "lat": 33.5133646, "lon": -7.6313724 },
+    { "lat": 33.5134848, "lon": -7.6313654 }
+  ],
+  "tags": {
+    "addr:street": "Autoroute Casablanca-Agadir",
+    "amenity": "fuel",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q56300032",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "building": "roof",
+    "layer": "1",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "way",
+  "id": 591051671,
+  "bounds": {
+    "minlat": 33.5077303,
+    "minlon": -7.6305662,
+    "maxlat": 33.5078627,
+    "maxlon": -7.6303025
+  },
+  "geometry": [
+    { "lat": 33.5077303, "lon": -7.6305429 },
+    { "lat": 33.5078184, "lon": -7.6305662 },
+    { "lat": 33.5078627, "lon": -7.6303258 },
+    { "lat": 33.5077746, "lon": -7.6303025 },
+    { "lat": 33.5077303, "lon": -7.6305429 }
+  ],
+  "tags": {
+    "addr:street": "Autoroute Casablanca-Agadir",
+    "amenity": "fuel",
+    "brand": "Somap",
+    "building": "roof",
+    "layer": "1",
+    "operator": "Somap",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 591051674,
+  "bounds": {
+    "minlat": 33.5065840,
+    "minlon": -7.6305494,
+    "maxlat": 33.5068792,
+    "maxlon": -7.6301229
+  },
+  "geometry": [
+    { "lat": 33.5067585, "lon": -7.6305494 },
+    { "lat": 33.5068792, "lon": -7.6301578 },
+    { "lat": 33.5067987, "lon": -7.6301229 },
+    { "lat": 33.5067339, "lon": -7.6303348 },
+    { "lat": 33.5066332, "lon": -7.6302919 },
+    { "lat": 33.5065840, "lon": -7.6304662 },
+    { "lat": 33.5067585, "lon": -7.6305494 }
+  ],
+  "tags": {
+    "addr:street": "Autoroute Casablanca-Agadir",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:de": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "fuel:diesel": "yes",
+    "fuel:octane_95": "yes",
+    "layer": "1",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 591051677,
+  "bounds": {
+    "minlat": 33.5056012,
+    "minlon": -7.6300593,
+    "maxlat": 33.5057197,
+    "maxlon": -7.6297224
+  },
+  "geometry": [
+    { "lat": 33.5057197, "lon": -7.6297368 },
+    { "lat": 33.5056768, "lon": -7.6300593 },
+    { "lat": 33.5056012, "lon": -7.6300449 },
+    { "lat": 33.5056440, "lon": -7.6297224 },
+    { "lat": 33.5057197, "lon": -7.6297368 }
+  ],
+  "tags": {
+    "addr:street": "Autoroute Casablanca-Agadir",
+    "amenity": "fuel",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:wikidata": "Q56300032",
+    "brand:wikipedia": "ar:مجموعة أكوا",
+    "brand:wikipedia:ar": "مجموعة أكوا",
+    "building": "roof",
+    "layer": "1",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "name:fr": "Afriquia",
+    "operator": "مجموعة أكوا",
+    "operator:ar": "مجموعة أكوا",
+    "operator:wikidata": "Q2829178",
+    "operator:wikipedia": "ar:مجموعة أكوا",
+    "operator:wikipedia:ar": "مجموعة أكوا"
+  }
+},
+{
+  "type": "way",
+  "id": 592096616,
+  "bounds": {
+    "minlat": 33.5467912,
+    "minlon": -7.6025002,
+    "maxlat": 33.5468805,
+    "maxlon": -7.6024021
+  },
+  "geometry": [
+    { "lat": 33.5468616, "lon": -7.6025002 },
+    { "lat": 33.5468805, "lon": -7.6024289 },
+    { "lat": 33.5468101, "lon": -7.6024021 },
+    { "lat": 33.5467912, "lon": -7.6024733 },
+    { "lat": 33.5468616, "lon": -7.6025002 }
+  ],
+  "tags": {
+    "addr:street": "Avenue 2 Mars",
+    "amenity": "fuel",
+    "brand": "بتروم",
+    "brand:ar": "بتروم",
+    "brand:wikidata": "Q1755034",
+    "brand:wikipedia": "ar:بتروم",
+    "building": "roof",
+    "name": "Petrom بتروم",
+    "name:ar": "بتروم",
+    "name:en": "Petrom",
+    "name:fr": "Petrom",
+    "operator": "بتروم",
+    "operator:ar": "بتروم",
+    "operator:wikidata": "Q1755034"
+  }
+},
+{
+  "type": "way",
+  "id": 594748230,
+  "bounds": {
+    "minlat": 33.5704051,
+    "minlon": -7.6818118,
+    "maxlat": 33.5705932,
+    "maxlon": -7.6816317
+  },
+  "geometry": [
+    { "lat": 33.5705563, "lon": -7.6818118 },
+    { "lat": 33.5705932, "lon": -7.6817299 },
+    { "lat": 33.5705054, "lon": -7.6816729 },
+    { "lat": 33.5704419, "lon": -7.6816317 },
+    { "lat": 33.5704051, "lon": -7.6817135 },
+    { "lat": 33.5704697, "lon": -7.6817555 },
+    { "lat": 33.5705563, "lon": -7.6818118 }
+  ],
+  "tags": {
+    "addr:street": "Rue Sidi Al Khadir",
+    "amenity": "fuel",
+    "building": "roof",
+    "name": "Oilibya",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 594771448,
+  "bounds": {
+    "minlat": 33.5713094,
+    "minlon": -7.6688859,
+    "maxlat": 33.5715090,
+    "maxlon": -7.6686603
+  },
+  "geometry": [
+    { "lat": 33.5714435, "lon": -7.6688859 },
+    { "lat": 33.5714888, "lon": -7.6688022 },
+    { "lat": 33.5715090, "lon": -7.6687649 },
+    { "lat": 33.5713750, "lon": -7.6686603 },
+    { "lat": 33.5713343, "lon": -7.6687353 },
+    { "lat": 33.5713094, "lon": -7.6687813 },
+    { "lat": 33.5714435, "lon": -7.6688859 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Sidi Abderrahmane",
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:de": "Shell",
+    "brand:en": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)",
+    "survey:date": "2025-07-21"
+  }
+},
+{
+  "type": "way",
+  "id": 594772076,
+  "bounds": {
+    "minlat": 33.5156884,
+    "minlon": -7.6553549,
+    "maxlat": 33.5158527,
+    "maxlon": -7.6551627
+  },
+  "geometry": [
+    { "lat": 33.5157979, "lon": -7.6551627 },
+    { "lat": 33.5156884, "lon": -7.6552342 },
+    { "lat": 33.5157432, "lon": -7.6553549 },
+    { "lat": 33.5158527, "lon": -7.6552834 },
+    { "lat": 33.5157979, "lon": -7.6551627 }
+  ],
+  "tags": {
+    "addr:street": "Boulevard Abu Baker El Kadiri",
+    "amenity": "fuel",
+    "building": "commercial",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 594772077,
+  "bounds": {
+    "minlat": 33.5157532,
+    "minlon": -7.6551340,
+    "maxlat": 33.5159061,
+    "maxlon": -7.6548918
+  },
+  "geometry": [
+    { "lat": 33.5158225, "lon": -7.6548918 },
+    { "lat": 33.5157532, "lon": -7.6549333 },
+    { "lat": 33.5158368, "lon": -7.6551340 },
+    { "lat": 33.5159061, "lon": -7.6550924 },
+    { "lat": 33.5158225, "lon": -7.6548918 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "brand:wikipedia": "fr:TotalEnergies",
+    "building": "roof",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "way",
+  "id": 595871272,
+  "bounds": {
+    "minlat": 33.6011591,
+    "minlon": -7.6395187,
+    "maxlat": 33.6013317,
+    "maxlon": -7.6393960
+  },
+  "geometry": [
+    { "lat": 33.6013245, "lon": -7.6395187 },
+    { "lat": 33.6013292, "lon": -7.6394490 },
+    { "lat": 33.6013317, "lon": -7.6394121 },
+    { "lat": 33.6011663, "lon": -7.6393960 },
+    { "lat": 33.6011631, "lon": -7.6394430 },
+    { "lat": 33.6011591, "lon": -7.6395026 },
+    { "lat": 33.6013245, "lon": -7.6395187 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:es": "Shell",
+    "brand:fr": "Shell",
+    "brand:wikidata": "Q110716465",
+    "building": "roof",
+    "name": "Shell شل",
+    "name:ar": "شل",
+    "name:de": "Shell",
+    "name:en": "Shell",
+    "name:es": "Shell",
+    "name:fr": "Shell",
+    "operator": "Shell",
+    "operator:ar": "شل",
+    "operator:es": "Shell",
+    "operator:fr": "Shell",
+    "operator:wikidata": "Q154950",
+    "operator:wikipedia": "fr:Shell (entreprise)"
+  }
+},
+{
+  "type": "way",
+  "id": 597081853,
+  "bounds": {
+    "minlat": 33.5373599,
+    "minlon": -7.6648097,
+    "maxlat": 33.5376494,
+    "maxlon": -7.6644482
+  },
+  "geometry": [
+    { "lat": 33.5374294, "lon": -7.6648097 },
+    { "lat": 33.5376494, "lon": -7.6645257 },
+    { "lat": 33.5375799, "lon": -7.6644482 },
+    { "lat": 33.5373599, "lon": -7.6647322 },
+    { "lat": 33.5374294, "lon": -7.6648097 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Afriquia أفريقيا",
+    "brand:ar": "أفريقيا",
+    "brand:en": "Afriquia",
+    "brand:wikidata": "Q56300032",
+    "building": "roof",
+    "name": "Afriquia أفريقيا",
+    "name:ar": "أفريقيا",
+    "name:en": "Afriquia",
+    "source": "Kaart Ground Survey 2018"
+  }
+},
+{
+  "type": "way",
+  "id": 684353639,
+  "bounds": {
+    "minlat": 33.5374398,
+    "minlon": -7.7204949,
+    "maxlat": 33.5376800,
+    "maxlon": -7.7202735
+  },
+  "geometry": [
+    { "lat": 33.5376379, "lon": -7.7204949 },
+    { "lat": 33.5376800, "lon": -7.7204000 },
+    { "lat": 33.5374819, "lon": -7.7202735 },
+    { "lat": 33.5374398, "lon": -7.7203684 },
+    { "lat": 33.5376379, "lon": -7.7204949 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "building": "roof",
+    "layer": "1",
+    "name": "Station Afriquia",
+    "wall": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1116929417,
+  "bounds": {
+    "minlat": 33.5016137,
+    "minlon": -7.7171840,
+    "maxlat": 33.5018147,
+    "maxlon": -7.7169599
+  },
+  "geometry": [
+    { "lat": 33.5018147, "lon": -7.7171059 },
+    { "lat": 33.5017807, "lon": -7.7171840 },
+    { "lat": 33.5016137, "lon": -7.7170346 },
+    { "lat": 33.5016505, "lon": -7.7169599 },
+    { "lat": 33.5018147, "lon": -7.7171059 }
+  ],
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 1116929418,
+  "bounds": {
+    "minlat": 33.4979157,
+    "minlon": -7.7224019,
+    "maxlat": 33.4985664,
+    "maxlon": -7.7209860
+  },
+  "geometry": [
+    { "lat": 33.4985664, "lon": -7.7224019 },
+    { "lat": 33.4979157, "lon": -7.7213679 },
+    { "lat": 33.4983423, "lon": -7.7209860 },
+    { "lat": 33.4985664, "lon": -7.7224019 }
+  ],
+  "tags": {
+    "addr:city": "Oulad Azzouz ⵡⵍⴰⴷ ⵄⵣⵣⵓⵣ أولاد عزوز",
+    "addr:housenumber": "15",
+    "addr:street": "Route d'El Jadida",
+    "amenity": "fuel",
+    "branch": "Shell",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "fuel:diesel": "yes",
+    "fuel:octane_92": "yes",
+    "name": "Shell Bakri",
+    "name:ar": "شال بكري",
+    "name:en": "Shell",
+    "self_service": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1315618092,
+  "bounds": {
+    "minlat": 33.5324137,
+    "minlon": -7.5764273,
+    "maxlat": 33.5326345,
+    "maxlon": -7.5762620
+  },
+  "geometry": [
+    { "lat": 33.5324375, "lon": -7.5762620 },
+    { "lat": 33.5324137, "lon": -7.5763564 },
+    { "lat": 33.5326085, "lon": -7.5764273 },
+    { "lat": 33.5326345, "lon": -7.5763339 },
+    { "lat": 33.5324375, "lon": -7.5762620 }
+  ],
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 1319116016,
+  "bounds": {
+    "minlat": 33.5973543,
+    "minlon": -7.5886699,
+    "maxlat": 33.5974552,
+    "maxlon": -7.5885022
+  },
+  "geometry": [
+    { "lat": 33.5974123, "lon": -7.5885022 },
+    { "lat": 33.5973543, "lon": -7.5885274 },
+    { "lat": 33.5973972, "lon": -7.5886699 },
+    { "lat": 33.5974552, "lon": -7.5886447 },
+    { "lat": 33.5974123, "lon": -7.5885022 }
+  ],
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 1343874600,
+  "bounds": {
+    "minlat": 33.5681775,
+    "minlon": -7.6674490,
+    "maxlat": 33.5682830,
+    "maxlon": -7.6672706
+  },
+  "geometry": [
+    { "lat": 33.5682610, "lon": -7.6674490 },
+    { "lat": 33.5681775, "lon": -7.6674327 },
+    { "lat": 33.5681995, "lon": -7.6672706 },
+    { "lat": 33.5682830, "lon": -7.6672869 },
+    { "lat": 33.5682610, "lon": -7.6674490 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Petrom",
+    "brand:wikidata": "Q110028558",
+    "name": "Petrom"
+  }
+},
+{
+  "type": "way",
+  "id": 1408666591,
+  "bounds": {
+    "minlat": 33.5292342,
+    "minlon": -7.5932677,
+    "maxlat": 33.5293520,
+    "maxlon": -7.5931100
+  },
+  "geometry": [
+    { "lat": 33.5293520, "lon": -7.5931547 },
+    { "lat": 33.5293011, "lon": -7.5932677 },
+    { "lat": 33.5292342, "lon": -7.5932267 },
+    { "lat": 33.5292829, "lon": -7.5931100 },
+    { "lat": 33.5293520, "lon": -7.5931547 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "name": "TotalEnergies"
+  }
+},
+{
+  "type": "way",
+  "id": 1408844002,
+  "bounds": {
+    "minlat": 33.5208649,
+    "minlon": -7.6017475,
+    "maxlat": 33.5211457,
+    "maxlon": -7.6014988
+  },
+  "geometry": [
+    { "lat": 33.5211457, "lon": -7.6016535 },
+    { "lat": 33.5210983, "lon": -7.6017475 },
+    { "lat": 33.5208649, "lon": -7.6015948 },
+    { "lat": 33.5209138, "lon": -7.6014988 },
+    { "lat": 33.5211457, "lon": -7.6016535 }
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "شل",
+    "brand:ar": "شل",
+    "brand:en": "Shell",
+    "brand:wikidata": "Q110716465",
+    "name": "shell",
+    "name:ar": "شل",
+    "name:en": "Shell"
+  }
+}
+
+  ]
+}

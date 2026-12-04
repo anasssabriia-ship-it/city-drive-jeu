@@ -1,0 +1,14 @@
+{
+ "source_faces": 39829,
+ "triangles": 39829,
+ "vertices": 26102,
+ "bones": 21,
+ "clips": [
+  "Idle",
+  "Walk",
+  "Run",
+  "Jump"
+ ],
+ "weak_weight_vertices": 0,
+ "bytes": 6308084
+}

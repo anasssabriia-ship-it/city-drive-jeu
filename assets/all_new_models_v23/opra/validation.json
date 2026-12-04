@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "textures_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "tous_extraits_affectes": true,
+    "modifications_effectives": true,
+    "coordonnees_finies": true,
+    "reimport_3D_reussi": true,
+    "origine_au_sol": true,
+    "surface_enseigne_opra": true,
+    "surface_enseigne_arabe": true,
+    "surface_fente_0": true,
+    "surface_fente_1": true,
+    "surface_fente_2": true,
+    "surface_fente_3": true,
+    "surfaces_hi3d_controlees": true
+  },
+  "bytes": 9766412,
+  "sha256": "a98dc76d898244828be5502a26c7bcd07078cf3732e32fc4240592ef52737eb8",
+  "images": 9,
+  "patches_verified": 6,
+  "method": "revision_locale_reference"
+}

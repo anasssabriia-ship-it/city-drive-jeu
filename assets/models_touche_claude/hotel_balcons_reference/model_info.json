@@ -1,0 +1,69 @@
+{
+  "key": "hotel_balcons_reference",
+  "description": "Hôtel de sept niveaux, six balcons profonds, pierre jointoyée, marquise, enseigne et hall en retrait, élévations complètes.",
+  "dimensions_metres": [
+    25,
+    16,
+    25.8
+  ],
+  "bounds_blender": [
+    [
+      -13.235312461853027,
+      -3.5299999713897705,
+      0.0
+    ],
+    [
+      13.474079132080078,
+      16.299999237060547,
+      25.790000915527344
+    ]
+  ],
+  "triangles": 79534,
+  "vertices": 72300,
+  "mesh_objects": 71,
+  "materials": 21,
+  "bytes": 5160212,
+  "features": {
+    "storeys": 7,
+    "upper_balconies": 6,
+    "front_window_bays": 24,
+    "rear_windows": 21,
+    "side_windows": 28,
+    "marquise": true,
+    "inclined_flag_masts": 6,
+    "real_openings": true
+  },
+  "ray_checks": [
+    {
+      "name": "baie_hotel_etage",
+      "origin": [
+        -9.05,
+        -3.5,
+        5.5
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 4.2,
+      "expect": "clear_structure"
+    },
+    {
+      "name": "trumeau_hotel",
+      "origin": [
+        0,
+        -0.5,
+        6.6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 0.8,
+      "expect": "hit_structure"
+    }
+  ],
+  "limits": "Dimensions approximate from reference; hidden connections and construction details interpreted. No full habitable interiors. Not automatically placed in the city."
+}

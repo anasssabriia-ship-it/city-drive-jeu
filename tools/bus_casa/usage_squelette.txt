@@ -1,0 +1,21 @@
+ok /Game/Casa/Voitures/mercedes_190e_evo2/_caisse/Material_002.Material_002
+ok /Game/Casa/Voitures/mercedes_190e_evo2/_caisse/Material_001.Material_001
+ok /Game/Casa/Voitures/mercedes_190e_evo2/_caisse/Material_006.Material_006
+ok /Game/Casa/Voitures/mercedes_190e_evo2/_caisse/Material_005.Material_005
+ok /Game/Casa/Voitures/mercedes_190e_evo2/_caisse/Material.Material
+ok /Game/Casa/Voitures/mercedes_190e_evo2/_caisse/Material_003.Material_003
+ok /Game/Casa/Voitures/mercedes_190e_evo2/_caisse/Material_004.Material_004
+mercedes_190e_evo2 physique None
+ok /Game/Casa/Voitures/casabus/_caisse/RoAZ_5236.RoAZ_5236
+ok /Game/Casa/Voitures/casabus/_caisse/Mirrors.Mirrors
+ok /Game/Casa/Voitures/casabus/_caisse/Roaz5236_Interior.Roaz5236_Interior
+ok /Game/Casa/Voitures/casabus/_caisse/Roaz5236_IntDoors.Roaz5236_IntDoors
+casabus physique None
+ok /Game/Casa/Voitures/bmw_m5_f90/_caisse/Vehicle_Exterior_mm_misc.Vehicle_Exterior_mm_misc
+ok /Game/Casa/Voitures/bmw_m5_f90/_caisse/Vehicle_Exterior_mm_windows.Vehicle_Exterior_mm_windows
+ok /Game/Casa/Voitures/bmw_m5_f90/_caisse/Vehicle_Exterior_mm_ext.Vehicle_Exterior_mm_ext
+ok /Game/Casa/Voitures/bmw_m5_f90/_caisse/Vehicle_Exterior_mm_chassis.Vehicle_Exterior_mm_chassis
+ok /Game/Casa/Voitures/bmw_m5_f90/_caisse/Vehicle_Exterior_mm_lights.Vehicle_Exterior_mm_lights
+ok /Game/Casa/Voitures/bmw_m5_f90/_caisse/Vehicle_Exterior_mm_cab.Vehicle_Exterior_mm_cab
+ok /Game/Casa/Voitures/bmw_m5_f90/_caisse/Vehicle_Exterior_mm_badges.Vehicle_Exterior_mm_badges
+bmw_m5_f90 physique None

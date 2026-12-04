@@ -1,0 +1,70 @@
+{
+  "key": "go_deep_chantier",
+  "description": "Bâtiment commercial en chantier (v2) : tour d angle noire, trois H d isolant, deux étages de fenêtres, grand caisson GO DEEP, partie droite en ossature avec poutre diagonale, arrière béton avec rideau métallique.",
+  "dimensions_metres": [
+    57,
+    17,
+    12.3
+  ],
+  "bounds_blender": [
+    [
+      -27.350000381469727,
+      -0.8280000686645508,
+      0.0
+    ],
+    [
+      30.0,
+      17.299999237060547,
+      13.0
+    ]
+  ],
+  "triangles": 27228,
+  "vertices": 20008,
+  "mesh_objects": 67,
+  "materials": 25,
+  "bytes": 1822516,
+  "features": {
+    "storeys": 3,
+    "shopfront_bays": 13,
+    "insulation_H": 3,
+    "sign": "GO DEEP.",
+    "raised_letters": true,
+    "corner_tower": true,
+    "open_construction_bays": true,
+    "diagonal_brace": true,
+    "pallets_bags_blocks_ladder": true
+  },
+  "ray_checks": [
+    {
+      "name": "travee_ouverte_droite",
+      "origin": [
+        28.3,
+        -2,
+        2.0
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 3.0,
+      "expect": "clear_structure"
+    },
+    {
+      "name": "mur_arriere_beton",
+      "origin": [
+        -15,
+        18,
+        7.0
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "max_distance": 2,
+      "expect": "hit_structure"
+    }
+  ],
+  "limits": "Dimensions approximate from reference; hidden connections and construction details interpreted. No full habitable interiors. Not automatically placed in the city."
+}

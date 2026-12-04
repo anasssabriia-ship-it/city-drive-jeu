@@ -1,0 +1,26 @@
+=== 1. PALMIERS & FEUILLAGES SANS LOD ===
+  LODS 4 generes sur /Game/Casa/Modeles/SM_ClotureJardin_PalmierCanaries
+  PALM_SLOT palmier_dattes (Material)
+  PALM_SLOT M_PalmeClaire (Material)
+  PALM_SLOT M_TroncPalmierClair2 (Material)
+  LODS 3 generes sur /Game/Casa/Modeles/SM_ClotureJardin_Agave
+  LODS 3 generes sur /Game/Casa/Modeles/SM_I_1hgavu9
+  LODS 3 generes sur /Game/Casa/Modeles/SM_I_1ufn21y
+  LODS 3 generes sur /Game/Casa/Modeles/SM_I_1sfi4db
+  LODS 3 generes sur /Game/Casa/Modeles/SM_I_zl68tu
+  LODS 3 generes sur /Game/Casa/Modeles/SM_I_1qhxzbm
+=== 2. NANITE SUR HAIES & BORDURES OPAQUES HAUT POLY ===
+  NANITE deja actif: /Game/Casa/Modeles/SM_ClotureJardin_Retombee
+  NANITE deja actif: /Game/Casa/Modeles/SM_ClotureJardin_Couronne
+  NANITE deja actif: /Game/Casa/Modeles/SM_ClotureJardin_HaieTaillee
+  NANITE deja actif: /Game/Casa/Modeles/SM_ClotureJardin_BuissonDore
+  NANITE deja actif: /Game/Casa/Modeles/SM_ClotureJardin_CrotonA
+  NANITE deja actif: /Game/Casa/Modeles/SM_ClotureJardin_CrotonB
+  NANITE deja actif: /Game/Casa/Modeles/SM_ClotureJardin_CrotonC
+=== 3. PHYSICAL MATERIALS & SKIDMARK DECAL ===
+  PHYSMAT /Game/Casa/Physique/PM_Asphalte friction=1.0 restitution=0.05
+  PHYSMAT /Game/Casa/Physique/PM_Trottoir friction=0.92 restitution=0.08
+  PHYSMAT /Game/Casa/Physique/PM_Sable friction=0.52 restitution=0.02
+  PHYSMAT /Game/Casa/Physique/PM_Gazon friction=0.65 restitution=0.03
+  DECAL cree: /Game/Casa/Effets/M_Skidmark_Decal
+OPTIMISER_ASSETS_OK

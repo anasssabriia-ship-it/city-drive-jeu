@@ -1,0 +1,2876 @@
+{
+  "items": [
+    {
+      "key": "aksal_mall",
+      "primary": "assets/all_new_models/aksal_mall/aksal_mall_3d_v2.glb",
+      "variants": [],
+      "sha256": "d17c22ecff792ba9283a03bddf9c1e74040b2c8477475e1acd38ae055dca9fc6",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/aksal_mall/reference.png",
+      "status": "v23_revise_valide",
+      "note": "Deux atriums vitrés différenciés, photographies locales et arêtes des menuiseries adoucies ; coque et coupoles conservées.",
+      "output": "assets/all_new_models_v23/aksal_mall/aksal_mall_3d_v2.glb"
+    },
+    {
+      "key": "anfa_place",
+      "primary": "assets/all_new_models/anfa_place/anfa_place_3d_v2.glb",
+      "variants": [],
+      "sha256": "14ba3011e4dcca73a53a0faa3ec4d68f46c61a5bf386bbd112013c12b4e11c90",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/anfa_place/reference.png",
+      "status": "v23_reconstruit_valide",
+      "note": "Seize travées de largeur variable relevées sur le panorama rectifié et contrôlées visuellement, trumeaux et ailettes reconstruits, vitrage propre par travée/niveau ; végétation source masquée avant extraction.",
+      "output": "assets/all_new_models_v23/anfa_place/anfa_place_3d_v2.glb"
+    },
+    {
+      "key": "azur_hotel_v3",
+      "primary": "assets/all_new_models/azur_hotel_v3/azur_hotel_affine_v3.glb",
+      "variants": [
+        "assets/all_new_models/azur_hotel_v3/azur_hotel_hi3d_v3.glb"
+      ],
+      "sha256": "8462ae457bab2100796b2b77f4955e2d5e4544bf56d77064e94f7de95f99ecc7",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/azur_hotel_v3/reference.png",
+      "status": "v23_revise_valide",
+      "note": "Vitrines des boutiques et panneau hôtel haute résolution recalés sur les baies existantes ; cadres en relief, aucune projection sur les murs.",
+      "output": "assets/all_new_models_v23/azur_hotel_v3/azur_hotel_affine_v3.glb"
+    },
+    {
+      "key": "bab_atlas",
+      "primary": "assets/all_new_models/bab_atlas/bab_atlas_3d_v3.glb",
+      "variants": [
+        "assets/all_new_models/bab_atlas/bab_atlas_3d_v3_high_draco.glb"
+      ],
+      "sha256": "180401fda3a4b540873dcbd39936ff48d04b6782a453b06ed8aa8546a298e0cf",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261026/batiments_v3/references/restaurant_bab_atlas.png",
+      "status": "v23_revise_valide",
+      "note": "Panneau publicitaire, enseignes et trois baies supérieures recalés sur leurs plans réels ; verres aplanis localement et cadres ajoutés. Socle ramené à Z=0.",
+      "output": "assets/all_new_models_v23/bab_atlas/bab_atlas_3d_v3.glb"
+    },
+    {
+      "key": "calypso_v3",
+      "primary": "assets/all_new_models/calypso_v3/calypso_affine_3d_v3.glb",
+      "variants": [],
+      "sha256": "0b9a907008699307ede2a934fd889d4029ee3595031c14f7c9ba6ced80ebeebd",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/calypso_v3/reference.jpeg",
+      "status": "v23_revise_valide",
+      "note": "Vitrages du restaurant et des boutiques différenciés ; fresques et ouvertures des marquises conservées. Aucune rue, voiture ni palmier ajouté.",
+      "output": "assets/all_new_models_v23/calypso_v3/calypso_affine_3d_v3.glb"
+    },
+    {
+      "key": "commercial_orange",
+      "primary": "assets/all_new_models/commercial_orange/commercial_orange_3d_v3.glb",
+      "variants": [
+        "assets/all_new_models/commercial_orange/commercial_orange_3d_v3_high_draco.glb"
+      ],
+      "sha256": "5e6785de6f3d7ffc8338d0fe5a24fc5ca14ce0b74351cbc075b2d1ee7d4e7ba3",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261026/commercial_orange_v3/reference/commercial_orange.png",
+      "status": "v23_revise_valide",
+      "note": "Deux niveaux reconstruits conformément à l’image, douze baies et portes avec textures propres, enseignes et bandeaux orange en relief.",
+      "output": "assets/all_new_models_v23/commercial_orange/commercial_orange_3d_v3.glb"
+    },
+    {
+      "key": "commissariat_3d_v2",
+      "primary": "assets/all_new_models/commissariat_3d_v2/commissariat_3d_v2.glb",
+      "variants": [
+        "assets/all_new_models/commissariat_3d_v2/godot_test/commissariat_3d_v2.glb"
+      ],
+      "sha256": "6db43852e0b275b678050400315241d5722b000081729890016226a82a99e96c",
+      "reference": "/home/videtics/Téléchargements/Gemini_Generated_Image_gshxyigshxyigshx.jpeg",
+      "status": "v23_revise_valide",
+      "note": "Vitrages frontaux et latéral issus de trois zones distinctes ; grilles, portes et caméras 3D conservées.",
+      "output": "assets/all_new_models_v23/commissariat_3d_v2/commissariat_3d_v2.glb"
+    },
+    {
+      "key": "complexe_terrasses",
+      "primary": "assets/all_new_models/complexe_terrasses/complexe_terrasses_3d_v2.glb",
+      "variants": [],
+      "sha256": "fd18fc48c23be0ebb962cf957047348e9042a2ea69c13f3f35e32bf6383ef9ca",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/complexe_terrasses/reference.png",
+      "status": "v23_reconstruit_valide",
+      "note": "Quatre baies des deux étages supérieurs relevées sur leurs plans respectifs ; vraies ouvertures et textures distinctes. Parties sous brise-soleil conservées car occultées.",
+      "output": "assets/all_new_models_v23/complexe_terrasses/complexe_terrasses_3d_v2.glb"
+    },
+    {
+      "key": "dome_contemporain_v2",
+      "primary": "assets/all_new_models/dome_contemporain_v2/dome_contemporain_v2_3d_v2.glb",
+      "variants": [],
+      "sha256": "5a95b7a26254840b2371de643b187823d482b0136110286409c7100643c98641",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/dome_contemporain_v2/reference.png",
+      "status": "v23_revise_valide",
+      "note": "Dix vitrages frontaux individualisés et consoles de marquise corrigées ; toiture percée et oculus conservés.",
+      "output": "assets/all_new_models_v23/dome_contemporain_v2/dome_contemporain_v2_3d_v2.glb"
+    },
+    {
+      "key": "eurolux",
+      "primary": "assets/all_new_models/eurolux/eurolux_3d_v3.glb",
+      "variants": [
+        "assets/all_new_models/eurolux/eurolux_3d_v3_high_draco.glb"
+      ],
+      "sha256": "50fdf77e662962186d643dc29cb22488a2ac06776988b74afb77cdd179c482ee",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261026/batiments_v3/references/eurolux.jpeg",
+      "status": "v23_revise_valide",
+      "note": "Deux vitrines photographiques dédiées au rez-de-chaussée ; lames du brise-soleil et profondeur des baies conservées.",
+      "output": "assets/all_new_models_v23/eurolux/eurolux_3d_v3.glb"
+    },
+    {
+      "key": "hotel_bellevue",
+      "primary": "assets/all_new_models/hotel_bellevue/hotel_bellevue_3d_v2.glb",
+      "variants": [],
+      "sha256": "78c180eb16858e204e0853b352e829b1ab80e9ffc3dce354514d8d7c8932108c",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/hotel_bellevue/reference.png",
+      "status": "v23_reconstruit_valide",
+      "note": "Quatre bandes rectifiées, baies non uniformes, trumeaux pleins et textures propres aux vitrages.",
+      "output": "assets/all_new_models_v23/hotel_bellevue/hotel_bellevue_3d_v2.glb"
+    },
+    {
+      "key": "hotel_suisse_v3",
+      "primary": "assets/all_new_models/hotel_suisse_v3/hotel_suisse/hotel_suisse_3d_v3.glb",
+      "variants": [],
+      "sha256": "c6cd739035f3c935f3cda833dbfaabb3315e38fccdb5bf5f57177c94c13705e3",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/tools/reality/sources/models8/hotel_suisse.jpeg",
+      "status": "v23_revise_valide",
+      "note": "Vitrages des 45 loggias recalés : extractions locales de verre sans les garde-corps peints ; zones occultées estimées à partir d’une baie visible. Profils mesurés conservés.",
+      "output": "assets/all_new_models_v23/hotel_suisse_v3/hotel_suisse_3d_v3.glb"
+    },
+    {
+      "key": "hotel_val_anfa",
+      "primary": "assets/all_new_models/hotel_val_anfa/hotel_val_anfa_3d_v2.glb",
+      "variants": [
+        "assets/all_new_models/hotel_val_anfa/hotel_val_anfa_allege_v2.glb"
+      ],
+      "sha256": "5344e4ba3b45f5b452a41f67eccba84368f699a0f36f999cdd25df270d320e0e",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/hotel_val_anfa/reference.png",
+      "status": "v23_reconstruit_valide",
+      "note": "Vingt et une baies frontales relevées sur trois niveaux ; allèges, lames et textures recalées.",
+      "output": "assets/all_new_models_v23/hotel_val_anfa/hotel_val_anfa_3d_v2.glb"
+    },
+    {
+      "key": "ilot_commercial_lachbal",
+      "primary": "assets/all_new_models/ilot_commercial_lachbal/ilot_commercial_lachbal_3d_v2.glb",
+      "variants": [],
+      "sha256": "daca82dd7fadba8c69ec55d4482d4a81457b358e0a89a2458c5f682aea763bfd",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/ilot_commercial_lachbal/reference.png",
+      "status": "v23_reconstruit_valide",
+      "note": "Trois verrières frontales mesurées et trois textures latérales propres, allèges et trumeaux conservés en relief.",
+      "output": "assets/all_new_models_v23/ilot_commercial_lachbal/ilot_commercial_lachbal_3d_v2.glb"
+    },
+    {
+      "key": "la_croisette",
+      "primary": "assets/all_new_models/la_croisette/la_croisette_3d_v2.glb",
+      "variants": [],
+      "sha256": "255dbe4fe9d13fed6eda9cd903c533cdd362d1002e255311713e24b2a916982a",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/la_croisette/reference.png",
+      "status": "v23_reconstruit_valide",
+      "note": "Douze ouvertures frontales et de l’étage relevées, piliers recalés, texture par baie.",
+      "output": "assets/all_new_models_v23/la_croisette/la_croisette_3d_v2.glb"
+    },
+    {
+      "key": "mediatheque_hassan_ii",
+      "primary": "assets/all_new_models/mediatheque_hassan_ii/mediatheque_hassan_ii_3d_v2.glb",
+      "variants": [],
+      "sha256": "8de7b381251e5810da40509d8a3e3a1331d448184e95ff85cca762a9324f2d2d",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/mediatheque_hassan_ii/reference.png",
+      "status": "v23_revise_valide",
+      "note": "Portes cintrées et grande baie de la tour différenciées par quatre extractions locales, sans recouvrir les sculptures ni combler les arcs.",
+      "output": "assets/all_new_models_v23/mediatheque_hassan_ii/mediatheque_hassan_ii_3d_v2.glb"
+    },
+    {
+      "key": "michwate_fes",
+      "primary": "assets/all_new_models/michwate_fes/michwate_fes_3d_v2.glb",
+      "variants": [],
+      "sha256": "57b38810a69a01cff9e3255d950ab3d68117447f38c21c19c9ca34808236724d",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/michwate_fes/reference.png",
+      "status": "v23_reconstruit_valide",
+      "note": "Trois ouvertures de boutique et deux volets en retrait mesurés ; piliers, porte et enseignes en relief recalés.",
+      "output": "assets/all_new_models_v23/michwate_fes/michwate_fes_3d_v2.glb"
+    },
+    {
+      "key": "opra",
+      "primary": "assets/all_new_models/opra/opra_3d_v3.glb",
+      "variants": [
+        "assets/all_new_models/opra/opra_3d_v3_high_draco.glb"
+      ],
+      "sha256": "37385e120d4ce469abf455ce33105b6a7ec2e95b276d26ac8e1162aeee05d671",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261026/batiments_v3/references/opra_casablanca.png",
+      "status": "v23_revise_valide",
+      "note": "Deux enseignes nettes et quatre vitrages de façade sur leurs plans physiques ; lettres dorées extrudées depuis la référence. Origine au sol corrigée.",
+      "output": "assets/all_new_models_v23/opra/opra_3d_v3.glb"
+    },
+    {
+      "key": "pershing_hi3d_affine",
+      "primary": "assets/all_new_models/pershing_hi3d_affine/pershing_hi3d_affine.glb",
+      "variants": [],
+      "sha256": "3ddd8654727db8c4f1c689d7e6ad916e6da52481840f427ed2bf1282fc8d6e5b",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261026/pershing_vues_reference/vue_face.png",
+      "status": "v23_revise_valide",
+      "note": "Vitrages supérieurs et vitrine Oliver recalés ; enseigne LE PERSHING convertie en lettres blanches en relief sur son panneau existant.",
+      "output": "assets/all_new_models_v23/pershing_hi3d_affine/pershing_hi3d_affine.glb"
+    },
+    {
+      "key": "residence_toits_rouges",
+      "primary": "assets/all_new_models/residence_toits_rouges/residence_toits_rouges_3d_v2.glb",
+      "variants": [],
+      "sha256": "383e35e06384392287567388be1ab2f01a78f6de35a58c2d3fca7a098bb8c9a3",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/residence_toits_rouges/reference.png",
+      "status": "v23_reconstruit_valide",
+      "note": "Quinze grandes baies frontales de largeurs mesurées, textures individuelles, portail/linteau et toit central recalés sur la vue de face.",
+      "output": "assets/all_new_models_v23/residence_toits_rouges/residence_toits_rouges_3d_v2.glb"
+    },
+    {
+      "key": "restaurant_gusto",
+      "primary": "assets/all_new_models/restaurant_gusto/restaurant_gusto_3d_v2.glb",
+      "variants": [],
+      "sha256": "20d89c987d57b17bbdd4d7fef35be01ffd5f3aabd276b81f0f7cefb38c688c05",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/restaurant_gusto/reference.png",
+      "status": "v23_reconstruit_valide",
+      "note": "Huit vitrages inclinés mesurés et photographiés individuellement, largueurs variables et murs percés correspondants.",
+      "output": "assets/all_new_models_v23/restaurant_gusto/restaurant_gusto_3d_v2.glb"
+    },
+    {
+      "key": "villa_louvers",
+      "primary": "assets/all_new_models/villa_louvers/villa_louvers_3d_v2.glb",
+      "variants": [],
+      "sha256": "d267577169a3fc65d9d8aab2a890b78bbc9064fd833f4853b29e7081da04f8f9",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villa_louvers/reference.png",
+      "status": "v23_revise_valide",
+      "note": "Quatre vitrages de façade individualisés et veinage du bois recalé à l’échelle ; brise-soleil et portiques conservés en 3D.",
+      "output": "assets/all_new_models_v23/villa_louvers/villa_louvers_3d_v2.glb"
+    },
+    {
+      "key": "villa_tropicale",
+      "primary": "assets/all_new_models/villa_tropicale/villa_tropicale_3d_v2.glb",
+      "variants": [],
+      "sha256": "c90db122e78a6bb7c1cf17c9d2b3b1c5495c17fb14fc5faedb80b7ed52d1c1aa",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villa_tropicale/reference.png",
+      "status": "v23_revise_valide",
+      "note": "Baie principale découpée en six panneaux photographiques distincts ; porte du jardin et vitrage latéral différenciés. Végétation 3D conservée.",
+      "output": "assets/all_new_models_v23/villa_tropicale/villa_tropicale_3d_v2.glb"
+    },
+    {
+      "key": "west_la_complex",
+      "primary": "assets/all_new_models/west_la_complex/west_la_complex_3d_v2.glb",
+      "variants": [
+        "assets/all_new_models/west_la_complex/west_la_restaurant_v2.glb",
+        "assets/all_new_models/west_la_complex/auto_nejma_showroom_v2.glb"
+      ],
+      "sha256": "4b6a06fdbe88830667ca93371f70ee95477ea1d6c29de805dc2d38915f5d794f",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/west_la_complex/reference.png",
+      "status": "v23_revise_valide",
+      "note": "Vitrines du restaurant individualisées, bande vitrée Auto Nejma recalée ; deux bâtiments et leurs fichiers séparés conservés.",
+      "output": "assets/all_new_models_v23/west_la_complex/west_la_complex_3d_v2.glb"
+    }
+  ],
+  "excluded": [
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/aligne.png",
+      "sha256": "6ff9e570f3714052bcebc1f47a2b142d714b7e2cefdbacec10dd007cddb0dac8"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/avant_aligne.png",
+      "sha256": "4b39d0b9e02c2d16313f3b39cece32032173d0d939c7065c88c432784f45c48f"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/comparaison_v22_v23.jpg",
+      "sha256": "750db03d0e6917058fa423abbef158d599bcb1d6eb61c5095030c0764c41b43b"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/detail_chantier.png",
+      "sha256": "3b9c29facf58ffeb851d961e976c894bae5485c0bca5e9ddcbfebca1868045b9"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/facade.png",
+      "sha256": "6ba4890492ec87dcca77deecd595ab81b2e59da65fb454ad4cd556801159f4b7"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/facade_annotations.json",
+      "sha256": "dc3083879915dde0c5ed2a263905ccd1a7e748f119fa61409bd96d0bc5a3e2d9"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/geometrie.png",
+      "sha256": "dea96d4d101d4de5d04818c51bf73d6667d53b814df1a630df0aeefaad728ae6"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/ilot_residentiel_chantier_v2_3_3d_v2.blend",
+      "sha256": "16fd246e0f592e3c99939e5299ecf53a51e8354cbd2315b3bdfe21934a0c4302"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/ilot_residentiel_chantier_v2_3_3d_v2.glb",
+      "sha256": "c66b046bbc20cd4c05170ba74b0acc75064d3e1b5c14b6732285c734a738b4f3"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/model_info.json",
+      "sha256": "498572b827471d03a2610483aaa9666decd85135541c5a46711dc32755f26f9e"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/perspective.png",
+      "sha256": "7d1029faf4132a6720558ac5c275995982c52daa905b3c8cb226cb72aea6ce4c"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/planche_rendus.jpg",
+      "sha256": "3ded49eb884bc4f36bd883e589ac295307cc45d05603cca75f06fd663b7f549b"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/reference.jpeg",
+      "sha256": "f2467c7da6a8ae9217a5c632296768d2430762281ded48dc7a4378dae356cdbc"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/releve_ouvertures.jpg",
+      "sha256": "e78dcb809b29ecf2a75ee58b077d6feb33a7adb1d0ac0b04a3369172cdda3848"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r0_c0.jpg",
+      "sha256": "5b8d8ad758bce04e3724ccd47880c664ac6969e3b6eea1835d9e7ffe64c7edc2"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r0_c1.jpg",
+      "sha256": "594e23c8716e20d9a9c83df8052b0b3885b2bb961f0f8ac5f9940b1be7e43b9b"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r0_c2.jpg",
+      "sha256": "d08b18961f591440410cf3b5b09f25aed12c6753bb5b2d4da266849aef3721fd"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r0_c3.jpg",
+      "sha256": "bc9a4ecc9f2cc169fc7750638e2d4cab2a3a6fe0d87edd7f11e381a00cdaf8ff"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r0_c4.jpg",
+      "sha256": "e9b6928b6c53e2aa7aa94c1ec41bed4267fd5067446e5149753dbb0025931065"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r1_c0.jpg",
+      "sha256": "cb5b03bf9ae14483622c52cb96861c5ced359f0dfc921b134e113a2866b82e07"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r1_c1.jpg",
+      "sha256": "611528c941f8ab6e4c36ee5cc549e1202f32722d55fc398509022179e21e87e9"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r1_c2.jpg",
+      "sha256": "49daa8e9fe485b41963bd5bdd43eff6f3b923bb994e27e7201c54afbc94f0688"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r1_c3.jpg",
+      "sha256": "fe9c7923ff2f6da0f97ef5d61306f0bdff04846f219792bd642fc71e6dfd5da2"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r1_c4.jpg",
+      "sha256": "cce8e0242265638b91d6de4cabe56ab62ec324482d0e45fee2c16026a98f9bc3"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r2_c0.jpg",
+      "sha256": "25b403074afea073bfadf8fa06ebd2a05bdb1a236551ea98453f41af839fa85f"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r2_c1.jpg",
+      "sha256": "215c141e5c91a3dfa665ebcce18d6f811ff7621fc9582a0c9fd8152f7c9b508a"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r2_c2.jpg",
+      "sha256": "4bb25a3cab827aa94769d3aed311d23683a4f9dfabb8b3d0a93376f93a693e65"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r2_c3.jpg",
+      "sha256": "c14b6c904a6279b72b9d7e6ce41b81ba2bbfd5dd06ca895e32c0b138cbc406d3"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r2_c4.jpg",
+      "sha256": "b02bf0f92e27655263e006d2e043a8c9057b86e312a756917320854d4f4335a8"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r3_c0.jpg",
+      "sha256": "fb818509ce86479745cfd5f1070664cb9f9f0fdd68cdea3697641793e8db4cf1"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r3_c1.jpg",
+      "sha256": "f458d2bcc9388f3e0f49d1c0aa929bb6734bcdb5002f0abaeafd325d6c2a62ab"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r3_c2.jpg",
+      "sha256": "64fc288752739ee96567b665954d804468e8398587b3804c33d9b8df0dc9d7fc"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r3_c3.jpg",
+      "sha256": "596e2c97a5faf1f79f05a671b890dd29c97672347fa7446d21e4623858ddd462"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r3_c4.jpg",
+      "sha256": "241c33e59de2d8d49487be0a88184f5ddaae05a80948a720a303178c5b249279"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r4_c0.jpg",
+      "sha256": "404c1d06b54f2ff39b99b956bf68bf3878912ad86a53e8887a3352dfc8c1427d"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r4_c1.jpg",
+      "sha256": "4edfad3b7fa42b47376246bfdce6836e1ffb4d20e2c88f252d2b05d56d8e36a3"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r4_c2.jpg",
+      "sha256": "06307bd74137045420537c4a1abc246b36f27fe7f960a95d9fc0e36734cb5999"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r4_c3.jpg",
+      "sha256": "8bc39f878bf1d474386b62c9a16ff33940fe1eaf76943c2cecd9942674bdcc95"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b0_r4_c4.jpg",
+      "sha256": "7788d7c5341acdb3494e650815ff052ed604b519cb3716551353b66be50b6a38"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r0_c1.jpg",
+      "sha256": "63290e49167c44cc0d79c119c55855de6c5412e4966f92fe87830b9d14a70795"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r0_c2.jpg",
+      "sha256": "662c83f9be72fbd6dd3a0df5a9b0cad552d9005619c7145e0e8928fb41218cb9"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r0_c3.jpg",
+      "sha256": "98cbd6a88d5bf811049efe753ca1edc6d63f08ced1898a8625ace93b8eeb621a"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r0_c4.jpg",
+      "sha256": "bf935ab5978f551ca663a88cfc338f0c25f33036c4c10b0c06d119bc5c84e07c"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r0_c5.jpg",
+      "sha256": "c8b05887d593adc295feb8d22d04d3156887189e2b789ac5ce3d22e7f64b380f"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r1_c0.jpg",
+      "sha256": "35da66bbe3e539004c435ca8905f14b6a09f105e883c5337f65221f147675c32"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r1_c1.jpg",
+      "sha256": "60ccb57d67b390f844ee1f9a67bcf8065bfa85189e131f7f3b7a157bea279c06"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r1_c2.jpg",
+      "sha256": "2e2afa285c8ab679dca104a4131a800e135b0b19965d291b9b89cd6e10f209d5"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r1_c3.jpg",
+      "sha256": "ee00d823b6da8ba1ddf44066038486e6be47475d2ec2492d225063a4754f61f8"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r1_c4.jpg",
+      "sha256": "55e72d12065132cb1e0d3277b8d075c587e770e597e789c744388a2d242fd3c4"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r1_c5.jpg",
+      "sha256": "63938a21e41d157898fa64c7688dedaaeb6688340308410e225f9d863a96a448"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r2_c0.jpg",
+      "sha256": "417528ba6369908437292cf1ae90ddb1ebcedc590acee8020fca6bb558409973"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r2_c1.jpg",
+      "sha256": "db5fd5ca90c0bae3367d967bba1e87dd9136d43c06a84d3f8cac6a4388eed5d4"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r2_c2.jpg",
+      "sha256": "55056e9c186f2347c5da5acf986c2dca289d53f9c69fd064c415c2b469df5d38"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r2_c3.jpg",
+      "sha256": "bb28a4ee82a108bc9e5979149d424ef85084382019b6c27998db41ade3676704"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r2_c4.jpg",
+      "sha256": "c394493fb2fd5f8ba19ff098e68d94f9565191e149e2aa6b6800ec6018c1178d"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r2_c5.jpg",
+      "sha256": "6f51664769f8b5ee1a7c3a02afd4b1b9ee570ec24ea7c6b1dd6b717bbb4d8fea"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r3_c0.jpg",
+      "sha256": "c40671691420a3dd173c7513568af7be0491888e4cfa0c30619db0f8e1746c01"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r3_c1.jpg",
+      "sha256": "2cd8ff1cc891761751694c2247ab74f306a7cc4b236dceb505ec02f82e0c52b8"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r3_c2.jpg",
+      "sha256": "6c827e87de24ffe878f9b045475d61ff64592a7453f895c418556c35a744188d"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r3_c3.jpg",
+      "sha256": "55c7bae32d09c9366115c0f478f24b3a1a7316d8e833545ce7a5e76861fe9214"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r3_c4.jpg",
+      "sha256": "8a013a4b6110cd55be8f49ef140d5a78fa953d1a18a98b0224a3d1a970677eff"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r3_c5.jpg",
+      "sha256": "093f000105cd829f41af1afdd0945dcaf52854f716c8adddfaa533cf2d69960b"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r4_c0.jpg",
+      "sha256": "a18603c9851ac890729677511b8edc67706ece6be9314517b02470fe1a28e763"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r4_c1.jpg",
+      "sha256": "fbee90b22c58f5003d66f3b87ad1d9bbb17ac5a4959d30ba3e5227ce5e9d2216"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r4_c2.jpg",
+      "sha256": "d8473460867f3c3910571b9a9ece29b527ab1ebe83480d2b66d5860f69c2e5e3"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r4_c3.jpg",
+      "sha256": "a4b4f2b2f2a53e67d55ae72c98c12ce2859d326930d088880dd59eeb23ac83b6"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r4_c4.jpg",
+      "sha256": "b0cf41355e070434fa32c7d75923b7c6cd4a742dd8dc79d0ddeea76a184bf179"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r4_c5.jpg",
+      "sha256": "ac4b0e4133911014c3056e171bd2537eae325395831ae4752f0727b38667c382"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r5_c0.jpg",
+      "sha256": "12e5027c3847391f75439c773eeb4c1f49332c1404d665dbbe7a622b294ed47e"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r5_c1.jpg",
+      "sha256": "cf9711e1bb5a1a488121b079bb2a04c3be939fc8d20cb75b56e03a6a40c66dc0"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r5_c2.jpg",
+      "sha256": "adaf5c3df8b4b7a17941de690b78ae8b61c0344b82dd549e523da4f8f8a5655d"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r5_c3.jpg",
+      "sha256": "1d845be3f7af1992d0c93e88eae172f8c6cd51dd14ef13616a8a05b11f14cde3"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r5_c4.jpg",
+      "sha256": "95417572f899a83b620aae15c788a1942c1d177112b0dc1541ecacd5318b7ca2"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r5_c5.jpg",
+      "sha256": "df38b3d666248ed4d687738c8b86bcb86c9246f1240827c72f33170389a73653"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r6_c0.jpg",
+      "sha256": "0ce796b6f117750e1462c05c6f409cdf0527261bf8a0b0d55022ee0e7bf8ed6f"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r6_c1.jpg",
+      "sha256": "49455f28bb109697450689176470d739f8633438be9c5ca7e46970ccdb5a9818"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r6_c2.jpg",
+      "sha256": "fe7df8ccc8a1c8b376933c43220a60a4040752312eb3304b9bf16670acc7b4c4"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r6_c3.jpg",
+      "sha256": "acedd61edaefded6614185fc1323283c6bf30e3776f0a6a031764ebd3c20b993"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r6_c4.jpg",
+      "sha256": "321214c8067b6fdb43eb5a07f4a6a9f0ccadc0e333a4592a9489f10ed469222b"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b1_r6_c5.jpg",
+      "sha256": "b6588ec0fbcadbe4d175d4a5e0aa8ddd5ac29964e1f3ae8d7244ae42991eb9b3"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r0_c0.jpg",
+      "sha256": "abd12044931528575c9ba70b43b754cf57a29783509bee96a7ac67dba92260d4"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r0_c1.jpg",
+      "sha256": "578e5a7b9bb1058f69347d7a01811eae918875a1f480307fad74ebb14f764c7d"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r0_c2.jpg",
+      "sha256": "bbbf81f5799f371218eadd0c8aaffb17e165a9bf98c053cbfe6a4cd801ed73ce"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r0_c3.jpg",
+      "sha256": "b4f5cd7ae2f2275a2fcc8a02a89726921c34d2e585ae4b334dd2095b258f66b2"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r1_c0.jpg",
+      "sha256": "4b819890ff6e24901924737537e58e566b28d405038fceb984090e31811317e9"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r1_c1.jpg",
+      "sha256": "4d65574e3dddccba343ce5549a5bd2e31f6b57fee5444a7e2fa73a769bb253c5"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r1_c2.jpg",
+      "sha256": "a6e31ab386b366cb192a3cddd0b452e76ebc21bd672ff6abe22367150bb936a6"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r1_c3.jpg",
+      "sha256": "89b18c3f5a5a61c7c7a6647fee4fec79ac9c2d75a6dccd2db512e1ade26065ca"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r2_c0.jpg",
+      "sha256": "70bc14dd3dd2a6793a8b5dca952f5e745c0e746d57c629bcb169d050e606b791"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r2_c1.jpg",
+      "sha256": "c4c92e74227da9d58874366f2e14b2d54e71c1bc014cb4cdc0692995c2c53929"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r2_c2.jpg",
+      "sha256": "c9860e00d265a7207bc40158648a7e5881b081efacc14275aaaba1cd82dabe59"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r2_c3.jpg",
+      "sha256": "a356bd13a42ba208fc1ea8b56edc92d7d78c6a148e264134ed2666a1ef550cae"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r3_c0.jpg",
+      "sha256": "8e5f944ea3becf4c13f318579d5cf37b500a2b7aa45c868f2dd7285b7cc5e01a"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r3_c1.jpg",
+      "sha256": "64852ee39e3370b7b1b6922c0f5bdc58de89977fcfa6545036d4cda7bb463c66"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r3_c2.jpg",
+      "sha256": "fc9f1edc468aee0ab347c24cc66ebdfcfa5b1650d1a1662294cd7b1867ddd35f"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r3_c3.jpg",
+      "sha256": "5e173917b1be1a5364258fdba063a3cbd247e47ec208691851d17d75e8c80077"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r4_c0.jpg",
+      "sha256": "9611ee7c647284dc5b540704adf5a9052becf9c7a7e4c32d16dd1646fbf81390"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r4_c1.jpg",
+      "sha256": "532a53aa7a0e4d48ad95b354095e766ca2b8328fc7e1775e1955aef88ba90681"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r4_c2.jpg",
+      "sha256": "95f4c4cf5a79b022a6560d680a81171e9bda6f656eeddfdd9c06dd8ff877baef"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r4_c3.jpg",
+      "sha256": "acdad4a156f4544193ba9726eed2cb9b73a9c73b804ea00c0a161be7e7f88fb1"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r5_c0.jpg",
+      "sha256": "c01003ba8ae7a58d6393d52f96dd3eeb6462c4bd9e9daa9d152801a074019d23"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r5_c1.jpg",
+      "sha256": "5813238a6310c90454dfd0f8d5a9ad51fd273ff50d8eccb5f7caa6ad81e4b743"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r5_c2.jpg",
+      "sha256": "6deeb37da5c9c25ff4635373a87716dc9cd0758f285b6c3762e18c0a55506021"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r5_c3.jpg",
+      "sha256": "22f0a99c749a438cb09edf73a70eaaad7341713e7307e15629049f82a9c67b1c"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r6_c0.jpg",
+      "sha256": "0366cd36bcbb3a77f0b5a6cfb614c18356becbbafcef0881aafad7b1e75be345"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r6_c1.jpg",
+      "sha256": "8ac0a7f0a485f4eb92cdf51705f8388e0da6c8b96f39c4ddf8ab8319f0c63bcc"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r6_c2.jpg",
+      "sha256": "675fc6ce27cae8fb5fed6edc80696fec327e7849709b05857e3911756fa6f089"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/b2_r6_c3.jpg",
+      "sha256": "2c7beb9ebee30634fea6731cdc7e85b5b43fec9c2f958a62b61a9feb6eacaf89"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/beton.jpg",
+      "sha256": "0c156bbbf90805bcc737197ad6aa3050d085dba568d00b8e540eeea638919c4d"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/brique.jpg",
+      "sha256": "935e720abb02d38cc341e47255936dc9b3f50e0d8773bea2a5a0e3b420421ee5"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/coulures.png",
+      "sha256": "9bc489d7fef06899653d2edb3c6e9db6b356e206fcb9bbed239a7c8fdcee3401"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/dallage.jpg",
+      "sha256": "9b4c64b5995fbb982d32c85d00ea2ee13824d77c81133a459d01ad59ba75d2c4"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/enduit_beige.jpg",
+      "sha256": "aa59b5d7c613d6728a3681c6d18a9d50f41cf353c3af4d18ff44803e63fd292e"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/enduit_blanc.jpg",
+      "sha256": "ab08dd3f85972755a86b28a271dd60dd93599b2eafb4bc124c4b649c0d9419a7"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/enduit_use.jpg",
+      "sha256": "7df88396f97e5fccf26fa1ee86c8b71846679dcc227f0552e7c05ee0466def65"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/enseigne_emoi.jpg",
+      "sha256": "b3eabd9dcea9bc8167db13bfb0694e189d986ac843334a9538ef1ce150b6d466"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/magasin.jpg",
+      "sha256": "b09cfd340523bfe16ecf35377c8afc7d5256ae8af891a7fb9379ccb6b780ad48"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/palissade.jpg",
+      "sha256": "ea777b9a073d380fc50a6222b9a976cefb1a044212f505eae79bd59df8db85c2"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/panneau_chantier.jpg",
+      "sha256": "cd345bf1423536a95e6025e8fb9232841bac02360b379b6bb998cc63554d9b66"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/patine_maconnerie.jpg",
+      "sha256": "e3b7298620fc2184cf921a42151eb8a84622411331bd2407f4865cfd84d86fd7"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/patine_panneaux.jpg",
+      "sha256": "7209c9f51eae30ad9f3f01a3c8cf9fc22f1e6e03218d0436df8d6cdd660a8090"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/petit_panneau.jpg",
+      "sha256": "0967ceb6d6afdb4f060cccae666a6e2bc2c270d2e6a5aa4896db46c218a5b0d2"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/porte_commerce.jpg",
+      "sha256": "d7606f41b9ffe1265434d851b6635e639b47b91cf3bb80df8e3714bcefab35e6"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/rideau_blanc.jpg",
+      "sha256": "4eb20d5158d823b3c67859c56d54227eea72de82cd33487719110be822b25294"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/store.jpg",
+      "sha256": "40e0225c94837c9a0f16e9f781f578ed37386881ea1cef705f7da4baf11cc42f"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/toit.jpg",
+      "sha256": "4b208d7020e779f281d8d6c605ea97dcd0df782f46c1fcd655eb602ba1651752"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/vitre_bleue.jpg",
+      "sha256": "a96cce40a02a1f9267757f1a92014778c7f68a5b8cce1f03cae740ba675021f2"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/vitre_rideau.jpg",
+      "sha256": "bf30370954659c7d9efc444d26cc0f6b3629a80f9c3ef8898b205c7f4a8563d8"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/vitre_sombre.jpg",
+      "sha256": "96814b4940a57bc771d1dfe6f6c8804d99e2dadab6e8206a5e97537c7c691fb1"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/textures/volet.jpg",
+      "sha256": "9d47380bd75e295f8f2fdcd32a599e8b4127d75247d47dfc80e00f2ae04a1951"
+    },
+    {
+      "path": "assets/all_new_models/ilot_residentiel_chantier_v2_3/validation.json",
+      "sha256": "281c3fbc821a5ba6401aa8668312a97f0f1ead24acfe81eeb1276920b1abd30f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/configurations.json",
+      "sha256": "a95f258ff844713f97e4b56e3e57b9613afad62588016a207468eea4bccc5c43"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/index.html",
+      "sha256": "a9f111c436daf0be66f090c5da46459313023d33beab3bbd3f35d7b5e4aa92c8"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/manifest.json",
+      "sha256": "856fc74ac712c081b535fadcc861e562b92b9b110f9043fefaf3314f766415f5"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/planche_50_villas.jpg",
+      "sha256": "d7f5286723937170361baf523902347b8df5c027203de510e7152d28ffd09023"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/reference.jpg",
+      "sha256": "05b760156cf7ad1fb6c195a03d9ccf4da1cb8244c12da1e2630c96744c024b1c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_01/arriere.png",
+      "sha256": "cd1116b9a6b5149608f58b188931f62ae52a13545346a4dd36d7b94ff31cb886"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_01/facade.png",
+      "sha256": "edd32cd5f10cbaa01c92628392a3dbfb5378bd9b17f4733bfbb2070f59eb4142"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_01/hauteur.png",
+      "sha256": "49ef32b738ea663418a00a13558c5e2cd43b2dfb43b294c1887e363b83142060"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_01/model_info.json",
+      "sha256": "0629b00aa6476a674855da9cd2650778695408a2607e9edc9495be51997f9c6e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_01/reference.jpg",
+      "sha256": "71934f45cc4fb1ee2dfe43ece8b00075463f06f5130f3c08fd07b2ccd2c7f901"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_01/validation.json",
+      "sha256": "91c4a8a45f1e69f1ab87a431033aa98454be764a53dc197e7611f22176526420"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_01/villa_01_3d_v2.blend",
+      "sha256": "d78be6597f6430c741f30bff4a29eb793e911b08efb2bc7472f595f05646f73a"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_01/villa_01_3d_v2.glb",
+      "sha256": "78fb2992f0bafbf8e59954fcb98a9cc37279361310d5d631f79a712acc772882"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_02/arriere.png",
+      "sha256": "1e44c35cdc357be3003090210d4f4919bfa392efce4a21c2467f941dedd3a7fb"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_02/facade.png",
+      "sha256": "bedb604c0eefb84dc83fdd9a819efbc609134c96fe8f568c989a555500a7f401"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_02/hauteur.png",
+      "sha256": "7005482c61b0f7631bad5c8b6d0493c34e9ea1e245956d6d830cbcffd3f02f21"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_02/model_info.json",
+      "sha256": "445a26977686628506baf81f5555fccc4e1d909839a86eda59640ba4a4c6517a"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_02/reference.jpg",
+      "sha256": "f09515e5cde5e96b0378f9e1f744064373d7c81ed452567881a7ac2417fe4482"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_02/validation.json",
+      "sha256": "8d57a6d44152bbad9a77398350b5a17d3acb01a85c8287e23bda9266a8dca183"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_02/villa_02_3d_v2.blend",
+      "sha256": "57f69270de2b100517c5a57ac45778d540e85ac3c1898c4b7c98288678117b3b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_02/villa_02_3d_v2.glb",
+      "sha256": "483020f28924be1f2eb54b84803c9c53b918adbfd9cbe11938957beb2200e186"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_03/arriere.png",
+      "sha256": "63f8cc7b50d6f1ea8ae15ed447fb9f1d3935f0c564ef247923a1601dc3af7045"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_03/facade.png",
+      "sha256": "59a1f7ddc6148e8964a8529c78358e6338e885a8cc89dc71d0b2a3bf815bcf00"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_03/hauteur.png",
+      "sha256": "5dcfe9367d4b000f6bef49393f57c702fc70bbd6d4a8a9ec8610630a673867a5"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_03/model_info.json",
+      "sha256": "44a97122a0bd00b3eda70934ccc93777fe733b2b3b79c256a5b5fb263fa1b17f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_03/reference.jpg",
+      "sha256": "6557c3b8d3e603a52494e46f01d198f73799c3e76e49e2ce46dd63d2858e95b8"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_03/validation.json",
+      "sha256": "913062bbe0e92679f9a3be531af90ee8cc6231d9d40b40b3a8989e442b4b4530"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_03/villa_03_3d_v2.blend",
+      "sha256": "b173d9f42bf6efcf3556cfe2b0a1256fbe0134206cf76c111dbcb6a971a7e4ee"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_03/villa_03_3d_v2.glb",
+      "sha256": "c1de40892ef3dfe386cbb9f51bfef421e375d5a29619f25a3e86aae19d058b4f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_04/arriere.png",
+      "sha256": "5adc964ca4d704228e8352598bd0900c496e346e62bb4dd9436fb39c435aa9cc"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_04/facade.png",
+      "sha256": "b1bb0df144ecf064ff6e39422e3999e1b782c829665a300518bbdde6c27d78fa"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_04/hauteur.png",
+      "sha256": "fe273f71f67dad16504238131240c17b83387332be0ae51b1c1446e420dace0e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_04/model_info.json",
+      "sha256": "8b6985a879d00e62aba94b872a44d82888957b3ff2813534c4af706735e2bcd4"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_04/reference.jpg",
+      "sha256": "ec16a9be967e40d97f9924a773cac8e2188abfb9137f40f99e9ecbd527cbc79c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_04/validation.json",
+      "sha256": "fe569ecc4c8229aa7fedd252c655dce4c9ad42aeee1a3972f0aa7df09cd2ecc2"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_04/villa_04_3d_v2.blend",
+      "sha256": "13517a2e1a0a0bdd0df60f696005a88c732d7484fd49aa63f70ae6ae675cfb05"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_04/villa_04_3d_v2.glb",
+      "sha256": "eee95d9d087aa48b0f7472dc86f555ecd0a70f62eac1d297cd041edb9077bc15"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_05/arriere.png",
+      "sha256": "7ef1ed18a46f5995e366a0270874b3b3cf34d0cbd3b986651fa9665b17327af9"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_05/facade.png",
+      "sha256": "b0e1811726769111c654719bb1cddd24c45367a5d0b17c5073aac7435271910b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_05/hauteur.png",
+      "sha256": "fa35471129c081d34f22321ba135ca01611ae963286574c011f05bc1a09137f2"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_05/model_info.json",
+      "sha256": "e031c4182c3874ab8e65c6f3c858589a719800349033db6ed13bbf3d4b0f6771"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_05/reference.jpg",
+      "sha256": "3122e3b3b40ea0ca6e3da6107eaaf4f73c8a5a6fe63f1e6e8bc69a726c0d69b7"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_05/validation.json",
+      "sha256": "89c9ccf82f67c1e72fa1ea57fed32a0d99dcca45495b3765fecf1a01cd222b62"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_05/villa_05_3d_v2.blend",
+      "sha256": "cc5ab6fded8e03a051aafcb2f604f19b0b1e5446127e61f20fb480f3dad6806d"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_05/villa_05_3d_v2.glb",
+      "sha256": "1c7240494db9e7c05993954b95ad78ecd80d0eff18703d352021a1154bee33f1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_06/arriere.png",
+      "sha256": "79091cd3f858067a941499bcef0a6c631f4403c2be7b7639f3dcd396d7635879"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_06/facade.png",
+      "sha256": "dc311f2b93d6d3b9ae70d6b5766326369a55d10fe35929b48c95b0d0e171167e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_06/hauteur.png",
+      "sha256": "d4ccc4d7c82f65302418d3ad3cb277ec2f2d99f215fd2b14e07ff05c4a5a9703"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_06/model_info.json",
+      "sha256": "2505fd856279c8428110b939b66cc9e35fb9828442668480d2f2232d225bdf7b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_06/reference.jpg",
+      "sha256": "e8d822d0e3d36eaecd0a43e16d7c2e8870636d1b2fd8b8ab5de8d8d5248a1f6d"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_06/validation.json",
+      "sha256": "ea09669e73060ac020f431bcd1f7fcbe35b804245aed15324d3a234c8abdf628"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_06/villa_06_3d_v2.blend",
+      "sha256": "3c05a0a968479a9a8209dae87739251323b29cb6de752289bf622031ad63da27"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_06/villa_06_3d_v2.glb",
+      "sha256": "96110a576b65832de64e0f0ee3d6f41389f18ce7e5b5e97c2d5533b906cc0f3b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_07/arriere.png",
+      "sha256": "8b472ea1085d4b07bc921026424cc5b5d3cc14c5b97fbf84a94d68562b154237"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_07/facade.png",
+      "sha256": "00fc892f0c11a24a55771f9e0cb53c00e4269a678ba5f5522c5e8515f1c817c1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_07/hauteur.png",
+      "sha256": "4288e3c1b208cf33fa7457cb94b10b5a3975140d340522d7e335ef887d41517a"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_07/model_info.json",
+      "sha256": "be50c45f0b46e0fc1503b094837470edb35b6e85f6e895c6be01041b8b60498c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_07/reference.jpg",
+      "sha256": "f6e4466107b0c5ced9579ddb90d015fbc7f6caeed94385925f20af3b53695f51"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_07/validation.json",
+      "sha256": "a1a9d39c6586ce8f61dd12b77fc660b348e2694721274744a0ece38090057171"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_07/villa_07_3d_v2.blend",
+      "sha256": "3e26490e6561bbdd15063b3622b9b1e0a1049e6035ca42ab476346afd0d34ad1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_07/villa_07_3d_v2.glb",
+      "sha256": "37f8b4f646bde900a7ca8244f11026bbee65e5bb2a8b19f912d3c6c053da6949"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_08/arriere.png",
+      "sha256": "e5bb478fd5823722f1cc86e802a87ad8bca76a059d48c75a8bd6e7f89c2dabe2"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_08/facade.png",
+      "sha256": "afb94c335642b1df32c536b3eae9bc14f285f0b0364d4b24ecc13957f94dc5fb"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_08/hauteur.png",
+      "sha256": "71d6fc9860ad290722b17af6a59dc28ce4190a06629c1cfcdb0c326f18958e2f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_08/model_info.json",
+      "sha256": "ad367a96d88a4b076c4b9bde0be03bf457f0692834ebe3db192f0f91b98a5e5e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_08/reference.jpg",
+      "sha256": "c49b5907317e185246f0fd66be25541ee4008b6437220ee9ac8ea8f0b7a4ea0e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_08/validation.json",
+      "sha256": "c84724d3beca35ccecd1be6ca134c81b149d509d1328680d1adeb6efb34acc42"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_08/villa_08_3d_v2.blend",
+      "sha256": "ada4e9e762195c0a3fa7314c078f07be4dabe0edab86beca7a356b2aa047b835"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_08/villa_08_3d_v2.glb",
+      "sha256": "ae6b4d7cfb0e6162cedea6a7477b0fe933ded9d573cf299b143794e77871dc77"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_09/arriere.png",
+      "sha256": "c11c4e578bfbd8caba4daf0e655f393676f4ac737543d81eb771ab8a78963528"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_09/facade.png",
+      "sha256": "a4844a2179885937c34559a20e55a2e201b43a6ea6331def576b39ad82c84f57"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_09/hauteur.png",
+      "sha256": "32d79187f9327152d1fb0e06cb1384325bbc3f02d47bcdfbca7d679b4382ccd2"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_09/model_info.json",
+      "sha256": "42fcd065f158fdc933b99c3cf48989c9cf050bb3b2aa584c5f3dd9c66ac9f735"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_09/reference.jpg",
+      "sha256": "a4b7d59f5432562b372a5c706d85340710f90adebff211f3ee14e11ac4f1ca7a"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_09/validation.json",
+      "sha256": "5dc8734a86422b3e5269a2d4707cd38307c823bec93bd991ac2e71d82ce4e55b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_09/villa_09_3d_v2.blend",
+      "sha256": "2e940346f2dae397d57afeaae313a90e6d41ddd975345eedf38f089f05a4bbc9"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_09/villa_09_3d_v2.glb",
+      "sha256": "38b4ed29199b8d6b82342be0eacccbd452477c5380d1a255957ac08e37030410"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_10/arriere.png",
+      "sha256": "925b63d4281305f74c9cf867d2fc6f28f0ad92b6900b01098053667a0c66a219"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_10/facade.png",
+      "sha256": "9d0cda8849f1450d408bde2bb62d7200ba0c5cacff46e15b5386878c0a274de2"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_10/hauteur.png",
+      "sha256": "db7a3d8ec904afa0bc2eea55672371dadc077f40f985c5ebf0a8da83a009c505"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_10/model_info.json",
+      "sha256": "7f7c352670f36abf3d801a5f0e36cf10e915f125df4dfd587686abbaeb9e723e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_10/reference.jpg",
+      "sha256": "e07e9e6702fc56693c0692715c8948ae1edd885180e8d42b82311b3b1df69dd1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_10/validation.json",
+      "sha256": "6b26830472c438afb4da315426b3858f9c97ffb327177f0abf9413f5f0d0f2ca"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_10/villa_10_3d_v2.blend",
+      "sha256": "39eb6988fb1ef569de4961774e124b1e94e786aeec0f220e90499e5f77ddab5f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_10/villa_10_3d_v2.glb",
+      "sha256": "cb881466dac61d49250ebcd5d0e0df4ee6685a87700dc12db1120fbae69e0c9f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_11/arriere.png",
+      "sha256": "f7c5eb047a81758882f06e3d0707444e85b3d8cd81df53bebf14ff91e7cfaa17"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_11/facade.png",
+      "sha256": "5d97e181c9d4fcbbf4e46de0ff9737173317b6ad1a03f1d4f25c55336b8a195e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_11/hauteur.png",
+      "sha256": "2cbbd5b256d792a43c36d29a60588b7f8710580b11a5ebde3ce105d5e4df3748"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_11/model_info.json",
+      "sha256": "52ee58bf0ec5b0a3bf83e56f21557fa88c30a149e1d5cf1436fe74ed48291d56"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_11/reference.jpg",
+      "sha256": "3e378009cee8fc7c24a51827e58e1cb054202f2fa2ab736c94499d29a88771b7"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_11/validation.json",
+      "sha256": "82110d09a4bb85a051ac37e9ad3d5ff307054b7510ff794cfa9fb4bb345ea7d5"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_11/villa_11_3d_v2.blend",
+      "sha256": "cd0254bf19f2ed0f29fbf7f0e20977d9c1afb3abdb07110bb1209dca9d8ee21e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_11/villa_11_3d_v2.glb",
+      "sha256": "4058d4e8cdff252812060a48c845020e15cbc67b6bfadde2ef3864bec26388f4"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_12/arriere.png",
+      "sha256": "749f4bbddc40ddb6bf407245c73952a0c8e255d656e273a605b115361c1ca06d"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_12/facade.png",
+      "sha256": "62f578ef5c63527a0cf1bcc0eebbf0d76851920ed53dc96ec46a3f77d461fb39"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_12/hauteur.png",
+      "sha256": "06b9d85ab0c11a387a6bcc18daf0bc251ec0f1c74d9e186122007688cb385e80"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_12/model_info.json",
+      "sha256": "6288e55648566024712752c61bd4dcc7475df0b13e558c9fb76b6bd793929c32"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_12/reference.jpg",
+      "sha256": "d1f9981de9428789a887a9f7d89590dab8c94e1dbfa333019c9cb53d08d4b153"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_12/validation.json",
+      "sha256": "388b7136bc80523356acf105dbf2b14dc5d383b025ee2220674f38e3067a54a0"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_12/villa_12_3d_v2.blend",
+      "sha256": "3eee79e0e220d1d99b08c1e1064fff5e6f382ced6669427e71dcb9e701a10a46"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_12/villa_12_3d_v2.glb",
+      "sha256": "3415f34dd8d74559d66ea86af54a24ecd3d353de86e5dceb8172207e3453f53d"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_13/arriere.png",
+      "sha256": "287f17d3dfc5c8320a9688a4ca2515ca87f6fde28027fe52767f7c9417efbcf5"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_13/facade.png",
+      "sha256": "0a9976e654c7758d6546d43b201366076c65f1f4e158738e5ab51639e636c5be"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_13/hauteur.png",
+      "sha256": "d2a46b409d2975b35b3021f298318949e6b09eefb7d20938cf08f2261d9a4e41"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_13/model_info.json",
+      "sha256": "61dcfc8a2f377f75d12a6b7708aa2eed92b5183c4107fb41ac3a983a80d9355c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_13/reference.jpg",
+      "sha256": "ff442c00a236cf34065b2259412111cbe4f88e0d1f0b1ea3ac24a0b55055d3c6"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_13/validation.json",
+      "sha256": "e41a6f1ebeacc0c662f63adfaefb780dea9123ea3852ed21a8c0548572b0f264"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_13/villa_13_3d_v2.blend",
+      "sha256": "4f411bb4776222daf405c907517cfcdbbfb5cdf0c01a6930cf7d079babf805fb"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_13/villa_13_3d_v2.glb",
+      "sha256": "6216546c885a7836e2d68692af15147af33818ffe89dfedd8522e07ec73dddd2"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_14/arriere.png",
+      "sha256": "72635e65bedd2788cff079d0ee338cfde54ae5ca36ef5f1c399812a41df634ab"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_14/facade.png",
+      "sha256": "0bbbdb0049cfd6d9584f9dfda12da73b9f06c643dc3d77950fc0f2ebf06f7995"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_14/hauteur.png",
+      "sha256": "32c19a15762632fa8d7fb30dbdb6d6460630bdf22a290f9187f40cf88a9f893e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_14/model_info.json",
+      "sha256": "f38c0c40ddf3df604f24db072e53f4893ac8ed01a0f6dc9bf98ab13f0bf955cb"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_14/reference.jpg",
+      "sha256": "b6c971901d295616089b0fb5f9b79415ec96c09736b6787920fdf6860eb333b6"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_14/validation.json",
+      "sha256": "9cab6f4ab723e568fd3a4e6dc6f606a6294b96e87df11f4d04eef47b2f2f570c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_14/villa_14_3d_v2.blend",
+      "sha256": "266c2aaa6446a6a66984b29c080ce4f6ae0040335e60763b6db5f1ad27a7d42a"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_14/villa_14_3d_v2.glb",
+      "sha256": "229124857f3bfce9ab779ecc510e1ba3594e88e5cdf46633628e61a00b3cc6bd"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_15/arriere.png",
+      "sha256": "4bd71c6feadd66413be702a623dc11f5e6d712e7e89c1dc47dd52d9f3df182fe"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_15/facade.png",
+      "sha256": "c1b66dfaf2a99e80b2ac9c79201cd6d1b4889ee7bdb7183381be0509622f1c12"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_15/hauteur.png",
+      "sha256": "3a03b2cfbb6334f0581d1d47ec16815c577960a6eda1e6ebead52fad2f9ecb4e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_15/model_info.json",
+      "sha256": "9e9e9a4dc56816d5abaa72987bd2686dabd0094771ec54f65fa471ca19b9d4e7"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_15/reference.jpg",
+      "sha256": "a72bdee14238aaa196b6800027131757a1c053534e1705a053419bbab33ed5d4"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_15/validation.json",
+      "sha256": "5b4f7c55a24572b8487360cdbecb8526dedea86f2cbcb5eb4421277c0e100520"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_15/villa_15_3d_v2.blend",
+      "sha256": "febb115d1d39a9aab47b27e8a2c167f9177794dcc7a45f644706ca14fd1a4f7b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_15/villa_15_3d_v2.glb",
+      "sha256": "34edeafdcd433d29f1670ec9ddbecb0c0f15a2f2f94ff27b2b70eb80e49993ba"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_16/arriere.png",
+      "sha256": "9179f58a16be15fef56f9d4bc54159a8eb6fb96b52d983522c598cc23912e937"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_16/facade.png",
+      "sha256": "40c4ce9ff9621bf25f6fca6450de447ac45f8d040a7da3357a3cbca6d0f8b92e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_16/hauteur.png",
+      "sha256": "f68284b2b36ee708ccf56a871dddf123ac6cd436d946cd64e64ef6abf73fb64e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_16/model_info.json",
+      "sha256": "558d24f3d9f7ae6fd80b427ecf2e9dbfe66c0a9eda024abcd3a2eb990576f15a"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_16/reference.jpg",
+      "sha256": "2d7538894b056d657f46d2954b3add4802dd8ba5834f1a2cd7e66780f22e54c2"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_16/validation.json",
+      "sha256": "9d0e91382ec35903d530f6a697fe29d3d81730074248c05f48c5441d1e2f9215"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_16/villa_16_3d_v2.blend",
+      "sha256": "a39383fe685c832a320bcb0b33acdce994e508f5a82029788377f9fafc42115c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_16/villa_16_3d_v2.glb",
+      "sha256": "a3a5f6c0580d2cc24e19ac968eca7fa60e677d01edbfeb857fad9105954472ff"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_17/arriere.png",
+      "sha256": "146204fc7864ba6e54cf1e676d85a5e2e401bf44189b97e789de9dbfe1d79006"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_17/facade.png",
+      "sha256": "ed3cb06f6b96f794fae7618211ccd175c51a6c0cb6810d3b3139e0d1e4e23e80"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_17/hauteur.png",
+      "sha256": "82d3f439e8714648c857c1754ecc5237fce4577dfe7e7b3d4b1235d447d65f4f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_17/model_info.json",
+      "sha256": "0b166564571ba6cf3e864282e5afecd7f6bfe10fe30e792a4247aea1d15e692f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_17/reference.jpg",
+      "sha256": "ad1b81ffd07c54b39beb9a77e5b7582114acb4add0d47f89d13c291676c366d8"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_17/validation.json",
+      "sha256": "a43a9679ab5eb6e66ff3eec703af5325e7df996b57a7d6d7b7f3bdc23fbdbfcb"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_17/villa_17_3d_v2.blend",
+      "sha256": "bd389cf27b8609394fb67af6ee2e845fcf3dfd47e0381fde1ec339b8dad9765a"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_17/villa_17_3d_v2.glb",
+      "sha256": "3010aa4cb8260b6534ab23c9a070640b9ddca8a6ca5a479640005728abbbe1bb"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_18/arriere.png",
+      "sha256": "a139d6216032882fb9c814b270402f110aeed844c87236aec534e510d3c5a801"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_18/facade.png",
+      "sha256": "1d18d1b7a11fd71da514a89b6a00240d04fe0cb7ec6b5a890cae013e985cea80"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_18/hauteur.png",
+      "sha256": "0b27164a064d853d8bad661fe88ea06cb3354c8263087dcc85945596438d17df"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_18/model_info.json",
+      "sha256": "9909bb542ef6d77dd94781d77cead16eb9ba6240640acd0a93a6b12bd260a6d9"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_18/reference.jpg",
+      "sha256": "225c20196da4337b68da3caaf692672ffa50805833e0d0872c685415900817c9"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_18/validation.json",
+      "sha256": "a69a5f1f6769d49fde7b29f507fa84db0cb68271ea548b111f2b9dd9c801b18f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_18/villa_18_3d_v2.blend",
+      "sha256": "882906f91ca86efea2bc643530292f2414d9c9d56078a9d2f18154847a965bb7"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_18/villa_18_3d_v2.glb",
+      "sha256": "a8b49d88e36b1ad013b1d521bca1fbe95f0999cce4738ef3e630f3f8075d11f3"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_19/arriere.png",
+      "sha256": "ce1b0e4a896bf43f0587db7da37e8cca16f006cc77251025d7382e650eed0d64"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_19/facade.png",
+      "sha256": "21e3afd3bd0d1a3a0d623808bf5319400bf4b5e8c25be7397e977b444869282e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_19/hauteur.png",
+      "sha256": "aaf054becd2c0ffaa52f3b403e341d9c2f047275488b344693e3646ac796a653"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_19/model_info.json",
+      "sha256": "9565c3a2c7495821541fd251a58029ae73101e24ba3415cd761c680eef6335be"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_19/reference.jpg",
+      "sha256": "df86b54159ca8b045ea4aefa79ceb0e01a729dec9fc37f6efb47fe15826b5c63"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_19/validation.json",
+      "sha256": "cbc38f471c6d941626e63b8bded85ed561c683f6a4619213cff8d2db36ea2ba1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_19/villa_19_3d_v2.blend",
+      "sha256": "61f911f25a216a541aa94cf0a1e26f106856fe55802d0eda1b875f45a1a86cd0"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_19/villa_19_3d_v2.glb",
+      "sha256": "01f3ea41c6f396d2d9630c66e872887ab5ed323468daadef6f785a0a33753f3f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_20/arriere.png",
+      "sha256": "52efe34aa9b0611025fe989750b4d7b0ead04cb81e577e44eeef126b32dae26b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_20/facade.png",
+      "sha256": "e85249d7e4793cca6f62a5f7ec2fbdd213cf47de3419fe2c9916aaa8e11d342f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_20/hauteur.png",
+      "sha256": "0aaf95e202d591d189e4164c268156e6b8f2979d5f00227bf08fcce087d08d50"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_20/model_info.json",
+      "sha256": "41f9c047ec17c6efea2f76db0675a1b6c3c48dac59ccd597ba5e38afa91301a7"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_20/reference.jpg",
+      "sha256": "847aea6db0b13ca32b5ed2fb5d0fe3ee542ef18e8eae18d1a0d5fd1f199e27b8"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_20/validation.json",
+      "sha256": "98db485ac4e3b6d6a00f2ad7aff9d405a5151697c5f84f4502630b72b4314e7f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_20/villa_20_3d_v2.blend",
+      "sha256": "a22fa0d9c67d80ecf45ee3d9d2d4c5de4056ce5ddb5cbfffec03285175c5afa0"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_20/villa_20_3d_v2.glb",
+      "sha256": "a17f08a922b5d7082629d692270e3922d0c8df4715fca31727d3796a57561cc3"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_21/arriere.png",
+      "sha256": "d39b7cf9b7d486cdd3a084c475d1ccf2d51155d10fbf6c48d9c3d779575b97d1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_21/facade.png",
+      "sha256": "31c7d6f99766639df5a153d23c8f1f784efc062e2cc63f2254df6f229d3385c7"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_21/hauteur.png",
+      "sha256": "be24a357ff9cb996bfc78b4582921046eb941b57fa5020e4ad336d33f580109b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_21/model_info.json",
+      "sha256": "ad2fa0715abe7c348e580a3e8b736658ea37d7647fe4bc810f142372c632ced5"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_21/reference.jpg",
+      "sha256": "cea35a0ccfc3d263d4b74c03b3662cec06af0b11c06382a7fb30b6c2f13d970d"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_21/validation.json",
+      "sha256": "c2696c622085a1d845135c26a28dba0918ecbac8527354007a91262fb66a3ffb"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_21/villa_21_3d_v2.blend",
+      "sha256": "c986a2ba0ec5a294bc2de443151f82a31d8ee2b526aaaba24d5a4fd267373d26"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_21/villa_21_3d_v2.glb",
+      "sha256": "fcbcc555d2d554b2199a5bf8d921775dc785938bcef9fad2a2753dd0c707090c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_22/arriere.png",
+      "sha256": "8bd65c48a337a9964f93523609c4f8f8617dace1861376c08890be8128668b9c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_22/facade.png",
+      "sha256": "1e3d615031b75370d503668addcf049859c7becb1cd3ad6ff66f458d25db3488"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_22/hauteur.png",
+      "sha256": "90d1aa3496e3f75f48036b8e5c1e6e0cce04c4466e1c3c96172e6c87eac9ceb6"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_22/model_info.json",
+      "sha256": "582a6119c5ccc7ea569dfcb0f273fc7987a554c48e399bdfdb3fc69fb99667b4"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_22/reference.jpg",
+      "sha256": "eaaf66af212468b90f4ebc9360df43a75e8f83dbdd744aba7baf59342f73745b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_22/validation.json",
+      "sha256": "53d31f4550801076015102c635b570d37510ebc7c8edb883e872eca3ebbc95eb"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_22/villa_22_3d_v2.blend",
+      "sha256": "989a2afe427072cfadd16f11e4cc5ff3ba95e124a88913e217c81ffe3184320e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_22/villa_22_3d_v2.glb",
+      "sha256": "f81694b8c6fe07b5ac859eab96184a2ef976c985ae53e59434cbecae0621f9f1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_23/arriere.png",
+      "sha256": "69cc353a4dfb2fa5054b34212ffc000cab73d31d1e26bf69cb118c9c02cb21b2"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_23/facade.png",
+      "sha256": "4251793c484f105ff3738fb3c02c2c29118d99fddbb6a49ded0085a8f5ca5bd3"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_23/hauteur.png",
+      "sha256": "e9c8c787aed1acc88e42e8aaa97589b2b80fbc755d0d75eeab26e685cc50125b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_23/model_info.json",
+      "sha256": "e0ce45fcae80282b25011e63547987b4b45076761713cb8c4fa24d8fca652067"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_23/reference.jpg",
+      "sha256": "a50ccc3800760379a6abc4e79b87efba4c3dd8ceb47ad5a0ec631a8c0926361a"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_23/validation.json",
+      "sha256": "beb95b8f487b5ca4bb9800eab51e8aa6b42f0ca427d1936b106afb44c4f7c298"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_23/villa_23_3d_v2.blend",
+      "sha256": "e939ca3aaf13ced88f3c1ae910732fecfa3fbb7bc37d150e746b3f27adf5e30b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_23/villa_23_3d_v2.glb",
+      "sha256": "35a80a8825b463621e1a75dc4327089c5363b9263e79982f8c74a7cc89c5b6a6"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_24/arriere.png",
+      "sha256": "d0ee30a0057377d5922237cdc963d68e9d81abd00eb2cce4f1de7bad58da00a5"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_24/facade.png",
+      "sha256": "593a4f353c2f6e4e56d3bdd4c4dfb111a1040ff8d8d64b5165039e3d11795054"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_24/hauteur.png",
+      "sha256": "f6c2446ecb003817be864c13404cfd9c9b8eeaa2c9f27853cbb5faf3d1fb88bc"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_24/model_info.json",
+      "sha256": "44b0024f299ab55699c7384e70f807712087d0279ef568236408678414103fc6"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_24/reference.jpg",
+      "sha256": "426248a8ebec399fdb67e5ae0015dec060323ade037596947b831194ff867dce"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_24/validation.json",
+      "sha256": "6602064164fbfa86df0cb0c8c7ece13e0de961ac97dd6a2923857c2b95b479dd"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_24/villa_24_3d_v2.blend",
+      "sha256": "6e9504326d22f5a75b38f5d39f17a204a47cc6041f779335afc1b2ee1d321014"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_24/villa_24_3d_v2.glb",
+      "sha256": "f630f30a23dd184c27e739b484696b599beee68f2c5da2f1e9379352a99656d7"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_25/arriere.png",
+      "sha256": "35357f9c8747859189272dd2d5722a70df204172c2a95aa3f43970bca9adadd5"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_25/facade.png",
+      "sha256": "a2f46bc96b6e2f1ef246458e37d538a1da9434e6ef9bc8957a4fe23df6aa9c3c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_25/hauteur.png",
+      "sha256": "931991dcedb82dd5546ef0dfdf1ac48659867ff5f8c33fe57e4cf5ad9aa90b83"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_25/model_info.json",
+      "sha256": "0ec06b1ff370ecb6c1a69cb481032ab876cac589dd718e31ed839b89d43bd1c1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_25/reference.jpg",
+      "sha256": "3254528a51c74592af169a64b24a770f7ad21913fe3cd6d88c980803ce742f8b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_25/validation.json",
+      "sha256": "5aa80d2877775d9a48c3ff6d6ad53947b92e447c20961858b17b7bb992b380ba"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_25/villa_25_3d_v2.blend",
+      "sha256": "efe7a47e307a33aca2054e737b526cc858390db113fae530a359af6efec125d3"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_25/villa_25_3d_v2.glb",
+      "sha256": "cafd14796ed01abe855e401947f803b9f626897196e223c4ecd633b58f94773b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_26/arriere.png",
+      "sha256": "8a5a02b01bd27672ed0a63ba5e52a4b9e4e17c53516e98ccee81597f01a0095c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_26/facade.png",
+      "sha256": "5e598fbc859611695b8426e80433bf5f0cdec1d3a363303d1c48d24a93fc516e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_26/hauteur.png",
+      "sha256": "813033a4a195c4f3e1013c06d2b0936ea5344f989c85651a2be7bb8e0b149ba7"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_26/model_info.json",
+      "sha256": "a1ce42026c2f8458d992bd1311a70969040031cdf4f0278b9d16d38730988c63"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_26/reference.jpg",
+      "sha256": "d7c6ab9957323bb35067948825629e22c36391e8200aeb96d8f32eefb11bbbff"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_26/validation.json",
+      "sha256": "30cffb0844c042af54e2058d238c731ad7672ed698c1f66e8ffac2a06672e0b2"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_26/villa_26_3d_v2.blend",
+      "sha256": "2b3a41241c4bbe287393eb934caa902b8fc9a26c3058e6ebd6774da694dc022c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_26/villa_26_3d_v2.glb",
+      "sha256": "aabe5e38ed175b9a328cab40c51a5c4f8ee249fe296c6afab9d5c59dafb60ff1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_27/arriere.png",
+      "sha256": "f89a848b240e1a3a952282087cc05d77d5112439ef8b622b3fb1b3cdd8fd7bae"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_27/facade.png",
+      "sha256": "6ecfe99c12d8eabe876bd7e8a259e268a7b9e940b32300a827e7eb4f3dfb484a"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_27/hauteur.png",
+      "sha256": "0ba0b74dad4f4f6e3b206ad5a41682d5dd4181f9642f23362c9d20e0879dda9f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_27/model_info.json",
+      "sha256": "d9b999389183c627a9759c9a8496e5961a3fa35ef6f4f9b37ce1975d87b6cc78"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_27/reference.jpg",
+      "sha256": "fe8e766b6dfc2253352b9752f650e71f0d0f7e005fcd2c6dbddd2baab809cd69"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_27/validation.json",
+      "sha256": "21121662637e6b30292f475b258311598cbc77a7e54a090d32028f9eaac822d0"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_27/villa_27_3d_v2.blend",
+      "sha256": "7b2b306bb507f88497579555a083fc0b1972f8cdb530a40fe4ddb0ad8ec8fe34"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_27/villa_27_3d_v2.glb",
+      "sha256": "2a3e5c6b869cfbe57a8ca6380c0df95735e40c653d83ba6056b79ad2295bf453"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_28/arriere.png",
+      "sha256": "e44a04a7f5bf0bd3eb3607c375fba860e94dac52aeb90e63a516a0c5902e0842"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_28/facade.png",
+      "sha256": "94e1540f06fc552333b558bb5cda39bc1ba4cab3d67f92e95d76586122c1b5c6"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_28/hauteur.png",
+      "sha256": "1c792d3837f3c3bffc362bf380c6dba447538f1cc700ce2f335ad3fa75a6e23b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_28/model_info.json",
+      "sha256": "705b20884f1c6bee36f19249238a3c7bc35451ae81b6bb2290ed60beb4f213d8"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_28/reference.jpg",
+      "sha256": "04e87363e50d14f7c558b7f6d73e762b3c0869368b800c6a240bdccdd4cf94f2"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_28/validation.json",
+      "sha256": "dbf07d8e1f0c0b97e84006556a924e4172be26675418df1e79b322708283d359"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_28/villa_28_3d_v2.blend",
+      "sha256": "824fdb8eb23653a7ca98fd23f138adf633aaec2d49aba189076d6e090d45bd57"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_28/villa_28_3d_v2.glb",
+      "sha256": "de2a198b73a4264384e5ab610ea583f86bf27e0695a46f5105d1c13484e28bcd"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_29/arriere.png",
+      "sha256": "84c586f77547a8c0cc9aef5f8a68cc207deda6779159544ba68c012270378ff3"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_29/facade.png",
+      "sha256": "f748d54ab38ee5f2b24107569caebe8e98ff3fd586fdb47621126a233f1a7b80"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_29/hauteur.png",
+      "sha256": "d707a524c1cf21dfcc9faf2e469c60539cb036b5eee5ccab07e0e9cfa3bf341b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_29/model_info.json",
+      "sha256": "bb9bd0258eea8161766c22764533e6715e714b0e834fb58ceacd6d94a2886235"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_29/reference.jpg",
+      "sha256": "c60b71e9d590d838dd7d0546e90e0013d6c42cfcd6b717a64f49c5ca1a397384"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_29/validation.json",
+      "sha256": "a5ed054ceb6e8c070bb179d7b0e46b41e2c90500ca24c4d97238dae754ba867e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_29/villa_29_3d_v2.blend",
+      "sha256": "fcf0bcb110a3a106d56310022a948ff6aa6e163d712acaaa9c4cf4f960f6ba46"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_29/villa_29_3d_v2.glb",
+      "sha256": "9f468d6e6fd217ab72690ab9ebc26c8b9595d0a259098d9a96bb7d8f284c6817"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_30/arriere.png",
+      "sha256": "4d680fb3bc4977367daf3e411b3deaa9a0cdff2c2e9fa597628cef08208b7090"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_30/facade.png",
+      "sha256": "fe87207777c861190153ad5f07a57bdfded1bb84aa86fdef375f64fd1ce99cf2"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_30/hauteur.png",
+      "sha256": "a1bf5bcd7e2667b385a4d68e9b20c8ab7743ec0607013a5be1d212eb01fd3a24"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_30/model_info.json",
+      "sha256": "dde9ba845a21ca4a99ff3c426754a42cd861885267a6545cf907d65726efbc8b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_30/reference.jpg",
+      "sha256": "4a3dddb1a9ce1696881a81589477c19bd81046eb28b7fe0786f54ace1f607c72"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_30/validation.json",
+      "sha256": "3f24f8f58c015f64077e692d1476fefb5b71f6631b06fb68f304bea875c48b31"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_30/villa_30_3d_v2.blend",
+      "sha256": "c6928b347e0eae848c4fa27705d5154f5da11d5c2639989bfea7caa7237acf40"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_30/villa_30_3d_v2.glb",
+      "sha256": "faf2b86a201bd4ce07ff68d52b3e52b03fe56a4a1965fd48f391a2d7b71c67db"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_31/arriere.png",
+      "sha256": "dac91ffed545102b52e050dcca1f2e7fbb8911967e34cf23a3533291aaffca2f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_31/facade.png",
+      "sha256": "539f38c89c58f32b961c1a403f97ba5c006f1aa80634714c0b792e5cb60d51c5"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_31/hauteur.png",
+      "sha256": "c5bad08e925707937a33ef17ebc22b7f8b11dac37b91da80fffbc4870732cf60"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_31/model_info.json",
+      "sha256": "88fcd089bb76afd6e93c62c1d143a63cc286520722f6ac5f9a93c0892c7e61b0"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_31/reference.jpg",
+      "sha256": "244a945aa5ca1d81a9e78b8b195ec7108d3156e97424576e74cf51b36e6a0b21"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_31/validation.json",
+      "sha256": "9b566e723d949532835d7216a4c883b453746b408cf02d50f62651745dda38cb"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_31/villa_31_3d_v2.blend",
+      "sha256": "79c318034dba4906e5e7a735287fede8aff6b3d906cc18ece54ac618f3285721"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_31/villa_31_3d_v2.glb",
+      "sha256": "9d67d51702e3510c403a519fdc66869e33813cbb768ab652cbd76858c24e1c27"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_32/arriere.png",
+      "sha256": "b67f55da3df674f6c4ed16b123df1a327d7eacac73591f834a961e272c8b20aa"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_32/facade.png",
+      "sha256": "e8c6f962a4435196029cd8eb8e4a6d7e07656e8b1d91689aa104641e504855ea"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_32/hauteur.png",
+      "sha256": "69ff5ddbf6dad33e584ade9deb5d3d8d5d25f09170d29bc2d305a4c236567d2e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_32/model_info.json",
+      "sha256": "98c23c5c530fa80ba68cd63aa6b10c49834213c3702db4608e634c59621634e2"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_32/reference.jpg",
+      "sha256": "d1369869dcd079422c632ca62ebef52456bf0ee43cec0ed7114388957beab599"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_32/validation.json",
+      "sha256": "24b904c9063488542157a5fd2d86d5503226735960e5af6bcdb1f3745c43402a"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_32/villa_32_3d_v2.blend",
+      "sha256": "22801317adce6760bb9062ffbc3d97f08eeddb4b254f65737b1558457a43a915"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_32/villa_32_3d_v2.glb",
+      "sha256": "a34c6af672ab3dc814579ae397f1dff4c0733b24066dd5092567e1ad2be31bc9"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_33/arriere.png",
+      "sha256": "004ad82c1681efbace87cebd39404187c845abcc9d81355e2be210e367de38f1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_33/facade.png",
+      "sha256": "b6f59de975d445af83f5ae902a0f2feeb558620eab00e838cbda61d192aeab5f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_33/hauteur.png",
+      "sha256": "5c6ffeada165cc6703c365d6911274f7ec009a373077eef48b14fe78871511fb"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_33/model_info.json",
+      "sha256": "e5d8815e88ba44ad5dba3bf029f8cd02a0f93e69ea07d0cd58454bc5f16a6ec2"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_33/reference.jpg",
+      "sha256": "27a8ed0fa7dc901360827fd7c4e9a86c646897e60311ff28a9c240edb85c9e2f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_33/validation.json",
+      "sha256": "8c824c850ba1ef76ccb80b9d4e37ef7864efc1cbce4d4a07fe9f023cad60b25a"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_33/villa_33_3d_v2.blend",
+      "sha256": "0483f9ca55019eaac60e21a067518055c47db950770a2965121e42d0974d7516"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_33/villa_33_3d_v2.glb",
+      "sha256": "885661db23200069303ca90c0ac9f9b2931aa1c574625e808c8c34d91846762b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_34/arriere.png",
+      "sha256": "595b527373b4b4f8a970be2c4f11bac422254340bf476ca6bcf342ce6e8fda26"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_34/facade.png",
+      "sha256": "7fce9b4ccec010cae4a9be416884d10824e7a50428f7784901e7baab6922e395"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_34/hauteur.png",
+      "sha256": "384d0401226fa159f97edc75c27a6d36f8b24ed3f57689b1c12ec931100c7aa5"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_34/model_info.json",
+      "sha256": "511047d3a6a2930dfd350a5560392949117a514ce79f5cdb883375d1e15e81dc"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_34/reference.jpg",
+      "sha256": "705ed43dbf56304257e21c9a2031ba6e60a699aa1898c74c2d0441f383e7a924"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_34/validation.json",
+      "sha256": "58e8ef9478e2ed912cf6f4ac9d4be556db9257cc27271cbb04436a7db8c58975"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_34/villa_34_3d_v2.blend",
+      "sha256": "df967cfe2a18ef3402e31aafbfbf921d95e0518de8a23173af1c45fe2437324b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_34/villa_34_3d_v2.glb",
+      "sha256": "85e7c03afcdb0581da6d4f433298afef47ceca8efbbc056b57d6b64f3e237701"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_35/arriere.png",
+      "sha256": "83f6345ee2663cd770e6674cab0d6e2a9caadf55cd70ebf1762d2108969bbe17"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_35/facade.png",
+      "sha256": "ae2c2958c3aa41e5532d908bb09bb76b867cebda6fa6aef60cce4e24015c8fc2"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_35/hauteur.png",
+      "sha256": "9ad235b27831a5c6a29f83af68f133bf347bf0745f3930f231d9df9a4da75e01"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_35/model_info.json",
+      "sha256": "7f386aab74c55309dbdd3b6eac87bc6252de6e3092cb117998e91321bc4d3c6a"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_35/reference.jpg",
+      "sha256": "2e7d8b4aa45c8cc9f05b6857fd6b81f5cf2f720591b853b1231150c3a3a7c006"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_35/validation.json",
+      "sha256": "5b11c3e13688ddb59e4796ffa0cba658046d8a740d1908ac4fa10ebd428ec2d2"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_35/villa_35_3d_v2.blend",
+      "sha256": "e2da1c5477be398de260fcc698a6ed61d2ccd334fb0b8e7b15ad7481c9547c25"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_35/villa_35_3d_v2.glb",
+      "sha256": "188b311e0716bdd228e01d654c08c13253f839c0cb8928e6cbc2ab8b9e1ab515"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_36/arriere.png",
+      "sha256": "f278938e9f9509c6b4cec8f28be089fba04b3e39154518f3a42d004c6c73c853"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_36/facade.png",
+      "sha256": "a08338ce8d70f988ef7da6017e5dd4dc335aaf7af74ba2eb8a5f02fe2ab89588"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_36/hauteur.png",
+      "sha256": "66eaded8975d3cc893f0c8fe4e35cd412522a9b981a0c0694b75a320f66b682c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_36/model_info.json",
+      "sha256": "ef18ea8314dbf1c1a9f554dc7204d211daf5a8d9196424130c55db7ba3e54dcb"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_36/reference.jpg",
+      "sha256": "263d656a5d842961394943a57c0ce69a209110cb3da3e0a11c0e64e36d2a3421"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_36/validation.json",
+      "sha256": "709a01aef6311a531fca43dffb36a7c4a3fe68b48b8d475a01aa41b9d086061f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_36/villa_36_3d_v2.blend",
+      "sha256": "37da85ec06b8db41aa8837ab1033a456fcd29e1a30763cae34c56557e48d9c5d"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_36/villa_36_3d_v2.glb",
+      "sha256": "e42b679b980ff7c70462213d5fdef37a9f38a8eb35de83c52ba328f80383a89c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_37/arriere.png",
+      "sha256": "ed953ada85f1900db87b81a2d4110a19953f944908067760071b3ceb0e11c9e5"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_37/facade.png",
+      "sha256": "38d39509074839ebb1187644cd4b5c95880e4c57cec694b849e6596bf4c4024c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_37/hauteur.png",
+      "sha256": "0ea860ab7fcb5dc12f2c0a4887e8a0e3c2b99262f847cc99e9305a54608cad24"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_37/model_info.json",
+      "sha256": "32743e3cdf38be68782a34ae7bab7706218da068c13e16ea19c852d699fc164f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_37/reference.jpg",
+      "sha256": "d52ea895ca53e31dbce6a9853c4c98176657a115768c9d0434b0c8f0376f2b96"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_37/validation.json",
+      "sha256": "6ee4710b94ff25df097a7ad759c331c1099773f0aef23e72d8c8f941d9baee85"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_37/villa_37_3d_v2.blend",
+      "sha256": "797175d4fa49894b3583827e1b3fa5417f21d5ca7f4f996fcdf51b3784bfc58e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_37/villa_37_3d_v2.glb",
+      "sha256": "46c9b1570e916c399e90d6c2df42ff193a2d1dc81bf00007b1fc46a4533fbe19"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_38/arriere.png",
+      "sha256": "b99e4d2469e43aad51f5229dbe34d146ebeb1d8db20477163d66066f32d909c3"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_38/facade.png",
+      "sha256": "77524b5862dbf16755a3ae1e1d85efb2397d0d9ec87f8faba37feb4bfc74ded1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_38/hauteur.png",
+      "sha256": "127467b3c62b5055fbe53a3a17d04e317fa3ee0f7f463a2b10ceed97a3e3f921"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_38/model_info.json",
+      "sha256": "4b3b584d688d7e415819f08b6cf3ee3240ac8c8f5b0ed8e255df8a50cc8e1571"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_38/reference.jpg",
+      "sha256": "35fa4cf1b58196936f47c6cd68d8c1a8cdf27c0be5776d68b8e88dc3728f3892"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_38/validation.json",
+      "sha256": "94986596fe28340c0229f8ebad60758d4ef9530a4ce975b20438e0f6b7f6aed1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_38/villa_38_3d_v2.blend",
+      "sha256": "d5b79cdc0f7320b23e9d563aa3a9c36b49ddffb57416df7d4d80a071b13d5d4c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_38/villa_38_3d_v2.glb",
+      "sha256": "1c27bc29111a07b3b9c065e1597b8074dc851bb00d54fcb079e8b4c8a8d80c08"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_39/arriere.png",
+      "sha256": "41cec3b62af959408e8e1aea22f40ac6816506d29b08cc198e2f25a7b48da5b3"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_39/facade.png",
+      "sha256": "8ebaa017337483af3d460dc68ccd15ac49b047b5508eda997c2cb75ee3308add"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_39/hauteur.png",
+      "sha256": "864ffef2bef38032ed3948f9d983b40a72957719e4c68ebc3e288313eee5d64b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_39/model_info.json",
+      "sha256": "dfdc0f982b72385422329c47a2d6b5685cb61c61574b482e34dc67f6ad14ad6f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_39/reference.jpg",
+      "sha256": "fcf2e41a3a02f02524593e6c943844f40c4798d5d2b8753e705f18af866e6f1c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_39/validation.json",
+      "sha256": "7064fec5d1ea1d2c5411e06e20d6ed451b8815a19467a973533211e3582feb90"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_39/villa_39_3d_v2.blend",
+      "sha256": "70375a93b264199ecf2029922c0f140ca70144cffe7fc64931555f9819777eb7"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_39/villa_39_3d_v2.glb",
+      "sha256": "3486c13050cc73df53aee39b0e2cd6f06ed90f4426ca076914a78c2ef91564f6"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_40/arriere.png",
+      "sha256": "23a0e8a1a1e4124b5e9df35af381f61b3f8126edeb842cabc8a002b3fc44b910"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_40/facade.png",
+      "sha256": "5f5a306d26d67d9d7b5a68eebf6715458cebc06b7499ed15454028b3e9c1eee0"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_40/hauteur.png",
+      "sha256": "a1b62280486bf0faef87e636230e42858ad1c6005c55063e41e7e71e2428833c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_40/model_info.json",
+      "sha256": "e3613bf82b57848783fb912b619bde6660a62fa823e20f5d83f257e975cf26e6"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_40/reference.jpg",
+      "sha256": "6a08b7aae44b4e5df567762cb4ffdc39a86a909d0c3e72f50431987fb1613862"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_40/validation.json",
+      "sha256": "1d136c2d6e67234de0873baef1286ed59748a67b145c1d820707292a24f69763"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_40/villa_40_3d_v2.blend",
+      "sha256": "3fc67316177c73cd89c399bdd91f63a0d993955de4abebe52e39dbf9a956fd93"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_40/villa_40_3d_v2.glb",
+      "sha256": "e40ad3cee8adcba637c6b852c8c66cd521db40e4b9e5ecda2e1995a12f76f003"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_41/arriere.png",
+      "sha256": "f17e6a02575b6dc0866e22f3378c7033a2baebc64e8b7ae956248322bfcdfb03"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_41/facade.png",
+      "sha256": "1815e8cb9044bfbba03cf2458ec3fcd112a5d75a570252a2be7713bf50b38038"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_41/hauteur.png",
+      "sha256": "de1aff1695fda9c61c98993427fc1993c91919938391520602cd784d16494481"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_41/model_info.json",
+      "sha256": "16196c824399153da8b8063f325d502ffa4758ef853b55138a243f7c4575eda3"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_41/reference.jpg",
+      "sha256": "2f63126190e72388d671de7fa3e88928e9b8d95dc5311be6d16e4c70daab3b83"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_41/validation.json",
+      "sha256": "6f8998e912b7930919c37b46c29272a98472e0dfdbd60929028aa243f734d659"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_41/villa_41_3d_v2.blend",
+      "sha256": "490d7b61a97b24c311576b6ba8320ac225f714e433009bd14e696cff4030ee7b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_41/villa_41_3d_v2.glb",
+      "sha256": "d5b9f9bc3025ed54864f3cd86bd845c2016ff19247175396b3f5b97e00333dd3"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_42/arriere.png",
+      "sha256": "a092a45a221f2111fbd2665d1a16068451167d3b3c4322fa31cfdadd41650a3f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_42/facade.png",
+      "sha256": "5ec9fb3d54f78b58816ad309061efba2756a9dc9d6bcc368a4026afdadc0a359"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_42/hauteur.png",
+      "sha256": "d70c69763291e4f7becb856a8fc425d3528236410c34318d030f192a80823eaa"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_42/model_info.json",
+      "sha256": "6ab11511dc9568aeb2489d7c967c5df4b63e2631eedba7cbc0ae09b831381d88"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_42/reference.jpg",
+      "sha256": "8b7906774a9ae830144b91b7f53e0498a73b6b54b1bdda0d01056b02c5b66c2e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_42/validation.json",
+      "sha256": "7cf82f4cd6348d02febc9f82e195c2231c39cc9a99af7bf57e45dfca1ecf1f68"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_42/villa_42_3d_v2.blend",
+      "sha256": "d33d700f5be528c5cbe2857206891cfb63e3d5437939c09288c919360d09f80c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_42/villa_42_3d_v2.glb",
+      "sha256": "e5d8af244fe6eaa78bd2acdba2ea79e58789873046d58d895e695b0e0e906ce1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_43/arriere.png",
+      "sha256": "c4a0839c9c32d4b864503f890d4b168b3d07816fafd07c116f09b94d57dda655"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_43/facade.png",
+      "sha256": "1c70f2cbb6c0dbb52669fd13af4c96728dd4bd3c0f124f15cd5d4783f241002d"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_43/hauteur.png",
+      "sha256": "735d424f6ac57ada4067bf1970791d82b69b3f1cc77167388c0a2e53deb91757"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_43/model_info.json",
+      "sha256": "dbd0b47613fc4affffee44c7e5a6472c70e13051d923d1465e02a2ae94f62c49"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_43/reference.jpg",
+      "sha256": "85b4cde2376201c4aa10f8abbe9da3c39474fceee92e5e00d4eb10e95020d229"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_43/validation.json",
+      "sha256": "569a75eca70b9f9f1dd03e735beefb7646ff93bbb97e3f30c41d1903a6b3ef7d"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_43/villa_43_3d_v2.blend",
+      "sha256": "7d8ce4516a6e04a1771a24247f7a7c7746a47dfd5df8f3eb562eaf22dd8b36e1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_43/villa_43_3d_v2.glb",
+      "sha256": "8a3dda1a73a2ee45cc5d7abb90a990cdd82fc1b092c1bd8c6edda0786e5e5b90"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_44/arriere.png",
+      "sha256": "c808eb477b68b77993e35e2baa20a34482da3ff7eb7136dd73d1322274b4f8dd"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_44/facade.png",
+      "sha256": "9e440d4445fd5e3ec08ee98ea38853fa386c3f491d6d2092b4b21ba1d28ef8ce"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_44/hauteur.png",
+      "sha256": "6757d3b7402df0873c6075ecb67690a76fde90eac0e01160a60e7e4f6e3b4f6c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_44/model_info.json",
+      "sha256": "83a2d3bbc5f5ea6721f447146701aec63a1a60ea0d022a9578df62b1c7bfad4e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_44/reference.jpg",
+      "sha256": "5562aa4cd2347917ea2037fd109bf14a6c3c9c69aecd674eff8404f64293859f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_44/validation.json",
+      "sha256": "270988a67b7b5736c94b1172c3cd364706fad9f60e4c72126ed1a9efed031458"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_44/villa_44_3d_v2.blend",
+      "sha256": "11fd89fe10301e4c4cda1240a3e6ee6d0ccb265a916bc758b9c47f188dbece58"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_44/villa_44_3d_v2.glb",
+      "sha256": "a0d2c67ade9ad054f8ad50f3d43cff1add63940b36790eade3a4714ea74ec9c6"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_45/arriere.png",
+      "sha256": "dc90ed6e78dc9179abc75a99130021bc59eaf182b5588cf6893746854e8d945c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_45/facade.png",
+      "sha256": "0ff46cb3cf2b0acd6eafb3600efe35170fd7dc2df90fce7206de7e9b2a25c422"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_45/hauteur.png",
+      "sha256": "8b15eca714c3dd1e3cf6ead754ac0c1f62916a85ba4e882ca8b14961ca37c0e1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_45/model_info.json",
+      "sha256": "27ba8b62ece9bb99946c01365846f1000a3a49428ac77b51180b4d2e16174c1b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_45/reference.jpg",
+      "sha256": "1dee7c9a0757ca5b2801c8ce61ea6aca7c147fc75256b74512c4606ddd4bdbe1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_45/validation.json",
+      "sha256": "789bbec2341f3e4aa2cd49a79d6ba9395c5bf8722111dc3a7de74c565b2b6dd0"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_45/villa_45_3d_v2.blend",
+      "sha256": "bef63c1ea6704cdb6e6f3918b654b605858b9fa8a3ac7fd8796f17abf1ee11de"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_45/villa_45_3d_v2.glb",
+      "sha256": "a4f0659cab940124cc3550f2a2a876ba6635fed85c295e2f9ce735c5770d06b7"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_46/arriere.png",
+      "sha256": "6cd8631cdc65de73ff59454dee978524325836367a542f8c45cee9a36983db2b"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_46/facade.png",
+      "sha256": "af549f69e7a350c31bd39dd099a9a9597e219bfe3f1d832606665760f46f88b6"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_46/hauteur.png",
+      "sha256": "eacf4a7b9a8e113d9ef52ba58dec7e6374b4d0128243778d862fae0fe103268f"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_46/model_info.json",
+      "sha256": "9bfd61cd156f609c66d038cecf6c41c9456f8b7bbb6f0fa313cfbea1a750a5db"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_46/reference.jpg",
+      "sha256": "ff109145effde51aca8e5f38bb5f4ee4a7e00560bf4ce8f8e0717c0d89275877"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_46/validation.json",
+      "sha256": "81cfd120cb2ca0b04a9fc590d315031c44ca0d7a54ff04fed8d4ac31081f76aa"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_46/villa_46_3d_v2.blend",
+      "sha256": "ff15225baeaf0246e5f776604e5d6aeef3188ba957776869ee660aee4ec1b8bf"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_46/villa_46_3d_v2.glb",
+      "sha256": "28c91381705a8e13fa18838c9ebf5e0022c369de7dd2eea60d1d0cd8c7b201c3"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_47/arriere.png",
+      "sha256": "327cbf7ffa8c2b17570e6d31cfc80c5c53d1794f55f231244b7c74a29b8ca62a"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_47/facade.png",
+      "sha256": "70fa4289535bdb554e15b619b99c29a620e4b8f86b4794b0bb94eade58583a19"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_47/hauteur.png",
+      "sha256": "f2983af1f825f1f572e49dee9fab4e2e08cde83ad3b7b1859fe3bee948cffc91"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_47/model_info.json",
+      "sha256": "b2529b47ee5546da291c67575b81fe451c4e50c9ea46533dc397f61a59799ebc"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_47/reference.jpg",
+      "sha256": "41c4655310a5b20dbc3ba1808d333e31c8d4d97b793f8e1284666e6ff6996491"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_47/validation.json",
+      "sha256": "4ee4c6a8fb54d53c8a93f50a76443ea6e071777ecd6723127bace7df8293a224"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_47/villa_47_3d_v2.blend",
+      "sha256": "1d84ec68f8e1b058ad0263c072fd6a5172c974da2968f50cec57174b081560a3"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_47/villa_47_3d_v2.glb",
+      "sha256": "6ee1c9b2bc8bd5e0c2c4df0f98e941f4b5db548acb6503b20d05b396a3cb24bc"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_48/arriere.png",
+      "sha256": "c815c1de9322a42a7504c34e4de96e8a5e1bed8530bb78ff7a9f80d82c059941"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_48/facade.png",
+      "sha256": "54b14f6c180172c377036c22d8326d74fe7d9d3aaf2974bc6d068b53ef6f08c1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_48/hauteur.png",
+      "sha256": "bb8c9f0e99eef945fbf0584c2d3d821e439f7ab738191f9071bd8293c02005db"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_48/model_info.json",
+      "sha256": "3f5e91b5442e5ec286971092326298b501ffd09233f448e6ce9d5bdbab199a03"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_48/reference.jpg",
+      "sha256": "b925a1e041ee10cf919da606d7813a9f238cfd9db1b68e92b32d5f4e132baf49"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_48/validation.json",
+      "sha256": "4d51a42eeef967b22cb7a944f1702a85c6f9b6a76f9a006e88c5a3f467e7eef1"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_48/villa_48_3d_v2.blend",
+      "sha256": "7f77898f1ac6af6948121fb63b8a5dd8806c19adad06c9a9b3925878b39c75cc"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_48/villa_48_3d_v2.glb",
+      "sha256": "9124400f01b625871754a9292798502bd3193596fec7f73b9db549d8cfd5e938"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_49/arriere.png",
+      "sha256": "a017021d893387a6a79895fba3e244a86f39886b97caa51582b5c8f636ad562e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_49/facade.png",
+      "sha256": "7906af8e61b135d1cef731033edbe6f4049fe20a146b02a4b79edf8c7d74908e"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_49/hauteur.png",
+      "sha256": "7b1d191ac26ab5b8b783eea6cb40fbd8ebbc508768820dc9b4f3a7325792cdc4"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_49/model_info.json",
+      "sha256": "95d74b5a383805a4a5e063dcd7a0b7203d59ddf23f71cd4254084b1f876db90d"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_49/reference.jpg",
+      "sha256": "04d98f914d86f11cf7a5c4669b49f1422648c6361f774cd8030a5a8fd3be1a65"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_49/validation.json",
+      "sha256": "93c7369336df04b4a25779e7b7216732b59393e6c2712438754e367981121eab"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_49/villa_49_3d_v2.blend",
+      "sha256": "0f07c56a2ec1adce266a84017ebde2a4e22894192b8f04cf55781e609f0a96d6"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_49/villa_49_3d_v2.glb",
+      "sha256": "4655211c8f9bc8bb99df2cb5e6816ef063b37830def49a56160e485b5f2472a3"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_50/arriere.png",
+      "sha256": "70ecfc0e8c6df279be48ece32664063eb9709ee88b52ce9f536edd76042d76db"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_50/facade.png",
+      "sha256": "56403385da621ef075e9637bc45db1ba7df417d263da6646bae6bb52f3a047b7"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_50/hauteur.png",
+      "sha256": "00e129985c2eef88e7f144b6a52a00f8243340a1c97adee1044e9626bc01bef9"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_50/model_info.json",
+      "sha256": "bb8b7be69df9092be209f7bb37a16d6ffb860a9df4ad7483e6b02fc7c603a04c"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_50/reference.jpg",
+      "sha256": "ce990fb2587e4a47dd4f342a6e8d02c5df09cc6a33045f702dc4516de43dd721"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_50/validation.json",
+      "sha256": "320f4374b0690538a0c8f08b234ac734a9ac30d78aad256f5845280e0ff543ae"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_50/villa_50_3d_v2.blend",
+      "sha256": "d60d3a7cd1309d077cea6c0ba38817c5a3ec88de7713aa64365dfee6413e0ef6"
+    },
+    {
+      "path": "assets/all_new_models/villas_catalogue_v2/villa_50/villa_50_3d_v2.glb",
+      "sha256": "8a7acc1830ac2c168420d25e1865e2b3c8441f527cce8126c6acf8e2cb637a45"
+    }
+  ],
+  "progress": {
+    "total_input_folders": 26,
+    "excluded_folders": 2,
+    "target_groups": 24,
+    "completed_groups": 24,
+    "individual_models": 24,
+    "completed_individual_models": 24,
+    "validated_variants": 9
+  },
+  "excluded_items": [
+    {
+      "key": "villas_catalogue_v2/villa_01",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_01/villa_01_3d_v2.glb",
+      "variants": [],
+      "sha256": "78fb2992f0bafbf8e59954fcb98a9cc37279361310d5d631f79a712acc772882",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_01/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_02",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_02/villa_02_3d_v2.glb",
+      "variants": [],
+      "sha256": "483020f28924be1f2eb54b84803c9c53b918adbfd9cbe11938957beb2200e186",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_02/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_03",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_03/villa_03_3d_v2.glb",
+      "variants": [],
+      "sha256": "c1de40892ef3dfe386cbb9f51bfef421e375d5a29619f25a3e86aae19d058b4f",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_03/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_04",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_04/villa_04_3d_v2.glb",
+      "variants": [],
+      "sha256": "eee95d9d087aa48b0f7472dc86f555ecd0a70f62eac1d297cd041edb9077bc15",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_04/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_05",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_05/villa_05_3d_v2.glb",
+      "variants": [],
+      "sha256": "1c7240494db9e7c05993954b95ad78ecd80d0eff18703d352021a1154bee33f1",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_05/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_06",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_06/villa_06_3d_v2.glb",
+      "variants": [],
+      "sha256": "96110a576b65832de64e0f0ee3d6f41389f18ce7e5b5e97c2d5533b906cc0f3b",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_06/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_07",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_07/villa_07_3d_v2.glb",
+      "variants": [],
+      "sha256": "37f8b4f646bde900a7ca8244f11026bbee65e5bb2a8b19f912d3c6c053da6949",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_07/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_08",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_08/villa_08_3d_v2.glb",
+      "variants": [],
+      "sha256": "ae6b4d7cfb0e6162cedea6a7477b0fe933ded9d573cf299b143794e77871dc77",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_08/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_09",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_09/villa_09_3d_v2.glb",
+      "variants": [],
+      "sha256": "38b4ed29199b8d6b82342be0eacccbd452477c5380d1a255957ac08e37030410",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_09/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_10",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_10/villa_10_3d_v2.glb",
+      "variants": [],
+      "sha256": "cb881466dac61d49250ebcd5d0e0df4ee6685a87700dc12db1120fbae69e0c9f",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_10/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_11",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_11/villa_11_3d_v2.glb",
+      "variants": [],
+      "sha256": "4058d4e8cdff252812060a48c845020e15cbc67b6bfadde2ef3864bec26388f4",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_11/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_12",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_12/villa_12_3d_v2.glb",
+      "variants": [],
+      "sha256": "3415f34dd8d74559d66ea86af54a24ecd3d353de86e5dceb8172207e3453f53d",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_12/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_13",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_13/villa_13_3d_v2.glb",
+      "variants": [],
+      "sha256": "6216546c885a7836e2d68692af15147af33818ffe89dfedd8522e07ec73dddd2",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_13/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_14",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_14/villa_14_3d_v2.glb",
+      "variants": [],
+      "sha256": "229124857f3bfce9ab779ecc510e1ba3594e88e5cdf46633628e61a00b3cc6bd",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_14/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_15",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_15/villa_15_3d_v2.glb",
+      "variants": [],
+      "sha256": "34edeafdcd433d29f1670ec9ddbecb0c0f15a2f2f94ff27b2b70eb80e49993ba",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_15/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_16",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_16/villa_16_3d_v2.glb",
+      "variants": [],
+      "sha256": "a3a5f6c0580d2cc24e19ac968eca7fa60e677d01edbfeb857fad9105954472ff",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_16/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_17",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_17/villa_17_3d_v2.glb",
+      "variants": [],
+      "sha256": "3010aa4cb8260b6534ab23c9a070640b9ddca8a6ca5a479640005728abbbe1bb",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_17/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_18",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_18/villa_18_3d_v2.glb",
+      "variants": [],
+      "sha256": "a8b49d88e36b1ad013b1d521bca1fbe95f0999cce4738ef3e630f3f8075d11f3",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_18/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_19",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_19/villa_19_3d_v2.glb",
+      "variants": [],
+      "sha256": "01f3ea41c6f396d2d9630c66e872887ab5ed323468daadef6f785a0a33753f3f",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_19/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_20",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_20/villa_20_3d_v2.glb",
+      "variants": [],
+      "sha256": "a17f08a922b5d7082629d692270e3922d0c8df4715fca31727d3796a57561cc3",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_20/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_21",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_21/villa_21_3d_v2.glb",
+      "variants": [],
+      "sha256": "fcbcc555d2d554b2199a5bf8d921775dc785938bcef9fad2a2753dd0c707090c",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_21/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_22",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_22/villa_22_3d_v2.glb",
+      "variants": [],
+      "sha256": "f81694b8c6fe07b5ac859eab96184a2ef976c985ae53e59434cbecae0621f9f1",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_22/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_23",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_23/villa_23_3d_v2.glb",
+      "variants": [],
+      "sha256": "35a80a8825b463621e1a75dc4327089c5363b9263e79982f8c74a7cc89c5b6a6",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_23/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_24",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_24/villa_24_3d_v2.glb",
+      "variants": [],
+      "sha256": "f630f30a23dd184c27e739b484696b599beee68f2c5da2f1e9379352a99656d7",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_24/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_25",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_25/villa_25_3d_v2.glb",
+      "variants": [],
+      "sha256": "cafd14796ed01abe855e401947f803b9f626897196e223c4ecd633b58f94773b",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_25/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_26",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_26/villa_26_3d_v2.glb",
+      "variants": [],
+      "sha256": "aabe5e38ed175b9a328cab40c51a5c4f8ee249fe296c6afab9d5c59dafb60ff1",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_26/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_27",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_27/villa_27_3d_v2.glb",
+      "variants": [],
+      "sha256": "2a3e5c6b869cfbe57a8ca6380c0df95735e40c653d83ba6056b79ad2295bf453",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_27/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_28",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_28/villa_28_3d_v2.glb",
+      "variants": [],
+      "sha256": "de2a198b73a4264384e5ab610ea583f86bf27e0695a46f5105d1c13484e28bcd",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_28/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_29",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_29/villa_29_3d_v2.glb",
+      "variants": [],
+      "sha256": "9f468d6e6fd217ab72690ab9ebc26c8b9595d0a259098d9a96bb7d8f284c6817",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_29/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_30",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_30/villa_30_3d_v2.glb",
+      "variants": [],
+      "sha256": "faf2b86a201bd4ce07ff68d52b3e52b03fe56a4a1965fd48f391a2d7b71c67db",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_30/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_31",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_31/villa_31_3d_v2.glb",
+      "variants": [],
+      "sha256": "9d67d51702e3510c403a519fdc66869e33813cbb768ab652cbd76858c24e1c27",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_31/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_32",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_32/villa_32_3d_v2.glb",
+      "variants": [],
+      "sha256": "a34c6af672ab3dc814579ae397f1dff4c0733b24066dd5092567e1ad2be31bc9",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_32/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_33",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_33/villa_33_3d_v2.glb",
+      "variants": [],
+      "sha256": "885661db23200069303ca90c0ac9f9b2931aa1c574625e808c8c34d91846762b",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_33/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_34",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_34/villa_34_3d_v2.glb",
+      "variants": [],
+      "sha256": "85e7c03afcdb0581da6d4f433298afef47ceca8efbbc056b57d6b64f3e237701",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_34/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_35",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_35/villa_35_3d_v2.glb",
+      "variants": [],
+      "sha256": "188b311e0716bdd228e01d654c08c13253f839c0cb8928e6cbc2ab8b9e1ab515",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_35/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_36",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_36/villa_36_3d_v2.glb",
+      "variants": [],
+      "sha256": "e42b679b980ff7c70462213d5fdef37a9f38a8eb35de83c52ba328f80383a89c",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_36/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_37",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_37/villa_37_3d_v2.glb",
+      "variants": [],
+      "sha256": "46c9b1570e916c399e90d6c2df42ff193a2d1dc81bf00007b1fc46a4533fbe19",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_37/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_38",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_38/villa_38_3d_v2.glb",
+      "variants": [],
+      "sha256": "1c27bc29111a07b3b9c065e1597b8074dc851bb00d54fcb079e8b4c8a8d80c08",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_38/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_39",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_39/villa_39_3d_v2.glb",
+      "variants": [],
+      "sha256": "3486c13050cc73df53aee39b0e2cd6f06ed90f4426ca076914a78c2ef91564f6",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_39/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_40",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_40/villa_40_3d_v2.glb",
+      "variants": [],
+      "sha256": "e40ad3cee8adcba637c6b852c8c66cd521db40e4b9e5ecda2e1995a12f76f003",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_40/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_41",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_41/villa_41_3d_v2.glb",
+      "variants": [],
+      "sha256": "d5b9f9bc3025ed54864f3cd86bd845c2016ff19247175396b3f5b97e00333dd3",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_41/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_42",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_42/villa_42_3d_v2.glb",
+      "variants": [],
+      "sha256": "e5d8af244fe6eaa78bd2acdba2ea79e58789873046d58d895e695b0e0e906ce1",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_42/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_43",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_43/villa_43_3d_v2.glb",
+      "variants": [],
+      "sha256": "8a3dda1a73a2ee45cc5d7abb90a990cdd82fc1b092c1bd8c6edda0786e5e5b90",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_43/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_44",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_44/villa_44_3d_v2.glb",
+      "variants": [],
+      "sha256": "a0d2c67ade9ad054f8ad50f3d43cff1add63940b36790eade3a4714ea74ec9c6",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_44/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_45",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_45/villa_45_3d_v2.glb",
+      "variants": [],
+      "sha256": "a4f0659cab940124cc3550f2a2a876ba6635fed85c295e2f9ce735c5770d06b7",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_45/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_46",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_46/villa_46_3d_v2.glb",
+      "variants": [],
+      "sha256": "28c91381705a8e13fa18838c9ebf5e0022c369de7dd2eea60d1d0cd8c7b201c3",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_46/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_47",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_47/villa_47_3d_v2.glb",
+      "variants": [],
+      "sha256": "6ee1c9b2bc8bd5e0c2c4df0f98e941f4b5db548acb6503b20d05b396a3cb24bc",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_47/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_48",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_48/villa_48_3d_v2.glb",
+      "variants": [],
+      "sha256": "9124400f01b625871754a9292798502bd3193596fec7f73b9db549d8cfd5e938",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_48/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_49",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_49/villa_49_3d_v2.glb",
+      "variants": [],
+      "sha256": "4655211c8f9bc8bb99df2cb5e6816ef063b37830def49a56160e485b5f2472a3",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_49/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    },
+    {
+      "key": "villas_catalogue_v2/villa_50",
+      "primary": "assets/all_new_models/villas_catalogue_v2/villa_50/villa_50_3d_v2.glb",
+      "variants": [],
+      "sha256": "8a7acc1830ac2c168420d25e1865e2b3c8441f527cce8126c6acf8e2cb637a45",
+      "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villas_catalogue_v2/villa_50/reference.jpg",
+      "status": "a_relever",
+      "note": "Relevé V2.3 requis avant génération ; aucune conversion automatique annoncée."
+    }
+  ],
+  "scope": {
+    "input_folders": 26,
+    "excluded_groups": [
+      "ilot_residentiel_chantier_v2_3",
+      "villas_catalogue_v2"
+    ],
+    "target": 24
+  }
+}

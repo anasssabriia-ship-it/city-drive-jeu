@@ -1,0 +1,12 @@
+WAV /Game/Casa/Audio/Radio/S_Radio_CasaFM loop=True -> True
+WAV /Game/Casa/Audio/Radio/S_Radio_Corniche loop=True -> True
+WAV /Game/Casa/Audio/Radio/S_Radio_AnfaClub loop=True -> True
+WAV /Game/Casa/Audio/Radio/S_Radio_MaarifJazz loop=True -> True
+WAV /Game/Casa/Audio/SFX/S_Casa_PasFlaque loop=False -> True
+WAV /Game/Casa/Audio/SFX/S_Casa_PasMetal loop=False -> True
+MAT /Game/Casa/Effets/M_Casa_Parapluie -> True
+MAT /Game/Casa/Effets/M_Casa_EcranTel -> True
+MAT /Game/Casa/Effets/M_Casa_MancheParapluie -> True
+MAT /Game/Casa/Materiaux/M_Casa_Fenetre_Interior -> True
+MI MI_Casa_Fenetre -> parent M_Casa_Fenetre_Interior (True)
+ASSETS_P1_OK

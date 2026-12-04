@@ -1,0 +1,3 @@
+Asphalt026C, Concrete034, Grass004, PavingStones130: ambientCG.com (CC0 1.0), 1K JPG,
+normal (OpenGL) and roughness (+ ambient occlusion) maps, used as fine detail
+over the city's own textures (src/retexture.js surface.pbr.detail).

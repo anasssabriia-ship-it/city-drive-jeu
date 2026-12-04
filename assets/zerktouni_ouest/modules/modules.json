@@ -1,0 +1,214 @@
+{
+ "v7_974a": {
+  "largeur": 9.18,
+  "profondeur": 10.06,
+  "hauteur": 13.44,
+  "faces_roses": 80,
+  "sol": 0.5,
+  "avance": 0.3
+ },
+ "v7_974a_angle_g": {
+  "largeur": 9.18,
+  "profondeur": 10.06,
+  "hauteur": 13.44,
+  "faces_roses": 80,
+  "sol": 0.5,
+  "avance": 0.3,
+  "angle": "g",
+  "base": "v7_974a"
+ },
+ "v7_974a_angle_d": {
+  "largeur": 9.18,
+  "profondeur": 10.06,
+  "hauteur": 13.44,
+  "faces_roses": 80,
+  "sol": 0.5,
+  "avance": 0.3,
+  "angle": "d",
+  "base": "v7_974a"
+ },
+ "v7_974a_ocre": {
+  "largeur": 9.18,
+  "profondeur": 10.06,
+  "hauteur": 13.44,
+  "faces_roses": 80,
+  "sol": 0.5,
+  "avance": 0.3
+ },
+ "v7_974a_clair": {
+  "largeur": 9.18,
+  "profondeur": 10.06,
+  "hauteur": 13.44,
+  "faces_roses": 80,
+  "sol": 0.5,
+  "avance": 0.3
+ },
+ "facades_rue": {
+  "largeur": 44.62,
+  "profondeur": 8.79,
+  "hauteur": 17.02,
+  "faces_roses": 524,
+  "sol": 0.0,
+  "avance": 0.6
+ },
+ "facades_rue_angle_g": {
+  "largeur": 44.62,
+  "profondeur": 8.79,
+  "hauteur": 17.02,
+  "faces_roses": 524,
+  "sol": 0.0,
+  "avance": 0.6,
+  "angle": "g",
+  "base": "facades_rue"
+ },
+ "facades_rue_angle_d": {
+  "largeur": 44.62,
+  "profondeur": 8.79,
+  "hauteur": 17.02,
+  "faces_roses": 524,
+  "sol": 0.0,
+  "avance": 0.6,
+  "angle": "d",
+  "base": "facades_rue"
+ },
+ "angle_bandeaux_blanc": {
+  "largeur": 17.2,
+  "profondeur": 12.1,
+  "hauteur": 18.5,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.3
+ },
+ "angle_bandeaux_blanc_angle_g": {
+  "largeur": 17.2,
+  "profondeur": 12.1,
+  "hauteur": 18.5,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.3,
+  "angle": "g",
+  "base": "angle_bandeaux_blanc"
+ },
+ "angle_bandeaux_blanc_angle_d": {
+  "largeur": 17.2,
+  "profondeur": 12.1,
+  "hauteur": 18.5,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.3,
+  "angle": "d",
+  "base": "angle_bandeaux_blanc"
+ },
+ "angle_bandeaux_creme": {
+  "largeur": 17.2,
+  "profondeur": 12.1,
+  "hauteur": 18.5,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.3
+ },
+ "angle_bandeaux_creme_angle_g": {
+  "largeur": 17.2,
+  "profondeur": 12.1,
+  "hauteur": 18.5,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.3,
+  "angle": "g",
+  "base": "angle_bandeaux_creme"
+ },
+ "angle_bandeaux_creme_angle_d": {
+  "largeur": 17.2,
+  "profondeur": 12.1,
+  "hauteur": 18.5,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.3,
+  "angle": "d",
+  "base": "angle_bandeaux_creme"
+ },
+ "angle_bandeaux_beige": {
+  "largeur": 17.2,
+  "profondeur": 12.1,
+  "hauteur": 18.5,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.3
+ },
+ "angle_bandeaux_beige_angle_g": {
+  "largeur": 17.2,
+  "profondeur": 12.1,
+  "hauteur": 18.5,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.3,
+  "angle": "g",
+  "base": "angle_bandeaux_beige"
+ },
+ "angle_bandeaux_beige_angle_d": {
+  "largeur": 17.2,
+  "profondeur": 12.1,
+  "hauteur": 18.5,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.3,
+  "angle": "d",
+  "base": "angle_bandeaux_beige"
+ },
+ "angle_bandeaux_sable": {
+  "largeur": 17.2,
+  "profondeur": 12.1,
+  "hauteur": 18.5,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.3
+ },
+ "angle_bandeaux_sable_angle_g": {
+  "largeur": 17.2,
+  "profondeur": 12.1,
+  "hauteur": 18.5,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.3,
+  "angle": "g",
+  "base": "angle_bandeaux_sable"
+ },
+ "angle_bandeaux_sable_angle_d": {
+  "largeur": 17.2,
+  "profondeur": 12.1,
+  "hauteur": 18.5,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.3,
+  "angle": "d",
+  "base": "angle_bandeaux_sable"
+ },
+ "angle_bandeaux_marron": {
+  "largeur": 17.2,
+  "profondeur": 12.1,
+  "hauteur": 18.5,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.3
+ },
+ "angle_bandeaux_marron_angle_g": {
+  "largeur": 17.2,
+  "profondeur": 12.1,
+  "hauteur": 18.5,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.3,
+  "angle": "g",
+  "base": "angle_bandeaux_marron"
+ },
+ "angle_bandeaux_marron_angle_d": {
+  "largeur": 17.2,
+  "profondeur": 12.1,
+  "hauteur": 18.5,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.3,
+  "angle": "d",
+  "base": "angle_bandeaux_marron"
+ }
+}

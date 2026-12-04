@@ -1,0 +1,4 @@
+/Game/Casa/Tuiles/SM_tile__1_0 simples=-1 convexes=-1 flag=<CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE: 3>
+/Game/Casa/Tuiles/SM_tile__1__1 simples=-1 convexes=-1 flag=<CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE: 3>
+/Game/Casa/Reperes/SM_elhank_station simples=-1 convexes=-1 flag=<CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE: 3>
+/Game/Casa/Tuiles/SM_tile_0_0 simples=-1 convexes=-1 flag=<CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE: 3>

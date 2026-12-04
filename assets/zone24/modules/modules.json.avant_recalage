@@ -1,0 +1,514 @@
+{
+ "v7_bbc": {
+  "largeur": 8.2,
+  "profondeur": 9.06,
+  "hauteur": 12.34,
+  "faces_roses": 107,
+  "sol": 0.5,
+  "avance": 0.3
+ },
+ "v7_bbc_angle_g": {
+  "largeur": 8.2,
+  "profondeur": 9.06,
+  "hauteur": 12.34,
+  "faces_roses": 107,
+  "sol": 0.5,
+  "avance": 0.3,
+  "angle": "g",
+  "base": "v7_bbc"
+ },
+ "v7_bbc_angle_d": {
+  "largeur": 8.2,
+  "profondeur": 9.06,
+  "hauteur": 12.34,
+  "faces_roses": 107,
+  "sol": 0.5,
+  "avance": 0.3,
+  "angle": "d",
+  "base": "v7_bbc"
+ },
+ "v7_bbc_ocre": {
+  "largeur": 8.2,
+  "profondeur": 9.06,
+  "hauteur": 12.34,
+  "faces_roses": 107,
+  "sol": 0.5,
+  "avance": 0.3
+ },
+ "v7_bbc_clair": {
+  "largeur": 8.2,
+  "profondeur": 9.06,
+  "hauteur": 12.34,
+  "faces_roses": 107,
+  "sol": 0.5,
+  "avance": 0.3
+ },
+ "v7_6e85": {
+  "largeur": 11.65,
+  "profondeur": 12.06,
+  "hauteur": 12.59,
+  "faces_roses": 249,
+  "sol": 0.85,
+  "avance": 0.3
+ },
+ "v7_6e85_angle_g": {
+  "largeur": 11.65,
+  "profondeur": 12.06,
+  "hauteur": 12.59,
+  "faces_roses": 249,
+  "sol": 0.85,
+  "avance": 0.3,
+  "angle": "g",
+  "base": "v7_6e85"
+ },
+ "v7_6e85_angle_d": {
+  "largeur": 11.65,
+  "profondeur": 12.06,
+  "hauteur": 12.59,
+  "faces_roses": 249,
+  "sol": 0.85,
+  "avance": 0.3,
+  "angle": "d",
+  "base": "v7_6e85"
+ },
+ "v7_6e85_ocre": {
+  "largeur": 11.65,
+  "profondeur": 12.06,
+  "hauteur": 12.59,
+  "faces_roses": 249,
+  "sol": 0.85,
+  "avance": 0.3
+ },
+ "v7_6e85_clair": {
+  "largeur": 11.65,
+  "profondeur": 12.06,
+  "hauteur": 12.59,
+  "faces_roses": 249,
+  "sol": 0.85,
+  "avance": 0.3
+ },
+ "v7_14f6": {
+  "largeur": 10.03,
+  "profondeur": 8.15,
+  "hauteur": 12.44,
+  "faces_roses": 60,
+  "sol": 0.55,
+  "avance": 0.23
+ },
+ "v7_14f6_angle_g": {
+  "largeur": 10.03,
+  "profondeur": 8.15,
+  "hauteur": 12.44,
+  "faces_roses": 60,
+  "sol": 0.55,
+  "avance": 0.23,
+  "angle": "g",
+  "base": "v7_14f6"
+ },
+ "v7_14f6_angle_d": {
+  "largeur": 10.03,
+  "profondeur": 8.15,
+  "hauteur": 12.44,
+  "faces_roses": 60,
+  "sol": 0.55,
+  "avance": 0.23,
+  "angle": "d",
+  "base": "v7_14f6"
+ },
+ "v7_14f6_ocre": {
+  "largeur": 10.03,
+  "profondeur": 8.15,
+  "hauteur": 12.44,
+  "faces_roses": 60,
+  "sol": 0.55,
+  "avance": 0.23
+ },
+ "v7_14f6_clair": {
+  "largeur": 10.03,
+  "profondeur": 8.15,
+  "hauteur": 12.44,
+  "faces_roses": 60,
+  "sol": 0.55,
+  "avance": 0.23
+ },
+ "v7_974a": {
+  "largeur": 9.18,
+  "profondeur": 10.06,
+  "hauteur": 13.44,
+  "faces_roses": 80,
+  "sol": 0.5,
+  "avance": 0.3
+ },
+ "v7_974a_angle_g": {
+  "largeur": 9.18,
+  "profondeur": 10.06,
+  "hauteur": 13.44,
+  "faces_roses": 80,
+  "sol": 0.5,
+  "avance": 0.3,
+  "angle": "g",
+  "base": "v7_974a"
+ },
+ "v7_974a_angle_d": {
+  "largeur": 9.18,
+  "profondeur": 10.06,
+  "hauteur": 13.44,
+  "faces_roses": 80,
+  "sol": 0.5,
+  "avance": 0.3,
+  "angle": "d",
+  "base": "v7_974a"
+ },
+ "v7_974a_ocre": {
+  "largeur": 9.18,
+  "profondeur": 10.06,
+  "hauteur": 13.44,
+  "faces_roses": 80,
+  "sol": 0.5,
+  "avance": 0.3
+ },
+ "v7_974a_clair": {
+  "largeur": 9.18,
+  "profondeur": 10.06,
+  "hauteur": 13.44,
+  "faces_roses": 80,
+  "sol": 0.5,
+  "avance": 0.3
+ },
+ "v7_9fd5": {
+  "largeur": 9.4,
+  "profondeur": 10.56,
+  "hauteur": 13.94,
+  "faces_roses": 107,
+  "sol": 0.5,
+  "avance": 0.3
+ },
+ "v7_9fd5_angle_g": {
+  "largeur": 9.4,
+  "profondeur": 10.56,
+  "hauteur": 13.94,
+  "faces_roses": 107,
+  "sol": 0.5,
+  "avance": 0.3,
+  "angle": "g",
+  "base": "v7_9fd5"
+ },
+ "v7_9fd5_angle_d": {
+  "largeur": 9.4,
+  "profondeur": 10.56,
+  "hauteur": 13.94,
+  "faces_roses": 107,
+  "sol": 0.5,
+  "avance": 0.3,
+  "angle": "d",
+  "base": "v7_9fd5"
+ },
+ "v7_9fd5_ocre": {
+  "largeur": 9.4,
+  "profondeur": 10.56,
+  "hauteur": 13.94,
+  "faces_roses": 107,
+  "sol": 0.5,
+  "avance": 0.3
+ },
+ "v7_9fd5_clair": {
+  "largeur": 9.4,
+  "profondeur": 10.56,
+  "hauteur": 13.94,
+  "faces_roses": 107,
+  "sol": 0.5,
+  "avance": 0.3
+ },
+ "v7_atlas": {
+  "largeur": 9.6,
+  "profondeur": 10.56,
+  "hauteur": 13.94,
+  "faces_roses": 107,
+  "sol": 0.5,
+  "avance": 0.3
+ },
+ "v7_atlas_angle_g": {
+  "largeur": 9.6,
+  "profondeur": 10.56,
+  "hauteur": 13.94,
+  "faces_roses": 107,
+  "sol": 0.5,
+  "avance": 0.3,
+  "angle": "g",
+  "base": "v7_atlas"
+ },
+ "v7_atlas_angle_d": {
+  "largeur": 9.6,
+  "profondeur": 10.56,
+  "hauteur": 13.94,
+  "faces_roses": 107,
+  "sol": 0.5,
+  "avance": 0.3,
+  "angle": "d",
+  "base": "v7_atlas"
+ },
+ "v7_atlas_ocre": {
+  "largeur": 9.6,
+  "profondeur": 10.56,
+  "hauteur": 13.94,
+  "faces_roses": 107,
+  "sol": 0.5,
+  "avance": 0.3
+ },
+ "v7_atlas_clair": {
+  "largeur": 9.6,
+  "profondeur": 10.56,
+  "hauteur": 13.94,
+  "faces_roses": 107,
+  "sol": 0.5,
+  "avance": 0.3
+ },
+ "rose_00": {
+  "largeur": 10.83,
+  "profondeur": 12.0,
+  "hauteur": 12.99,
+  "faces_roses": 48,
+  "sol": 0.0,
+  "avance": 0.24
+ },
+ "rose_00_angle_g": {
+  "largeur": 10.83,
+  "profondeur": 12.0,
+  "hauteur": 12.99,
+  "faces_roses": 48,
+  "sol": 0.0,
+  "avance": 0.24,
+  "angle": "g",
+  "base": "rose_00"
+ },
+ "rose_00_angle_d": {
+  "largeur": 10.83,
+  "profondeur": 12.0,
+  "hauteur": 12.99,
+  "faces_roses": 48,
+  "sol": 0.0,
+  "avance": 0.24,
+  "angle": "d",
+  "base": "rose_00"
+ },
+ "rose_02": {
+  "largeur": 8.92,
+  "profondeur": 15.4,
+  "hauteur": 14.24,
+  "faces_roses": 34,
+  "sol": 0.0,
+  "avance": 0.6
+ },
+ "rose_02_angle_g": {
+  "largeur": 8.92,
+  "profondeur": 15.4,
+  "hauteur": 14.24,
+  "faces_roses": 34,
+  "sol": 0.0,
+  "avance": 0.6,
+  "angle": "g",
+  "base": "rose_02"
+ },
+ "rose_02_angle_d": {
+  "largeur": 8.92,
+  "profondeur": 15.4,
+  "hauteur": 14.24,
+  "faces_roses": 34,
+  "sol": 0.0,
+  "avance": 0.6,
+  "angle": "d",
+  "base": "rose_02"
+ },
+ "rose_03": {
+  "largeur": 7.94,
+  "profondeur": 13.1,
+  "hauteur": 14.24,
+  "faces_roses": 31,
+  "sol": 0.0,
+  "avance": 0.14
+ },
+ "rose_03_angle_g": {
+  "largeur": 7.94,
+  "profondeur": 13.1,
+  "hauteur": 14.24,
+  "faces_roses": 31,
+  "sol": 0.0,
+  "avance": 0.14,
+  "angle": "g",
+  "base": "rose_03"
+ },
+ "rose_03_angle_d": {
+  "largeur": 7.94,
+  "profondeur": 13.1,
+  "hauteur": 14.24,
+  "faces_roses": 31,
+  "sol": 0.0,
+  "avance": 0.14,
+  "angle": "d",
+  "base": "rose_03"
+ },
+ "rose_06": {
+  "largeur": 13.5,
+  "profondeur": 14.2,
+  "hauteur": 14.99,
+  "faces_roses": 30,
+  "sol": 0.0,
+  "avance": 0.14
+ },
+ "rose_06_angle_g": {
+  "largeur": 13.5,
+  "profondeur": 14.2,
+  "hauteur": 14.99,
+  "faces_roses": 30,
+  "sol": 0.0,
+  "avance": 0.14,
+  "angle": "g",
+  "base": "rose_06"
+ },
+ "rose_06_angle_d": {
+  "largeur": 13.5,
+  "profondeur": 14.2,
+  "hauteur": 14.99,
+  "faces_roses": 30,
+  "sol": 0.0,
+  "avance": 0.14,
+  "angle": "d",
+  "base": "rose_06"
+ },
+ "facades_rue": {
+  "largeur": 44.62,
+  "profondeur": 8.79,
+  "hauteur": 17.02,
+  "faces_roses": 524,
+  "sol": 0.0,
+  "avance": 0.6
+ },
+ "facades_rue_angle_g": {
+  "largeur": 44.62,
+  "profondeur": 8.79,
+  "hauteur": 17.02,
+  "faces_roses": 524,
+  "sol": 0.0,
+  "avance": 0.6,
+  "angle": "g",
+  "base": "facades_rue"
+ },
+ "facades_rue_angle_d": {
+  "largeur": 44.62,
+  "profondeur": 8.79,
+  "hauteur": 17.02,
+  "faces_roses": 524,
+  "sol": 0.0,
+  "avance": 0.6,
+  "angle": "d",
+  "base": "facades_rue"
+ },
+ "base_beige": {
+  "largeur": 8.2,
+  "profondeur": 5.12,
+  "hauteur": 15.8,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.6
+ },
+ "base_beige_angle_g": {
+  "largeur": 8.2,
+  "profondeur": 5.12,
+  "hauteur": 15.8,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.6,
+  "angle": "g",
+  "base": "base_beige"
+ },
+ "base_beige_angle_d": {
+  "largeur": 8.2,
+  "profondeur": 5.12,
+  "hauteur": 15.8,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.6,
+  "angle": "d",
+  "base": "base_beige"
+ },
+ "base_blanc": {
+  "largeur": 8.2,
+  "profondeur": 5.12,
+  "hauteur": 15.8,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.6
+ },
+ "base_blanc_angle_g": {
+  "largeur": 8.2,
+  "profondeur": 5.12,
+  "hauteur": 15.8,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.6,
+  "angle": "g",
+  "base": "base_blanc"
+ },
+ "base_blanc_angle_d": {
+  "largeur": 8.2,
+  "profondeur": 5.12,
+  "hauteur": 15.8,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.6,
+  "angle": "d",
+  "base": "base_blanc"
+ },
+ "base_ocre": {
+  "largeur": 8.2,
+  "profondeur": 5.12,
+  "hauteur": 15.8,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.6
+ },
+ "base_ocre_angle_g": {
+  "largeur": 8.2,
+  "profondeur": 5.12,
+  "hauteur": 15.8,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.6,
+  "angle": "g",
+  "base": "base_ocre"
+ },
+ "base_ocre_angle_d": {
+  "largeur": 8.2,
+  "profondeur": 5.12,
+  "hauteur": 15.8,
+  "faces_roses": 0,
+  "sol": 0.0,
+  "avance": 0.6,
+  "angle": "d",
+  "base": "base_ocre"
+ },
+ "facade_mixte": {
+  "largeur": 13.4,
+  "profondeur": 11.14,
+  "hauteur": 10.5,
+  "faces_roses": 22995,
+  "sol": 0.0,
+  "avance": 0.0
+ },
+ "maison": {
+  "largeur": 8.37,
+  "profondeur": 7.67,
+  "hauteur": 10.5,
+  "faces_roses": 30037,
+  "sol": 0.0,
+  "avance": 0.0
+ },
+ "appartement_urbain": {
+  "largeur": 29.73,
+  "profondeur": 29.23,
+  "hauteur": 16.5,
+  "faces_roses": 31303,
+  "sol": 0.0,
+  "avance": 0.6
+ }
+}

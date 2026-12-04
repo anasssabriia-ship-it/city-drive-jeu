@@ -1,0 +1,370 @@
+{
+  "model": "kosakura",
+  "dimensions_metres": {
+    "width": 25.399999618530273,
+    "depth": 14.249999761581421,
+    "height": 13.315000295639038
+  },
+  "views": {
+    "direction": [
+      -1,
+      -1.8,
+      0.7
+    ],
+    "detail": [
+      -1,
+      0,
+      3.9
+    ],
+    "detail_width": 16
+  },
+  "description": "KoSakura V3 silhouette + facade V2.3 : double niveau de baies relevees, enseignes et logos en relief, bardage bois ajoure, mur gauche patine, toiture technique et acces.",
+  "vertices": 43705,
+  "triangles": 57055,
+  "geometry_groups": [
+    "Murs",
+    "Soubassements",
+    "Planchers",
+    "Toitures",
+    "Couvertines",
+    "Casquette",
+    "Appuis",
+    "Noyau_bois",
+    "Bardage_lames",
+    "Retour_bois",
+    "Caissons_enseignes",
+    "Supports_techniques",
+    "Climatisations",
+    "Grilles_clim",
+    "Ventilateurs",
+    "Events",
+    "Vitrages",
+    "Huisseries",
+    "Meneaux",
+    "Impostes",
+    "Poignees",
+    "Fonds_vents",
+    "Grilles_basses",
+    "Grilles_arriere",
+    "Trottoir",
+    "Escaliers",
+    "Logos_relief",
+    "Lettres_relief",
+    "Spots",
+    "Projecteurs",
+    "Appliques",
+    "Camera",
+    "Interphone",
+    "Patine_localisee",
+    "Bornes",
+    "Bagues_bornes",
+    "Descente_eau",
+    "Cable_mural"
+  ],
+  "ray_checks": [
+    {
+      "name": "F1_percee",
+      "origin": [
+        -9.161620469083156,
+        -1.2,
+        5.995
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "F2_percee",
+      "origin": [
+        -4.948400852878465,
+        -1.2,
+        5.995
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "F3_percee",
+      "origin": [
+        -1.5999999999999996,
+        -1.2,
+        5.995
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "F4_percee",
+      "origin": [
+        1.3492537313432846,
+        -1.2,
+        5.995
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "F5_percee",
+      "origin": [
+        4.254157782515993,
+        -1.2,
+        5.995
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "F6_percee",
+      "origin": [
+        7.092537313432837,
+        -1.2,
+        5.995
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "R1_percee",
+      "origin": [
+        -5.170149253731343,
+        -1.2,
+        2.34
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "R2_percee",
+      "origin": [
+        -1.8660980810234538,
+        -1.2,
+        2.34
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "R3_percee",
+      "origin": [
+        1.1940298507462686,
+        -1.2,
+        2.34
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "R4_percee",
+      "origin": [
+        4.187633262260128,
+        -1.2,
+        2.34
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "D1_percee",
+      "origin": [
+        -9.294669509594883,
+        -1.2,
+        1.9221105527638191
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "D2_percee",
+      "origin": [
+        7.203411513859276,
+        -1.2,
+        1.5376884422110553
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "B1_percee",
+      "origin": [
+        4.2864,
+        12.899999999999999,
+        5.790268456375839
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "B2_percee",
+      "origin": [
+        0.022400000000001086,
+        12.899999999999999,
+        5.790268456375839
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "B3_percee",
+      "origin": [
+        -3.6384,
+        12.899999999999999,
+        5.790268456375839
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "B4_percee",
+      "origin": [
+        -7.1328,
+        12.899999999999999,
+        5.790268456375839
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "DB_percee",
+      "origin": [
+        -9.2544,
+        12.899999999999999,
+        1.065
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "length": 1.8,
+      "hit": false
+    },
+    {
+      "name": "mur_front_plein",
+      "origin": [
+        -11,
+        -1.2,
+        4.0
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.8,
+      "hit": true
+    },
+    {
+      "name": "mur_gauche_plein",
+      "origin": [
+        -13.2,
+        5,
+        4
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "length": 1.8,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image.",
+  "glb": "kosakura_v3.glb",
+  "stage": "final",
+  "pipeline": "V3 silhouette + V2.3 facade (Claude-derived method)",
+  "bounds_blender": {
+    "min": [
+      -12.649999618530273,
+      -2.049999952316284,
+      -0.14000000059604645
+    ],
+    "max": [
+      12.75,
+      12.199999809265137,
+      9.390000343322754
+    ]
+  },
+  "main_frontage": 20.8,
+  "complete_frontage_approx": 24,
+  "letter_depth": 0.16
+}

@@ -1,0 +1,34 @@
+{
+  "id": 2,
+  "palette": "Sauge",
+  "architecture": "Corniche_classique",
+  "source_catalogue_model": 2,
+  "maison": {
+    "file": "maison_02.glb",
+    "dimensions_blender_m": [
+      10.57491918754578,
+      24.146319652557374,
+      6.879999935626984
+    ],
+    "source_translation_blender": [
+      18.751499558448792,
+      19.70363978767395,
+      0.44999998807907104
+    ],
+    "triangles": 6930
+  },
+  "portail": {
+    "file": "portail_02.glb",
+    "dimensions_blender_m": [
+      4.019998550415039,
+      0.21000003814697266,
+      2.040000021457672
+    ],
+    "source_translation_blender": [
+      19.199999809265137,
+      2.115000009536743,
+      0.18000000715255737
+    ],
+    "triangles": 180
+  }
+}

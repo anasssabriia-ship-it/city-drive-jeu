@@ -1,0 +1,47 @@
+{
+ "alr_tour": {
+  "x": [
+   -7.796,
+   19.476
+  ],
+  "prof": [
+   -0.11,
+   25.533
+  ],
+  "haut": 28.474,
+  "faces": 17518
+ },
+ "alr_aile_blanche": {
+  "x": [
+   0.0,
+   31.02
+  ],
+  "prof": [
+   -0.6,
+   12.05
+  ],
+  "haut": 18.5,
+  "faces": 6007
+ },
+ "alr_aile_beige": {
+  "x": [
+   -0.02,
+   31.0
+  ],
+  "prof": [
+   -0.4,
+   12.05
+  ],
+  "haut": 19.5,
+  "faces": 4796
+ },
+ "K_tour": [
+  19.476,
+  7.367
+ ],
+ "largeur_aile": {
+  "alr_aile_blanche": 31.0,
+  "alr_aile_beige": 31.0
+ },
+ "profondeur_aile": 12.0
+}

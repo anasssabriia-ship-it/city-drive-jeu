@@ -1,0 +1,11 @@
+{
+  "sha256": "6c674a002e63163232fbd931b6c017e2a77887d4d2f86c50b6782375c0a4f6ef",
+  "note": "Vue du GLB exporté inspectée : verre extrait sans garde-corps peints pour Suisse ; arcs de la médiathèque et brise-soleil de la villa conservés en relief. Toutes les baies recalées passent les rayons de contrôle.",
+  "views": [
+    "facade",
+    "avant",
+    "hauteur",
+    "arriere",
+    "geometrie"
+  ]
+}

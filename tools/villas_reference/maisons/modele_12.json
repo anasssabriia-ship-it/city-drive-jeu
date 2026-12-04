@@ -1,0 +1,34 @@
+{
+  "id": 12,
+  "palette": "Rose_poudre",
+  "architecture": "Loggia_arcades",
+  "source_catalogue_model": 12,
+  "maison": {
+    "file": "maison_12.glb",
+    "dimensions_blender_m": [
+      10.917519161224364,
+      28.51839936256409,
+      7.319999992847443
+    ],
+    "source_translation_blender": [
+      19.35899954414368,
+      20.720399893760682,
+      0.44999998807907104
+    ],
+    "triangles": 4194
+  },
+  "portail": {
+    "file": "portail_12.glb",
+    "dimensions_blender_m": [
+      4.228586196899414,
+      0.24000000953674316,
+      2.1499999165534973
+    ],
+    "source_translation_blender": [
+      19.199999809265137,
+      2.1299999952316284,
+      0.18000000715255737
+    ],
+    "triangles": 930
+  }
+}

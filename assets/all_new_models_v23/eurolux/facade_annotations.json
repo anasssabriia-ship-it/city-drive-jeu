@@ -1,0 +1,91 @@
+{
+  "key": "eurolux",
+  "image_size": [
+    2400,
+    1792
+  ],
+  "direction": [
+    1,
+    -1.8,
+    0.65
+  ],
+  "patches": [
+    {
+      "name": "vitrine_avant",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": 0.18,
+      "bounds": [
+        4.04,
+        23.21,
+        0.22,
+        3.96
+      ],
+      "quad": [
+        [
+          570,
+          1233
+        ],
+        [
+          1050,
+          1233
+        ],
+        [
+          1050,
+          1506
+        ],
+        [
+          570,
+          1506
+        ]
+      ],
+      "texture": "textures/vitrine_avant.jpg",
+      "texture_size": [
+        960,
+        546
+      ]
+    },
+    {
+      "name": "vitrine_laterale",
+      "group": "Vitrages",
+      "axis": 1,
+      "fixed": 23.82,
+      "bounds": [
+        0.79,
+        18.68,
+        0.22,
+        3.96
+      ],
+      "quad": [
+        [
+          1350,
+          1233
+        ],
+        [
+          2080,
+          1270
+        ],
+        [
+          2080,
+          1468
+        ],
+        [
+          1350,
+          1506
+        ]
+      ],
+      "texture": "textures/vitrine_laterale.jpg",
+      "texture_size": [
+        1461,
+        546
+      ]
+    }
+  ],
+  "note": "Deux vitrines photographiques dédiées au rez-de-chaussée ; lames du brise-soleil et profondeur des baies conservées.",
+  "geometry_fixes": [],
+  "source": "assets/all_new_models/eurolux/eurolux_3d_v3.glb",
+  "source_sha256": "50fdf77e662962186d643dc29cb22488a2ac06776988b74afb77cdd179c482ee",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261026/batiments_v3/references/eurolux.jpeg",
+  "reference_sha256": "c22a8fa53b8fa519460a870021aab555f50d23f55dc27bbeb195b8e6c2c3ece8",
+  "glb": "eurolux_3d_v3.glb"
+}

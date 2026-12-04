@@ -1,0 +1,23 @@
+{
+  "west_la_complex_v2.glb": {
+    "bytes": 7929952,
+    "triangles": 136024,
+    "images": 9,
+    "sha256": "4b6a06fdbe88830667ca93371f70ee95477ea1d6c29de805dc2d38915f5d794f",
+    "building_prefix": null
+  },
+  "west_la_restaurant_v2.glb": {
+    "bytes": 2677432,
+    "triangles": 42472,
+    "images": 7,
+    "sha256": "f3f24f2f0e86e2756001c92515d6a7e226841321845ab4874c02fd205aab27bf",
+    "building_prefix": "R_"
+  },
+  "auto_nejma_showroom_v2.glb": {
+    "bytes": 5406884,
+    "triangles": 93468,
+    "images": 6,
+    "sha256": "3e40d15c905c07e3a0e5e79d84cc91bb6ba78293615cd3375e210c97d62c4849",
+    "building_prefix": "S_"
+  }
+}

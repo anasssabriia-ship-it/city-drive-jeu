@@ -1,0 +1,9 @@
+{
+ "_doc": "tools/build_corniche_ain_diab.py: how far the sea is let down (m) under the corniche's low beach; the image's pixel (i, j) at x = minX + (i + 0.5) * sizeX / width, z = minZ + (j + 0.5) * sizeZ / height",
+ "image": "corniche_ain_diab_sea.png",
+ "minX": -4438.65,
+ "minZ": 465.72,
+ "sizeX": 1334.0,
+ "sizeZ": 830.0,
+ "maxDrop": 3.6
+}

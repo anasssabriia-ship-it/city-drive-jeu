@@ -1,0 +1,26 @@
+{
+  "bytes": 2688232,
+  "beforeBytes": 2645704,
+  "triangles": 23999,
+  "vertices": 13641,
+  "modifiedVertices": 5945,
+  "maxVertexDisplacementM": 0.0387432686984539,
+  "unchanged": [
+    "topology",
+    "UV",
+    "texture bytes",
+    "materials",
+    "skin weights",
+    "Idle",
+    "Jump",
+    "GIFReference"
+  ],
+  "beforeSha256": "48a9ce19754b55f4f9d1bed0fd9afafafbf1bdf3ec00cc4f4eae35927fbfa41d",
+  "afterSha256": "63707c7110d3c67458a2f8f6e68f5e808eaef24226d47ad49d282e29f42f7c35",
+  "donors": {
+    "mr_man_walking.glb": "ce88238601ab4d41f1c72304166180829cabde9d95d4b75a56c42a1a2351f4c0",
+    "neymar_runing.glb": "dc375bada60350dc695b296ac52f59892af897a4d77b07d4702a480a761aa482"
+  },
+  "electronLaunched": false,
+  "renderScope": "Neutral Blender studio, actual exported GLB"
+}

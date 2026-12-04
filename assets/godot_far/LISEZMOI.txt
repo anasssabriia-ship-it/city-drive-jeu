@@ -1,0 +1,4 @@
+Versions légères (anciennes, ~100k faces, textures 1024) des blocs Hi3D refaits en haute qualité le 2026-10-23 :
+le jeu les montre au-delà de FAR_DISTANCE m (src/city.js loadLandmark, THREE.LOD), la version nette de assets/godot/ de près.
+index.json : la liste des fichiers (même nom que dans assets/godot/).
+(désactivé le 2026-10-23 : pas de gain de fps mesurable ; renommer index.off.json en index.json pour le réactiver)

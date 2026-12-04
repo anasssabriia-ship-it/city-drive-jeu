@@ -1,0 +1,80 @@
+{
+ "rose_00": {
+  "largeur": 10.83,
+  "hauteur": 12.33,
+  "profondeur": 12.0,
+  "objets": 18
+ },
+ "rose_01": {
+  "largeur": 8.75,
+  "hauteur": 13.0,
+  "profondeur": 13.7,
+  "objets": 18
+ },
+ "rose_02": {
+  "largeur": 8.92,
+  "hauteur": 13.58,
+  "profondeur": 15.4,
+  "objets": 19
+ },
+ "rose_03": {
+  "largeur": 7.17,
+  "hauteur": 13.58,
+  "profondeur": 13.1,
+  "objets": 14
+ },
+ "rose_04": {
+  "largeur": 12.67,
+  "hauteur": 16.83,
+  "profondeur": 14.8,
+  "objets": 15
+ },
+ "rose_05": {
+  "largeur": 7.5,
+  "hauteur": 13.67,
+  "profondeur": 12.5,
+  "objets": 18
+ },
+ "rose_06": {
+  "largeur": 13.5,
+  "hauteur": 14.33,
+  "profondeur": 14.2,
+  "objets": 18
+ },
+ "rose_07": {
+  "largeur": 6.92,
+  "hauteur": 14.42,
+  "profondeur": 15.9,
+  "objets": 17
+ },
+ "rose_08": {
+  "largeur": 5.75,
+  "hauteur": 12.58,
+  "profondeur": 13.6,
+  "objets": 15
+ },
+ "rose_09": {
+  "largeur": 13.75,
+  "hauteur": 12.75,
+  "profondeur": 15.3,
+  "objets": 14
+ },
+ "rose_10": {
+  "largeur": 4.33,
+  "hauteur": 10.83,
+  "profondeur": 13.0,
+  "objets": 18
+ },
+ "rose_11": {
+  "largeur": 4.0,
+  "hauteur": 11.0,
+  "profondeur": 14.7,
+  "objets": 14
+ },
+ "rose_12": {
+  "largeur": 2.17,
+  "hauteur": 10.5,
+  "profondeur": 12.4,
+  "objets": 17
+ }
+}

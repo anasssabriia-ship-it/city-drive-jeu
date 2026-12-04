@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "textures_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "tous_extraits_affectes": true,
+    "modifications_effectives": true,
+    "coordonnees_finies": true,
+    "reimport_3D_reussi": true,
+    "origine_au_sol": true,
+    "surface_publicite": true,
+    "surface_baie_haut_gauche": true,
+    "surface_porte_haut": true,
+    "surface_baie_haut_droite": true,
+    "surface_enseigne_restalis": true,
+    "surface_enseigne_bab_atlas": true,
+    "surfaces_hi3d_controlees": true
+  },
+  "bytes": 9555908,
+  "sha256": "831c794d57c7758ae94e7844c1721be764d768e71fec98f4108a93e8809e1ab1",
+  "images": 9,
+  "patches_verified": 6,
+  "method": "revision_locale_reference"
+}

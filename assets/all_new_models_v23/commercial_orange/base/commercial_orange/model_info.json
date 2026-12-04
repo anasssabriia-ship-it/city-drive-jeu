@@ -1,0 +1,14 @@
+{
+  "model": "commercial_orange",
+  "pipeline_version": "3.0-inspired procedural reconstruction",
+  "source_image": "assets/all_new_models_v23/commercial_orange/base/reference/commercial_orange.png",
+  "glb": "commercial_orange_3d_v3.glb",
+  "dimensions_metres": [
+    32.5,
+    9.5,
+    12.0
+  ],
+  "textures_embedded": true,
+  "front_facade": "Modeled openings and architectural bands based on the provided image.",
+  "limitations": "Only one front view is available; rear and right elevations are estimated."
+}

@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "vitrine_facade_percee": true,
+    "pierre_angle_presente": true,
+    "vitrine_laterale_percee": true,
+    "soubassement_present": true,
+    "textures_embarquees": true,
+    "geometrie_non_vide": true
+  },
+  "nodes": 28,
+  "embedded_images": 6,
+  "bytes": 6382808,
+  "sha256": "5a95b7a26254840b2371de643b187823d482b0136110286409c7100643c98641"
+}

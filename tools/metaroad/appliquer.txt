@@ -1,0 +1,9 @@
+texture T_MR_Asphalte_C
+texture T_MR_Asphalte_N
+texture T_MR_Plaque_C
+texture T_MR_Plaque_N
+texture T_MR_Trottoir_C
+texture T_MR_Trottoir_N
+materiau M_102865n
+materiau M_MR_Plaque
+materiau M_8i8j9i

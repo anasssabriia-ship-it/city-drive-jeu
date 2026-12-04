@@ -1,0 +1,50 @@
+{
+  "name": "city-drive",
+  "productName": "City Drive",
+  "version": "0.1.0",
+  "description": "Jeu 3D : un personnage et une voiture à Casablanca",
+  "main": "electron/main.cjs",
+  "private": true,
+  "scripts": {
+    "postinstall": "node scripts/vendor.cjs",
+    "start": "electron .",
+    "serve": "python3 -m http.server 8000",
+    "dist": "node scripts/vendor.cjs && electron-builder --linux AppImage",
+    "dist:win": "node scripts/vendor.cjs && electron-builder --win portable"
+  },
+  "dependencies": {
+    "@viggle/splat-engine": "0.3.2",
+    "playcanvas": "2.23.3",
+    "three": "0.160.0",
+    "three-mesh-bvh": "0.7.6"
+  },
+  "devDependencies": {
+    "electron": "33.4.11",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.citydrive.game",
+    "files": [
+      "index.html",
+      "style.css",
+      "src/**",
+      "assets/**",
+      "electron/**",
+      "vendor/**",
+      "licenses/**",
+      "package.json",
+      "!assets/old/**"
+    ],
+    "linux": {
+      "target": "AppImage",
+      "category": "Game"
+    },
+    "win": {
+      "target": "portable"
+    }
+  },
+  "author": "City Drive",
+  "allowScripts": {
+    "electron@33.4.11": true
+  }
+}

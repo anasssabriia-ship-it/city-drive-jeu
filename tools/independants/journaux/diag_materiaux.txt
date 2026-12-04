@@ -1,0 +1,13 @@
+/Game/Casa/Batiments/tile__1__1/BAT_tile__1__1_0060
+   zb_cream -> /Game/Casa/Batiments/_Materiaux/zb_cream1.zb_cream1 (Material: Failed to find property 'texture_parameter_values' for attribute 'texture_parameter_values' on 'Material')
+/Game/Casa/Reperes/SM_centre_buildings_parts_centre_buildings_4
+   zb_cream -> /Game/Casa/Reperes/_import/SM_centre_buildings_parts_centre_buildings_4/zb_cream1.zb_cream1 (Material: Failed to find property 'texture_parameter_values' for attribute 'texture_parameter_values' on 'Material')
+   zb_loggia -> /Game/Casa/Reperes/_import/SM_centre_buildings_parts_centre_buildings_4/zb_loggia1.zb_loggia1 (Material: Failed to find property 'texture_parameter_values' for attribute 'texture_parameter_values' on 'Material')
+   zb_white -> /Game/Casa/Reperes/_import/SM_centre_buildings_parts_centre_buildings_4/zb_white1.zb_white1 (Material: Failed to find property 'texture_parameter_values' for attribute 'texture_parameter_values' on 'Material')
+   zb_arcade -> /Game/Casa/Reperes/_import/SM_centre_buildings_parts_centre_buildings_4/zb_arcade1.zb_arcade1 (Material: Failed to find property 'texture_parameter_values' for attribute 'texture_parameter_values' on 'Material')
+   zb_grid -> /Game/Casa/Reperes/_import/SM_centre_buildings_parts_centre_buildings_4/zb_grid1.zb_grid1 (Material: Failed to find property 'texture_parameter_values' for attribute 'texture_parameter_values' on 'Material')
+   zb_deco -> /Game/Casa/Reperes/_import/SM_centre_buildings_parts_centre_buildings_4/zb_deco1.zb_deco1 (Material: Failed to find property 'texture_parameter_values' for attribute 'texture_parameter_values' on 'Material')
+   zb_rouge -> /Game/Casa/Reperes/_import/SM_centre_buildings_parts_centre_buildings_4/zb_rouge1.zb_rouge1 (Material: Failed to find property 'texture_parameter_values' for attribute 'texture_parameter_values' on 'Material')
+   zb_glass -> /Game/Casa/Reperes/_import/SM_centre_buildings_parts_centre_buildings_4/zb_glass1.zb_glass1 (Material: Failed to find property 'texture_parameter_values' for attribute 'texture_parameter_values' on 'Material')
+   zb_beige -> /Game/Casa/Reperes/_import/SM_centre_buildings_parts_centre_buildings_4/zb_beige1.zb_beige1 (Material: Failed to find property 'texture_parameter_values' for attribute 'texture_parameter_values' on 'Material')
+   zb_tower -> /Game/Casa/Reperes/_import/SM_centre_buildings_parts_centre_buildings_4/zb_tower1.zb_tower1 (Material: Failed to find property 'texture_parameter_values' for attribute 'texture_parameter_values' on 'Material')

@@ -1,0 +1,253 @@
+{
+  "version": "V3 silhouette puis façades V2.3",
+  "reference": "/home/videtics/Téléchargements/Mosquée majestueuse au bord de l’océan.png",
+  "reference_size": [
+    1448,
+    1086
+  ],
+  "frame": {
+    "metres_per_pixel": 0.273972602739726,
+    "pixel_centre_x": 724,
+    "pixel_floor_y": 781.5,
+    "axes_blender": "X horizontal, façade vers -Y, Z vertical",
+    "origin": "axe du minaret au sol de la terrasse",
+    "scale_status": "estimée ; hauteur du minaret fixée à 210 m pour rester cohérente avec le modèle existant, proportions de cette image conservées"
+  },
+  "points": [
+    {
+      "id": "salle",
+      "visible": true,
+      "pixels": [
+        205,
+        637,
+        1239,
+        781.5
+      ],
+      "plan": "rectangle avec corps central et retraits supérieurs",
+      "height_m": 39.58904109589041,
+      "width_m": 283.2876712328767,
+      "depth_m": 108,
+      "depth_status": "estimée"
+    },
+    {
+      "id": "etage_retrait",
+      "visible": true,
+      "pixels": [
+        263,
+        587,
+        1181,
+        637
+      ],
+      "front_recess_m": 8,
+      "height_m": 13.698630136986301,
+      "depth_status": "estimée"
+    },
+    {
+      "id": "toit_bas",
+      "visible": true,
+      "eave_pixels": [
+        317,
+        572,
+        1128,
+        572
+      ],
+      "ridge_pixels": [
+        393,
+        525,
+        1056,
+        525
+      ],
+      "eave_overhang_m": 2.3,
+      "shape": "croupes tronquées autour de la terrasse centrale",
+      "depth_status": "estimée"
+    },
+    {
+      "id": "toit_haut",
+      "visible": true,
+      "eave_pixels": [
+        521,
+        531,
+        923,
+        531
+      ],
+      "ridge_pixels": [
+        571,
+        494,
+        873,
+        494
+      ],
+      "shape": "croupe centrale surélevée",
+      "depth_status": "estimée"
+    },
+    {
+      "id": "minaret",
+      "visible": true,
+      "pixels": [
+        669,
+        194,
+        778,
+        707
+      ],
+      "shaft_width_m": 29.863013698630134,
+      "overall_height_m": 210,
+      "inset_panel_m": 0.7,
+      "windows_recess_m": 1.1,
+      "side_design_status": "répétition estimée du motif frontal"
+    },
+    {
+      "id": "lanterne_coupole_jamour",
+      "visible": true,
+      "pixels": [
+        689,
+        15,
+        757,
+        195
+      ],
+      "lantern_width_m": 16.43835616438356,
+      "dome_radius_m": 8.4,
+      "lantern_grille": "géométrie ajourée",
+      "depth_status": "estimée"
+    },
+    {
+      "id": "grands_portails",
+      "visible": true,
+      "count": 6,
+      "centres_px": [
+        291.5,
+        419,
+        551,
+        854,
+        1000,
+        1155
+      ],
+      "arch_top_px": [
+        657,
+        660,
+        651,
+        658,
+        655,
+        657
+      ],
+      "width_px": [
+        76,
+        77,
+        84,
+        79,
+        82,
+        76
+      ],
+      "recess_m": 2.7,
+      "inner_door_recess_m": 1.4,
+      "status": "positions relevées ; fonds de porte opaques estimés"
+    },
+    {
+      "id": "galerie_avant",
+      "visible": true,
+      "span_px": [
+        475,
+        976
+      ],
+      "height_top_px": 707,
+      "segments": [
+        {
+          "pixels": [
+            476,
+            584
+          ],
+          "arches": 3,
+          "centres_px": [
+            497,
+            532,
+            566
+          ],
+          "width_px": [
+            24,
+            25,
+            25
+          ]
+        },
+        {
+          "pixels": [
+            663,
+            783
+          ],
+          "arches": 3,
+          "centres_px": [
+            686,
+            722,
+            759
+          ],
+          "width_px": [
+            27,
+            27,
+            27
+          ]
+        },
+        {
+          "pixels": [
+            858,
+            975
+          ],
+          "arches": 3,
+          "centres_px": [
+            877,
+            911,
+            946
+          ],
+          "width_px": [
+            25,
+            24,
+            25
+          ]
+        }
+      ],
+      "depth_m": 13,
+      "pavilions_px": [
+        [
+          584,
+          663
+        ],
+        [
+          783,
+          858
+        ]
+      ],
+      "status": "neuf ouvertures relevées individuellement après inspection rapprochée ; arcs réellement percés"
+    },
+    {
+      "id": "socle_sur_piles",
+      "visible": true,
+      "pixels": [
+        36,
+        781.5,
+        1411,
+        870
+      ],
+      "bottom_m": -24.246575342465754,
+      "front_y_m": -38,
+      "rear_y_m": 119,
+      "bays_front": 76,
+      "bay_spacing_status": "interprété depuis la photographie ; longueur arrière estimée"
+    },
+    {
+      "id": "corniches_et_debords",
+      "visible": true,
+      "cornice_overhang_m": 0.65,
+      "roof_overhang_m": 2.3,
+      "moulding_depth_m": 0.35,
+      "status": "épaisseurs estimées"
+    },
+    {
+      "id": "faces_cachees",
+      "visible": false,
+      "status": "façades latérales et arrière complétées en pierre, portails et baies répétés ; pas de relevé réel"
+    },
+    {
+      "id": "ocean",
+      "visible": true,
+      "status": "contexte de rendu seulement, exclu du GLB"
+    }
+  ],
+  "acceptance": "comparaison Référence | Gris | Final au même angle ; percements et profondeur vérifiés sur GLB réimporté",
+  "integration": "nouveau fichier séparé ; modèle de Claude et placement de la carte conservés ; emprise plus large conforme à cette référence stylisée, non interchangeable sans révision du placement"
+}

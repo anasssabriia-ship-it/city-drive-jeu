@@ -1,0 +1,805 @@
+[
+ {
+  "name": "immeuble_residence_bbc",
+  "volumes": [
+   {
+    "obj": "corps_principal",
+    "x0": -3.8,
+    "x1": 3.8,
+    "z0": 0.5,
+    "z1": 11.4,
+    "y": -4.5,
+    "tex": [
+     684,
+     1024
+    ]
+   }
+  ],
+  "bands": [
+   [
+    3.8,
+    3.9
+   ],
+   [
+    6.48,
+    6.58
+   ],
+   [
+    9.1,
+    9.2
+   ]
+  ],
+  "roof": 11.4,
+  "openings": [
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 102,
+    "py": 232,
+    "pw": 139,
+    "ph": 130,
+    "state": "closed"
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 367,
+    "py": 229,
+    "pw": 135,
+    "ph": 135,
+    "state": "closed"
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 98,
+    "py": 496,
+    "pw": 143,
+    "ph": 142,
+    "state": "closed",
+    "bars": true
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 374,
+    "py": 499,
+    "pw": 152,
+    "ph": 143,
+    "state": "open",
+    "glass": [
+     430,
+     510,
+     45,
+     120
+    ]
+   },
+   {
+    "v": 0,
+    "kind": "vent",
+    "px": 130,
+    "py": 28,
+    "pw": 30,
+    "ph": 32
+   },
+   {
+    "v": 0,
+    "kind": "vent",
+    "px": 452,
+    "py": 28,
+    "pw": 30,
+    "ph": 32
+   },
+   {
+    "v": 0,
+    "kind": "door",
+    "px": 32,
+    "py": 845,
+    "pw": 80,
+    "ph": 179,
+    "mat": "joinery"
+   },
+   {
+    "v": 0,
+    "kind": "door",
+    "px": 145,
+    "py": 845,
+    "pw": 83,
+    "ph": 179,
+    "mat": "joinery"
+   },
+   {
+    "v": 0,
+    "kind": "rolling",
+    "px": 372,
+    "py": 845,
+    "pw": 203,
+    "ph": 179
+   }
+  ]
+ },
+ {
+  "name": "immeuble_residence_6e85",
+  "volumes": [
+   {
+    "obj": "corps_principal",
+    "x0": -5.5,
+    "x1": 5.5,
+    "z0": 0.45,
+    "z1": 11.65,
+    "y": -6.0,
+    "tex": [
+     928,
+     1024
+    ]
+   }
+  ],
+  "bands": [
+   [
+    3.45,
+    3.55
+   ],
+   [
+    6.25,
+    6.35
+   ],
+   [
+    9.05,
+    9.15
+   ]
+  ],
+  "roof": 11.65,
+  "openings": [
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 106,
+    "py": 159,
+    "pw": 106,
+    "ph": 110,
+    "state": "closed"
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 490,
+    "py": 161,
+    "pw": 100,
+    "ph": 95,
+    "state": "glass"
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 756,
+    "py": 161,
+    "pw": 100,
+    "ph": 96,
+    "state": "glass"
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 91,
+    "py": 425,
+    "pw": 165,
+    "ph": 156,
+    "state": "open",
+    "glass": [
+     141,
+     447,
+     68,
+     116
+    ]
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 488,
+    "py": 416,
+    "pw": 100,
+    "ph": 150,
+    "state": "glass"
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 753,
+    "py": 416,
+    "pw": 103,
+    "ph": 150,
+    "state": "glass"
+   },
+   {
+    "v": 0,
+    "kind": "rolling",
+    "px": 50,
+    "py": 713,
+    "pw": 225,
+    "ph": 234
+   },
+   {
+    "v": 0,
+    "kind": "door",
+    "px": 375,
+    "py": 710,
+    "pw": 206,
+    "ph": 237,
+    "mat": "metal",
+    "door": "glass"
+   },
+   {
+    "v": 0,
+    "kind": "door",
+    "px": 603,
+    "py": 710,
+    "pw": 87,
+    "ph": 234,
+    "mat": "joinery"
+   },
+   {
+    "v": 0,
+    "kind": "door",
+    "px": 819,
+    "py": 710,
+    "pw": 87,
+    "ph": 234,
+    "mat": "joinery"
+   }
+  ]
+ },
+ {
+  "name": "immeuble_residence_14f6",
+  "volumes": [
+   {
+    "obj": "corps_A",
+    "x0": -4.6,
+    "x1": 0.0,
+    "z0": 0.55,
+    "z1": 8.7,
+    "y": -4.0,
+    "tex": [
+     568,
+     1024
+    ]
+   },
+   {
+    "obj": "corps_B",
+    "x0": 0.0,
+    "x1": 4.7,
+    "z0": 0.55,
+    "z1": 11.5,
+    "y": -4.0,
+    "tex": [
+     439,
+     1024
+    ]
+   }
+  ],
+  "bands": [],
+  "roof": 8.7,
+  "openings": [
+   {
+    "v": 0,
+    "kind": "vent",
+    "px": 165,
+    "py": 47,
+    "pw": 30,
+    "ph": 48
+   },
+   {
+    "v": 0,
+    "kind": "vent",
+    "px": 450,
+    "py": 45,
+    "pw": 28,
+    "ph": 47
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 127,
+    "py": 320,
+    "pw": 113,
+    "ph": 155,
+    "state": "closed"
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 400,
+    "py": 317,
+    "pw": 145,
+    "ph": 163,
+    "state": "open",
+    "glass": [
+     445,
+     330,
+     47,
+     140
+    ]
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 105,
+    "py": 628,
+    "pw": 112,
+    "ph": 157,
+    "state": "glass",
+    "bars": true
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 345,
+    "py": 625,
+    "pw": 100,
+    "ph": 160,
+    "state": "glass",
+    "bars": true
+   },
+   {
+    "v": 1,
+    "kind": "win",
+    "px": 286,
+    "py": 120,
+    "pw": 55,
+    "ph": 44,
+    "state": "glass"
+   },
+   {
+    "v": 1,
+    "kind": "win",
+    "px": 123,
+    "py": 293,
+    "pw": 72,
+    "ph": 80,
+    "state": "closed",
+    "mat": "shutter2"
+   },
+   {
+    "v": 1,
+    "kind": "win",
+    "px": 257,
+    "py": 291,
+    "pw": 120,
+    "ph": 82,
+    "state": "open",
+    "glass": [
+     282,
+     298,
+     68,
+     66
+    ],
+    "mat": "shutter2"
+   },
+   {
+    "v": 1,
+    "kind": "win",
+    "px": 130,
+    "py": 509,
+    "pw": 77,
+    "ph": 82,
+    "state": "closed",
+    "mat": "shutter2"
+   },
+   {
+    "v": 1,
+    "kind": "win",
+    "px": 282,
+    "py": 509,
+    "pw": 82,
+    "ph": 82,
+    "state": "closed",
+    "mat": "shutter2"
+   },
+   {
+    "v": 1,
+    "kind": "win",
+    "px": 114,
+    "py": 724,
+    "pw": 84,
+    "ph": 123,
+    "state": "glass",
+    "bars": true
+   }
+  ]
+ },
+ {
+  "name": "immeuble_residence_974a",
+  "volumes": [
+   {
+    "obj": "corps_principal",
+    "x0": -4.25,
+    "x1": 4.25,
+    "z0": 0.5,
+    "z1": 12.5,
+    "y": -5.0,
+    "tex": [
+     677,
+     1024
+    ],
+    "bx": [
+     0,
+     540
+    ]
+   }
+  ],
+  "bands": [
+   [
+    3.7,
+    3.78
+   ],
+   [
+    6.5,
+    6.58
+   ],
+   [
+    9.3,
+    9.38
+   ]
+  ],
+  "roof": 12.5,
+  "openings": [
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 71,
+    "py": 209,
+    "pw": 143,
+    "ph": 100,
+    "state": "open",
+    "glass": [
+     105,
+     220,
+     55,
+     75
+    ]
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 318,
+    "py": 208,
+    "pw": 100,
+    "ph": 105,
+    "state": "open",
+    "glass": [
+     350,
+     220,
+     50,
+     80
+    ]
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 87,
+    "py": 408,
+    "pw": 112,
+    "ph": 113,
+    "state": "closed"
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 318,
+    "py": 407,
+    "pw": 104,
+    "ph": 110,
+    "state": "open",
+    "glass": [
+     348,
+     420,
+     50,
+     80
+    ]
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 74,
+    "py": 612,
+    "pw": 128,
+    "ph": 110,
+    "state": "open",
+    "glass": [
+     105,
+     620,
+     55,
+     75
+    ]
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 316,
+    "py": 611,
+    "pw": 119,
+    "ph": 111,
+    "state": "open",
+    "glass": [
+     348,
+     625,
+     55,
+     80
+    ]
+   },
+   {
+    "v": 0,
+    "kind": "vent",
+    "px": 450,
+    "py": 628,
+    "pw": 35,
+    "ph": 40
+   },
+   {
+    "v": 0,
+    "kind": "door",
+    "px": 120,
+    "py": 850,
+    "pw": 210,
+    "ph": 128,
+    "mat": "glass",
+    "door": "glass"
+   },
+   {
+    "v": 0,
+    "kind": "rolling",
+    "px": 345,
+    "py": 838,
+    "pw": 180,
+    "ph": 140
+   }
+  ]
+ },
+ {
+  "name": "immeuble_residence_9fd5",
+  "volumes": [
+   {
+    "obj": "corps_principal",
+    "x0": -4.4,
+    "x1": 4.4,
+    "z0": 0.5,
+    "z1": 13.0,
+    "y": -5.25,
+    "tex": [
+     694,
+     1024
+    ],
+    "bx": [
+     0,
+     610
+    ]
+   }
+  ],
+  "bands": [
+   [
+    3.7,
+    3.85
+   ],
+   [
+    6.5,
+    6.65
+   ],
+   [
+    9.3,
+    9.45
+   ]
+  ],
+  "roof": 13.0,
+  "openings": [
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 150,
+    "py": 190,
+    "pw": 115,
+    "ph": 135,
+    "state": "closed",
+    "mat": "shutter3"
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 377,
+    "py": 190,
+    "pw": 103,
+    "ph": 135,
+    "state": "closed",
+    "mat": "shutter3"
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 150,
+    "py": 417,
+    "pw": 117,
+    "ph": 140,
+    "state": "closed",
+    "mat": "shutter3"
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 375,
+    "py": 417,
+    "pw": 107,
+    "ph": 140,
+    "state": "closed",
+    "mat": "shutter3"
+   },
+   {
+    "v": 0,
+    "kind": "vent",
+    "px": 200,
+    "py": 65,
+    "pw": 27,
+    "ph": 22
+   },
+   {
+    "v": 0,
+    "kind": "vent",
+    "px": 400,
+    "py": 65,
+    "pw": 27,
+    "ph": 22
+   },
+   {
+    "v": 0,
+    "kind": "door",
+    "px": 50,
+    "py": 765,
+    "pw": 80,
+    "ph": 213,
+    "mat": "joinery"
+   },
+   {
+    "v": 0,
+    "kind": "door",
+    "px": 155,
+    "py": 695,
+    "pw": 115,
+    "ph": 283,
+    "mat": "joinery"
+   },
+   {
+    "v": 0,
+    "kind": "rolling",
+    "px": 295,
+    "py": 733,
+    "pw": 237,
+    "ph": 245
+   }
+  ]
+ },
+ {
+  "name": "immeuble_residence_atlas",
+  "volumes": [
+   {
+    "obj": "corps_principal",
+    "x0": -4.5,
+    "x1": 4.5,
+    "z0": 0.5,
+    "z1": 13.0,
+    "y": -5.25,
+    "tex": [
+     704,
+     1024
+    ],
+    "bx": [
+     0,
+     610
+    ]
+   }
+  ],
+  "bands": [
+   [
+    3.7,
+    3.82
+   ],
+   [
+    6.5,
+    6.62
+   ],
+   [
+    9.3,
+    9.42
+   ]
+  ],
+  "roof": 13.0,
+  "openings": [
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 117,
+    "py": 175,
+    "pw": 85,
+    "ph": 115,
+    "state": "closed",
+    "mat": "shutter2"
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 400,
+    "py": 175,
+    "pw": 87,
+    "ph": 112,
+    "state": "closed",
+    "mat": "shutter2"
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 117,
+    "py": 495,
+    "pw": 85,
+    "ph": 120,
+    "state": "closed",
+    "mat": "shutter2"
+   },
+   {
+    "v": 0,
+    "kind": "win",
+    "px": 400,
+    "py": 495,
+    "pw": 85,
+    "ph": 117,
+    "state": "closed",
+    "mat": "shutter2"
+   },
+   {
+    "v": 0,
+    "kind": "vent",
+    "px": 225,
+    "py": 15,
+    "pw": 32,
+    "ph": 22
+   },
+   {
+    "v": 0,
+    "kind": "vent",
+    "px": 422,
+    "py": 22,
+    "pw": 28,
+    "ph": 18
+   },
+   {
+    "v": 0,
+    "kind": "door",
+    "px": 47,
+    "py": 775,
+    "pw": 65,
+    "ph": 200,
+    "mat": "joinery"
+   },
+   {
+    "v": 0,
+    "kind": "door",
+    "px": 150,
+    "py": 775,
+    "pw": 75,
+    "ph": 200,
+    "mat": "wood"
+   },
+   {
+    "v": 0,
+    "kind": "rolling",
+    "px": 255,
+    "py": 778,
+    "pw": 127,
+    "ph": 197
+   },
+   {
+    "v": 0,
+    "kind": "rolling",
+    "px": 402,
+    "py": 778,
+    "pw": 175,
+    "ph": 197
+   }
+  ]
+ }
+]

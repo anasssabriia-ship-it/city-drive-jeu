@@ -1,0 +1,28 @@
+=== 1. attributs reels des classes de noeuds concernes ===
+MaterialExpressionIf : 
+MaterialExpressionMaterialFunctionCall : set_material_function
+
+=== 2. la registry connait-elle encore les liens ? ===
+VehicleImperfection : 3 materiaux relies
+    Engine", asset_name: "Material"}}>
+    Engine", asset_name: "Material"}}>
+    Engine", asset_name: "Material"}}>
+VehicleEmissive : 2 materiaux relies
+    Engine", asset_name: "Material"}}>
+    Engine", asset_name: "Material"}}>
+DynamicVehicleDamage : 4 materiaux relies
+    Engine", asset_name: "Material"}}>
+    Engine", asset_name: "Material"}}>
+    Engine", asset_name: "Material"}}>
+    Engine", asset_name: "Material"}}>
+
+=== 3. recompile en editeur (les avertissements du cook doivent reaparaitre ici) ===
+M_Veh_CarPaint : recompile appellee
+   stats : <Struct 'MaterialStatistics' (0x000001B35AC8EC40) {num_vertex_shader_instructions: 0, num_pixel_shader_instructions: 0, num_samplers: -1, num_vertex_texture_samples: 0, num_pixel_texture_samples: 0, num_virtual_texture_samples: 0, num_uv_scalars: 0, num_interpolator_scalars: 0}>
+   list_shaders indisponible (list_shaders() takes at most 1 argument (2 given))
+M_Veh_Opaque : recompile appellee
+   stats : <Struct 'MaterialStatistics' (0x000001B30A252200) {num_vertex_shader_instructions: 0, num_pixel_shader_instructions: 0, num_samplers: -1, num_vertex_texture_samples: 0, num_pixel_texture_samples: 0, num_virtual_texture_samples: 0, num_uv_scalars: 0, num_interpolator_scalars: 0}>
+   list_shaders indisponible (list_shaders() takes at most 1 argument (2 given))
+M_Veh_FullTexture : recompile appellee
+   stats : <Struct 'MaterialStatistics' (0x000001B2D2C50E40) {num_vertex_shader_instructions: 314, num_pixel_shader_instructions: 345, num_samplers: 4, num_vertex_texture_samples: 3, num_pixel_texture_samples: 3, num_virtual_texture_samples: 3, num_uv_scalars: 2, num_interpolator_scalars: 0}>
+   list_shaders indisponible (list_shaders() takes at most 1 argument (2 given))

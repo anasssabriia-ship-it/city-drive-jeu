@@ -1,0 +1,90 @@
+{
+  "total_actors": 12,
+  "tile_marq_slots": {},
+  "tile_asph_slots": {},
+  "other_marq_prefixes": {},
+  "hidden_vs_vis": {},
+  "mats_on_marq_actors": {},
+  "M_r8jhh8": {
+    "class": "MaterialInstanceConstant",
+    "path": "/Game/Casa/Materiaux/M_r8jhh8.M_r8jhh8",
+    "parent": "/Game/Casa/Materiaux/M_Casa_Maitre.M_Casa_Maitre",
+    "scalars": {
+      "Roughness": 0.699999988079071,
+      "Metalness": 0.0,
+      "Opacity": 1.0,
+      "NormalScale": 1.0
+    },
+    "vectors": {
+      "Tint": [
+        0.8713700175285339,
+        0.8713700175285339,
+        0.8227900266647339,
+        1.0
+      ]
+    },
+    "textures": {}
+  },
+  "M_102865n": {
+    "class": "MaterialInstanceConstant",
+    "path": "/Game/Casa/Materiaux/M_102865n.M_102865n",
+    "parent": "/Game/Casa/Materiaux/M_Casa_Asphalte.M_Casa_Asphalte",
+    "scalars": {
+      "Roughness": 0.8500000238418579,
+      "Metalness": 0.0,
+      "Opacity": 1.0,
+      "NormalScale": 0.550000011920929,
+      "RepeatU": 1.0,
+      "RepeatV": 1.0,
+      "OffsetU": 0.0,
+      "OffsetV": 0.0,
+      "FlipV": 1.0
+    },
+    "vectors": {
+      "Tint": [
+        0.4000000059604645,
+        0.41999998688697815,
+        0.44999998807907104,
+        1.0
+      ]
+    },
+    "textures": {
+      "BaseColorTex": "/Game/Casa/Textures/MetaRoad/T_MR_Asphalte_C.T_MR_Asphalte_C",
+      "ORMTex": "/Game/Casa/Textures/T_assets_textures_pbr_asphalt026c_orm.T_assets_textures_pbr_asphalt026c_orm",
+      "MetalTex": "/Game/Casa/Textures/T_assets_textures_pbr_asphalt026c_orm.T_assets_textures_pbr_asphalt026c_orm",
+      "NormalTex": "/Game/Casa/Textures/MetaRoad/T_MR_Asphalte_N.T_MR_Asphalte_N"
+    }
+  },
+  "M_MR_Plaque": {
+    "class": "MaterialInstanceConstant",
+    "path": "/Game/Casa/Materiaux/M_MR_Plaque.M_MR_Plaque",
+    "parent": "/Game/Casa/Materiaux/M_Casa_Asphalte.M_Casa_Asphalte",
+    "scalars": {
+      "Roughness": 0.6499999761581421,
+      "Metalness": 0.0,
+      "Opacity": 1.0,
+      "NormalScale": 0.800000011920929,
+      "RepeatU": 1.0,
+      "RepeatV": 1.0,
+      "OffsetU": 0.0,
+      "OffsetV": 0.0,
+      "FlipV": 1.0
+    },
+    "vectors": {
+      "Tint": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "textures": {
+      "BaseColorTex": "/Game/Casa/Textures/MetaRoad/T_MR_Plaque_C.T_MR_Plaque_C",
+      "ORMTex": "/Game/Casa/Textures/T_assets_textures_pbr_asphalt026c_orm.T_assets_textures_pbr_asphalt026c_orm",
+      "MetalTex": "/Game/Casa/Textures/T_assets_textures_pbr_asphalt026c_orm.T_assets_textures_pbr_asphalt026c_orm",
+      "NormalTex": "/Game/Casa/Textures/MetaRoad/T_MR_Plaque_N.T_MR_Plaque_N"
+    }
+  },
+  "sample_marq_actors": [],
+  "marq_actors_count": 0
+}

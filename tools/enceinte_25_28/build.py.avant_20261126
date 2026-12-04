@@ -1,0 +1,97 @@
+"""Enceinte #25..#28 (2026-11-25, annotations de l'utilisateur sur la carte : #25 le complexe (salle de sport), #26 le terrain
+de foot entouré d'un grillage, #27 la station Shell, #28 le château d'eau ; « entre la station et le terrain un mur grand
+ancien »). Construit en COORDONNÉES DU MONDE (Blender x = X carte, y = -Y carte) ce qui n'est pas un modèle déjà fait :
+  - #26 : gazon synthétique sur tout le rectangle, terrain de 18 x 50 m tracé au centre (lignes, rond central, surfaces),
+    deux buts ; grillage vert 4,5 m (barreaux 20 mm / 11 cm, poteaux tous les 2,5 m, 3 lisses) sur le pourtour, à 0,6 m du mur ;
+  - mur ancien de 5 m (épaisseur 0,5 m) sur la limite #26 / #27, enduit usé, plaques tombées, soubassement en pierre ;
+  - #27 : asphalte + places de parking marquées au nord et au sud de la piste de la station (la station elle-même est un
+    repère : assets/station_shell/station_shell.glb).
+Positions : comparaisons/annotations_carte_20261125.json (lu dans la carte, tools/carte/lire_annotations_brave.py).
+    blender -b --python tools/enceinte_25_28/build.py   -> assets/enceinte_25_28/enceinte.glb"""
+import bpy, bmesh, json, math
+from mathutils import Vector
+R = 'C:/dev/game/'; T = R + 'assets/enceinte_25_28/'
+A = {a['num']: a for a in json.load(open(R + 'comparaisons/annotations_carte_20261125.json', encoding='utf8'))}
+def rect(k):
+    (x0, y0), (x1, y1) = A[k]['points']; return min(x0, x1), max(x0, x1), min(y0, y1), max(y0, y1)
+bpy.ops.wm.read_factory_settings(use_empty=True)
+lin = lambda c: tuple((v / 255) ** 2.2 for v in c)
+def mat(nom, c=None, img=None, rough=0.8, metal=0.0):
+    m = bpy.data.materials.new(nom); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']; b.inputs['Roughness'].default_value = rough; b.inputs['Metallic'].default_value = metal
+    if img:
+        t = m.node_tree.nodes.new('ShaderNodeTexImage'); t.image = bpy.data.images.load(T + img); t.image.pack(); m.node_tree.links.new(t.outputs['Color'], b.inputs['Base Color'])
+    else: b.inputs['Base Color'].default_value = (*lin(c), 1)
+    return m
+M_GAZON = mat('gazon_synthetique', img='gazon_synthetique.png', rough=0.9); M_LIGNE = mat('ligne_blanche', (240, 240, 235), rough=0.7)
+M_GRILLE = mat('grillage_vert', (30, 85, 45), rough=0.5, metal=0.3); M_MUR = mat('mur_ancien', img='mur_ancien.png', rough=0.95)
+M_ASPH = mat('asphalte_parking', (55, 55, 57), rough=0.95); M_BUT = mat('but_blanc', (245, 245, 245), rough=0.4)
+M_BETON = mat('bordure_beton', (175, 172, 165), rough=0.9)
+B = lambda x, y: (x, -y)                                                  # carte -> Blender
+class Lot:
+    def __init__(s, nom, m): s.bm = bmesh.new(); s.nom = nom; s.m = m; s.uvl = s.bm.loops.layers.uv.new()
+    def boite(s, p0, p1, z0, z1, ep, uv=1.0):
+        """prisme le long du segment p0 -> p1 (carte), épaisseur ep, de z0 à z1 ; UV en mètres / uv."""
+        a, b = Vector((*B(*p0), 0)), Vector((*B(*p1), 0)); d = (b - a); L = d.length; d /= max(L, 1e-9); n = Vector((-d.y, d.x, 0)) * ep / 2
+        V = [s.bm.verts.new(p) for p in (a - n + Vector((0, 0, z0)), b - n + Vector((0, 0, z0)), b + n + Vector((0, 0, z0)), a + n + Vector((0, 0, z0)),
+                                          a - n + Vector((0, 0, z1)), b - n + Vector((0, 0, z1)), b + n + Vector((0, 0, z1)), a + n + Vector((0, 0, z1)))]
+        for f in ((0, 1, 5, 4), (1, 2, 6, 5), (2, 3, 7, 6), (3, 0, 4, 7), (4, 5, 6, 7), (3, 2, 1, 0)):
+            fa = s.bm.faces.new([V[i] for i in f])
+            for l in fa.loops:
+                c = l.vert.co; t = (c - a).dot(d); l[s.uvl].uv = (t / uv, c.z / uv) if abs(fa.normal.z) < 0.5 else (c.x / uv, c.y / uv)
+    def plaque(s, x0, x1, y0, y1, z, uv=4.0):
+        V = [s.bm.verts.new((*B(x, y), z)) for x, y in ((x0, y0), (x1, y0), (x1, y1), (x0, y1))]
+        fa = s.bm.faces.new(V)
+        if fa.normal.z < 0: fa.normal_flip()
+        for l in fa.loops: l[s.uvl].uv = (l.vert.co.x / uv, l.vert.co.y / uv)
+    def fin(s):
+        me = bpy.data.meshes.new(s.nom); s.bm.normal_update(); s.bm.to_mesh(me); s.bm.free(); me.materials.append(s.m)
+        o = bpy.data.objects.new(s.nom, me); bpy.context.collection.objects.link(o); return o
+Z0 = 0.0
+# --- #26 terrain ---
+x0, x1, y0, y1 = rect(26); g = Lot('terrain_gazon', M_GAZON); g.plaque(x0, x1, y0, y1, Z0 + 0.03); g.fin()
+cx, cy = (x0 + x1) / 2, (y0 + y1) / 2; LX, LY = 9.0, 25.0; e = 0.06; li = Lot('terrain_lignes', M_LIGNE); zl = Z0 + 0.035
+for (a, b) in (((cx - LX, cy - LY), (cx + LX, cy - LY)), ((cx + LX, cy - LY), (cx + LX, cy + LY)), ((cx + LX, cy + LY), (cx - LX, cy + LY)),
+               ((cx - LX, cy + LY), (cx - LX, cy - LY)), ((cx - LX, cy), (cx + LX, cy))):
+    li.boite(a, b, zl, zl + 0.004, e)
+for k in range(32):                                                       # rond central r = 3 m
+    a1, a2 = 2 * math.pi * k / 32, 2 * math.pi * (k + 1) / 32
+    li.boite((cx + 3 * math.cos(a1), cy + 3 * math.sin(a1)), (cx + 3 * math.cos(a2), cy + 3 * math.sin(a2)), zl, zl + 0.004, e)
+for sgn in (-1, 1):                                                       # surfaces de réparation 10 x 6 m
+    yb = cy + sgn * LY; yi = yb - sgn * 6
+    for (a, b) in (((cx - 5, yb), (cx - 5, yi)), ((cx - 5, yi), (cx + 5, yi)), ((cx + 5, yi), (cx + 5, yb))): li.boite(a, b, zl, zl + 0.004, e)
+li.fin()
+bu = Lot('buts', M_BUT)
+for sgn in (-1, 1):
+    yb = cy + sgn * LY
+    for xx in (cx - 1.5, cx + 1.5): bu.boite((xx, yb), (xx, yb + sgn * 0.08), Z0, Z0 + 2.0, 0.08)
+    bu.boite((cx - 1.5, yb + sgn * 0.04), (cx + 1.5, yb + sgn * 0.04), Z0 + 1.96, Z0 + 2.04, 0.08)
+bu.fin()
+# grillage vert 4,5 m (le côté du mur est à 0,6 m du mur)
+xm = rect(27)[0]; gr = Lot('grillage_terrain', M_GRILLE); H = 4.5
+pts = [(x0 + 0.3, y0 + 0.3), (xm - 0.6, y0 + 0.3), (xm - 0.6, y1 - 0.3), (x0 + 0.3, y1 - 0.3), (x0 + 0.3, y0 + 0.3)]
+for p, q in zip(pts, pts[1:]):
+    p, q = Vector(p), Vector(q); L = (q - p).length; d = (q - p) / L
+    for t in [i * 0.11 for i in range(int(L / 0.11) + 1)]:
+        c = p + d * t; gr.boite((c.x - d.x * 0.01, c.y - d.y * 0.01), (c.x + d.x * 0.01, c.y + d.y * 0.01), Z0 + 0.3, Z0 + H, 0.02)
+    for t in [i * 2.5 for i in range(int(L / 2.5) + 1)] + [L]:
+        c = p + d * t; gr.boite((c.x - d.x * 0.03, c.y - d.y * 0.03), (c.x + d.x * 0.03, c.y + d.y * 0.03), Z0, Z0 + H + 0.1, 0.06)
+    for z in (0.35, 2.4, H - 0.05): gr.boite(tuple(p), tuple(q), Z0 + z - 0.03, Z0 + z + 0.03, 0.04)
+gr.fin()
+mu = Lot('bordure_grillage', M_BETON)
+for p, q in zip(pts, pts[1:]): mu.boite(p, q, Z0, Z0 + 0.3, 0.2)
+mu.fin()
+# --- mur ancien sur la limite #26 / #27 ---
+_, _, ya0, ya1 = rect(27); m = Lot('mur_ancien', M_MUR)
+m.boite((xm, min(y0, ya0)), (xm, max(y1, ya1)), Z0, Z0 + 5.0, 0.5, uv=4.0)
+m.fin()
+# --- #27 parking de la station : asphalte hors de la piste + places ---
+sx0, sx1, sy0, sy1 = rect(27); pa = Lot('parking_station', M_ASPH); pa.plaque(sx0 + 0.3, sx1, sy0, sy1, Z0 + 0.02, uv=4.0); pa.fin()
+pl = Lot('places_parking', M_LIGNE); scy = (sy0 + sy1) / 2
+for (ya, yb_) in ((sy0 + 1.0, scy - 15.0), (scy + 15.0, sy1 - 1.0)):
+    yy = ya
+    while yy + 2.5 <= yb_:
+        pl.boite((sx0 + 1.0, yy), (sx0 + 6.0, yy), Z0 + 0.025, Z0 + 0.03, 0.1); yy += 2.5
+    pl.boite((sx0 + 1.0, ya), (sx0 + 1.0, yy - 2.5), Z0 + 0.025, Z0 + 0.03, 0.1)
+pl.fin()
+bpy.ops.export_scene.gltf(filepath=T + 'enceinte.glb', export_format='GLB', use_selection=False)
+print('ENCEINTE OK')

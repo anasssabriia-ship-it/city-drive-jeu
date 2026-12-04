@@ -1,0 +1,61 @@
+{
+  "checks": {
+    "W01_percee": true,
+    "W02_percee": true,
+    "W03_percee": true,
+    "W04_percee": true,
+    "W05_percee": true,
+    "W06_percee": true,
+    "W07_percee": true,
+    "D01_ouverture": true,
+    "mur_longitudinal_plein": true,
+    "mur_avant_plein": true,
+    "fente_porte_1_percee": true,
+    "vantail_porte_1_present": true,
+    "fente_porte_2_percee": true,
+    "vantail_porte_2_present": true,
+    "crete_01_mesuree": true,
+    "versant_01_mesure": true,
+    "crete_02_mesuree": true,
+    "versant_02_mesure": true,
+    "crete_03_mesuree": true,
+    "versant_03_mesure": true,
+    "crete_04_mesuree": true,
+    "versant_04_mesure": true,
+    "crete_05_mesuree": true,
+    "versant_05_mesure": true,
+    "crete_06_mesuree": true,
+    "versant_06_mesure": true,
+    "crete_07_mesuree": true,
+    "versant_07_mesure": true,
+    "crete_08_mesuree": true,
+    "versant_08_mesure": true,
+    "crete_09_mesuree": true,
+    "versant_09_mesure": true,
+    "bornes_sommets_reimportes": true,
+    "origine_au_sol": true,
+    "sept_vitres_relevees": true,
+    "images_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "moins_de_40_mo": true,
+    "textures_max_2048": true,
+    "geometrie_finie": true
+  },
+  "bytes": 2815260,
+  "sha256": "7e16a4de7fac17a0931955c95a799c99b1bc88a4097c2219d871afae191928e3",
+  "triangles": 40992,
+  "actual_bounds_blender": {
+    "min": [
+      -8.600000381469727,
+      -0.5149999856948853,
+      0.0
+    ],
+    "max": [
+      8.769999504089355,
+      63.76499938964844,
+      12.479999542236328
+    ]
+  },
+  "embedded_images": 11,
+  "limitations": "Dimensions and hidden elevations estimated; no previous model to compare footprints against."
+}

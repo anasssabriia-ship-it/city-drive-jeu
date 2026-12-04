@@ -1,0 +1,266 @@
+{
+  "key": "villa_tropicale",
+  "image_size": [
+    1774,
+    887
+  ],
+  "direction": [
+    0.7,
+    -1.8,
+    0.3
+  ],
+  "patches": [
+    {
+      "name": "baie_panorama_0",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": 5.18,
+      "bounds": [
+        12.74,
+        15,
+        1.49,
+        4.11
+      ],
+      "quad": [
+        [
+          512,
+          197
+        ],
+        [
+          538,
+          197
+        ],
+        [
+          538,
+          224
+        ],
+        [
+          512,
+          224
+        ]
+      ],
+      "texture": "textures/baie_panorama_0.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "baie_panorama_1",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": 5.18,
+      "bounds": [
+        15,
+        17.2,
+        1.49,
+        4.11
+      ],
+      "quad": [
+        [
+          539,
+          197
+        ],
+        [
+          565,
+          197
+        ],
+        [
+          565,
+          224
+        ],
+        [
+          539,
+          224
+        ]
+      ],
+      "texture": "textures/baie_panorama_1.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "baie_panorama_2",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": 5.18,
+      "bounds": [
+        17.2,
+        19.4,
+        1.49,
+        4.11
+      ],
+      "quad": [
+        [
+          566,
+          197
+        ],
+        [
+          592,
+          197
+        ],
+        [
+          592,
+          224
+        ],
+        [
+          566,
+          224
+        ]
+      ],
+      "texture": "textures/baie_panorama_2.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "baie_panorama_3",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": 5.18,
+      "bounds": [
+        19.4,
+        21.6,
+        1.49,
+        4.11
+      ],
+      "quad": [
+        [
+          593,
+          197
+        ],
+        [
+          619,
+          197
+        ],
+        [
+          619,
+          224
+        ],
+        [
+          593,
+          224
+        ]
+      ],
+      "texture": "textures/baie_panorama_3.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "baie_panorama_4",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": 5.18,
+      "bounds": [
+        21.6,
+        23.8,
+        1.49,
+        4.11
+      ],
+      "quad": [
+        [
+          620,
+          197
+        ],
+        [
+          646,
+          197
+        ],
+        [
+          646,
+          224
+        ],
+        [
+          620,
+          224
+        ]
+      ],
+      "texture": "textures/baie_panorama_4.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "baie_panorama_5",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": 5.18,
+      "bounds": [
+        23.8,
+        26.16,
+        1.49,
+        4.11
+      ],
+      "quad": [
+        [
+          647,
+          197
+        ],
+        [
+          673,
+          197
+        ],
+        [
+          673,
+          224
+        ],
+        [
+          647,
+          224
+        ]
+      ],
+      "texture": "textures/baie_panorama_5.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "baie_laterale",
+      "group": "Vitrages",
+      "axis": 1,
+      "fixed": 30.82,
+      "bounds": [
+        7.04,
+        9.76,
+        1.44,
+        3.86
+      ],
+      "quad": [
+        [
+          1456,
+          154
+        ],
+        [
+          1491,
+          149
+        ],
+        [
+          1491,
+          185
+        ],
+        [
+          1456,
+          190
+        ]
+      ],
+      "texture": "textures/baie_laterale.jpg",
+      "texture_size": [
+        70,
+        72
+      ]
+    }
+  ],
+  "note": "Baie principale découpée en six panneaux photographiques distincts ; porte du jardin et vitrage latéral différenciés. Végétation 3D conservée.",
+  "geometry_fixes": [],
+  "source": "assets/all_new_models/villa_tropicale/villa_tropicale_3d_v2.glb",
+  "source_sha256": "c90db122e78a6bb7c1cf17c9d2b3b1c5495c17fb14fc5faedb80b7ed52d1c1aa",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villa_tropicale/reference.png",
+  "reference_sha256": "db8eaee75b4b171e5c218554fab673bf81bf258c30f9a8fdcecf87eb3a9c5cad",
+  "glb": "villa_tropicale_3d_v2.glb"
+}

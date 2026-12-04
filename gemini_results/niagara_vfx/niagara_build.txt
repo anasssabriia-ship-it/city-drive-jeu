@@ -1,0 +1,7 @@
+MAT /Game/Casa/Effets/M_Casa_Etincelle -> True
+MAT /Game/Casa/Effets/M_Casa_Flamme -> True
+MAT /Game/Casa/Effets/M_Casa_Echappement -> True
+MAT /Game/Casa/Effets/M_Casa_Poussiere -> True
+MAT /Game/Casa/Effets/M_Casa_Pluie -> True
+CREER_EFFETS_NIAGARA=True
+CREER_NIAGARA_OK

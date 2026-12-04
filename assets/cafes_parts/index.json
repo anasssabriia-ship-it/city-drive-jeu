@@ -1,0 +1,14 @@
+{
+ "_doc": "tools/decoupe_ensembles.py : assets/cafes.glb en cases de 700 m",
+ "parts": [
+  "assets/cafes_parts/cafes_0.glb",
+  "assets/cafes_parts/cafes_1.glb",
+  "assets/cafes_parts/cafes_2.glb",
+  "assets/cafes_parts/cafes_3.glb",
+  "assets/cafes_parts/cafes_4.glb",
+  "assets/cafes_parts/cafes_5.glb",
+  "assets/cafes_parts/cafes_6.glb",
+  "assets/cafes_parts/cafes_7.glb",
+  "assets/cafes_parts/cafes_8.glb"
+ ]
+}

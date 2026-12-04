@@ -1,0 +1,94 @@
+{
+  "model": "ilot_commercial_lachbal",
+  "dimensions_metres": [
+    28.7,
+    19.6,
+    13.7
+  ],
+  "views": {
+    "direction": [
+      1,
+      -1.8,
+      0.42
+    ],
+    "detail": [
+      17,
+      0,
+      4
+    ],
+    "detail_width": 19
+  },
+  "description": "Commercial block V2 with white/blue/red/charcoal shops, ISRAA and food-photo panels, dimensional HALAK LOUNGE and AL OU LACHBAL signs, recessed storefronts, open wrapped cafe terrace with glass railing, canvas awnings and rooftop service equipment. Scale, rear plan and hidden details inferred from multi-view reference.",
+  "vertices": 24472,
+  "triangles": 38900,
+  "geometry_groups": [
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Poignees",
+    "Planchers",
+    "Toitures",
+    "Facades_hautes",
+    "Bandeaux",
+    "Balcons",
+    "Volume_arriere",
+    "Marquises",
+    "Poteaux_balcon",
+    "Garde_corps",
+    "Verres_balcons",
+    "Caissons_enseignes",
+    "Panneaux_photographiques",
+    "Casquettes_rouges",
+    "Montants_rouges",
+    "Enseignes_3D",
+    "Stores",
+    "Mecanismes_stores",
+    "Pergolas",
+    "Couverture_terrasse",
+    "Acroteres",
+    "Locaux_toiture",
+    "Climatisation",
+    "Cheminees",
+    "Tuyaux",
+    "Mobilier",
+    "Jardinieres",
+    "Vegetation",
+    "Piliers_boutiques",
+    "Luminaires",
+    "Plinthes",
+    "Socle"
+  ],
+  "ray_checks": [
+    {
+      "name": "vitrine_cafe_percee",
+      "origin": [
+        18,
+        -1,
+        2
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": false
+    },
+    {
+      "name": "pilier_rouge_solide",
+      "origin": [
+        9.7,
+        -1,
+        2
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

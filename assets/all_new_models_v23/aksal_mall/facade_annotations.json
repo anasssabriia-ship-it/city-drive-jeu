@@ -1,0 +1,126 @@
+{
+  "key": "aksal_mall",
+  "image_size": [
+    1672,
+    941
+  ],
+  "direction": [
+    0.8,
+    -1.6,
+    0.65
+  ],
+  "patches": [
+    {
+      "name": "atrium_gauche",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": 12.18,
+      "bounds": [
+        3.04,
+        26.96,
+        0.29,
+        20.66
+      ],
+      "quad": [
+        [
+          491,
+          231
+        ],
+        [
+          533,
+          239
+        ],
+        [
+          533,
+          341
+        ],
+        [
+          491,
+          332
+        ]
+      ],
+      "texture": "textures/atrium_gauche.jpg",
+      "texture_size": [
+        85,
+        204
+      ]
+    },
+    {
+      "name": "atrium_central_gauche",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": 7.18,
+      "bounds": [
+        80.04,
+        92.96,
+        0.39,
+        21.96
+      ],
+      "quad": [
+        [
+          828,
+          228
+        ],
+        [
+          911,
+          230
+        ],
+        [
+          911,
+          341
+        ],
+        [
+          828,
+          339
+        ]
+      ],
+      "texture": "textures/atrium_central_gauche.jpg",
+      "texture_size": [
+        166,
+        222
+      ]
+    },
+    {
+      "name": "atrium_central_droit",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": 7.18,
+      "bounds": [
+        93.04,
+        105.96,
+        0.39,
+        21.96
+      ],
+      "quad": [
+        [
+          915,
+          230
+        ],
+        [
+          1001,
+          232
+        ],
+        [
+          1001,
+          342
+        ],
+        [
+          915,
+          341
+        ]
+      ],
+      "texture": "textures/atrium_central_droit.jpg",
+      "texture_size": [
+        172,
+        222
+      ]
+    }
+  ],
+  "note": "Deux atriums vitrés différenciés, photographies locales et arêtes des menuiseries adoucies ; coque et coupoles conservées.",
+  "geometry_fixes": [],
+  "source": "assets/all_new_models/aksal_mall/aksal_mall_3d_v2.glb",
+  "source_sha256": "d17c22ecff792ba9283a03bddf9c1e74040b2c8477475e1acd38ae055dca9fc6",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/aksal_mall/reference.png",
+  "reference_sha256": "ed788945cf101eec6878a25d3bec20df7010ccfd989c6cd819edffca3ec032c7",
+  "glb": "aksal_mall_3d_v2.glb"
+}

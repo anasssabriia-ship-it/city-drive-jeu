@@ -1,0 +1,24 @@
+texture /Game/Casa/Textures/MetaRoad/T_MR_Asphalte_C
+texture /Game/Casa/Textures/MetaRoad/T_MR_Plaque_C
+texture /Game/Casa/Textures/MetaRoad/T_MR_Trottoir_C
+texture /Game/Casa/Textures/MetaRoad/T_MR_Caniveau_C
+texture /Game/Casa/Textures/MetaRoad/T_MR_Trottoir_N
+texture /Game/Casa/Textures/Bordures/T_Bordure_JN_C
+texture /Game/Casa/Textures/Bordures/T_Bordure_RB_C
+texture /Game/Casa/Textures/Bordures/T_Bordure_Masque
+maitre M_Casa_Bordure
+M_ihuu3v -> M_Casa_Bordure
+maj /Game/Casa/Materiaux/M_102865n
+maj /Game/Casa/Materiaux/M_MR_Plaque
+maj /Game/Casa/Materiaux/M_8i8j9i
+maj /Game/Casa/Materiaux/M_MR_Caniveau
+M_8i8j9i Roughness = 1.0
+M_8i8j9i Metalness = 0.0
+M_8i8j9i Opacity = 1.0
+M_8i8j9i NormalScale = 0.800000011920929
+M_8i8j9i RepeatU = 1.0
+M_8i8j9i RepeatV = 1.0
+M_8i8j9i OffsetU = 0.0
+M_8i8j9i OffsetV = 0.0
+M_8i8j9i FlipV = 1.0
+parent /Game/Casa/Materiaux/M_Casa_Maitre.M_Casa_Maitre

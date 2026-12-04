@@ -1,0 +1,25 @@
+{
+  "executable": "C:\\dev\\Casa-builds\\Windows\\Casa\\Binaries\\Win64\\Casa.exe",
+  "sha256": "599144b3df429cc3a523a1568c417fd848bc620029c2ebe236a7fc60fdca2188",
+  "sources_actives_et_sauvegarde_identiques": {
+    "CasaCirculation.cpp": true,
+    "CasaCirculation.h": true,
+    "CasaPietons.cpp": true,
+    "CasaPietons.h": true,
+    "CasaInstances.cpp": true,
+    "CasaInstances.h": true,
+    "CasaReglesRoute.h": true,
+    "CasaRouteTests.cpp": true
+  },
+  "ancienne_version": "C:\\dev\\Casa-builds\\Windows-stabilisation-20261113",
+  "relancement_apres_installation": {
+    "scenario": "stationnaire",
+    "code_sortie": 0,
+    "erreurs_critiques": 0,
+    "alertes_pietons": 1,
+    "reprises_pietons": 1,
+    "entree_terminee": false,
+    "sortie_terminee": false
+  },
+  "compilation_active_finale": "compilation_circulation_active_reprise_20261113.log"
+}

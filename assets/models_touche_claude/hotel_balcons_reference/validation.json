@@ -1,0 +1,49 @@
+{
+  "checks": {
+    "baie_hotel_etage": {
+      "passed": true,
+      "hit": null,
+      "expected": "clear_structure"
+    },
+    "trumeau_hotel": {
+      "passed": true,
+      "hit": [
+        0.0,
+        -0.1599999964237213,
+        6.599999904632568
+      ],
+      "expected": "hit_structure"
+    },
+    "textures_embarquees": {
+      "passed": true
+    },
+    "textures_2048_max": {
+      "passed": true
+    },
+    "sans_extension_obligatoire": {
+      "passed": true
+    },
+    "bounds_conserves": {
+      "passed": true
+    },
+    "geometrie_finie": {
+      "passed": true
+    }
+  },
+  "passed": true,
+  "sha256": "853ec45eb2dcd877a5fd03e7c1bff22342781029c9a43a336a9a4f73c09819a2",
+  "bytes": 5160212,
+  "embedded_images": 5,
+  "bounds_after_reimport": [
+    [
+      -13.235312461853027,
+      -3.5299999713897705,
+      0.0
+    ],
+    [
+      13.474079132080078,
+      16.299999237060547,
+      25.790000915527344
+    ]
+  ]
+}

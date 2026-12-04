@@ -1,0 +1,26 @@
+{
+ "afriquia": {
+  "file": "afriquia.glb",
+  "size": [
+   35.2885,
+   10.5106,
+   47.2848
+  ]
+ },
+ "shell": {
+  "file": "shell.glb",
+  "size": [
+   35.2885,
+   10.5106,
+   47.2848
+  ]
+ },
+ "station": {
+  "file": "station.glb",
+  "size": [
+   35.2885,
+   10.5106,
+   47.2848
+  ]
+ }
+}

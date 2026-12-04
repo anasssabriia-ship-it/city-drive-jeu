@@ -1,0 +1,49 @@
+(node:8) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/videtics/Documents/videtics/gitlab/game/src/player.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /home/videtics/Documents/videtics/gitlab/game/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: original walking/running speeds return, including the original speed while aiming
+ok 1 - original walking/running speeds return, including the original speed while aiming
+  ---
+  duration_ms: 10.552839
+  ...
+# Subtest: the original jump regains its height and lands without a second jump in mid-air
+ok 2 - the original jump regains its height and lands without a second jump in mid-air
+  ---
+  duration_ms: 1.248765
+  ...
+# Subtest: restored car uses its original command response and four substeps per display frame
+ok 3 - restored car uses its original command response and four substeps per display frame
+  ---
+  duration_ms: 11.810195
+  ...
+# Subtest: entry again switches immediately near a car without reserving it or requiring a door approach
+ok 4 - entry again switches immediately near a car without reserving it or requiring a door approach
+  ---
+  duration_ms: 4.289385
+  ...
+# Subtest: original entry rejects an airborne/far player, and traffic theft completes immediately
+ok 5 - original entry rejects an airborne/far player, and traffic theft completes immediately
+  ---
+  duration_ms: 2.049219
+  ...
+# Subtest: exit restores the old speed threshold and immediately uses the unobstructed side
+ok 6 - exit restores the old speed threshold and immediately uses the unobstructed side
+  ---
+  duration_ms: 2.381385
+  ...
+# Subtest: respawn uses the restored car API and still resets placement and the audio state
+ok 7 - respawn uses the restored car API and still resets placement and the audio state
+  ---
+  duration_ms: 2.265518
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 52.043572

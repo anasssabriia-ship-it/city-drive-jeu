@@ -1,0 +1,34 @@
+{
+ "M_102865n": {
+  "tex": {
+   "BaseColorTex": "/Game/Casa/Textures/T_assets_textures_road_asphalt.T_assets_textures_road_asphalt",
+   "ORMTex": "/Game/Casa/Textures/T_assets_textures_pbr_asphalt026c_orm.T_assets_textures_pbr_asphalt026c_orm",
+   "MetalTex": "/Game/Casa/Textures/T_assets_textures_pbr_asphalt026c_orm.T_assets_textures_pbr_asphalt026c_orm",
+   "NormalTex": "/Game/Casa/Textures/T_assets_textures_pbr_asphalt026c_n.T_assets_textures_pbr_asphalt026c_n"
+  },
+  "vec": {
+   "Tint": [
+    0.5199999809265137,
+    0.5299999713897705,
+    0.550000011920929,
+    1.0
+   ]
+  }
+ },
+ "M_8i8j9i": {
+  "tex": {
+   "BaseColorTex": "/Game/Casa/Textures/T_assets_textures_sidewalk_paving_grey.T_assets_textures_sidewalk_paving_grey",
+   "ORMTex": "/Game/Casa/Textures/T_assets_textures_pbr_concrete034_orm.T_assets_textures_pbr_concrete034_orm",
+   "MetalTex": "/Game/Casa/Textures/T_assets_textures_pbr_concrete034_orm.T_assets_textures_pbr_concrete034_orm",
+   "NormalTex": "/Game/Casa/Textures/T_assets_textures_pbr_concrete034_n.T_assets_textures_pbr_concrete034_n"
+  },
+  "vec": {
+   "Tint": [
+    0.9399999976158142,
+    0.9399999976158142,
+    0.9200000166893005,
+    1.0
+   ]
+  }
+ }
+}

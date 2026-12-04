@@ -1,0 +1,11 @@
+{
+  "sha256": "915b00dfb506b3186e9b4ea8166597da24d746e9821b8f2981f7781c74276b50",
+  "note": "Rendus du GLB inspectés ; vitrages localisés derrière les cadres/grilles, consoles du dôme ramenées à leur portée normale ; contrôles de toutes les ouvertures recalées réussis.",
+  "views": [
+    "facade",
+    "avant",
+    "hauteur",
+    "arriere",
+    "geometrie"
+  ]
+}

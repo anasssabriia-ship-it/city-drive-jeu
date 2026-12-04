@@ -1,0 +1,170 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "5.8",
+    "Category": "",
+    "Description": "Casablanca (City Drive) sous Unreal",
+    "Plugins": [
+        {
+            "Name": "ModelingToolsEditorMode",
+            "Enabled": true,
+            "TargetAllowList": [
+                "Editor"
+            ]
+        },
+        {
+            "Name": "GameplayStateTree",
+            "Enabled": true
+        },
+        {
+            "Name": "PythonScriptPlugin",
+            "Enabled": true
+        },
+        {
+            "Name": "EditorScriptingUtilities",
+            "Enabled": true
+        },
+        {
+            "Name": "ChaosVehiclesPlugin",
+            "Enabled": true
+        },
+        {
+            "Name": "Water",
+            "Enabled": true
+        },
+        {
+            "Name": "WaterAdvanced",
+            "Enabled": true
+        },
+        {
+            "Name": "PoseSearch",
+            "Enabled": true
+        },
+        {
+            "Name": "Chooser",
+            "Enabled": true
+        },
+        {
+            "Name": "PCG",
+            "Enabled": true
+        },
+        {
+            "Name": "AnimationWarping",
+            "Enabled": true
+        },
+        {
+            "Name": "RigLogic",
+            "Enabled": true
+        },
+        {
+            "Name": "LiveLink",
+            "Enabled": true
+        },
+        {
+            "Name": "LiveLinkControlRig",
+            "Enabled": true
+        },
+        {
+            "Name": "AnimationLocomotionLibrary",
+            "Enabled": true
+        },
+        {
+            "Name": "MotionWarping",
+            "Enabled": true
+        },
+        {
+            "Name": "HairStrands",
+            "Enabled": true
+        },
+        {
+            "Name": "Mover",
+            "Enabled": true
+        },
+        {
+            "Name": "NetworkPrediction",
+            "Enabled": true
+        },
+        {
+            "Name": "ChaosMover",
+            "Enabled": true
+        },
+        {
+            "Name": "AnimationLayering",
+            "Enabled": true
+        },
+        {
+            "Name": "MoverExamples",
+            "Enabled": true
+        },
+        {
+            "Name": "MovieSceneAnimMixer",
+            "Enabled": false
+        },
+        {
+            "Name": "DrawDebugLibrary",
+            "Enabled": true
+        },
+        {
+            "Name": "SmartObjects",
+            "Enabled": true
+        },
+        {
+            "Name": "Locomotor",
+            "Enabled": true
+        },
+        {
+            "Name": "CurveExpression",
+            "Enabled": true
+        },
+        {
+            "Name": "GameplayInteractions",
+            "Enabled": true
+        },
+        {
+            "Name": "IKRig",
+            "Enabled": true
+        },
+        {
+            "Name": "ContextualAnimation",
+            "Enabled": true
+        },
+        {
+            "Name": "Metasound",
+            "Enabled": true
+        },
+        {
+            "Name": "AudioModulation",
+            "Enabled": true
+        },
+        {
+            "Name": "Soundscape",
+            "Enabled": true
+        },
+        {
+            "Name": "MotoSynth",
+            "Enabled": true
+        },
+        {
+            "Name": "AnimToTexture",
+            "Enabled": true
+        },
+        {
+            "Name": "Niagara",
+            "Enabled": true
+        },
+        {
+            "Name": "NiagaraFluids",
+            "Enabled": true
+        },
+        {
+            "Name": "Traffic",
+            "Enabled": true
+        }
+    ],
+    "Modules": [
+        {
+            "Name": "Casa",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        }
+    ]
+}

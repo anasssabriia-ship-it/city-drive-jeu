@@ -1,0 +1,109 @@
+{
+  "model": "west_la_complex",
+  "dimensions_metres": [
+    64,
+    43,
+    16.5
+  ],
+  "views": {
+    "direction": [
+      0.7,
+      -1.8,
+      0.65
+    ],
+    "detail": [
+      31,
+      5,
+      6
+    ],
+    "detail_width": 55
+  },
+  "description": "West L.A complex V2: brick restaurant with glazed terraces, dimensional orange signs and warm bulbs; curved Auto Nejma showroom with real horizontal louver screen, silver swooping fascia and modelled three-pointed emblems. Dimensions, landscaping and hidden details inferred from the multi-view sheet.",
+  "vertices": 87170,
+  "triangles": 136024,
+  "geometry_groups": [
+    "R_Socle",
+    "R_Terrasses",
+    "R_Soubassements",
+    "R_Vitrages",
+    "R_Huisseries",
+    "R_Murs",
+    "R_Planchers",
+    "R_Marquises",
+    "R_Eclairage",
+    "R_Structure_terrasses",
+    "R_Garde_corps",
+    "R_Bandeaux",
+    "R_Enseignes",
+    "R_Briques_etage",
+    "R_Toiture",
+    "R_Acroteres",
+    "R_Equipements_toiture",
+    "R_Volumes_toiture",
+    "R_Verres_balcons",
+    "R_Parasols",
+    "R_Mobilier",
+    "R_Arcs_terrasse",
+    "S_Vitrages_courbes",
+    "S_Ossature",
+    "S_Habillage_argente",
+    "S_Vitrages_etage",
+    "S_Brise_soleil",
+    "S_Toiture",
+    "S_Planchers",
+    "S_Garde_corps",
+    "S_Verres_toit",
+    "S_Bandeau_noir",
+    "S_Portes",
+    "S_Poignees",
+    "S_Enseignes",
+    "S_Pergola_toit",
+    "S_Auvent_rond",
+    "S_Etoile_toit",
+    "S_Totem",
+    "S_Socle",
+    "S_Equipements_toiture",
+    "R_Jardins",
+    "R_Vegetation",
+    "R_Palmiers",
+    "S_Vegetation",
+    "S_Jardins",
+    "S_Palmiers",
+    "C_Mur_central",
+    "C_Socle",
+    "C_Eclairage"
+  ],
+  "ray_checks": [
+    {
+      "name": "baie_restaurant_percee",
+      "origin": [
+        2,
+        2,
+        3
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": false
+    },
+    {
+      "name": "trumeau_restaurant_solide",
+      "origin": [
+        0.1,
+        2,
+        3
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

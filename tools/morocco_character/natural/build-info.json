@@ -1,0 +1,52 @@
+{
+  "hands": {
+    "l": {
+      "vertices": 822,
+      "beforeExtentM": 0.21593164919401514,
+      "afterExtentM": 0.18786053479879322,
+      "scale": 0.87
+    },
+    "r": {
+      "vertices": 729,
+      "beforeExtentM": 0.20861861721650674,
+      "afterExtentM": 0.1814981969783609,
+      "scale": 0.87
+    }
+  },
+  "shoeVertices": 2958,
+  "pelvisRaiseM": 0.075,
+  "clips": {
+    "Idle": {
+      "duration": 2.8,
+      "frames": 169,
+      "hipRange": [
+        0.9315000000000001,
+        0.9345
+      ]
+    },
+    "Walk": {
+      "duration": 0.6,
+      "frames": 37,
+      "hipRange": [
+        0.827,
+        0.863
+      ]
+    },
+    "Run": {
+      "duration": 0.54,
+      "frames": 34,
+      "hipRange": [
+        0.8350751427005103,
+        0.898988632048932
+      ]
+    },
+    "Jump": {
+      "duration": 0.64,
+      "frames": 40,
+      "hipRange": [
+        0.8900567471076514,
+        0.925
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "textures_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "tous_extraits_affectes": true,
+    "modifications_effectives": true,
+    "coordonnees_finies": true,
+    "reimport_3D_reussi": true,
+    "ouvertures_natives_conservees": true
+  },
+  "bytes": 491604,
+  "sha256": "5e2f40d34d6e8b20108fe892af00959194f8b80cb699f84ad60c158d337914f5",
+  "images": 13,
+  "patches_verified": 12,
+  "method": "reconstruction_native",
+  "native_opening_rays": 12,
+  "native_opening_failures": []
+}

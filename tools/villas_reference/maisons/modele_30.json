@@ -1,0 +1,34 @@
+{
+  "id": 30,
+  "palette": "Gris_bleute",
+  "architecture": "Patio_vegetal",
+  "source_catalogue_model": 30,
+  "maison": {
+    "file": "maison_30.glb",
+    "dimensions_blender_m": [
+      19.911419282913208,
+      26.580039617538453,
+      7.760000050067902
+    ],
+    "source_translation_blender": [
+      15.069729475975038,
+      21.6895797662735,
+      0.44999998807907104
+    ],
+    "triangles": 11194
+  },
+  "portail": {
+    "file": "portail_30.glb",
+    "dimensions_blender_m": [
+      4.228586196899414,
+      0.24000000953674316,
+      2.1499999165534973
+    ],
+    "source_translation_blender": [
+      19.199999809265137,
+      2.1299999952316284,
+      0.18000000715255737
+    ],
+    "triangles": 930
+  }
+}

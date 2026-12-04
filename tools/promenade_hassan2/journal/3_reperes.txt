@@ -1,0 +1,15 @@
+SM_complexe_balneaire_batiment importé <Struct 'Box' (0x000002A636810C00) {min: {x: -254091.625000, y: 30202.093750, z: -28.000000}, max: {x: -251308.718750, y: 35894.175781, z: 1933.900024}, is_valid: True}>
+acteur posé SM_complexe_balneaire_batiment
+SM_complexe_balneaire_jardin importé <Struct 'Box' (0x000002A7C0718740) {min: {x: -256273.437500, y: 28984.375000, z: 7.000000}, max: {x: -251039.062500, y: 38899.511719, z: 29.000000}, is_valid: True}>
+acteur posé SM_complexe_balneaire_jardin
+SM_promenade_hassan2_marquages importé <Struct 'Box' (0x000002A9F474EC00) {min: {x: -151538.421875, y: -21889.550781, z: 6.200000}, max: {x: -12159.603516, y: 7890.615234, z: 6.200000}, is_valid: True}>
+acteur posé SM_promenade_hassan2_marquages
+SM_promenade_hassan2_plateaux importé <Struct 'Box' (0x000002A7FE7F7640) {min: {x: -144175.625000, y: -17971.158203, z: 4.000000}, max: {x: -19544.904297, y: 6758.746094, z: 13.000000}, is_valid: True}>
+acteur posé SM_promenade_hassan2_plateaux
+SM_marquages_arrondis_m__1__1 importé <Struct 'Box' (0x000002A9D41C6640) {min: {x: -200205.468750, y: -32450.699219, z: 5.800000}, max: {x: -1514.342285, y: -6.060928, z: 6.200000}, is_valid: True}>
+acteur posé SM_marquages_arrondis_m__1__1
+SM_marquages_arrondis_m__1_0 importé <Struct 'Box' (0x000002A9D41CBCC0) {min: {x: -200237.796875, y: -9.797892, z: 5.400000}, max: {x: 244.990707, y: 200141.812500, z: 6.200000}, is_valid: True}>
+acteur posé SM_marquages_arrondis_m__1_0
+SM_marquages_arrondis_m_prom__1_0 importé <Struct 'Box' (0x000002A9F47438C0) {min: {x: -14183.121094, y: -24704.013672, z: 5.800000}, max: {x: -1121.395264, y: 56.608635, z: 6.200000}, is_valid: True}>
+acteur posé SM_marquages_arrondis_m_prom__1_0
+sauvé

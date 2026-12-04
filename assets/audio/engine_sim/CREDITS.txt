@@ -1,0 +1,7 @@
+Sons synthétisés avec engine-sim (Ange Yaghi, licence MIT) https://github.com/ange-yaghi/engine-sim
+Moteurs : atg-video-2/07_gm_ls (V8 LS), 10_lfa_v10 (Lexus LFA V10), 12_ferrari_412_t2 (V12 F1 1995).
+Enregistrés au banc (régime tenu, pleins gaz / pied levé) : tools/sons_moteur/engine_sim_auto.py puis engine_sim_banques.py
+gm_ls_v8 -> camaro_1970
+lfa_v10 -> lamborghini_gallardo
+ferrari_412t2_v12 -> aventador
+ferrari_412t2_v12 -> s600

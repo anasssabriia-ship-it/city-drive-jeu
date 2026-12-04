@@ -1,0 +1,4 @@
+chaussée : <Object '/Game/Casa/Materiaux/M_102865n.M_102865n' (0x000001579845C800) Class 'MaterialInstanceConstant'>
+ok C:/dev/game/tools/trottoirs/unreal_materiaux.py
+ok C:/dev/game/tools/trottoirs/sans_collision.py
+ok C:/dev/game/tools/unreal/nanite_transparents.py

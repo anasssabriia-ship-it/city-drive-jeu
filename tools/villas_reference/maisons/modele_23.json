@@ -1,0 +1,34 @@
+{
+  "id": 23,
+  "palette": "Ocre_clair",
+  "architecture": "Aile_en_L",
+  "source_catalogue_model": 23,
+  "maison": {
+    "file": "maison_23.glb",
+    "dimensions_blender_m": [
+      16.83967938232422,
+      25.76879962921143,
+      7.98000031709671
+    ],
+    "source_translation_blender": [
+      17.851679382324217,
+      21.027599773406983,
+      0.44999998807907104
+    ],
+    "triangles": 10990
+  },
+  "portail": {
+    "file": "portail_23.glb",
+    "dimensions_blender_m": [
+      4.019998550415039,
+      0.21000003814697266,
+      2.040000021457672
+    ],
+    "source_translation_blender": [
+      19.199999809265137,
+      2.115000009536743,
+      0.18000000715255737
+    ],
+    "triangles": 344
+  }
+}

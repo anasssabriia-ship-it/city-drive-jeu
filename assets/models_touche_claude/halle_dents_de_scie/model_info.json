@@ -1,0 +1,220 @@
+{
+  "model": "halle_dents_de_scie",
+  "dimensions_metres": {
+    "width": 17.369999885559082,
+    "length": 64.27999937534332,
+    "height": 12.479999542236328
+  },
+  "views": {
+    "direction": [
+      0.4,
+      -1,
+      0.1
+    ],
+    "detail": [
+      0,
+      0,
+      7.1
+    ],
+    "detail_width": 21
+  },
+  "description": "Nouvelle halle V3 silhouette dabord, facade V2.3 : neuf dents de toiture, avant-corps en retrait, bandeau de sept vitrages releves, cheminee, pilastres et porte laterale a fentes.",
+  "vertices": 23320,
+  "triangles": 40992,
+  "geometry_groups": [
+    "Planchers",
+    "Murs",
+    "Bandeaux",
+    "Encadrement_avant",
+    "Angles_avant",
+    "Toiture_avant",
+    "Cheminee",
+    "Soubassements",
+    "Toiture_dents_de_scie",
+    "Rives_dents",
+    "Tympans_dents",
+    "Faitages",
+    "Gouttieres",
+    "Pilastres",
+    "Nez_bandeau",
+    "Joints_tympans",
+    "Vitrages_avant",
+    "Huisseries",
+    "Portes",
+    "Vitrages_portes",
+    "Cadres_portes",
+    "Poignees",
+    "Seuils",
+    "Capots"
+  ],
+  "ray_checks": [
+    {
+      "name": "W01_percee",
+      "origin": [
+        -6.118001937866211,
+        -1,
+        7.6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.6,
+      "hit": false
+    },
+    {
+      "name": "W02_percee",
+      "origin": [
+        -4.438001871109009,
+        -1,
+        7.6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.6,
+      "hit": false
+    },
+    {
+      "name": "W03_percee",
+      "origin": [
+        -2.170521914958954,
+        -1,
+        7.6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.6,
+      "hit": false
+    },
+    {
+      "name": "W04_percee",
+      "origin": [
+        -0.2676376700401306,
+        -1,
+        7.6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.6,
+      "hit": false
+    },
+    {
+      "name": "W05_percee",
+      "origin": [
+        2.0469170212745667,
+        -1,
+        7.6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.6,
+      "hit": false
+    },
+    {
+      "name": "W06_percee",
+      "origin": [
+        3.8290889263153076,
+        -1,
+        7.6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.6,
+      "hit": false
+    },
+    {
+      "name": "W07_percee",
+      "origin": [
+        6.111405849456787,
+        -1,
+        7.6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.6,
+      "hit": false
+    },
+    {
+      "name": "D01_ouverture",
+      "origin": [
+        9.2,
+        26.325,
+        2.2
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "length": 1.6,
+      "hit": false
+    },
+    {
+      "name": "mur_longitudinal_plein",
+      "origin": [
+        9.2,
+        10.0,
+        2.2
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "length": 1.6,
+      "hit": true
+    },
+    {
+      "name": "mur_avant_plein",
+      "origin": [
+        0,
+        -1,
+        2.5
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.6,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image.",
+  "pipeline": "V3 silhouette + V2.3 facade (Claude-derived method)",
+  "stage": "final",
+  "bounds_blender": {
+    "min": [
+      -8.600000381469727,
+      -0.5149999856948853,
+      0.0
+    ],
+    "max": [
+      8.769999504089355,
+      63.76499938964844,
+      12.479999542236328
+    ]
+  },
+  "glb": "halle_dents_de_scie_v3.glb",
+  "window_count": 7,
+  "roof_bays": 9
+}

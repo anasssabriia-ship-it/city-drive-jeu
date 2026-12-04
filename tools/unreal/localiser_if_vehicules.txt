@@ -1,0 +1,15 @@
+== VehicleImperfection : 1 If sur 126 expressions
+   If MaterialExpressionIf_0 : entrees ['A', 'B', 'A > B', 'A == B', 'A < B']
+      A : propriete a illisible
+      B : propriete b illisible
+      if_type : non expose
+      a_type : non expose
+   MaterialExpressionIf_0 sorties : ['']
+== VehicleEmissive : 0 If sur 292 expressions
+== DynamicVehicleDamage : 1 If sur 340 expressions
+   If MaterialExpressionIf_0 : entrees ['A', 'B', 'A > B', 'A == B', 'A < B']
+      A : propriete a illisible
+      B : propriete b illisible
+      if_type : non expose
+      a_type : non expose
+   MaterialExpressionIf_0 sorties : ['']

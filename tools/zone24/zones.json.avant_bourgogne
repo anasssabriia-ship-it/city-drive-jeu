@@ -1,0 +1,4 @@
+[
+ {"nom": "zone24", "json": "comparaisons/zone24_20261125/zone24.json", "assets": "assets/zone24", "comparaisons": "comparaisons/zone24_20261125"},
+ {"nom": "zone29", "json": "comparaisons/zone29_20261125/zone29.json", "assets": "assets/zone29", "comparaisons": "comparaisons/zone29_20261125"}
+]

@@ -1,0 +1,110 @@
+{
+  "model": "ilot_residentiel_chantier_v2_3",
+  "dimensions_metres": [
+    60.8,
+    20.5,
+    31.4
+  ],
+  "views": {
+    "direction": [
+      0.5,
+      -1.8,
+      0.3
+    ],
+    "detail": [
+      49,
+      -1,
+      18
+    ],
+    "detail_width": 22
+  },
+  "description": "Urban apartment frontage and open construction site, V2. Three individually articulated weathered residential blocks with actual window cavities, shutters, projecting balconies, rounded glazed corner, laundry, AC units and shops/awnings. Adjacent construction has complete concrete slabs/columns/beams, partial brick infill, props, brick pallets, cement sacks, lattice hoists, trussed working platform, scaffold/ladder, rubble and source-textured hoarding/project panels. Hidden elevations and dimensions estimated from one frontal reference; glazing opaque with local photo textures, no complete apartment interiors.",
+  "vertices": 93908,
+  "triangles": 144018,
+  "geometry_groups": [
+    "Vitrages",
+    "Huisseries",
+    "Appuis",
+    "Balcons",
+    "Garde_corps",
+    "Volets",
+    "Linge",
+    "Murs",
+    "Rideaux_commerces",
+    "Planchers",
+    "Toitures",
+    "Acroteres",
+    "Reseaux",
+    "Climatisations",
+    "Retours_balcons",
+    "Panneaux_gradins",
+    "Grilles_commerces",
+    "Vitrages_courbes",
+    "Cadres_courbes",
+    "Bandeaux_courbes",
+    "Aerations",
+    "Terrasse_superieure",
+    "Enseignes",
+    "Devantures",
+    "Stores",
+    "Dalles_chantier",
+    "Poutres_chantier",
+    "Poteaux_chantier",
+    "Briques_chantier",
+    "Etais",
+    "Couronnement_chantier",
+    "Materiaux_chantier",
+    "Briques_stockees",
+    "Sacs_ciment",
+    "Plateforme_chantier",
+    "Treillis_plateforme",
+    "Securite_plateforme",
+    "Mats_levage",
+    "Mecanismes",
+    "Echafaudage",
+    "Echelles",
+    "Palissade",
+    "Graffitis",
+    "Panneaux",
+    "Gravats",
+    "Fissures",
+    "Patine_locale",
+    "Joints_coffrage",
+    "Sangles_palettes",
+    "Socle",
+    "Joints_sol"
+  ],
+  "ray_checks": [
+    {
+      "name": "fenetre_blanche_percee",
+      "origin": [
+        14.626178010471204,
+        -2,
+        7.05675392670157
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 3,
+      "hit": false
+    },
+    {
+      "name": "mur_blanc_solide",
+      "origin": [
+        15.98324607329843,
+        -2,
+        7.05675392670157
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 3,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

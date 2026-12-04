@@ -1,0 +1,9 @@
+SM_bordures_larges_b_0_0 nanite=True mats=['/Game/Casa/Materiaux/M_ihuu3v.M_ihuu3v']
+SM_bordures_larges_b_0__1 nanite=True mats=['/Game/Casa/Materiaux/M_ihuu3v.M_ihuu3v']
+SM_bordures_larges_b_0__2 nanite=True mats=['/Game/Casa/Materiaux/M_ihuu3v.M_ihuu3v']
+SM_bordures_larges_b_0__3 nanite=True mats=['/Game/Casa/Materiaux/M_ihuu3v.M_ihuu3v']
+SM_bordures_larges_b_0__4 nanite=True mats=['/Game/Casa/Materiaux/M_ihuu3v.M_ihuu3v']
+SM_bordures_larges_b_0__5 nanite=True mats=['/Game/Casa/Materiaux/M_ihuu3v.M_ihuu3v']
+SM_bordures_mr_bordures_0_0 nanite=True mats=['/Game/Casa/Materiaux/M_MR_Caniveau.M_MR_Caniveau']
+total 85
+nanite usage True

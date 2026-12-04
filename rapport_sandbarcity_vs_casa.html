@@ -1,0 +1,1612 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SandbarCity vs Casa — Étude Forensique Interactive &amp; Animée (UE 5.8)</title>
+<style>
+  :root {
+    --bg: #070a12;
+    --bg2: #0d1220;
+    --card: rgba(16, 23, 41, 0.72);
+    --card-border: rgba(148, 163, 184, 0.14);
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --coral: #ff5e4d;
+    --sunset: #ff9f43;
+    --cyan: #00e5ff;
+    --violet: #a855f7;
+    --green: #10b981;
+    --amber: #f59e0b;
+    --red: #f43f5e;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+    overflow-x: hidden;
+  }
+  /* Animated ambient background */
+  .bg-glow {
+    position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(circle at 15% 15%, rgba(255, 94, 77, 0.13), transparent 42%),
+      radial-gradient(circle at 85% 20%, rgba(0, 229, 255, 0.11), transparent 40%),
+      radial-gradient(circle at 50% 85%, rgba(168, 85, 247, 0.10), transparent 45%);
+    animation: bgShift 18s ease-in-out infinite alternate;
+  }
+  @keyframes bgShift {
+    0% { transform: scale(1) translate(0, 0); }
+    100% { transform: scale(1.06) translate(-1.5%, 1.5%); }
+  }
+
+  /* Sticky glass nav */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    backdrop-filter: blur(16px);
+    background: rgba(7, 10, 18, 0.78);
+    border-bottom: 1px solid var(--card-border);
+    padding: 12px 28px;
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  }
+  .brand {
+    font-weight: 800; font-size: 1.05rem; letter-spacing: 0.4px;
+    background: linear-gradient(90deg, var(--coral), var(--sunset), var(--cyan));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .nav-links { display: flex; gap: 8px; flex-wrap: wrap; }
+  .nav-links a {
+    color: var(--muted); text-decoration: none; font-size: 0.84rem; font-weight: 600;
+    padding: 6px 12px; border-radius: 999px; transition: all 0.25s;
+    border: 1px solid transparent;
+  }
+  .nav-links a:hover { color: #fff; background: rgba(255,255,255,0.06); border-color: var(--card-border); }
+
+  .container { max-width: 1360px; margin: 0 auto; padding: 32px 24px 80px; }
+
+  /* Hero */
+  .hero {
+    position: relative; padding: 56px 36px; border-radius: 26px;
+    background: linear-gradient(135deg, rgba(20, 29, 54, 0.85), rgba(10, 15, 29, 0.92));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    overflow: hidden; margin-bottom: 36px;
+    box-shadow: 0 24px 80px rgba(0,0,0,0.55);
+  }
+  .hero::before {
+    content: ""; position: absolute; top: -120px; right: -120px; width: 420px; height: 420px;
+    background: radial-gradient(circle, rgba(255,94,77,0.28), transparent 65%);
+    animation: pulseOrb 7s ease-in-out infinite alternate;
+  }
+  .hero::after {
+    content: ""; position: absolute; bottom: -140px; left: -80px; width: 380px; height: 380px;
+    background: radial-gradient(circle, rgba(0,229,255,0.22), transparent 65%);
+    animation: pulseOrb 9s ease-in-out infinite alternate-reverse;
+  }
+  @keyframes pulseOrb {
+    0% { transform: scale(0.95) translate(0, 0); opacity: 0.7; }
+    100% { transform: scale(1.18) translate(16px, -12px); opacity: 1; }
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 14px; border-radius: 999px; font-size: 0.78rem; font-weight: 700;
+    background: rgba(0, 229, 255, 0.12); color: var(--cyan);
+    border: 1px solid rgba(0, 229, 255, 0.3); margin-bottom: 16px;
+  }
+  .pulse-dot {
+    width: 8px; height: 8px; border-radius: 50%; background: var(--cyan);
+    box-shadow: 0 0 10px var(--cyan); animation: blink 1.6s infinite;
+  }
+  @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  h1 {
+    font-size: clamp(2rem, 4vw, 3.1rem); font-weight: 900; line-height: 1.12;
+    margin-bottom: 14px; position: relative; z-index: 1;
+  }
+  .grad-text {
+    background: linear-gradient(90deg, #fff 0%, var(--sunset) 45%, var(--coral) 72%, var(--cyan) 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .hero-sub {
+    color: var(--muted); max-width: 860px; font-size: 1.03rem; position: relative; z-index: 1;
+    margin-bottom: 28px;
+  }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+    gap: 14px; position: relative; z-index: 1;
+  }
+  .kpi {
+    background: rgba(8, 12, 24, 0.7); border: 1px solid var(--card-border);
+    border-radius: 16px; padding: 16px 18px;
+    transition: transform 0.25s, border-color 0.25s;
+  }
+  .kpi:hover { transform: translateY(-4px); border-color: rgba(0, 229, 255, 0.45); }
+  .kpi-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.8px; color: var(--muted); }
+  .kpi-val { font-size: 1.75rem; font-weight: 800; margin: 4px 0; color: #fff; }
+  .kpi-sub { font-size: 0.78rem; color: var(--cyan); }
+  .kpi.warn .kpi-sub { color: var(--coral); }
+  .kpi.ok .kpi-sub { color: var(--green); }
+
+  /* Section Headers */
+  section { margin-top: 56px; }
+  .sec-head {
+    display: flex; align-items: flex-end; justify-content: space-between;
+    flex-wrap: wrap; gap: 12px; margin-bottom: 22px;
+    border-bottom: 1px solid var(--card-border); padding-bottom: 12px;
+  }
+  .sec-title { font-size: 1.55rem; font-weight: 800; display: flex; align-items: center; gap: 10px; }
+  .sec-tag {
+    font-size: 0.72rem; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+    background: rgba(255, 94, 77, 0.15); color: var(--coral); border: 1px solid rgba(255, 94, 77, 0.35);
+    text-transform: uppercase; letter-spacing: 0.7px;
+  }
+  .sec-desc { color: var(--muted); font-size: 0.92rem; max-width: 780px; }
+
+  /* Cards & Grids */
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 20px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 18px; }
+  .card {
+    background: var(--card); border: 1px solid var(--card-border);
+    border-radius: 20px; padding: 22px; backdrop-filter: blur(12px);
+    transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+  }
+  .card:hover { border-color: rgba(148, 163, 184, 0.32); box-shadow: 0 12px 36px rgba(0,0,0,0.35); }
+  .card h3 { font-size: 1.08rem; font-weight: 700; margin-bottom: 10px; color: #fff; }
+
+  /* Canvas Wrappers */
+  .sim-panel {
+    background: rgba(8, 12, 22, 0.9); border: 1px solid rgba(0, 229, 255, 0.22);
+    border-radius: 22px; padding: 20px; overflow: hidden;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.45);
+  }
+  .sim-toolbar {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+    margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--card-border);
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 8px; }
+  button.ctrl {
+    background: rgba(255,255,255,0.06); color: var(--text); border: 1px solid var(--card-border);
+    padding: 7px 13px; border-radius: 10px; font-size: 0.8rem; font-weight: 600;
+    cursor: pointer; transition: all 0.2s;
+  }
+  button.ctrl:hover { background: rgba(255,255,255,0.12); }
+  button.ctrl.active {
+    background: rgba(0, 229, 255, 0.18); border-color: var(--cyan); color: var(--cyan);
+    box-shadow: 0 0 16px rgba(0, 229, 255, 0.2);
+  }
+  button.ctrl.danger.active {
+    background: rgba(244, 63, 94, 0.2); border-color: var(--red); color: #fda4af;
+  }
+  .slider-wrap { display: flex; align-items: center; gap: 10px; font-size: 0.8rem; color: var(--muted); }
+  input[type=range] { accent-color: var(--coral); cursor: pointer; }
+  canvas.live {
+    width: 100%; height: 420px; display: block; border-radius: 14px;
+    background: #060911; border: 1px solid rgba(255,255,255,0.06);
+  }
+  .sim-legend {
+    display: flex; flex-wrap: wrap; gap: 16px; margin-top: 12px; font-size: 0.78rem; color: var(--muted);
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+  /* Badges */
+  .badge {
+    display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 0.7rem;
+    font-weight: 800; letter-spacing: 0.4px; text-transform: uppercase;
+  }
+  .b-miss { background: rgba(244, 63, 94, 0.18); color: #fda4af; border: 1px solid rgba(244, 63, 94, 0.45); }
+  .b-part { background: rgba(245, 158, 11, 0.18); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.45); }
+  .b-casa { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.45); }
+  .b-lic { background: rgba(148, 163, 184, 0.14); color: #cbd5e1; border: 1px solid rgba(148, 163, 184, 0.28); }
+  .b-p0 { background: linear-gradient(90deg, var(--red), var(--coral)); color: #fff; }
+  .b-p1 { background: linear-gradient(90deg, var(--sunset), var(--amber)); color: #111; }
+  .b-p2 { background: rgba(0, 229, 255, 0.2); color: var(--cyan); border: 1px solid var(--cyan); }
+
+  /* Progress Bars */
+  .bar-row { margin-bottom: 13px; }
+  .bar-meta { display: flex; justify-content: space-between; font-size: 0.82rem; margin-bottom: 4px; }
+  .bar-track {
+    height: 10px; background: rgba(255,255,255,0.06); border-radius: 999px; overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%; border-radius: 999px; width: 0;
+    transition: width 1.3s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  /* Filterable Explorer */
+  .explorer-controls {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+    margin-bottom: 18px;
+  }
+  .tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tab {
+    padding: 8px 14px; border-radius: 12px; font-size: 0.82rem; font-weight: 700;
+    background: rgba(255,255,255,0.05); color: var(--muted); border: 1px solid var(--card-border);
+    cursor: pointer; transition: all 0.2s;
+  }
+  .tab:hover { color: #fff; }
+  .tab.active {
+    background: linear-gradient(135deg, rgba(255,94,77,0.24), rgba(0,229,255,0.2));
+    color: #fff; border-color: rgba(255, 159, 67, 0.6);
+  }
+  .search-box {
+    display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
+  }
+  .search-box input {
+    background: rgba(15, 23, 42, 0.9); border: 1px solid var(--card-border);
+    color: #fff; padding: 8px 14px; border-radius: 10px; font-size: 0.85rem; width: 240px;
+    outline: none;
+  }
+  .search-box input:focus { border-color: var(--cyan); }
+  .asset-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px;
+  }
+  .asset-card {
+    background: rgba(13, 19, 35, 0.84); border: 1px solid var(--card-border);
+    border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 8px;
+    transition: transform 0.22s, border-color 0.22s;
+    animation: cardIn 0.35s ease both;
+  }
+  @keyframes cardIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  .asset-card:hover { transform: translateY(-3px); border-color: rgba(0, 229, 255, 0.4); }
+  .asset-card.miss { border-left: 3px solid var(--red); }
+  .asset-card.part { border-left: 3px solid var(--amber); }
+  .asset-card.casa { border-left: 3px solid var(--green); }
+  .asset-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .asset-title { font-weight: 700; font-size: 0.95rem; color: #fff; }
+  .asset-path { font-family: Consolas, monospace; font-size: 0.72rem; color: var(--cyan); opacity: 0.85; word-break: break-all; }
+  .asset-desc { font-size: 0.82rem; color: var(--muted); }
+  .asset-foot {
+    margin-top: auto; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.06);
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px;
+    font-size: 0.74rem; color: #cbd5e1;
+  }
+
+  /* Comparison Radar/Bars */
+  .vs-row {
+    display: grid; grid-template-columns: 185px 1fr 1fr; gap: 12px; align-items: center;
+    padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+  .vs-label { font-size: 0.84rem; font-weight: 600; color: #fff; }
+  .vs-bar-box { display: flex; align-items: center; gap: 8px; font-size: 0.78rem; }
+  .vs-track { flex: 1; height: 9px; background: rgba(255,255,255,0.07); border-radius: 999px; overflow: hidden; }
+  .vs-fill-sb { height: 100%; background: linear-gradient(90deg, var(--coral), var(--sunset)); border-radius: 999px; width: 0; transition: width 1.2s ease; }
+  .vs-fill-cs { height: 100%; background: linear-gradient(90deg, var(--cyan), var(--green)); border-radius: 999px; width: 0; transition: width 1.2s ease; }
+
+  /* Scroll Reveal */
+  .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.65s ease, transform 0.65s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* Gap Action Checklist */
+  .todo-item {
+    display: flex; gap: 14px; align-items: flex-start; padding: 14px 16px;
+    background: rgba(15, 22, 40, 0.78); border: 1px solid var(--card-border);
+    border-radius: 14px; margin-bottom: 10px; cursor: pointer; transition: all 0.2s;
+  }
+  .todo-item:hover { border-color: rgba(255, 159, 67, 0.45); }
+  .todo-item.done { opacity: 0.55; border-color: rgba(16, 185, 129, 0.4); }
+  .todo-check {
+    width: 22px; height: 22px; min-width: 22px; border-radius: 6px;
+    border: 2px solid var(--cyan); display: flex; align-items: center; justify-content: center;
+    font-size: 0.85rem; margin-top: 2px; transition: all 0.2s;
+  }
+  .todo-item.done .todo-check { background: var(--green); border-color: var(--green); color: #051; font-weight: 900; }
+
+  /* Donut SVG */
+  .donut-wrap { display: flex; align-items: center; gap: 26px; flex-wrap: wrap; justify-content: center; }
+  .donut-svg { width: 220px; height: 220px; transform: rotate(-90deg); }
+  .donut-seg { fill: none; stroke-width: 24; transition: stroke-dasharray 1.3s ease; }
+
+  @media (max-width: 760px) {
+    .grid-2 { grid-template-columns: 1fr; }
+    .vs-row { grid-template-columns: 1fr; gap: 6px; }
+    canvas.live { height: 320px; }
+  }
+</style>
+</head>
+<body>
+<div class="bg-glow"></div>
+
+<nav>
+  <div class="brand">SANDBARCITY vs CASA // AUDIT FORENSIQUE UE 5.8</div>
+  <div class="nav-links">
+    <a href="#sim-mouvements">1. Mouvements &amp; Trafic IA</a>
+    <a href="#sim-shaders">2. Shaders HLSL Live</a>
+    <a href="#empreinte">3. Poids &amp; Architecture</a>
+    <a href="#explorateur">4. Tous les Assets (vs Casa)</a>
+    <a href="#manquants">5. Ce qu'on N'A PAS dans Casa</a>
+  </div>
+</nav>
+
+<div class="container">
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-badge"><span class="pulse-dot"></span> ANALYSE BINAIRE &amp; CODE SOURCE COMPLÈTE — 100 % VÉRIFIÉE SUR DISQUE</div>
+    <h1><span class="grad-text">SandbarCity</span> décortiqué face à <span style="color:var(--cyan)">Casa</span></h1>
+    <p class="hero-sub">
+      Inspection exhaustive des <strong>1 841 fichiers</strong> de <code>SandbarCity.zip</code> (UE 5.8, Nafay 3D / ancien nom <code>GTA6_StyleGame</code>) croisée avec l'audit réel des <strong>38 385 fichiers</strong> et <strong>14 009 lignes C++</strong> de votre projet <code>C:\dev\Casa</code>.
+      Découvrez en direct les algorithmes de mouvement/trafic, les shaders HLSL extraits des <code>.uasset</code>, tous les bâtiments &amp; assets, et la liste exacte de <strong>ce qui manque dans Casa</strong>.
+    </p>
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="kpi-label">SandbarCity (Archive)</div>
+        <div class="kpi-val" data-count="2953" data-suffix=" Mo">0</div>
+        <div class="kpi-sub">1 841 fichiers · 1 map 23,6 Mo</div>
+      </div>
+      <div class="kpi ok">
+        <div class="kpi-label">Casa (Votre Projet)</div>
+        <div class="kpi-val" data-count="31660" data-suffix=" Mo">0</div>
+        <div class="kpi-sub">38 385 fichiers · World Partition</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Code C++ (Sandbar / Casa)</div>
+        <div class="kpi-val"><span data-count="2650">0</span> <span style="font-size:1rem;color:var(--muted)">vs</span> <span style="color:var(--cyan)" data-count="14009">0</span></div>
+        <div class="kpi-sub">12 classes vs 83 fichiers C++</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Packs 3D &amp; Decals</div>
+        <div class="kpi-val" data-count="117">0</div>
+        <div class="kpi-sub">66 packs Sketchfab + 51 Decals CC0</div>
+      </div>
+      <div class="kpi warn">
+        <div class="kpi-label">Absents de Casa</div>
+        <div class="kpi-val" id="kpi-missing-count" data-count="26">0</div>
+        <div class="kpi-sub">Pépites &amp; familles d'assets à importer</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 1 : SIMULATION ANIMÉE MOUVEMENTS, CONDUITE & TRAFIC -->
+  <section id="sim-mouvements" class="reveal">
+    <div class="sec-head">
+      <div>
+        <div class="sec-title">1. Simulateur Animé — Mouvements, Conduite Chaos &amp; Trafic IA <span class="sec-tag">Live 60 FPS</span></div>
+        <p class="sec-desc">
+          Reproduction interactive du cœur comportemental de SandbarCity : grille <strong>3×3 blocs (216 m × 216 m)</strong>, virages tangents en <strong>Bézier quadratique</strong>, gestionnaire de carrefours <strong>segment-à-segment 3D</strong> (<code>UCityTrafficSubsystem</code>), <code>IsExitBlocked</code>, piétons NavMesh/RVO, et courbe de braquage physique <code>MaxCorneringAccel = 1100 cm/s²</code>.
+        </p>
+      </div>
+    </div>
+
+    <div class="sim-panel">
+      <div class="sim-toolbar">
+        <div class="btn-group">
+          <button class="ctrl active" id="btn-bezier">Courbes Bézier / Hermite</button>
+          <button class="ctrl active" id="btn-conflict">Conflits Carrefour 3D</button>
+          <button class="ctrl active" id="btn-peds">Piétons NavMesh + RVO</button>
+          <button class="ctrl danger" id="btn-jam">Simuler Sortie Bloquée (IsExitBlocked)</button>
+        </div>
+        <div class="slider-wrap">
+          <span>Vitesse Joueur : <strong id="speed-readout" style="color:var(--sunset)">65 km/h</strong></span>
+          <input type="range" id="speed-slider" min="10" max="180" value="65">
+          <button class="ctrl" id="btn-handbrake">Frein à main (Grip 3.3 → 1.5)</button>
+        </div>
+      </div>
+      <canvas id="trafficCanvas" class="live"></canvas>
+      <div class="sim-legend">
+        <div class="leg-item"><span class="dot" style="background:var(--cyan)"></span> Flux simultanés non-conflictuels (Autorisé)</div>
+        <div class="leg-item"><span class="dot" style="background:var(--red)"></span> Conflit segment-segment &lt; 280 cm (Arrêt ligne)</div>
+        <div class="leg-item"><span class="dot" style="background:var(--sunset)"></span> Courbe Bézier tangente + Arc braquage <code>Sqrt()</code></div>
+        <div class="leg-item"><span class="dot" style="background:var(--green)"></span> Piétons Renderpeople/Mannequin + rayon RVO 250 cm</div>
+        <div class="leg-item"><span class="dot" style="background:var(--violet)"></span> Voiture Joueur (COM 28 cm · AV 2.2 / AR 3.3)</div>
+      </div>
+    </div>
+
+    <div class="grid-3" style="margin-top:18px;">
+      <div class="card">
+        <h3>Mouvements Joueur (À pied)</h3>
+        <span class="badge b-casa">Casa largement supérieur</span>
+        <p class="asset-desc" style="margin-top:8px;">
+          SandbarCity utilise le template UE5 ThirdPerson brut (<code>MaxWalkSpeed = 500</code>, 22 animations <code>Mannequins/Unarmed</code> : Idle, Walk 8-dir, Jog 8-dir, Jump/Fall/Land) retargeté sur MetaHuman <strong>Jesse</strong> via <code>RTG_Mannequin_to_Jesse</code>. <strong>Zéro</strong> sprint, accroupi, vault, roulade, combat ou animation d'ouverture de portière (téléportation instantanée).
+        </p>
+      </div>
+      <div class="card">
+        <h3>Physique Conduite (<code>ACityVehiclePawn</code>)</h3>
+        <span class="badge b-miss">2 formules absentes de Casa</span>
+        <p class="asset-desc" style="margin-top:8px;">
+          Châssis squelettique caché (<code>SK_CarChassis</code>) + carrosserie/roues StaticMesh splitées. <strong>Points forts à reprendre :</strong> braquage bridé par <code>MaxCorneringAccel = 1100 cm/s²</code> avec compensation <code>Sqrt()</code>, grip asymétrique <code>AV 2.2 / AR 3.3</code> chutant à <code>1.5</code> au frein à main, COM abaissé à <code>28 cm</code>, et retournement auto caméra à 180° en marche arrière.
+        </p>
+      </div>
+      <div class="card">
+        <h3>IA Trafic &amp; Piétons</h3>
+        <span class="badge b-part">Complémentaire à Casa</span>
+        <p class="asset-desc" style="margin-top:8px;">
+          Toutes les voitures IA sont des Chaos Pawns physiques (max 12 voitures autour du joueur) avec connecteurs Bézier/Hermite et conflits 3D <strong>multi-flux simultanés</strong> (<code>MaxGreenTime=9s</code>, <code>PriorityAfter=5s</code>, <code>IsExitBlocked</code>). Les 40 piétons utilisent NavMesh + RVO + récupération active hors-NavMesh, mais sans panique ni ragdoll.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2 : LABORATOIRE SHADERS HLSL LIVE -->
+  <section id="sim-shaders" class="reveal">
+    <div class="sec-head">
+      <div>
+        <div class="sec-title">2. Laboratoire Interactif — Shaders HLSL Extraits des <code>.uasset</code> <span class="sec-tag">Démo Temps Réel</span></div>
+        <p class="sec-desc">
+          L'arme secrète de SandbarCity : des nœuds <code>MaterialExpressionCustom</code> HLSL compilés sous <strong>UE 5.8 Substrate</strong>. Interagissez avec la souris et les curseurs ci-dessous pour tester les algorithmes exacts extraits de <code>M_City_Glass_Window</code>, <code>M_City_MasterSurface</code> et <code>M_City_WetAsphalt</code>.
+        </p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <!-- Demo A : Interior Mapping 3D -->
+      <div class="sim-panel">
+        <div class="sim-toolbar">
+          <div>
+            <strong style="color:#fff">A. Interior Mapping 3D Analytique</strong>
+            <div style="font-size:0.75rem;color:var(--cyan)">M_City_Glass_Window.uasset · 0 octet de texture · Bougez la souris !</div>
+          </div>
+          <span class="badge b-miss">Absent des 1 790 bât. Casa</span>
+        </div>
+        <canvas id="interiorCanvas" class="live" style="height:310px;cursor:crosshair"></canvas>
+        <div class="sim-toolbar" style="margin-top:12px;margin-bottom:0;border-bottom:none;padding-bottom:0;">
+          <div class="slider-wrap">
+            <span>Profondeur <code>RoomDepth</code></span>
+            <input type="range" id="room-depth" min="30" max="180" value="95">
+          </div>
+          <div class="slider-wrap">
+            <span>Taux allumé (70 %)</span>
+            <input type="range" id="room-lit" min="15" max="95" value="70">
+          </div>
+        </div>
+      </div>
+
+      <!-- Demo B : Wet Asphalt + Gutter Puddles + Wall Grime -->
+      <div class="sim-panel">
+        <div class="sim-toolbar">
+          <div>
+            <strong style="color:#fff">B. Flaques Caniveau, Ornières &amp; Grime Pied de Mur</strong>
+            <div style="font-size:0.75rem;color:var(--sunset)">M_City_WetAsphalt + M_City_MasterSurface (wallBase)</div>
+          </div>
+          <span class="badge b-part">Ornières &amp; wallBase absents</span>
+        </div>
+        <canvas id="surfaceCanvas" class="live" style="height:310px;"></canvas>
+        <div class="sim-toolbar" style="margin-top:12px;margin-bottom:0;border-bottom:none;padding-bottom:0;">
+          <div class="slider-wrap">
+            <span>Flaques Caniveau</span>
+            <input type="range" id="puddle-amt" min="0" max="100" value="72">
+          </div>
+          <div class="slider-wrap">
+            <span>Grime Pied de Mur</span>
+            <input type="range" id="grime-amt" min="0" max="100" value="75">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3 : EMPREINTE DISQUE & ARCHITECTURE COMPARÉE -->
+  <section id="empreinte" class="reveal">
+    <div class="sec-head">
+      <div>
+        <div class="sec-title">3. Anatomie Disque &amp; Match Technique : SandbarCity vs Casa</div>
+        <p class="sec-desc">
+          Pourquoi SandbarCity pèse <strong>2,95 Go</strong> pour seulement 9 pâtés de maisons, alors que toute son intelligence (C++ + 102 Shaders + 51 Decals) pèse à peine <strong>11,2 Mo</strong>.
+        </p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <!-- Donut + Bars SandbarCity -->
+      <div class="card">
+        <h3>Répartition Exacte des 2 953 Mo de SandbarCity</h3>
+        <div class="donut-wrap" style="margin-top:14px;">
+          <svg class="donut-svg" viewBox="0 0 200 200" id="donutSvg">
+            <circle cx="100" cy="100" r="76" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="24"></circle>
+          </svg>
+          <div style="flex:1;min-width:220px;" id="diskBars"></div>
+        </div>
+        <p style="font-size:0.8rem;color:var(--muted);margin-top:12px;">
+          <strong style="color:var(--coral)">Choc forensique :</strong> <strong>60,7 %</strong> du zip (1,79 Go) est englouti par <em>un seul MetaHuman</em> (visage 590 Mo, textures 8K) et <em>5 piétons Renderpeople</em> (normal maps 87–108 Mo pièce). Les 66 packs Sketchfab + 51 decals + 102 matériaux + tout le C++ ne pèsent que <strong>374 Mo</strong> !
+        </p>
+      </div>
+
+      <!-- Head-to-head comparison -->
+      <div class="card">
+        <h3>Score Comparatif Multi-Axes (SandbarCity <span style="color:var(--coral)">■</span> vs Casa <span style="color:var(--cyan)">■</span>)</h3>
+        <div id="vsChart" style="margin-top:12px;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4 : EXPLORATEUR EXHAUSTIF DE TOUT CE QUI EXISTE DANS SANDBARCITY -->
+  <section id="explorateur" class="reveal">
+    <div class="sec-head">
+      <div>
+        <div class="sec-title">4. Inventaire Exhaustif de SandbarCity (Comparé à Casa)</div>
+        <p class="sec-desc">
+          Chaque système de mouvement, bâtiment, véhicule, bateau, prop, végétation, decal et shader présent dans <code>SandbarCity.zip</code>, confronté directement à l'audit réel de <code>C:\dev\Casa</code>.
+        </p>
+      </div>
+    </div>
+
+    <div class="explorer-controls">
+      <div class="tabs" id="catTabs">
+        <button class="tab active" data-cat="all">Tout (37)</button>
+        <button class="tab" data-cat="mouvements">Mouvements &amp; IA</button>
+        <button class="tab" data-cat="batiments">Bâtiments &amp; Ville</button>
+        <button class="tab" data-cat="vehicules">Véhicules &amp; Bateaux</button>
+        <button class="tab" data-cat="props">Props &amp; Mobilier</button>
+        <button class="tab" data-cat="decals">Végétation &amp; Decals</button>
+        <button class="tab" data-cat="rendu">Shaders &amp; Rendu UE 5.8</button>
+      </div>
+      <div class="search-box">
+        <button class="ctrl danger" id="btn-only-missing">Filtrer : Uniquement ABSENTS de Casa</button>
+        <input type="text" id="assetSearch" placeholder="Rechercher (yacht, decal, HVAC...)">
+      </div>
+    </div>
+
+    <div class="asset-grid" id="assetGrid"></div>
+  </section>
+
+  <!-- SECTION 5 : PLAN D'ACTION — CE QU'ON N'A PAS DANS CASA -->
+  <section id="manquants" class="reveal">
+    <div class="sec-head">
+      <div>
+        <div class="sec-title">5. Feuille de Route — Ce qu'on N'A PAS dans Casa &amp; Pépites à Importer <span class="sec-tag">RTX 3070 Ready</span></div>
+        <p class="sec-desc">
+          Synthèse actionnable classée par priorité (cliquez sur une ligne pour la cocher). Toutes les recommandations respectent les licences (<strong>CC0</strong> / <strong>CC BY 4.0 avec attribution</strong> / code &amp; shaders originaux) et votre budget performance RTX 3070.
+        </p>
+      </div>
+    </div>
+
+    <div class="btn-group" style="margin-bottom:16px;" id="prioFilters">
+      <button class="ctrl active" data-prio="all">Toutes priorités</button>
+      <button class="ctrl" data-prio="P0">P0 — Impact Visuel Immédiat (&lt; 10 Mo)</button>
+      <button class="ctrl" data-prio="P1">P1 — Assets &amp; Vie Urbaine Manquants</button>
+      <button class="ctrl" data-prio="P2">P2 — Physique Conduite, Trafic &amp; UE 5.8</button>
+    </div>
+
+    <div id="todoList"></div>
+  </section>
+</div>
+
+<script>
+// ===================== 1. DATA: EXHAUSTIVE SANDBARCITY VS CASA =====================
+const DISK_DATA = [
+  { name: "MetaHuman Jesse + Common", mb: 1270.7, pct: 43.0, color: "#f43f5e" },
+  { name: "5 Scans Renderpeople (Piétons)", mb: 523.3, pct: 17.7, color: "#ff5e4d" },
+  { name: "66 Packs Sketchfab (9 autos, 4 bateaux, props)", mb: 363.1, pct: 12.3, color: "#ff9f43" },
+  { name: "8 City/Props (Hydrant, Barrier, Signal...)", mb: 238.7, pct: 8.1, color: "#f59e0b" },
+  { name: "3 City/Buildings (OldRes, Blackfriars, Atlanta)", mb: 182.8, pct: 6.2, color: "#a855f7" },
+  { name: "Textures Poly Haven 2K/4K + Mannequins", mb: 196.6, pct: 6.7, color: "#3b82f6" },
+  { name: "Map + 51 Decals + 102 Shaders + C++ (Cœur!)", mb: 36.2, pct: 1.2, color: "#00e5ff" },
+];
+
+const VS_SCORES = [
+  { label: "Échelle Monde & Streaming", sb: 18, cs: 96, sbTxt: "216m × 216m (Monolithique)", csTxt: "Casablanca OSM + World Partition" },
+  { label: "Mouvements Joueur & Combat", sb: 22, cs: 95, sbTxt: "Template ThirdPerson (22 anims)", csTxt: "GASP Mocap + Vault/Roll + Combat" },
+  { label: "Audio, Moteurs & Ambiance", sb: 8, cs: 94, sbTxt: "1 seul WAV moteur (104 Ko)", csTxt: "458 SoundWaves + MetaSounds + Foley" },
+  { label: "Physique Conduite Chaos", sb: 90, cs: 82, sbTxt: "COM 28cm + CorneringAccel Sqrt()", csTxt: "Fiches JSON + Dégâts + Portières IK" },
+  { label: "IA Carrefours & Courbes", sb: 92, cs: 78, sbTxt: "Conflits 3D multi-flux + Bézier", csTxt: "IDM cinématique sur vrai réseau OSM" },
+  { label: "Micro-Détails Urbains & Decals", sb: 89, cs: 45, sbTxt: "579 Decals CC0 + Toits + Bateaux", csTxt: "Kit rue marocain, 0 bateau, 1 decal" },
+  { label: "Shaders HLSL Procéduraux", sb: 94, cs: 68, sbTxt: "InteriorMap 0-Tex + Grime + Flaques", csTxt: "Asphalte V11 SD + Ripples pluie" },
+  { label: "Budget GPU / Optimisation VRAM", sb: 32, cs: 88, sbTxt: "HWRT + SMRT 16×8 + Tex 100 Mo", csTxt: "Lumen SDF + TSR + PSO (RTX 3070)" },
+];
+
+const ASSETS = [
+  // MOUVEMENTS & IA
+  {
+    cat: "mouvements", status: "miss", lic: "C++ Original", mb: "24 Ko",
+    title: "Limiteur Braquage Vitesse (MaxCorneringAccel + Sqrt)",
+    path: "Source/Vehicles/CityVehiclePawn.cpp (L581-624)",
+    desc: "Calcule l'angle max via atan(Wheelbase × 1100 / v²) et applique Sqrt() pour compenser le carré interne de Chaos. Garantit une direction chirurgicale à haute vitesse.",
+    casa: "ABSENT — Casa lisse le volant par filtre temporel (VolantApplique), sans borne physique d'accélération latérale ni compensation Sqrt()."
+  },
+  {
+    cat: "mouvements", status: "miss", lic: "C++ Original", mb: "24 Ko",
+    title: "Grip Asymétrique AV/AR + Chute Frein à Main + COM 28 cm",
+    path: "Source/Vehicles/CityVehiclePawn.cpp (L489-531)",
+    desc: "FrontTyreGrip=2.2, RearTyreGrip=3.3 (arrière planté) basculant en live à HandbrakeRearGrip=1.5 pour drifter, avec centre de gravité abaissé à 28 cm (COMNudge).",
+    casa: "ABSENT — Casa gère suspensions/barres anti-roulis via fiches JSON, mais ne modifie pas dynamiquement le friction multiplier arrière au frein à main."
+  },
+  {
+    cat: "mouvements", status: "miss", lic: "C++ Original", mb: "24 Ko",
+    title: "Caméra Auto-Retournement 180° en Marche Arrière",
+    path: "Source/Vehicles/CityVehiclePawn.cpp (L666-671)",
+    desc: "Après 2 s sans mouvement souris, la caméra se recentre derrière la voiture, ou bascule automatiquement à +180° dès que la vitesse passe sous -150 cm/s.",
+    casa: "PARTIEL/ABSENT — Casa dispose de la vue arrière manuelle (touche C / clic molette), mais pas du basculement automatique en marche arrière."
+  },
+  {
+    cat: "mouvements", status: "miss", lic: "C++ Original", mb: "28 Ko",
+    title: "Solveur Carrefours 3D Multi-Flux + IsExitBlocked",
+    path: "Source/Traffic/CityTrafficSubsystem.cpp + DriverComponent.cpp",
+    desc: "Teste l'intersection segment-à-segment 3D (< 280 cm) entre courbes de Bézier : deux flux qui ne se croisent pas passent ensemble ! Empêche d'entrer si la sortie est bouchée.",
+    casa: "ABSENT — CasaCirculation utilise une réservation simple par nœud + feux, sans test géométrique multi-flux simultanés ni garde-fou IsExitBlocked."
+  },
+  {
+    cat: "mouvements", status: "miss", lic: "C++ Original", mb: "23 Ko",
+    title: "Trafic IA 100 % Physique Chaos + Courbes Bézier/Hermite",
+    path: "Source/Traffic/CityTrafficDriverComponent.cpp",
+    desc: "Chaque voiture IA est un ACityVehiclePawn Chaos réel suivant des arcs de Bézier quadratiques aux virages, Hermite en S aux insertions, et un freinage anticipé par courbure.",
+    casa: "DIFFÉRENT — Casa utilise un trafic cinématique léger (indispensable pour 100+ voitures sur toute Casablanca) avec conversion Chaos au vol."
+  },
+  {
+    cat: "mouvements", status: "part", lic: "C++ Original", mb: "12 Ko",
+    title: "Piétons NavMesh + RVO + Retour Actif Hors-NavMesh",
+    path: "Source/Traffic/CityPedestrian.cpp (L170-205)",
+    desc: "Si un piéton est poussé hors trottoir, il projette au sol (Z ± 45 cm, évitant les toits de voitures) et marche activement pour regagner le NavMesh.",
+    casa: "PARTIEL — CasaPietons a la réaction aux voitures (ZoneHeurtPietons) et foule riche, mais ce mécanisme de retour autonome hors-NavMesh est bon à noter."
+  },
+  {
+    cat: "mouvements", status: "casa", lic: "UE5 / MetaHuman", mb: "1 360 Mo",
+    title: "Locomotion Joueur + MetaHuman Jesse (22 anims Unarmed)",
+    path: "Content/Characters/Mannequins/Anims + MetaHumans/Jesse",
+    desc: "Idle, Walk 8-dir, Jog 8-dir, Jump/Fall/Land retargetés sur Jesse. Entrée voiture = téléportation + HiddenInGame. Zéro combat, zéro parkour.",
+    casa: "CASA SUPÉRIEUR — GASP Motion Matching, Vault/Hurdle/Roll, Combat mêlée complet, entrée voiture animée avec portières + IK poignées/volant + MetaHuman Kellan."
+  },
+  {
+    cat: "mouvements", status: "casa", lic: "Renderpeople", mb: "523 Mo",
+    title: "5 Scans Piétons Rigged (Carla, Claudia, Eric, Nathan, Sophia)",
+    path: "Content/City/People/*",
+    desc: "5 humains scannés photo-réalistes avec 2 cycles walk/idle (SingleNode) mais textures non optimisées (normal maps de 87 à 108 Mo chacune).",
+    casa: "CASA SUPÉRIEUR — Casa embarque déjà les foules complètes CitySample (Crowd/Character + Crowd/VAT, 5,9 Go, dizaines de variations optimisées)."
+  },
+
+  // BÂTIMENTS & ARCHITECTURE
+  {
+    cat: "batiments", status: "miss", lic: "Procédural UE5", mb: "2,04 Mo",
+    title: "Autoroute Surélevée Modulaire (28 Meshes + Bretelles)",
+    path: "Content/City/Highway/SM_Hwy_*",
+    desc: "Kit complet : tabliers (Deck), piliers (Piers), bretelles d'accès/sortie (RampRoad/Walls/Slabs/Parapets), glissières, lampadaires autoroutiers et portiques verts.",
+    casa: "ABSENT — Aucun kit d'autoroute surélevée / échangeur à bretelles modulaire dédié de ce type dans Casa."
+  },
+  {
+    cat: "batiments", status: "miss", lic: "CC BY 4.0", mb: "35,4 Mo",
+    title: "Kit Complet d'Équipements de Toitures (6 Modèles + RoofVentKit)",
+    path: "Content/Sketchfab/Roof + RoofVentKit + HVAC + IndustrialAC + Condenser + SatDish",
+    desc: "Grosses centrales HVAC, IndustrialAC, condenseurs, gaines/cheminées de ventilation (VentChimney, VentUnitC) et antennes paraboliques (SatDish) pour meubler les toits-terrasses.",
+    casa: "ABSENT (Toits) — Casa a SM_clim mural en façade, mais manque d'un kit complet d'extracteurs, cheminées HVAC, unités industrielles et paraboles sur les toits-terrasses."
+  },
+  {
+    cat: "batiments", status: "miss", lic: "CC BY 4.0", mb: "182,8 Mo",
+    title: "Tours & Immeubles avec Lobbies Vitrés Détaillés (3 Hero Bldgs)",
+    path: "Content/City/Buildings/AtlantaOffice + Blackfriars + OldResidential",
+    desc: "Immeubles complets avec halls d'entrée modélisés (rideaux, sols, stores, mobilier, panneaux publicitaires, unité de maintenance en toiture).",
+    casa: "PARTIEL — Casa a 1 790 bâtiments OSM + kits CitySample CH, mais très peu de lobbies rez-de-chaussée transparents et aménagés."
+  },
+  {
+    cat: "batiments", status: "miss", lic: "Procédural UE5", mb: "0,49 Mo",
+    title: "Front de Mer : Épis Rocheux (Groynes), Promenade & Sable Mouillé",
+    path: "Content/City/Island/SM_Island_Groynes + BeachWalk + BeachWet",
+    desc: "Transition côte réaliste : digues/épis perpendiculaires dans l'eau, promenade piétonne avec bordure dédiée, et bande de sable mouillé sombre à la lisière des vagues.",
+    casa: "PARTIEL — Casa a la Corniche, rochers El Hank et plage Anfa, mais pas de bande de sable mouillé shader dédié ni d'épis maritimes."
+  },
+  {
+    cat: "batiments", status: "part", lic: "CC BY 4.0", mb: "29,5 Mo",
+    title: "9 Tours & Condos Côtiers (MiamiCondo, WhiteCondo, Towers)",
+    path: "Content/Sketchfab/Buildings + Towers + MiamiCondo + WhiteCondo",
+    desc: "AptCondo, AptTower, MiamiCondo, WhiteCondo, TowerA, TowerCondoNY, TowerIsosceles, TowerParkChicago.",
+    casa: "PARTIEL — Casa dispose déjà de son architecture authentique casablancaise + tours CitySample ; seuls certains volumes côtiers modernes peuvent inspirer."
+  },
+  {
+    cat: "batiments", status: "part", lic: "CC BY 4.0", mb: "24,1 Mo",
+    title: "Devantures Commerciales & Auvents Colorés (5 Teintes)",
+    path: "Content/Sketchfab/ShopFront + Shops + Awning + Generated_Materials/MI_Awning_*",
+    desc: "SM_ShopA/B détaillés (47 assets textures/mats) + auvents textiles en 5 variantes (Coral, Navy, Pink, Teal, White) + oriflammes de rue (StreetBanner).",
+    casa: "PARTIEL — Casa a SM_boutique_a..e et rideaux métalliques, mais pas d'auvents textiles colorés variés ni d'oriflammes animés sur lampadaires."
+  },
+  {
+    cat: "batiments", status: "casa", lic: "Procédural UE5", mb: "23,65 Mo",
+    title: "Carte Monolithique 3×3 Blocs (20 Bâtiments Procéduraux)",
+    path: "Content/City/Lvl_City_Clean.umap + City/Meshes/SM_City_Bldg_00..19",
+    desc: "Grille cartésienne fixe 216 m × 216 m sans World Partition, sans HLOD et sans Nanite (~6 979 StaticMeshActors).",
+    casa: "CASA SUPÉRIEUR — Vraie carte de Casablanca à grande échelle en World Partition + streaming lissé + 4 361 External Actors."
+  },
+
+  // VÉHICULES & BATEAUX
+  {
+    cat: "vehicules", status: "miss", lic: "CC BY 4.0", mb: "22,4 Mo",
+    title: "Flotte Maritime Complète : 4 Bateaux & Yachts",
+    path: "Content/Sketchfab/Boats + BoatRiva + BoatSail + BoatYacht + BoatYachtB",
+    desc: "SM_Riva (vedette bois/sport), SM_Sailboat (voilier), SM_Yacht et SM_YachtB (super-yacht détaillé, 46 assets) pour peupler la baie et la marina.",
+    casa: "ABSENT — 0 bateau trouvé dans tout Casa malgré la côte Atlantique, Aïn Diab et la Marina ! Gain visuel énorme pour 22 Mo."
+  },
+  {
+    cat: "vehicules", status: "miss", lic: "CC BY 4.0", mb: "3,9 Mo",
+    title: "Trottinette Électrique (E-Scooter) & Arceaux Vélos",
+    path: "Content/Sketchfab/EScooter + BikeRack + Street/SM_SM_EScooter",
+    desc: "Trottinettes électriques en libre-service garées sur les trottoirs + arceaux métalliques à vélos, très réalistes pour une métropole moderne.",
+    casa: "ABSENT — Aucun prop de trottinette électrique ni d'arceau vélo dans Casa."
+  },
+  {
+    cat: "vehicules", status: "casa", lic: "CC BY 4.0", mb: "89,0 Mo",
+    title: "9 Voitures Sketchfab Splitées (930, E30, C6, Evoque, Range, Ram, Taxi...)",
+    path: "Content/Sketchfab/Cars + Cars/Split + Clean/Vehicles/BP_Clean_*",
+    desc: "9 modèles splités Body + Wheel0..3, 7 Blueprints conduisibles sur châssis unique SK_CarChassis, zéro dégât, zéro portière mobile, 1 seul son moteur.",
+    casa: "CASA SUPÉRIEUR — Casa possède déjà 5,18 Go de véhicules CitySample déformables + voitures custom (S600, Aventador, Alfa...) + portières animées + bus + tramway."
+  },
+
+  // PROPS & MOBILIER URBAIN
+  {
+    cat: "props", status: "miss", lic: "CC BY 4.0", mb: "27,9 Mo",
+    title: "3 Chariots Street-Food (Café, Hot-Dog, Glaces)",
+    path: "Content/Sketchfab/CartCoffee + CartHotDog + CartIceCream",
+    desc: "Kiosques mobiles très détaillés sur trottoirs et promenades côtières (18 Mo pour CoffeeCart, 6,4 Mo HotDog, 3,6 Mo IceCream).",
+    casa: "ABSENT — Aucun chariot / kiosque ambulant sur la Corniche ou les places de Casa."
+  },
+  {
+    cat: "props", status: "miss", lic: "CC BY 4.0", mb: "8,7 Mo",
+    title: "Terrasses de Café (Tables, Chaises & Parasols)",
+    path: "Content/Sketchfab/Cafe + CafeTable + CafeUmbrella",
+    desc: "Ensemble modulaire SM_CafeTableSet + parasols CafeUmbrella (avec teintes générées MI_Umbrella_Pink) pour animer les trottoirs devant les cafés.",
+    casa: "PARTIEL/ABSENT — Casa a la terrasse fixe du McDo Aïn Diab et CasaTerrasse.cpp, mais manque d'un kit modulaire de tables/chaises/parasols variés."
+  },
+  {
+    cat: "props", status: "miss", lic: "CC BY 4.0", mb: "7,1 Mo",
+    title: "Bouches d'Égout Scannées & 4 Plaques de Voirie (Manholes)",
+    path: "Content/Sketchfab/StormDrain + Street2/SM_StormDrainScan + SM_Manhole0..3",
+    desc: "Avaloirs de caniveau photogrammétriques encastrés au bord du trottoir + 4 plaques d'égout distinctes sur la chaussée.",
+    casa: "ABSENT — Aucune plaque d'égout ni grille d'avaloir sur les routes/caniveaux de Casa (détail clé du réalisme urbain!)."
+  },
+  {
+    cat: "props", status: "miss", lic: "CC BY 4.0", mb: "17,6 Mo",
+    title: "Détritus Urbains Complets (Bennes, Poubelles, Sacs & 7 Litter)",
+    path: "Content/Sketchfab/TrashCanCity + TrashBags + TrashPack + Street2/SM_DumpsterBig + SM_Litter_00..06",
+    desc: "Grandes bennes à ordures de ruelle, corbeilles urbaines, tas de sacs poubelles et 7 petits déchets épars au sol.",
+    casa: "PARTIEL — Casa a 3 sacs dans Casa/Rue/Kit (sac_dos, sac_noir, sac_plastique) mais manque de vraies bennes, corbeilles municipales et micro-détritus au sol."
+  },
+  {
+    cat: "props", status: "miss", lic: "CC BY 4.0 / CC0", mb: "51,7 Mo",
+    title: "Bornes Incendie, Horodateurs, Boîtes aux Lettres & NewsBox",
+    path: "Content/City/Props/HydrantPH + Sketchfab/ParkingMeter + MailboxUS + NewsBox",
+    desc: "Micro-mobilier vertical rythmant la ligne de trottoir tous les 15–30 m (attention : HydrantPH pèse 51 Mo à cause de textures 2K non compressées, à downscaler).",
+    casa: "ABSENT — Ces micro-repères de bord de trottoir (bornes incendie, horodateurs, kiosques journaux) sont absents de Casa."
+  },
+  {
+    cat: "props", status: "miss", lic: "CC BY 4.0", mb: "20,0 Mo",
+    title: "Armoires Électriques, Poteaux & Lignes Aériennes (PowerLines)",
+    path: "Content/City/Props/UtilityBox + UtilityPole + PowerLines",
+    desc: "Armoires techniques de trottoir + poteaux et faisceaux de câbles aériens traversant les ruelles (silhouette urbaine immédiate contre le ciel).",
+    casa: "PARTIEL — Casa a SM_boitier, SM_compteur et SM_cable en façade, mais pas de poteaux/lignes électriques aériennes ni grosses armoires de trottoir."
+  },
+  {
+    cat: "props", status: "miss", lic: "CC BY 4.0", mb: "18,5 Mo",
+    title: "Abri-Bus, Feux Piétons & Pack Chantier (Jersey + Cônes + Panneaux)",
+    path: "Content/Sketchfab/Street2/SM_BusShelter2 + PedSignal + BarrierConePack + TrafficCones + City/Props/JerseyBarrier",
+    desc: "Abri-bus dédié, signaux piétons dédiés (PedSignal), barrières béton Jersey, panneaux verticaux et cônes de chantier.",
+    casa: "PARTIEL — Casa a 1 cône CitySample et Concrete_Barrier, mais pas d'abri-bus modulaire ni de feux piétons dédiés."
+  },
+  {
+    cat: "props", status: "part", lic: "CC0 / CC BY 4.0", mb: "93,9 Mo",
+    title: "Bancs Modulaires & Feux Tricolores (Bench + TrafficSignal)",
+    path: "Content/City/Props/Bench + TrafficSignal + Street2/SM_ParkBenchWood",
+    desc: "Bancs bois/métal haute définition + portiques de feux tricolores détaillés (textures surdimensionnées : 38 Mo + 56 Mo).",
+    casa: "PARTIEL — Casa a CasaBanc.cpp et des feux sur le réseau, mais les variantes bois/parc et détails de portiques peuvent enrichir."
+  },
+
+  // VÉGÉTATION & DECALS
+  {
+    cat: "decals", status: "miss", lic: "CC0 (ambientCG)", mb: "8,55 Mo",
+    title: "51 Decals Urbains CC0 (579 Placés en Map!)",
+    path: "Content/Decals/M_Decal_Master + MI_Decal_* (Graffiti×15, Leaking×4, Mural×3, Tactile, ChewingGum, WallGrime)",
+    desc: "MEILLEUR RATIO IMPACT/POIDS DU PROJET : 8,55 Mo au total pour 15 graffitis, 4 coulures d'humidité, 3 fresques murales, chewing-gums, bandes podotactiles et salissures !",
+    casa: "ABSENT — Hormis M_Skidmark_Decal, Casa n'a pas de système de Deferred Decals urbains CC0 (coulures, podotactiles, graffitis, taches trottoirs)."
+  },
+  {
+    cat: "decals", status: "miss", lic: "CC BY 4.0", mb: "20,4 Mo",
+    title: "Plantes Tropicales Basses de Jardinières + Vent (16 Modèles)",
+    path: "Content/Sketchfab/Plants + Bromeliads + TropicalPlants + Grass + Generated_Materials/Foliage",
+    desc: "Bananiers (×2), fougères (×6), monsteras (×4), broméliacées, 6 touffes d'herbe, tous animés par M_Foliage_Wind (SimpleGrassWind).",
+    casa: "PARTIEL — Casa a VegetationFab_20261120 (arbres/yucca) et brins d'herbe, mais peu de sous-bois tropicaux variés (monsteras, fougères, bananiers) pour les terre-pleins."
+  },
+  {
+    cat: "decals", status: "part", lic: "CC BY 4.0", mb: "8,5 Mo",
+    title: "10 Variantes de Palmiers Réalistes (RealPalm_01..15, P4)",
+    path: "Content/Sketchfab/Palms + PalmTree2 + PalmTree4",
+    desc: "10 silhouettes courbées et variées de palmiers avec vent shader (MIW_Palm_4_Leaf).",
+    casa: "PARTIEL — Casa a déjà des palmiers de Casablanca ; ajouter des variantes courbées + vent shader renforce la variété sur la Corniche."
+  },
+
+  // SHADERS & RENDU UE 5.8
+  {
+    cat: "rendu", status: "miss", lic: "HLSL / UE 5.8", mb: "20 Ko",
+    title: "Shader HLSL Interior Mapping 3D Analytique (0-Texture)",
+    path: "Content/Generated_Materials/M_City_Glass_Window.uasset",
+    desc: "Ray-AABB analytique dans le pixel shader simulant des pièces 3D meublées/éclairées (70 % chaudes, 30 % sombres) + cadres + parallaxe, sans aucune texture VRAM.",
+    casa: "ABSENT — Casa a des cubemaps CitySample lourds dans Building/Material/Window, mais pas ce shader 0-texture sur les 1 790 bâtiments OSM."
+  },
+  {
+    cat: "rendu", status: "miss", lic: "Config UE 5.8", mb: "< 1 Ko",
+    title: "Local Exposure Calibrée (Highlight=0.8, Shadow=0.8)",
+    path: "Config/DefaultEngine.ini (L74-75)",
+    desc: "Compresse localement les hautes lumières brûlées et débouche les ombres sous un soleil fort (type Miami / Casablanca), à coût GPU quasi nul.",
+    casa: "ABSENT — Absent de C:\\dev\\Casa\\Config\\DefaultEngine.ini ! Activé en 2 lignes avec gain visuel immédiat."
+  },
+  {
+    cat: "rendu", status: "miss", lic: "HLSL / UE 5.8", mb: "32 Ko",
+    title: "Master Shader Urbain : Grime Pied de Mur + POM 1-Step + RNM",
+    path: "Content/Generated_Materials/M_City_MasterSurface.uasset",
+    desc: "Projection boîte world-aligned + Parallax Offset 1-step + BlendAngleCorrectedNormals + macro-variation 3-octaves + salissure verticale wallBase automatique en bas des façades.",
+    casa: "ABSENT (wallBase) — Les façades de Casa gagneraient énormément à recevoir ce grime vertical procédural au contact du trottoir."
+  },
+  {
+    cat: "rendu", status: "miss", lic: "HLSL / UE 5.8", mb: "61 Ko",
+    title: "Flaques de Caniveau + Halo Humide + Ornières de Pneus",
+    path: "Content/Generated_Materials/M_City_WetAsphalt.uasset",
+    desc: "Accumule l'eau dans les creux de heightmap ET le long des bordures/caniveaux, avec un halo humide progressif assombri et 2 bandes d'usure de pneus par voie.",
+    casa: "PARTIEL — Casa V11 a un superbe asphalte Sleeping Dogs + fissures + ripples pluie, mais pas encore le halo humide progressif ni les flaques concentrées en caniveau."
+  },
+  {
+    cat: "rendu", status: "miss", lic: "UE 5.8 Substrate", mb: "0,54 Mo",
+    title: "Peinture Auto Substrate Clearcoat (46 Teintes)",
+    path: "Content/Generated_Materials/CarPaint/M_CarPaint_Clearcoat + 46 MI",
+    desc: "Utilise MaterialExpressionSubstrateSlabBSDF natif UE 5.8 pour un vernis automobile double couche réaliste.",
+    casa: "ABSENT (Substrate) — Casa utilise M_Casa_Peinture en shading classique (Substrate désactivé pour préserver le budget RTX 3070)."
+  },
+  {
+    cat: "rendu", status: "miss", lic: "Config UE 5.8", mb: "< 1 Ko",
+    title: "Correctif Crash UE 5.8 HWRT + VSM SMRT 16×8 Palmiers",
+    path: "Config/DefaultEngine.ini (L57, L66-67)",
+    desc: "r.RayTracing.Geometry.SkeletalMeshes=0 évite un crash moteur UE 5.8 sous HWRT ; SMRT 16×8 rend les ombres de palmes ultra-lisses (coûteux GPU, à doser 8×4 sur 3070).",
+    casa: "ABSENT — Casa désactive HWRT et VSM (RTX 3070), mais ce flag SkeletalMeshes=0 est précieux pour un futur preset Ultra/RTX."
+  },
+  {
+    cat: "rendu", status: "casa", lic: "HLSL / UE 5.8", mb: "13 Ko",
+    title: "Peinture Routière Usée 5-Octaves + Écailles (M_City_RoadPaint)",
+    path: "Content/Generated_Materials/M_City_RoadPaint.uasset",
+    desc: "Usure procédurale world-space 5 octaves + écailles ×12 sur les lignes blanches et jaunes.",
+    casa: "CASA ÉGAL/SUPÉRIEUR — Notre M_Casa_Marquage V11 (BLEND_Masked + pores d'asphalte + alignement pixel avec T_Casa_Fissures_M) est encore plus fidèle à Sleeping Dogs."
+  },
+  {
+    cat: "rendu", status: "casa", lic: "UE5 Water", mb: "23 Ko",
+    title: "Océan Plan Simple (M_Bay_Ocean)",
+    path: "Content/Generated_Materials/M_Bay_Ocean.uasset",
+    desc: "Simple mesh plat utilisant T_Water_TilingNormal_Waves_02 + Fresnel (aucun WaterBody malgré le plugin activé).",
+    casa: "CASA SUPÉRIEUR — Casa embarque Water + WaterAdvanced (ShallowWaterSubsystem) + CasaMer.cpp + côte Atlantique détaillée."
+  }
+];
+
+const ROADMAP = [
+  {
+    prio: "P0", badge: "b-p0", title: "Activer Local Exposure (0.8 / 0.8) dans Casa/Config/DefaultEngine.ini",
+    effort: "2 min · 0 Mo · 0 FPS perdu",
+    detail: "Ajoute r.DefaultFeature.LocalExposure.HighlightContrastScale=0.8 et ShadowContrastScale=0.8 : supprime instantanément les façades blanches brûlées au soleil de Casablanca tout en rendant les ruelles ombragées lisibles."
+  },
+  {
+    prio: "P0", badge: "b-p0", title: "Greffer le Shader HLSL Interior Mapping 3D (0-Texture) sur les fenêtres de Casa/Batiments",
+    effort: "1–2 h · 0 Mo VRAM · < 0.2 ms GPU",
+    detail: "Remplace les vitres plates des 1 790 bâtiments OSM par le ray-box analytique 3D inspiré de M_City_Glass_Window, piloté par CasaNuit (taux de fenêtres allumées croissant au crépuscule !)."
+  },
+  {
+    prio: "P0", badge: "b-p0", title: "Ajouter le Grime Vertical de Pied de Mur (wallBase) aux matériaux de façades",
+    effort: "1 h · 0 Mo VRAM · quasi gratuit",
+    detail: "Intègre saturate(1 - WP.z / GrimeHeightCm) × bruit 3-octaves dans les matériaux d'enduit/façades : ancre instantanément chaque immeuble de Casa au trottoir."
+  },
+  {
+    prio: "P0", badge: "b-p0", title: "Déployer un Pack de Decals Urbains CC0 ambientCG (~8 Mo)",
+    effort: "2–3 h · 8,5 Mo · 100 % CC0 libre",
+    detail: "Coulures sous balcons/clims (Leaking), bandes podotactiles aux passages piétons (TactilePaving), taches/chewing-gums trottoirs et quelques fresques/tags discrets via M_Decal_Master."
+  },
+  {
+    prio: "P1", badge: "b-p1", title: "Peupler la Côte & la Marina de Casa avec une Flotte de Bateaux (3–4 modèles CC BY 4.0)",
+    effort: "2 h · ~20 Mo · Impact visuel massif",
+    detail: "Casa a 0 bateau malgré toute la côte Atlantique ! Ajouter voiliers, vedettes et yachts ancrés/navigant au large de la Mosquée Hassan II et de la Marina."
+  },
+  {
+    prio: "P1", badge: "b-p1", title: "Meubler les Toits-Terrasses (Kit HVAC, Gaines, Extracteurs, Paraboles)",
+    effort: "2–3 h · ~25 Mo · Instancié ISM",
+    detail: "Placer procéduralement via CasaInstances des unités HVAC, paraboles et cheminées de ventilation sur les toits plats de Casablanca (très visibles depuis les avenues larges et en hauteur)."
+  },
+  {
+    prio: "P1", badge: "b-p1", title: "Micro-Détails de Voirie : Plaques d'Égout, Avaloirs, Terrasses & Chariots Corniche",
+    effort: "3–4 h · ~35 Mo · Instancié ISM",
+    detail: "Ajouter les 4 variantes de plaques d'égout, avaloirs de caniveau, bennes/corbeilles, tables/parasols de café et chariots ambulants sur la Corniche Aïn Diab."
+  },
+  {
+    prio: "P2", badge: "b-p2", title: "Porter les Équations de Conduite Chaos dans CasaVoiture.cpp",
+    effort: "2 h · C++ pur",
+    detail: "Intégrer MaxCorneringAccel + Sqrt() pour le braquage à haute vitesse, chute dynamique de grip arrière au frein à main (3.3 → 1.5), COM nudge bas et retournement auto caméra en marche arrière."
+  },
+  {
+    prio: "P2", badge: "b-p2", title: "Ajouter IsExitBlocked + Pré-freinage Courbure dans CasaCirculation.cpp",
+    effort: "2–3 h · C++ pur",
+    detail: "Empêche les voitures IA d'entrer dans un carrefour bouché en aval et lisse encore davantage les vitesses d'entrée en virage."
+  },
+  {
+    prio: "P2", badge: "b-p2", title: "Enrichir M_Casa_Asphalte : Flaques de Caniveau + Halo Humide + Ornières",
+    effort: "2 h · Shader",
+    detail: "Compléter notre asphalte Sleeping Dogs V11 avec un halo sombre progressif autour des flaques par temps de pluie et une accumulation prioritaire près des bordures."
+  }
+];
+
+// ===================== 2. KPI COUNT-UP & SCROLL REVEAL =====================
+document.querySelectorAll('[data-count]').forEach(el => {
+  const target = parseInt(el.dataset.count, 10);
+  const suffix = el.dataset.suffix || "";
+  const dur = 1100;
+  const t0 = performance.now();
+  function step(now) {
+    const p = Math.min((now - t0) / dur, 1);
+    const ease = 1 - Math.pow(1 - p, 3);
+    el.textContent = Math.round(target * ease).toLocaleString('fr-FR') + suffix;
+    if (p < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+});
+
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      e.target.querySelectorAll('[data-w]').forEach(b => { b.style.width = b.dataset.w + '%'; });
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// ===================== 3. DONUT + DISK BARS + VS CHART =====================
+(function renderCharts() {
+  const svg = document.getElementById('donutSvg');
+  const bars = document.getElementById('diskBars');
+  const C = 2 * Math.PI * 76;
+  let offset = 0;
+  DISK_DATA.forEach(d => {
+    const len = (d.pct / 100) * C;
+    const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    c.setAttribute('cx', '100'); c.setAttribute('cy', '100'); c.setAttribute('r', '76');
+    c.setAttribute('class', 'donut-seg');
+    c.setAttribute('stroke', d.color);
+    c.setAttribute('stroke-dasharray', `${len} ${C}`);
+    c.setAttribute('stroke-dashoffset', -offset);
+    svg.appendChild(c);
+    offset += len;
+
+    bars.innerHTML += `
+      <div class="bar-row">
+        <div class="bar-meta">
+          <span><span class="dot" style="background:${d.color};margin-right:6px;"></span>${d.name}</span>
+          <strong>${d.mb.toLocaleString('fr-FR')} Mo (${d.pct}%)</strong>
+        </div>
+        <div class="bar-track"><div class="bar-fill" style="background:${d.color}" data-w="${Math.max(d.pct * 2, 4)}"></div></div>
+      </div>`;
+  });
+
+  const vs = document.getElementById('vsChart');
+  VS_SCORES.forEach(s => {
+    vs.innerHTML += `
+      <div class="vs-row">
+        <div class="vs-label">${s.label}</div>
+        <div>
+          <div class="vs-bar-box"><div class="vs-track"><div class="vs-fill-sb" data-w="${s.sb}"></div></div><strong style="color:var(--sunset);width:32px">${s.sb}</strong></div>
+          <div style="font-size:0.71rem;color:var(--muted)">Sandbar: ${s.sbTxt}</div>
+        </div>
+        <div>
+          <div class="vs-bar-box"><div class="vs-track"><div class="vs-fill-cs" data-w="${s.cs}"></div></div><strong style="color:var(--cyan);width:32px">${s.cs}</strong></div>
+          <div style="font-size:0.71rem;color:var(--muted)">Casa: ${s.csTxt}</div>
+        </div>
+      </div>`;
+  });
+})();
+
+// ===================== 4. FILTERABLE ASSET EXPLORER =====================
+let activeCat = 'all', onlyMissing = false, searchQ = '';
+
+function renderAssets() {
+  const grid = document.getElementById('assetGrid');
+  const list = ASSETS.filter(a => {
+    if (activeCat !== 'all' && a.cat !== activeCat) return false;
+    if (onlyMissing && a.status !== 'miss') return false;
+    if (searchQ) {
+      const hay = (a.title + ' ' + a.path + ' ' + a.desc + ' ' + a.casa).toLowerCase();
+      if (!hay.includes(searchQ)) return false;
+    }
+    return true;
+  });
+  grid.innerHTML = list.length ? list.map(a => {
+    const bCls = a.status === 'miss' ? 'b-miss' : a.status === 'part' ? 'b-part' : 'b-casa';
+    const bTxt = a.status === 'miss' ? 'Absent de Casa' : a.status === 'part' ? 'Partiel dans Casa' : 'Casa Supérieur';
+    return `
+      <article class="asset-card ${a.status}">
+        <div class="asset-top">
+          <div class="asset-title">${a.title}</div>
+          <span class="badge ${bCls}">${bTxt}</span>
+        </div>
+        <div class="asset-path">${a.path}</div>
+        <div class="asset-desc">${a.desc}</div>
+        <div class="asset-desc" style="color:#cbd5e1;background:rgba(255,255,255,0.035);padding:8px 10px;border-radius:10px;border:1px solid rgba(255,255,255,0.05);">
+          <strong style="color:${a.status==='miss'?'#fda4af':a.status==='part'?'#fcd34d':'#6ee7b7'}">Comparaison Casa :</strong> ${a.casa}
+        </div>
+        <div class="asset-foot">
+          <span class="badge b-lic">${a.lic}</span>
+          <span>Poids SandbarCity : <strong>${a.mb}</strong></span>
+        </div>
+      </article>`;
+  }).join('') : `<div class="card" style="grid-column:1/-1;text-align:center;color:var(--muted)">Aucun élément ne correspond à ce filtre.</div>`;
+}
+document.getElementById('kpi-missing-count').dataset.count = ASSETS.filter(a => a.status === 'miss').length;
+document.querySelector('#catTabs button[data-cat="all"]').textContent = `Tout (${ASSETS.length})`;
+
+document.querySelectorAll('#catTabs .tab').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('#catTabs .tab').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    activeCat = btn.dataset.cat;
+    renderAssets();
+  };
+});
+document.getElementById('btn-only-missing').onclick = function() {
+  onlyMissing = !onlyMissing;
+  this.classList.toggle('active', onlyMissing);
+  renderAssets();
+};
+document.getElementById('assetSearch').oninput = function() {
+  searchQ = this.value.trim().toLowerCase();
+  renderAssets();
+};
+renderAssets();
+
+// ===================== 5. ROADMAP CHECKLIST =====================
+let activePrio = 'all';
+const checkedSet = new Set();
+function renderRoadmap() {
+  const box = document.getElementById('todoList');
+  box.innerHTML = ROADMAP.filter(r => activePrio === 'all' || r.prio === activePrio).map((r, i) => {
+    const key = r.title;
+    const isDone = checkedSet.has(key);
+    return `
+      <div class="todo-item ${isDone ? 'done' : ''}" data-key="${encodeURIComponent(key)}">
+        <div class="todo-check">${isDone ? '✓' : ''}</div>
+        <div style="flex:1">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
+            <span class="badge ${r.badge}">${r.prio}</span>
+            <strong style="color:#fff;font-size:0.96rem;">${r.title}</strong>
+            <span style="margin-left:auto;font-size:0.76rem;color:var(--cyan);font-weight:600">${r.effort}</span>
+          </div>
+          <div style="font-size:0.84rem;color:var(--muted)">${r.detail}</div>
+        </div>
+      </div>`;
+  }).join('');
+  box.querySelectorAll('.todo-item').forEach(el => {
+    el.onclick = () => {
+      const k = decodeURIComponent(el.dataset.key);
+      if (checkedSet.has(k)) checkedSet.delete(k); else checkedSet.add(k);
+      renderRoadmap();
+    };
+  });
+}
+document.querySelectorAll('#prioFilters .ctrl').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('#prioFilters .ctrl').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    activePrio = btn.dataset.prio;
+    renderRoadmap();
+  };
+});
+renderRoadmap();
+
+// ===================== 6. LIVE ANIMATION #1: TRAFFIC + BÉZIER + RVO + STEERING =====================
+(function initTrafficSim() {
+  const canvas = document.getElementById('trafficCanvas');
+  const ctx = canvas.getContext('2d');
+  let showBezier = true, showConflict = true, showPeds = true, jamMode = false, handbrake = false;
+  let playerSpeedKmh = 65;
+
+  const toggle = (id, fn) => {
+    const b = document.getElementById(id);
+    b.onclick = () => { b.classList.toggle('active'); fn(b.classList.contains('active')); };
+  };
+  toggle('btn-bezier', v => showBezier = v);
+  toggle('btn-conflict', v => showConflict = v);
+  toggle('btn-peds', v => showPeds = v);
+  toggle('btn-jam', v => jamMode = v);
+  toggle('btn-handbrake', v => handbrake = v);
+  document.getElementById('speed-slider').oninput = function() {
+    playerSpeedKmh = +this.value;
+    document.getElementById('speed-readout').textContent = playerSpeedKmh + ' km/h';
+  };
+
+  function resize() {
+    const r = canvas.getBoundingClientRect();
+    canvas.width = Math.max(600, r.width * devicePixelRatio);
+    canvas.height = Math.max(320, r.height * devicePixelRatio);
+  }
+  resize(); window.addEventListener('resize', resize);
+
+  // Build animated cars on 2x2 visible intersection grid + right-hand steering physics panel
+  const cars = [
+    { path: 'ns_straight', t: 0.12, speed: 0.16, color: '#00e5ff', state: 'GO' },
+    { path: 'sn_straight', t: 0.42, speed: 0.15, color: '#00e5ff', state: 'GO' },
+    { path: 'ew_turn', t: 0.25, speed: 0.13, color: '#ff9f43', state: 'WAIT' },
+    { path: 'we_straight', t: 0.68, speed: 0.14, color: '#ff5e4d', state: 'GO' },
+    { path: 'nw_turn', t: 0.05, speed: 0.12, color: '#fbbf24', state: 'GO' },
+  ];
+  const peds = Array.from({length: 14}, (_, i) => ({
+    block: i % 4, t: Math.random(), dir: i % 2 ? 1 : -1, speed: 0.04 + Math.random()*0.025
+  }));
+
+  function quadBez(p0, p1, p2, t) {
+    const u = 1 - t;
+    return {
+      x: u*u*p0.x + 2*u*t*p1.x + t*t*p2.x,
+      y: u*u*p0.y + 2*u*t*p1.y + t*t*p2.y,
+      dx: 2*u*(p1.x - p0.x) + 2*t*(p2.x - p1.x),
+      dy: 2*u*(p1.y - p0.y) + 2*t*(p2.y - p1.y)
+    };
+  }
+
+  let last = performance.now();
+  function frame(now) {
+    const dt = Math.min((now - last) / 1000, 0.05);
+    last = now;
+    const W = canvas.width, H = canvas.height;
+    const dpr = devicePixelRatio || 1;
+    ctx.clearRect(0, 0, W, H);
+
+    // Split canvas: Left 66% = Junction & City Grid Sim, Right 34% = ACityVehiclePawn Steering Physics Gauge
+    const splitX = W * 0.65;
+    const cx = splitX * 0.5, cy = H * 0.5;
+    const rw = Math.min(splitX, H) * 0.22; // road width
+
+    // City blocks
+    ctx.fillStyle = '#0d1526';
+    ctx.fillRect(0, 0, splitX, H);
+
+    // Sidewalks & Buildings (4 blocks around main intersection)
+    const blocks = [
+      [0, 0, cx - rw/2, cy - rw/2],
+      [cx + rw/2, 0, splitX - (cx + rw/2), cy - rw/2],
+      [0, cy + rw/2, cx - rw/2, H - (cy + rw/2)],
+      [cx + rw/2, cy + rw/2, splitX - (cx + rw/2), H - (cy + rw/2)]
+    ];
+    blocks.forEach(([x, y, w, h], idx) => {
+      ctx.fillStyle = '#182238';
+      ctx.fillRect(x, y, w, h);
+      ctx.strokeStyle = 'rgba(148,163,184,0.22)';
+      ctx.lineWidth = 2 * dpr;
+      ctx.strokeRect(x, y, w, h);
+      // Inner building footprint
+      const pad = 22 * dpr;
+      if (w > pad*2 && h > pad*2) {
+        ctx.fillStyle = '#0f172a';
+        ctx.fillRect(x + pad, y + pad, w - pad*2, h - pad*2);
+        ctx.strokeStyle = 'rgba(0,229,255,0.12)';
+        ctx.strokeRect(x + pad, y + pad, w - pad*2, h - pad*2);
+        ctx.fillStyle = 'rgba(148,163,184,0.35)';
+        ctx.font = `${10*dpr}px Consolas, monospace`;
+        ctx.fillText(`BLOC ${idx+1} (72m×72m)`, x + pad + 8*dpr, y + pad + 18*dpr);
+      }
+    });
+
+    // Roads
+    ctx.fillStyle = '#111622';
+    ctx.fillRect(cx - rw/2, 0, rw, H);
+    ctx.fillRect(0, cy - rw/2, splitX, rw);
+
+    // Yellow centerlines & white dashed lanes
+    ctx.strokeStyle = 'rgba(251, 191, 36, 0.55)';
+    ctx.lineWidth = 2 * dpr;
+    ctx.beginPath();
+    ctx.moveTo(cx, 0); ctx.lineTo(cx, cy - rw/2);
+    ctx.moveTo(cx, cy + rw/2); ctx.lineTo(cx, H);
+    ctx.moveTo(0, cy); ctx.lineTo(cx - rw/2, cy);
+    ctx.moveTo(cx + rw/2, cy); ctx.lineTo(splitX, cy);
+    ctx.stroke();
+
+    // Stop lines
+    ctx.strokeStyle = 'rgba(255,255,255,0.65)';
+    ctx.lineWidth = 3 * dpr;
+    ctx.beginPath();
+    ctx.moveTo(cx - rw/2, cy - rw/2); ctx.lineTo(cx, cy - rw/2);
+    ctx.moveTo(cx, cy + rw/2); ctx.lineTo(cx + rw/2, cy + rw/2);
+    ctx.moveTo(cx - rw/2, cy); ctx.lineTo(cx - rw/2, cy + rw/2);
+    ctx.moveTo(cx + rw/2, cy - rw/2); ctx.lineTo(cx + rw/2, cy);
+    ctx.stroke();
+
+    const lo = rw * 0.25;
+    const pathDefs = {
+      ns_straight: [ {x: cx - lo, y: 0}, {x: cx - lo, y: cy}, {x: cx - lo, y: H} ],
+      sn_straight: [ {x: cx + lo, y: H}, {x: cx + lo, y: cy}, {x: cx + lo, y: 0} ],
+      ew_turn:     [ {x: splitX, y: cy - lo}, {x: cx - lo, y: cy - lo}, {x: cx - lo, y: H} ],
+      we_straight: [ {x: 0, y: cy + lo}, {x: cx, y: cy + lo}, {x: splitX, y: cy + lo} ],
+      nw_turn:     [ {x: cx - lo, y: 0}, {x: cx - lo, y: cy - lo}, {x: 0, y: cy - lo} ],
+    };
+
+    // Draw Bezier connectors
+    if (showBezier) {
+      Object.entries(pathDefs).forEach(([k, [p0, p1, p2]]) => {
+        ctx.save();
+        ctx.strokeStyle = k.includes('turn') ? 'rgba(255, 159, 67, 0.55)' : 'rgba(0, 229, 255, 0.28)';
+        ctx.setLineDash([6*dpr, 6*dpr]);
+        ctx.lineWidth = 2 * dpr;
+        ctx.beginPath();
+        ctx.moveTo(p0.x, p0.y);
+        ctx.quadraticCurveTo(p1.x, p1.y, p2.x, p2.y);
+        ctx.stroke();
+        if (k === 'ew_turn') {
+          ctx.fillStyle = '#ff9f43';
+          ctx.beginPath(); ctx.arc(p1.x, p1.y, 4*dpr, 0, Math.PI*2); ctx.fill();
+        }
+        ctx.restore();
+      });
+    }
+
+    // Check if NS straight cars are inside junction
+    const nsIn = cars[0].t > 0.34 && cars[0].t < 0.66;
+    const snIn = cars[1].t > 0.34 && cars[1].t < 0.66;
+    const ewConflict = nsIn || snIn || jamMode;
+
+    // Draw conflict pulse zone
+    if (showConflict) {
+      if (ewConflict) {
+        const pulse = 0.2 + 0.14 * Math.sin(now / 180);
+        ctx.fillStyle = `rgba(244, 63, 94, ${pulse})`;
+        ctx.beginPath(); ctx.arc(cx, cy, rw * 0.44, 0, Math.PI * 2); ctx.fill();
+        ctx.strokeStyle = 'rgba(244, 63, 94, 0.85)';
+        ctx.lineWidth = 2 * dpr;
+        ctx.stroke();
+      } else {
+        ctx.fillStyle = 'rgba(0, 229, 255, 0.08)';
+        ctx.beginPath(); ctx.arc(cx, cy, rw * 0.42, 0, Math.PI * 2); ctx.fill();
+      }
+      if (jamMode) {
+        // Draw red ExitBlocked box
+        ctx.fillStyle = 'rgba(244, 63, 94, 0.32)';
+        ctx.strokeStyle = '#f43f5e';
+        ctx.lineWidth = 2 * dpr;
+        ctx.fillRect(cx - lo - 14*dpr, cy + rw/2 + 8*dpr, 28*dpr, 56*dpr);
+        ctx.strokeRect(cx - lo - 14*dpr, cy + rw/2 + 8*dpr, 28*dpr, 56*dpr);
+        ctx.fillStyle = '#fda4af';
+        ctx.font = `bold ${10*dpr}px Segoe UI`;
+        ctx.fillText('IsExitBlocked()', cx - lo + 18*dpr, cy + rw/2 + 38*dpr);
+      }
+    }
+
+    // Update & Draw Cars
+    cars.forEach((c, idx) => {
+      let move = true;
+      if ((c.path === 'ew_turn' || c.path === 'we_straight') && c.t > 0.27 && c.t < 0.36 && ewConflict) {
+        move = false; c.state = jamMode ? 'EXIT BLOCKED' : 'WAIT (CONFLICT)';
+      } else {
+        c.state = (c.path === 'ns_straight' || c.path === 'sn_straight') && (nsIn && snIn) ? 'DUAL FLOW OK' : 'HOLD / GO';
+      }
+      if (move) c.t = (c.t + c.speed * dt) % 1;
+      const [p0, p1, p2] = pathDefs[c.path];
+      const pt = quadBez(p0, p1, p2, c.t);
+      const ang = Math.atan2(pt.dy, pt.dx);
+
+      ctx.save();
+      ctx.translate(pt.x, pt.y);
+      ctx.rotate(ang);
+      ctx.fillStyle = move ? c.color : '#f43f5e';
+      ctx.shadowColor = move ? c.color : '#f43f5e';
+      ctx.shadowBlur = 12 * dpr;
+      ctx.beginPath();
+      ctx.roundRect(-14*dpr, -7*dpr, 28*dpr, 14*dpr, 4*dpr);
+      ctx.fill();
+      // Headlights
+      ctx.fillStyle = '#fff';
+      ctx.fillRect(11*dpr, -5*dpr, 3*dpr, 3*dpr);
+      ctx.fillRect(11*dpr, 2*dpr, 3*dpr, 3*dpr);
+      ctx.restore();
+
+      if (showConflict && idx < 4) {
+        ctx.fillStyle = move ? '#94a3b8' : '#fda4af';
+        ctx.font = `bold ${9*dpr}px Consolas`;
+        ctx.fillText(c.state, pt.x + 14*dpr, pt.y - 10*dpr);
+      }
+    });
+
+    // Update & Draw Pedestrians (NavMesh + RVO)
+    if (showPeds) {
+      peds.forEach(p => {
+        p.t = (p.t + p.speed * p.dir * dt + 1) % 1;
+        const [bx, by, bw, bh] = blocks[p.block];
+        const m = 11 * dpr;
+        const perim = p.t * 4;
+        let px = bx + m, py = by + m;
+        if (perim < 1) { px = bx + m + (bw - 2*m) * perim; py = by + m; }
+        else if (perim < 2) { px = bx + bw - m; py = by + m + (bh - 2*m) * (perim - 1); }
+        else if (perim < 3) { px = bx + bw - m - (bw - 2*m) * (perim - 2); py = by + bh - m; }
+        else { px = bx + m; py = by + bh - m - (bh - 2*m) * (perim - 3); }
+
+        ctx.strokeStyle = 'rgba(16, 185, 129, 0.25)';
+        ctx.lineWidth = 1.2 * dpr;
+        ctx.beginPath(); ctx.arc(px, py, 11*dpr, 0, Math.PI*2); ctx.stroke();
+        ctx.fillStyle = '#10b981';
+        ctx.beginPath(); ctx.arc(px, py, 3.5*dpr, 0, Math.PI*2); ctx.fill();
+      });
+    }
+
+    // ---- RIGHT PANEL: ACityVehiclePawn SteeringScaleForSpeed() & Grip Live Physics ----
+    ctx.fillStyle = '#090e1c';
+    ctx.fillRect(splitX, 0, W - splitX, H);
+    ctx.strokeStyle = 'rgba(0, 229, 255, 0.22)';
+    ctx.lineWidth = 2 * dpr;
+    ctx.beginPath(); ctx.moveTo(splitX, 0); ctx.lineTo(splitX, H); ctx.stroke();
+
+    const px0 = splitX + 20 * dpr;
+    const pw = W - splitX - 40 * dpr;
+    ctx.fillStyle = '#fff';
+    ctx.font = `bold ${12*dpr}px Segoe UI`;
+    ctx.fillText('ACityVehiclePawn — Physique Live', px0, 28 * dpr);
+
+    // Exact C++ formula from CityVehiclePawn.cpp:581-624
+    const speedCms = playerSpeedKmh * 100000 / 3600;
+    const mph = speedCms * 0.0223694;
+    let curve = 0.3;
+    if (mph < 20) curve = 1 - 0.2 * (mph / 20);
+    else if (mph < 60) curve = 0.8 - 0.4 * ((mph - 20) / 40);
+    else if (mph < 120) curve = 0.4 - 0.1 * ((mph - 60) / 60);
+    const lockDeg = 40 * curve;
+    const wantedDeg = Math.atan(265 * 1100 / Math.max(speedCms, 300)**2) * 180 / Math.PI;
+    const scale = Math.max(0.06, Math.min(1, wantedDeg / lockDeg));
+    const chaosInput = Math.sqrt(scale);
+    const effectiveDeg = Math.min(wantedDeg, lockDeg);
+    const rearGrip = handbrake ? 1.5 : 3.3;
+
+    // Draw top-down player car + live steering cone
+    const carX = splitX + (W - splitX) * 0.5;
+    const carY = H * 0.50;
+    const steerRad = effectiveDeg * Math.PI / 180;
+    const driftOsc = handbrake ? Math.sin(now / 220) * 0.26 : 0;
+
+    // Steering trajectory arc
+    ctx.save();
+    ctx.translate(carX, carY);
+    ctx.strokeStyle = handbrake ? '#f43f5e' : '#ff9f43';
+    ctx.lineWidth = 3 * dpr;
+    ctx.setLineDash([5*dpr, 5*dpr]);
+    ctx.beginPath();
+    ctx.moveTo(0, -18*dpr);
+    ctx.quadraticCurveTo(0, -85*dpr, Math.sin(steerRad) * 115 * dpr, -110 * dpr);
+    ctx.stroke();
+
+    // Car body
+    ctx.rotate(driftOsc);
+    ctx.fillStyle = '#a855f7';
+    ctx.shadowColor = '#a855f7'; ctx.shadowBlur = 16*dpr;
+    ctx.beginPath(); ctx.roundRect(-18*dpr, -36*dpr, 36*dpr, 72*dpr, 8*dpr); ctx.fill();
+    ctx.shadowBlur = 0;
+
+    // 4 Wheels (front steered!)
+    [[-20, -22, steerRad], [20, -22, steerRad], [-20, 22, 0], [20, 22, 0]].forEach(([wx, wy, wa], wi) => {
+      ctx.save();
+      ctx.translate(wx*dpr, wy*dpr);
+      ctx.rotate(wa);
+      ctx.fillStyle = wi >= 2 && handbrake ? '#f43f5e' : '#00e5ff';
+      ctx.fillRect(-4*dpr, -9*dpr, 8*dpr, 18*dpr);
+      ctx.restore();
+    });
+    // COM dot
+    ctx.fillStyle = '#fbbf24';
+    ctx.beginPath(); ctx.arc(0, 2*dpr, 4*dpr, 0, Math.PI*2); ctx.fill();
+    ctx.restore();
+
+    // Live telemetry text
+    ctx.font = `${11*dpr}px Consolas, monospace`;
+    const lines = [
+      [`Vitesse:`, `${playerSpeedKmh} km/h (${Math.round(speedCms)} cm/s)`, '#e2e8f0'],
+      [`Braquage autorisé:`, `${effectiveDeg.toFixed(1)}° (Max 1.12 G)`, '#ff9f43'],
+      [`Entrée Chaos Sqrt():`, `${(chaosInput*100).toFixed(0)} %`, '#00e5ff'],
+      [`Grip AV / AR:`, `2.2 / ${rearGrip.toFixed(1)} ${handbrake ? '⚡ DRIFT!' : '(Planté)'}`, handbrake ? '#f43f5e' : '#10b981'],
+      [`COM Nudge Z:`, `28 cm (Anti-tonneau)`, '#fbbf24'],
+    ];
+    lines.forEach(([k, v, col], i) => {
+      const y = H - (102 - i * 19) * dpr;
+      ctx.fillStyle = '#94a3b8'; ctx.fillText(k, px0, y);
+      ctx.fillStyle = col; ctx.fillText(v, px0 + pw * 0.48, y);
+    });
+
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+
+// ===================== 7. LIVE ANIMATION #2A: HLSL INTERIOR MAPPING 3D =====================
+(function initInteriorShader() {
+  const canvas = document.getElementById('interiorCanvas');
+  const ctx = canvas.getContext('2d');
+  let mx = 0.25, my = -0.15, autoOrbit = true;
+  let roomDepth = 0.95, litRate = 0.70;
+
+  document.getElementById('room-depth').oninput = e => roomDepth = e.target.value / 100;
+  document.getElementById('room-lit').oninput = e => litRate = e.target.value / 100;
+
+  canvas.addEventListener('mousemove', e => {
+    const r = canvas.getBoundingClientRect();
+    mx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+    my = ((e.clientY - r.top) / r.height - 0.5) * 2;
+    autoOrbit = false;
+  });
+  canvas.addEventListener('mouseleave', () => autoOrbit = true);
+
+  function resize() {
+    const r = canvas.getBoundingClientRect();
+    canvas.width = Math.max(400, r.width * devicePixelRatio);
+    canvas.height = Math.max(260, r.height * devicePixelRatio);
+  }
+  resize(); window.addEventListener('resize', resize);
+
+  // Exact hash from M_City_Glass_Window.uasset
+  const hash = (x, y, a, b) => {
+    const s = Math.sin(x * a + y * b) * 43758.5453;
+    return s - Math.floor(s);
+  };
+
+  function draw(now) {
+    if (autoOrbit) {
+      mx = Math.sin(now / 1400) * 0.65;
+      my = Math.cos(now / 1900) * 0.4;
+    }
+    const W = canvas.width, H = canvas.height, dpr = devicePixelRatio || 1;
+    ctx.fillStyle = '#070b14'; ctx.fillRect(0, 0, W, H);
+
+    const cols = 6, rows = 4;
+    const pad = 16 * dpr;
+    const cw = (W - pad*2) / cols, ch = (H - pad*2) / rows;
+
+    for (let gy = 0; gy < rows; gy++) {
+      for (let gx = 0; gx < cols; gx++) {
+        const x = pad + gx * cw, y = pad + gy * ch;
+        const r1 = hash(gx + 1, gy + 1, 127.1, 311.7);
+        const r2 = hash(gx + 1, gy + 1, 269.5, 183.3);
+        const r3 = hash(gx + 1, gy + 1, 419.2, 371.9);
+        const isLit = r1 > (1 - litRate);
+
+        // Room base palette matching HLSL warm/dim lerp
+        const baseR = isLit ? Math.round(255 * (0.75 + 0.5*r3)) : Math.round(28 * (0.7 + 0.6*r3));
+        const baseG = isLit ? Math.round((184 + 50*r2) * (0.75 + 0.5*r3)) : Math.round(32 * (0.7 + 0.6*r3));
+        const baseB = isLit ? Math.round((115 + 76*r2) * (0.75 + 0.5*r3)) : Math.round(44 * (0.7 + 0.6*r3));
+        const col = (s) => `rgb(${Math.min(255, Math.round(baseR*s))}, ${Math.min(255, Math.round(baseG*s))}, ${Math.min(255, Math.round(baseB*s))})`;
+
+        // Perspective offset for back wall (simulating ray-AABB hit)
+        const ox = -mx * cw * 0.28 * roomDepth;
+        const oy = -my * ch * 0.28 * roomDepth;
+        const shrink = 0.22 * roomDepth;
+        const bx = x + cw * shrink + ox, by = y + ch * shrink + oy;
+        const bw = cw * (1 - 2*shrink), bh = ch * (1 - 2*shrink);
+
+        ctx.save();
+        ctx.beginPath(); ctx.rect(x + 3*dpr, y + 3*dpr, cw - 6*dpr, ch - 6*dpr); ctx.clip();
+
+        // Back wall (shade = 1.0 * depth)
+        ctx.fillStyle = col(0.85); ctx.fillRect(x, y, cw, ch);
+        // Ceiling (shade = 0.55)
+        ctx.fillStyle = col(0.55);
+        ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x+cw, y); ctx.lineTo(bx+bw, by); ctx.lineTo(bx, by); ctx.closePath(); ctx.fill();
+        // Floor (shade = 0.90)
+        ctx.fillStyle = col(0.90);
+        ctx.beginPath(); ctx.moveTo(x, y+ch); ctx.lineTo(x+cw, y+ch); ctx.lineTo(bx+bw, by+bh); ctx.lineTo(bx, by+bh); ctx.closePath(); ctx.fill();
+        // Left & Right walls (shade = 0.80)
+        ctx.fillStyle = col(0.75);
+        ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(bx, by); ctx.lineTo(bx, by+bh); ctx.lineTo(x, y+ch); ctx.closePath(); ctx.fill();
+        ctx.beginPath(); ctx.moveTo(x+cw, y); ctx.lineTo(bx+bw, by); ctx.lineTo(bx+bw, by+bh); ctx.lineTo(x+cw, y+ch); ctx.closePath(); ctx.fill();
+        // Back wall crisp rect
+        ctx.fillStyle = col(1.0); ctx.fillRect(bx, by, bw, bh);
+
+        // Glass diagonal sky reflection
+        const grad = ctx.createLinearGradient(x, y, x + cw, y + ch);
+        grad.addColorStop(0, 'rgba(0, 229, 255, 0.16)');
+        grad.addColorStop(0.5, 'rgba(255, 255, 255, 0.04)');
+        grad.addColorStop(1, 'rgba(0, 0, 0, 0.18)');
+        ctx.fillStyle = grad; ctx.fillRect(x, y, cw, ch);
+        ctx.restore();
+
+        // Window frame / mullions
+        ctx.strokeStyle = '#1e293b'; ctx.lineWidth = 4 * dpr;
+        ctx.strokeRect(x + 2*dpr, y + 2*dpr, cw - 4*dpr, ch - 4*dpr);
+      }
+    }
+    requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+})();
+
+// ===================== 8. LIVE ANIMATION #2B: WET ASPHALT + WALL GRIME =====================
+(function initSurfaceShader() {
+  const canvas = document.getElementById('surfaceCanvas');
+  const ctx = canvas.getContext('2d');
+  let puddleAmt = 0.72, grimeAmt = 0.75;
+  document.getElementById('puddle-amt').oninput = e => puddleAmt = e.target.value / 100;
+  document.getElementById('grime-amt').oninput = e => grimeAmt = e.target.value / 100;
+
+  function resize() {
+    const r = canvas.getBoundingClientRect();
+    canvas.width = Math.max(400, r.width * devicePixelRatio);
+    canvas.height = Math.max(260, r.height * devicePixelRatio);
+  }
+  resize(); window.addEventListener('resize', resize);
+
+  function draw(now) {
+    const W = canvas.width, H = canvas.height, dpr = devicePixelRatio || 1;
+    const wallH = H * 0.46;
+    const curbH = H * 0.09;
+
+    // 1. Stucco Wall + wallBase Grime
+    ctx.fillStyle = '#dfd8cc';
+    ctx.fillRect(0, 0, W, wallH);
+    // Procedural grime gradient at bottom of wall
+    const gGrad = ctx.createLinearGradient(0, wallH * 0.25, 0, wallH);
+    gGrad.addColorStop(0, 'rgba(30, 26, 22, 0)');
+    gGrad.addColorStop(0.65, `rgba(42, 36, 30, ${0.38 * grimeAmt})`);
+    gGrad.addColorStop(1, `rgba(22, 19, 16, ${0.82 * grimeAmt})`);
+    ctx.fillStyle = gGrad;
+    ctx.fillRect(0, 0, W, wallH);
+    // Vertical Leaking streaks (ambientCG decals simulation)
+    for (let i = 0; i < 9; i++) {
+      const sx = (i + 0.5) * (W / 9);
+      const sh = (35 + (i * 23 % 45)) * dpr * grimeAmt;
+      const lg = ctx.createLinearGradient(sx, 0, sx, sh);
+      lg.addColorStop(0, `rgba(28,24,20,${0.48 * grimeAmt})`);
+      lg.addColorStop(1, 'rgba(28,24,20,0)');
+      ctx.fillStyle = lg;
+      ctx.fillRect(sx - 6*dpr, 0, 12*dpr, sh);
+    }
+
+    // 2. Sidewalk Curb (Casablanca red/white hint + concrete)
+    ctx.fillStyle = '#94989f';
+    ctx.fillRect(0, wallH, W, curbH);
+    for (let x = 0; x < W; x += 36*dpr) {
+      ctx.fillStyle = (Math.floor(x / (36*dpr)) % 2 === 0) ? '#c9382b' : '#e5e7eb';
+      ctx.fillRect(x, wallH + curbH - 6*dpr, 36*dpr, 6*dpr);
+    }
+
+    // 3. Asphalt + Tire Ruts + Curb Gutter Puddle + Wet Halo
+    const roadY = wallH + curbH;
+    const roadH = H - roadY;
+    ctx.fillStyle = '#24272c';
+    ctx.fillRect(0, roadY, W, roadH);
+
+    // Dual tire wear ruts (al = 262 & 438 cm)
+    ctx.fillStyle = 'rgba(12, 14, 18, 0.45)';
+    ctx.fillRect(0, roadY + roadH * 0.36, W, roadH * 0.14);
+    ctx.fillRect(0, roadY + roadH * 0.66, W, roadH * 0.14);
+
+    // Worn road paint dashes (5-octave wear)
+    ctx.fillStyle = 'rgba(224, 219, 206, 0.78)';
+    for (let x = 18*dpr; x < W; x += 90*dpr) {
+      ctx.fillRect(x, roadY + roadH * 0.52, 46*dpr, 6*dpr);
+    }
+
+    // Wet Halo along curb gutter
+    if (puddleAmt > 0.02) {
+      const hGrad = ctx.createLinearGradient(0, roadY, 0, roadY + roadH * 0.45 * puddleAmt);
+      hGrad.addColorStop(0, `rgba(8, 12, 20, ${0.78 * puddleAmt})`);
+      hGrad.addColorStop(0.6, `rgba(10, 14, 22, ${0.42 * puddleAmt})`);
+      hGrad.addColorStop(1, 'rgba(10, 14, 22, 0)');
+      ctx.fillStyle = hGrad;
+      ctx.fillRect(0, roadY, W, roadH * 0.5);
+
+      // Mirror gutter puddle reflecting neon sunset + animated ripples
+      const pGrad = ctx.createLinearGradient(0, roadY, W, roadY + 34*dpr);
+      pGrad.addColorStop(0, `rgba(0, 229, 255, ${0.45 * puddleAmt})`);
+      pGrad.addColorStop(0.5, `rgba(255, 159, 67, ${0.42 * puddleAmt})`);
+      pGrad.addColorStop(1, `rgba(168, 85, 247, ${0.45 * puddleAmt})`);
+      ctx.fillStyle = pGrad;
+      ctx.beginPath();
+      ctx.moveTo(0, roadY);
+      for (let x = 0; x <= W; x += 12*dpr) {
+        const wave = Math.sin(x * 0.018 + now * 0.0012) * 8 * dpr + Math.cos(x * 0.045) * 4 * dpr;
+        ctx.lineTo(x, roadY + (14*dpr + wave) * puddleAmt);
+      }
+      ctx.lineTo(W, roadY); ctx.closePath(); ctx.fill();
+
+      // Animated raindrop ripple rings in puddle
+      for (let r = 0; r < 5; r++) {
+        const phase = ((now / 1200) + r * 0.21) % 1;
+        const rx = ((r * 173 + 60) % 100) / 100 * W;
+        const ry = roadY + 8 * dpr * puddleAmt;
+        ctx.strokeStyle = `rgba(255, 255, 255, ${(1 - phase) * 0.55 * puddleAmt})`;
+        ctx.lineWidth = 1.3 * dpr;
+        ctx.beginPath();
+        ctx.ellipse(rx, ry, phase * 18 * dpr, phase * 5 * dpr, 0, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+    }
+
+    // Labels
+    ctx.font = `bold ${10*dpr}px Consolas, monospace`;
+    ctx.fillStyle = '#0f172a'; ctx.fillText(`FAÇADE + wallBase Grime (${Math.round(grimeAmt*100)}%) + Decals Leaking`, 10*dpr, 18*dpr);
+    ctx.fillStyle = '#00e5ff'; ctx.fillText(`CANIVEAU : Flaques + Halo Humide (${Math.round(puddleAmt*100)}%)`, 10*dpr, roadY + 20*dpr);
+    ctx.fillStyle = '#94a3b8'; ctx.fillText(`ORNIÈRES PNEUS (262 & 438 cm) + Peinture Usée`, 10*dpr, H - 10*dpr);
+
+    requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+})();
+</script>
+</body>
+</html>

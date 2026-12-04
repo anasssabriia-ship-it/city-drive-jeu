@@ -1,0 +1,1 @@
+assets/enceinte_25_28/enceinte.glb,assets/station_shell/station_shell.glb,assets/salle_sport/salle_sport.glb,assets/chateau_eau/chateau_eau.glb

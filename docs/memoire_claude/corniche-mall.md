@@ -1,0 +1,14 @@
+---
+name: corniche-mall
+description: 2026-11-02 corniche from past Val d'Anfa roundabout to the Aksal mall after the user's reference sheet (date palms, blue lane, pavers, arch pergolas) — scripts, plan method, pending polish
+metadata:
+  type: project
+---
+
+User's sheet: tools/reality/sources/corniche_mall_reference.png (section road | 1.5 lawn+palms | 2.5 blue lane | 1.5 lawn+palms+hedge | 8 m pavers, oleander hedge, 16 m x 3.5 m white arch pergola). "Mall" = Aksal mall placed in Godot at (-6622, 3020).
+
+Chain: tools/corniche_mall_user.json = boulevard middle line from assets/roads.json (coords in dm; edge = [a, b, width dm, major flag, ?, x,z...]; major edges chained by shortest path) → `python3 tools/plan_corniche_mall.py tools/corniche_mall_plan.json` (curb = first non-road pixel seaward ~half width from the middle line; robust smoothing; gaps where any road crosses the 15.5 m band) → `blender -b --python tools/build_corniche_mall.py -- assets/corniche_mall` (400 m chunk_k.glb landmarks, palmiers.props.json, zone.json with replace/noTrees/clearProps/cut). main.js: CORNICHE_MALL from zone.json chunks.
+Lessons: first-road-from-coast and sidewalk-scan methods failed (parking loops, missing sea sidewalks); the roads.json middle line works. Existing sea sidewalk hid the lawn → 'cut' the band.
+Plants: tools/prepare_plantcatalog.py (PlantCatalog CC-BY models, credited in index.html; leaves: no normal map, matte, transparent pixels bled — fixed the frosty fronds) → assets/plants/date_palm.glb (30000/6000, trunk 4000; kind palm_date tree_8, height 11; far trunk = generated column) and ixora.glb (FLOWER=#e8476a FLOWER_SCALE=3.2: buds coloured + enlarged into flower heads; kind bush_ixora tree_9, height 1.4) placed over the sea-side hedge (replaced the procedural oleander blobs, 2026-11-02, user's pick). Green walls = tools/build_hedge_ixora.py (ixora leaf cards scattered on a 2 m box skin + dark green core; haie_basse 2x0.8x0.55, haie_haute 2x1.15x0.95; kinds hedge_low tree_10 / hedge_high tree_11, placed every 1.9 m with yaw = atan2(-tz, tx)). props.js now: tree_N multi-digit, TREE_KINDS entry {yaw: true} uses the prop's yaw, no height = as modelled (vegetation.js).
+Pending polish (2026-11-02): end ~2906 m stops short of the mall roundabout (road junction gap); not in Godot. Images: game/comparaisons/corniche_mall_20261102/. Related: [[corniche-ain-diab-sud]].
+2026-11-02 later: ixora leaves + hedges tinted to the lawn's mean colour (LEAF_TINT / GRASS in the scripts, user asked). Dunes along the whole stretch: tools/build_dunes_mall.py (build_dunes_corniche.py's profile/noise/sand/marram, mesh laid in (u, d) from zone.json 'sea_edge', 400 m dunes_k.glb landmarks, rows step 0.8 so pieces share edge rows — a non-multiple left a visible slit; 'cut' needed: map beach paths showed through). Eroded-edge scan pieces NOT included.

@@ -1,0 +1,49 @@
+{
+  "checks": {
+    "arche_ouverte": {
+      "passed": true,
+      "hit": null,
+      "expected": "clear_structure"
+    },
+    "pile_pleine": {
+      "passed": true,
+      "hit": [
+        11.0,
+        -1.0,
+        1.0
+      ],
+      "expected": "hit_structure"
+    },
+    "textures_embarquees": {
+      "passed": true
+    },
+    "textures_2048_max": {
+      "passed": true
+    },
+    "sans_extension_obligatoire": {
+      "passed": true
+    },
+    "bounds_conserves": {
+      "passed": true
+    },
+    "geometrie_finie": {
+      "passed": true
+    }
+  },
+  "passed": true,
+  "sha256": "77d19c03761b94485199855651ed49ce87e9d0c87c87f1a3b4b239063b141ece",
+  "bytes": 1189404,
+  "embedded_images": 3,
+  "bounds_after_reimport": [
+    [
+      -6.158541679382324,
+      -1.8007533550262451,
+      -1.2000000476837158
+    ],
+    [
+      118.21897888183594,
+      9.941567420959473,
+      7.5
+    ]
+  ]
+}

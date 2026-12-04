@@ -1,0 +1,10 @@
+{
+  "model_sha256": "25adc62a5e3488212de8e96f09b933328bfa01fd0f684aa64102b5418a74dd1b",
+  "views": {
+    "perspective": "dabcf18fcb4408bc217640e1848a9541c90769c3ad001ddf0b1d2735f5a2e0d0",
+    "facade": "c5b7ae6c67ab2e3dba6ac1960282b0da3c63c883e21df537cdcd75b45bc48e8c",
+    "toiture": "f93ac5359b24275cfa2b11249b20e98ff64ba42c82abce3cfa2b985abb3cc10c",
+    "arriere": "854bf40dca3aa84d61be60d957fc71b655651c3560b2fbb7dea669f5db18d098",
+    "entree": "7b81059fcdc15ecdc52e2d52e45a3c51095e19141de460452a0b4c7ed1fac572"
+  }
+}

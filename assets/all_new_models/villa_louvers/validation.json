@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "baie_gauche_percee": true,
+    "mur_gauche_solide": true,
+    "textures_embarquees": true,
+    "moins_de_10_mo": true,
+    "sans_extension_obligatoire": true,
+    "lames_en_geometrie": true,
+    "toit_courbe_present": true,
+    "balcons_vitres": true
+  },
+  "bytes": 1769040,
+  "sha256": "d267577169a3fc65d9d8aab2a890b78bbc9064fd833f4853b29e7081da04f8f9",
+  "images": 8
+}

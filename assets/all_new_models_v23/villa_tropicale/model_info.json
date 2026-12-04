@@ -1,0 +1,98 @@
+{
+  "key": "villa_tropicale",
+  "method": "revision_locale_reference",
+  "source": "assets/all_new_models/villa_tropicale/villa_tropicale_3d_v2.glb",
+  "source_sha256": "c90db122e78a6bb7c1cf17c9d2b3b1c5495c17fb14fc5faedb80b7ed52d1c1aa",
+  "glb": "villa_tropicale_3d_v2.glb",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villa_tropicale/reference.png",
+  "patches": [
+    {
+      "name": "baie_panorama_0",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "baie_panorama_1",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "baie_panorama_2",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "baie_panorama_3",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "baie_panorama_4",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "baie_panorama_5",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "baie_laterale",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    }
+  ],
+  "bevelled_groups": [
+    "Huisseries"
+  ],
+  "ground_translation": 0,
+  "preserved_source_groups": [
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Auvent_baie",
+    "Planchers",
+    "Toitures",
+    "Soubassements",
+    "Joints_pierre",
+    "Acroteres",
+    "Ventilations",
+    "Cloture",
+    "Murets_massifs",
+    "Portail",
+    "Poignees",
+    "Escalier",
+    "Luminaires",
+    "Socle",
+    "Massifs",
+    "Passage_portail",
+    "Gazon",
+    "Bordures",
+    "Troncs_Palmiers_hauts",
+    "Rachis_Palmiers_hauts",
+    "Feuillage_Palmiers_hauts",
+    "Troncs_Palmiers_jardin",
+    "Rachis_Palmiers_jardin",
+    "Feuillage_Palmiers_jardin",
+    "Palmiers_eventail",
+    "Bananiers",
+    "Agaves",
+    "Haies",
+    "Couvre_sol",
+    "Arbustes",
+    "Troncs_Fougeres",
+    "Rachis_Fougeres",
+    "Feuillage_Fougeres",
+    "Sous_bois",
+    "Lampadaire"
+  ],
+  "note": "Baie principale découpée en six panneaux photographiques distincts ; porte du jardin et vitrage latéral différenciés. Végétation 3D conservée.",
+  "limits": "Les volumes cachés restent estimés. Les vitrages photographiques sont opaques ; les cadres, ouvertures et volumes conservent leur relief réel. Fidélité non garantie pixel pour pixel."
+}

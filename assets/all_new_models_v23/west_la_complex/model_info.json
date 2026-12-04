@@ -1,0 +1,111 @@
+{
+  "key": "west_la_complex",
+  "method": "revision_locale_reference",
+  "source": "assets/all_new_models/west_la_complex/west_la_complex_3d_v2.glb",
+  "source_sha256": "4b6a06fdbe88830667ca93371f70ee95477ea1d6c29de805dc2d38915f5d794f",
+  "glb": "west_la_complex_3d_v2.glb",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/west_la_complex/reference.png",
+  "patches": [
+    {
+      "name": "restaurant_vitrine_0",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "R_Vitrages"
+    },
+    {
+      "name": "restaurant_vitrine_1",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "R_Vitrages"
+    },
+    {
+      "name": "restaurant_vitrine_2",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "R_Vitrages"
+    },
+    {
+      "name": "restaurant_vitrine_3",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "R_Vitrages"
+    },
+    {
+      "name": "restaurant_vitrine_4",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "R_Vitrages"
+    },
+    {
+      "name": "restaurant_vitrine_5",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "R_Vitrages"
+    },
+    {
+      "name": "showroom_vitrine",
+      "faces": 300,
+      "method": "UV_sur_vitrage_existant",
+      "group": "S_Vitrages_courbes"
+    }
+  ],
+  "bevelled_groups": [
+    "R_Huisseries",
+    "S_Ossature"
+  ],
+  "ground_translation": 0,
+  "preserved_source_groups": [
+    "R_Socle",
+    "R_Terrasses",
+    "R_Soubassements",
+    "R_Vitrages",
+    "R_Huisseries",
+    "R_Murs",
+    "R_Planchers",
+    "R_Marquises",
+    "R_Eclairage",
+    "R_Structure_terrasses",
+    "R_Garde_corps",
+    "R_Bandeaux",
+    "R_Enseignes",
+    "R_Briques_etage",
+    "R_Toiture",
+    "R_Acroteres",
+    "R_Equipements_toiture",
+    "R_Volumes_toiture",
+    "R_Verres_balcons",
+    "R_Parasols",
+    "R_Mobilier",
+    "R_Arcs_terrasse",
+    "S_Vitrages_courbes",
+    "S_Ossature",
+    "S_Habillage_argente",
+    "S_Vitrages_etage",
+    "S_Brise_soleil",
+    "S_Toiture",
+    "S_Planchers",
+    "S_Garde_corps",
+    "S_Verres_toit",
+    "S_Bandeau_noir",
+    "S_Portes",
+    "S_Poignees",
+    "S_Enseignes",
+    "S_Pergola_toit",
+    "S_Auvent_rond",
+    "S_Etoile_toit",
+    "S_Totem",
+    "S_Socle",
+    "S_Equipements_toiture",
+    "R_Jardins",
+    "R_Vegetation",
+    "R_Palmiers",
+    "S_Vegetation",
+    "S_Jardins",
+    "S_Palmiers",
+    "C_Mur_central",
+    "C_Socle",
+    "C_Eclairage"
+  ],
+  "note": "Vitrines du restaurant individualisées, bande vitrée Auto Nejma recalée ; deux bâtiments et leurs fichiers séparés conservés.",
+  "limits": "Les volumes cachés restent estimés. Les vitrages photographiques sont opaques ; les cadres, ouvertures et volumes conservent leur relief réel. Fidélité non garantie pixel pour pixel."
+}

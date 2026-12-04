@@ -1,0 +1,17 @@
+==== FONCTIONS ====
+-- VehicleImperfection : 126 expressions
+   Reroute x37, ScalarParameter x18, SetMaterialAttributes x11, Multiply x11, VectorParameter x6, StaticSwitch x6, BlendMaterialAttributes x5, ComponentMask x5, StaticSwitchParameter x5, Constant x4, Saturate x4, MaterialFunctionCall x4, FunctionOutput x2, Subtract x2, StaticBoolParameter x2, TextureSampleParameter2D x1, FunctionInput x1, LinearInterpolate x1, If x1
+   If MaterialExpressionIf_0 type=? | a:<absent> b:<absent> c:<absent> d:<absent>
+-- VehicleEmissive : 292 expressions
+   Reroute x77, Multiply x65, ScalarParameter x39, Max x28, MaterialFunctionCall x14, Add x10, OneMinus x8, VectorParameter x6, Power x6, StaticSwitchParameter x5, Saturate x5, LinearInterpolate x5, Sine x3, Constant x3, FunctionOutput x2, TextureSampleParameter2D x2, ComponentMask x2, Abs x2, Floor x2, FunctionInput x1, Time x1, GetMaterialAttributes x1, Sign x1, Subtract x1, SphereMask x1, Custom x1, Constant2Vector x1
+-- DynamicVehicleDamage : 340 expressions
+   Multiply x47, CollectionParameter x41, LinearInterpolate x35, NamedRerouteUsage x30, Reroute x24, MaterialFunctionCall x22, Saturate x14, Add x12, Constant3Vector x10, ComponentMask x10, OneMinus x9, NamedRerouteDeclaration x8, Constant x8, Power x7, VertexColor x7, StaticSwitchParameter x6, GetMaterialAttributes x5, ScalarParameter x5, TextureSample x5, FunctionInput x4, SetMaterialAttributes x4, TextureCoordinate x4, FunctionOutput x3, Clamp x3, TextureSampleParameter2D x2, Normalize x2, StaticSwitch x2, StaticBoolParameter x2, Max x2, ConstantBiasScale x1, If x1, Transform x1, Divide x1, Round x1, MakeMaterialAttributes x1, Desaturation x1
+   If MaterialExpressionIf_0 type=? | a:<absent> b:<absent> c:<absent> d:<absent>
+==== BASES ====
+-- M_Veh_CarPaint : 220 expressions
+   Reroute x24, MaterialFunctionCall x22, ScalarParameter x21, NamedRerouteUsage x19, NamedRerouteDeclaration x15, Multiply x12, LinearInterpolate x11, StaticBoolParameter x10, TextureSample x9, StaticSwitch x8, StaticSwitchParameter x7, VectorParameter x7, Constant3Vector x6, DBufferTexture x5, TextureObjectParameter x4, Saturate x4, Constant x3, Add x3, Normalize x2, Subtract x2, Divide x2, ShadingModel x2, TextureSampleParameter2D x2, GetMaterialAttributes x2, AppendVector x2, CollectionParameter x2, SetMaterialAttributes x1, OneMinus x1, ClearCoatNormalCustomOutput x1, Fresnel x1, Max x1, MakeMaterialAttributes x1, ComponentMask x1, TextureCoordinate x1, Constant4Vector x1, Clamp x1, If x1, Transform x1, DotProduct x1, Custom x1
+   If MaterialExpressionIf_0 type=? | a:<absent> b:<absent> c:<absent> d:<absent>
+-- M_Veh_Opaque : 63 expressions
+   Reroute x12, MaterialFunctionCall x10, ScalarParameter x7, StaticSwitchParameter x6, TextureSampleParameter2D x4, Multiply x4, Add x4, LinearInterpolate x3, Constant x2, VectorParameter x2, Constant3Vector x2, StaticBoolParameter x2, Saturate x1, SetMaterialAttributes x1, ReflectionVectorWS x1, Desaturation x1, TextureSampleParameterCube x1
+-- M_Veh_FullTexture : 104 expressions
+   Reroute x26, ScalarParameter x21, MaterialFunctionCall x9, LinearInterpolate x9, StaticSwitchParameter x6, Multiply x5, Constant x4, TextureSampleParameter2D x3, TextureCoordinate x2, Constant2Vector x2, Subtract x2, VectorParameter x2, Add x2, Truncate x2, SetMaterialAttributes x1, Custom x1, Power x1, OneMinus x1, Saturate x1, Fmod x1, AppendVector x1, Constant3Vector x1, SmoothStep x1

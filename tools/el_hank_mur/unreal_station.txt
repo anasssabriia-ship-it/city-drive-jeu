@@ -1,0 +1,2 @@
+matériau M_St_Portail
+station réimportée ["/Script/Engine.StaticMesh'/Game/Casa/Reperes/SM_elhank_station.SM_elhank_station'"] emplacements ['st_portail', 'st_iron', 'st_enduit', 'st_pier', 'st_tiles', 'st_chaperon', 'st_board', 'st_grey', 'st_vegetal'] sans matériau []

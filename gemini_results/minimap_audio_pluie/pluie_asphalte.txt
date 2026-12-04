@@ -1,0 +1,4 @@
+MPC /Game/Casa/Effets/MPC_Casa_Meteo -> True
+MAT /Game/Casa/Materiaux/M_Casa_Asphalte -> True
+MI M_102865n -> True
+PLUIE_ASPHALTE_OK

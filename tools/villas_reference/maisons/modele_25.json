@@ -1,0 +1,34 @@
+{
+  "id": 25,
+  "palette": "Rose_poudre",
+  "architecture": "Aile_en_L",
+  "source_catalogue_model": 25,
+  "maison": {
+    "file": "maison_25.glb",
+    "dimensions_blender_m": [
+      17.704959350585938,
+      25.76879962921143,
+      6.660000145435333
+    ],
+    "source_translation_blender": [
+      18.768959350585938,
+      21.027599773406983,
+      0.44999998807907104
+    ],
+    "triangles": 4510
+  },
+  "portail": {
+    "file": "portail_25.glb",
+    "dimensions_blender_m": [
+      4.019998550415039,
+      0.21000003814697266,
+      2.040000021457672
+    ],
+    "source_translation_blender": [
+      19.199999809265137,
+      2.115000009536743,
+      0.18000000715255737
+    ],
+    "triangles": 360
+  }
+}

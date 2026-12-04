@@ -1,0 +1,62 @@
+{
+  "before": {
+    "Walk": {
+      "period": 0.800000011920929,
+      "hipRange": [
+        0.816909645648,
+        0.8862175980110691
+      ],
+      "consecutivePlantedSamples": 0,
+      "maxPlantedDriftM": null,
+      "meanPlantedDriftM": null,
+      "headlessPlayerUpdateMs": {
+        "median": 0.015853999999990265,
+        "p95": 0.0271680000000174
+      }
+    },
+    "Run": {
+      "period": 0.6439999938011169,
+      "hipRange": [
+        0.7144869694188604,
+        0.8375094764150363
+      ],
+      "consecutivePlantedSamples": 0,
+      "maxPlantedDriftM": null,
+      "meanPlantedDriftM": null,
+      "headlessPlayerUpdateMs": {
+        "median": 0.0202539999999658,
+        "p95": 0.03149799999999914
+      }
+    }
+  },
+  "candidate": {
+    "Walk": {
+      "period": 0.5333333333333333,
+      "hipRange": [
+        0.8271514512164676,
+        0.8629925445450548
+      ],
+      "consecutivePlantedSamples": 347,
+      "maxPlantedDriftM": 3.695967805399336e-8,
+      "meanPlantedDriftM": 7.519525577512408e-9,
+      "headlessPlayerUpdateMs": {
+        "median": 0.04448899999999867,
+        "p95": 0.05307999999990898
+      }
+    },
+    "Run": {
+      "period": 0.48000000000000004,
+      "hipRange": [
+        0.8352022347085202,
+        0.8989871937008534
+      ],
+      "consecutivePlantedSamples": 114,
+      "maxPlantedDriftM": 8.39006050428396e-8,
+      "meanPlantedDriftM": 1.3783687497420752e-8,
+      "headlessPlayerUpdateMs": {
+        "median": 0.04511800000000221,
+        "p95": 0.05517499999996289
+      }
+    }
+  }
+}

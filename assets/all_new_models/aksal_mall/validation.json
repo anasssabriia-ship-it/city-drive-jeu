@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "atrium_perce": true,
+    "mur_solide": true,
+    "textures_embarquees": true,
+    "moins_de_10_mo": true,
+    "sans_extension_obligatoire": true,
+    "sphere_en_geometrie": true,
+    "verrieres_en_geometrie": true
+  },
+  "bytes": 5070304,
+  "sha256": "d17c22ecff792ba9283a03bddf9c1e74040b2c8477475e1acd38ae055dca9fc6",
+  "images": 6
+}

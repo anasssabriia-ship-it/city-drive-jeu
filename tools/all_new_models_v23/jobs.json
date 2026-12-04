@@ -1,0 +1,194 @@
+[
+  {
+    "key": "hotel_bellevue",
+    "tool": "hotel_bellevue_v23",
+    "glb": "hotel_bellevue_3d_v2.glb",
+    "note": "Quatre bandes rectifiées, baies non uniformes, trumeaux pleins et textures propres aux vitrages."
+  },
+  {
+    "key": "la_croisette",
+    "tool": "la_croisette_v23",
+    "glb": "la_croisette_3d_v2.glb",
+    "note": "Douze ouvertures frontales et de l’étage relevées, piliers recalés, texture par baie."
+  },
+  {
+    "key": "restaurant_gusto",
+    "tool": "gusto_v23",
+    "glb": "restaurant_gusto_3d_v2.glb",
+    "note": "Huit vitrages inclinés mesurés et photographiés individuellement, largueurs variables et murs percés correspondants."
+  },
+  {
+    "key": "ilot_commercial_lachbal",
+    "tool": "ilot_lachbal_v23",
+    "glb": "ilot_commercial_lachbal_3d_v2.glb",
+    "note": "Trois verrières frontales mesurées et trois textures latérales propres, allèges et trumeaux conservés en relief."
+  },
+  {
+    "key": "anfa_place",
+    "tool": "anfa_place_v23",
+    "glb": "anfa_place_3d_v2.glb",
+    "note": "Seize travées de largeur variable relevées sur le panorama rectifié et contrôlées visuellement, trumeaux et ailettes reconstruits, vitrage propre par travée/niveau ; végétation source masquée avant extraction.",
+    "views": [
+      "facade",
+      "entree",
+      "hauteur",
+      "arriere",
+      "detail_parement",
+      "geometrie"
+    ]
+  },
+  {
+    "key": "hotel_val_anfa",
+    "tool": "val_anfa_v23",
+    "glb": "hotel_val_anfa_3d_v2.glb",
+    "note": "Vingt et une baies frontales relevées sur trois niveaux ; allèges, lames et textures recalées.",
+    "variant_outputs": [
+      "assets/all_new_models_v23/hotel_val_anfa/hotel_val_anfa_allege_v2.glb"
+    ]
+  },
+  {
+    "key": "michwate_fes",
+    "tool": "michwate_fes_v23",
+    "glb": "michwate_fes_3d_v2.glb",
+    "note": "Trois ouvertures de boutique et deux volets en retrait mesurés ; piliers, porte et enseignes en relief recalés."
+  },
+  {
+    "key": "residence_toits_rouges",
+    "tool": "residence_toits_rouges_v23",
+    "glb": "residence_toits_rouges_3d_v2.glb",
+    "note": "Quinze grandes baies frontales de largeurs mesurées, textures individuelles, portail/linteau et toit central recalés sur la vue de face."
+  },
+  {
+    "key": "complexe_terrasses",
+    "tool": "complexe_terrasses_v23",
+    "glb": "complexe_terrasses_3d_v2.glb",
+    "note": "Quatre baies des deux étages supérieurs relevées sur leurs plans respectifs ; vraies ouvertures et textures distinctes. Parties sous brise-soleil conservées car occultées."
+  },
+  {
+    "key": "aksal_mall",
+    "tool": "all_new_models_v23",
+    "mode": "local_revision",
+    "glb": "aksal_mall_3d_v2.glb",
+    "note": "Deux atriums vitrés différenciés, photographies locales et arêtes des menuiseries adoucies ; coque et coupoles conservées."
+  },
+  {
+    "key": "calypso_v3",
+    "tool": "all_new_models_v23",
+    "mode": "local_revision",
+    "glb": "calypso_affine_3d_v3.glb",
+    "note": "Vitrages du restaurant et des boutiques différenciés ; fresques et ouvertures des marquises conservées. Aucune rue, voiture ni palmier ajouté."
+  },
+  {
+    "key": "commissariat_3d_v2",
+    "tool": "all_new_models_v23",
+    "mode": "local_revision",
+    "glb": "commissariat_3d_v2.glb",
+    "note": "Vitrages frontaux et latéral issus de trois zones distinctes ; grilles, portes et caméras 3D conservées.",
+    "variant_outputs": [
+      "assets/all_new_models_v23/commissariat_3d_v2/godot_test/commissariat_3d_v2.glb"
+    ]
+  },
+  {
+    "key": "dome_contemporain_v2",
+    "tool": "all_new_models_v23",
+    "mode": "local_revision",
+    "glb": "dome_contemporain_v2_3d_v2.glb",
+    "note": "Dix vitrages frontaux individualisés et consoles de marquise corrigées ; toiture percée et oculus conservés."
+  },
+  {
+    "key": "eurolux",
+    "tool": "all_new_models_v23",
+    "mode": "local_revision",
+    "glb": "eurolux_3d_v3.glb",
+    "note": "Deux vitrines photographiques dédiées au rez-de-chaussée ; lames du brise-soleil et profondeur des baies conservées.",
+    "variant_outputs": [
+      "assets/all_new_models_v23/eurolux/eurolux_3d_v3_leger_v23.glb"
+    ]
+  },
+  {
+    "key": "hotel_suisse_v3",
+    "tool": "all_new_models_v23",
+    "mode": "local_revision",
+    "glb": "hotel_suisse_3d_v3.glb",
+    "note": "Vitrages des 45 loggias recalés : extractions locales de verre sans les garde-corps peints ; zones occultées estimées à partir d’une baie visible. Profils mesurés conservés."
+  },
+  {
+    "key": "mediatheque_hassan_ii",
+    "tool": "all_new_models_v23",
+    "mode": "local_revision",
+    "glb": "mediatheque_hassan_ii_3d_v2.glb",
+    "note": "Portes cintrées et grande baie de la tour différenciées par quatre extractions locales, sans recouvrir les sculptures ni combler les arcs."
+  },
+  {
+    "key": "villa_louvers",
+    "tool": "all_new_models_v23",
+    "mode": "local_revision",
+    "glb": "villa_louvers_3d_v2.glb",
+    "note": "Quatre vitrages de façade individualisés et veinage du bois recalé à l’échelle ; brise-soleil et portiques conservés en 3D."
+  },
+  {
+    "key": "villa_tropicale",
+    "tool": "all_new_models_v23",
+    "mode": "local_revision",
+    "glb": "villa_tropicale_3d_v2.glb",
+    "note": "Baie principale découpée en six panneaux photographiques distincts ; porte du jardin et vitrage latéral différenciés. Végétation 3D conservée."
+  },
+  {
+    "key": "west_la_complex",
+    "tool": "all_new_models_v23",
+    "mode": "local_revision",
+    "glb": "west_la_complex_3d_v2.glb",
+    "note": "Vitrines du restaurant individualisées, bande vitrée Auto Nejma recalée ; deux bâtiments et leurs fichiers séparés conservés.",
+    "variant_outputs": [
+      "assets/all_new_models_v23/west_la_complex/west_la_restaurant_v2.glb",
+      "assets/all_new_models_v23/west_la_complex/auto_nejma_showroom_v2.glb"
+    ]
+  },
+  {
+    "key": "bab_atlas",
+    "tool": "all_new_models_v23",
+    "mode": "local_revision",
+    "glb": "bab_atlas_3d_v3.glb",
+    "note": "Panneau publicitaire, enseignes et trois baies supérieures recalés sur leurs plans réels ; verres aplanis localement et cadres ajoutés. Socle ramené à Z=0.",
+    "variant_outputs": [
+      "assets/all_new_models_v23/bab_atlas/bab_atlas_3d_v3_leger_v23.glb"
+    ]
+  },
+  {
+    "key": "azur_hotel_v3",
+    "tool": "all_new_models_v23",
+    "mode": "local_revision",
+    "glb": "azur_hotel_affine_v3.glb",
+    "note": "Vitrines des boutiques et panneau hôtel haute résolution recalés sur les baies existantes ; cadres en relief, aucune projection sur les murs.",
+    "variant_outputs": [
+      "assets/all_new_models_v23/azur_hotel_v3/azur_hotel_hi3d_v3.glb"
+    ]
+  },
+  {
+    "key": "opra",
+    "tool": "all_new_models_v23",
+    "mode": "local_revision",
+    "glb": "opra_3d_v3.glb",
+    "note": "Deux enseignes nettes et quatre vitrages de façade sur leurs plans physiques ; lettres dorées extrudées depuis la référence. Origine au sol corrigée.",
+    "variant_outputs": [
+      "assets/all_new_models_v23/opra/opra_3d_v3_leger_v23.glb"
+    ]
+  },
+  {
+    "key": "pershing_hi3d_affine",
+    "tool": "all_new_models_v23",
+    "mode": "local_revision",
+    "glb": "pershing_hi3d_affine.glb",
+    "note": "Vitrages supérieurs et vitrine Oliver recalés ; enseigne LE PERSHING convertie en lettres blanches en relief sur son panneau existant."
+  },
+  {
+    "key": "commercial_orange",
+    "tool": "all_new_models_v23",
+    "mode": "local_revision",
+    "glb": "commercial_orange_3d_v3.glb",
+    "note": "Deux niveaux reconstruits conformément à l’image, douze baies et portes avec textures propres, enseignes et bandeaux orange en relief.",
+    "variant_outputs": [
+      "assets/all_new_models_v23/commercial_orange/commercial_orange_3d_v3_leger_v23.glb"
+    ]
+  }
+]

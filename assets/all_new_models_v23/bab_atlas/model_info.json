@@ -1,0 +1,215 @@
+{
+  "key": "bab_atlas",
+  "method": "revision_locale_reference",
+  "source": "assets/all_new_models/bab_atlas/bab_atlas_3d_v3.glb",
+  "source_sha256": "180401fda3a4b540873dcbd39936ff48d04b6782a453b06ed8aa8546a298e0cf",
+  "glb": "bab_atlas_3d_v3.glb",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261026/batiments_v3/references/restaurant_bab_atlas.png",
+  "patches": [
+    {
+      "name": "publicite",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 17169,
+      "corners": [
+        [
+          1.6066335439682007,
+          -8.404463768005371,
+          11.333624839782715
+        ],
+        [
+          1.6319020986557007,
+          7.709477424621582,
+          11.216465950012207
+        ],
+        [
+          3.1940512657165527,
+          7.893792152404785,
+          2.9473249912261963
+        ],
+        [
+          3.152005672454834,
+          -8.598376274108887,
+          3.152937173843384
+        ]
+      ],
+      "normal": [
+        0.9826205372810364,
+        -0.00019106289255432785,
+        0.18562562763690948
+      ],
+      "glyph_contours": 0
+    },
+    {
+      "name": "baie_haut_gauche",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 3338,
+      "corners": [
+        [
+          4.240638256072998,
+          -7.1203765869140625,
+          -2.1626510620117188
+        ],
+        [
+          4.240638256072998,
+          -2.5296783447265625,
+          -2.2215919494628906
+        ],
+        [
+          4.240645885467529,
+          -2.5296783447265625,
+          -5.199807643890381
+        ],
+        [
+          4.240638256072998,
+          -7.120380401611328,
+          -5.318142414093018
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 0
+    },
+    {
+      "name": "porte_haut",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 210,
+      "corners": [
+        [
+          4.437110424041748,
+          -0.3420295715332031,
+          -2.418057441711426
+        ],
+        [
+          4.437118053436279,
+          1.6254119873046875,
+          -2.4838361740112305
+        ],
+        [
+          4.437110424041748,
+          1.6254119873046875,
+          -5.178414821624756
+        ],
+        [
+          4.437118053436279,
+          -0.34203338623046875,
+          -5.325362682342529
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 0
+    },
+    {
+      "name": "baie_haut_droite",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 1335,
+      "corners": [
+        [
+          3.640540838241577,
+          3.6041183471679688,
+          -2.6058263778686523
+        ],
+        [
+          3.640540838241577,
+          6.7674560546875,
+          -2.6622314453125
+        ],
+        [
+          3.640540838241577,
+          6.767459869384766,
+          -5.356808185577393
+        ],
+        [
+          3.640540838241577,
+          3.6041221618652344,
+          -5.371313571929932
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 0
+    },
+    {
+      "name": "enseigne_restalis",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 3584,
+      "corners": [
+        [
+          6.5604777336120605,
+          -11.057605743408203,
+          -6.233032703399658
+        ],
+        [
+          6.5604777336120605,
+          -5.078121185302734,
+          -6.221614837646484
+        ],
+        [
+          6.5604777336120605,
+          -5.078121185302734,
+          -7.497992515563965
+        ],
+        [
+          6.5604777336120605,
+          -11.057605743408203,
+          -7.615776062011719
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 0
+    },
+    {
+      "name": "enseigne_bab_atlas",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 3809,
+      "corners": [
+        [
+          7.067725658416748,
+          0.6731033325195312,
+          -6.034084320068359
+        ],
+        [
+          7.067725658416748,
+          5.996772766113281,
+          -6.095284461975098
+        ],
+        [
+          7.067725658416748,
+          5.996772766113281,
+          -7.655303001403809
+        ],
+        [
+          7.067725658416748,
+          0.6731033325195312,
+          -7.842287063598633
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 0
+    }
+  ],
+  "bevelled_groups": [],
+  "ground_translation": 11.494482040405273,
+  "preserved_source_groups": [
+    "3DGenerator_node_f5e3d5fe-c43f-41f4-af61-47ecad05ea0b"
+  ],
+  "note": "Panneau publicitaire, enseignes et trois baies supérieures recalés sur leurs plans réels ; verres aplanis localement et cadres ajoutés. Socle ramené à Z=0.",
+  "limits": "Les volumes cachés restent estimés. Les vitrages photographiques sont opaques ; les cadres, ouvertures et volumes conservent leur relief réel. Fidélité non garantie pixel pour pixel."
+}

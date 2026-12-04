@@ -1,0 +1,65 @@
+{
+  "key": "commissariat_3d_v2",
+  "method": "revision_locale_reference",
+  "source": "assets/all_new_models/commissariat_3d_v2/commissariat_3d_v2.glb",
+  "source_sha256": "6db43852e0b275b678050400315241d5722b000081729890016226a82a99e96c",
+  "glb": "commissariat_3d_v2.glb",
+  "reference": "/home/videtics/Téléchargements/Gemini_Generated_Image_gshxyigshxyigshx.jpeg",
+  "patches": [
+    {
+      "name": "vitre_porche",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages_en_retrait"
+    },
+    {
+      "name": "vitre_angle",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages_en_retrait"
+    },
+    {
+      "name": "vitre_laterale",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages_en_retrait"
+    }
+  ],
+  "bevelled_groups": [
+    "Encadrements_fenetres"
+  ],
+  "ground_translation": 0,
+  "preserved_source_groups": [
+    "Parvis",
+    "Sol_interieur",
+    "Porche",
+    "Murs",
+    "Interieur",
+    "Soubassements_en_pierre",
+    "Vitrages_en_retrait",
+    "Encadrements_fenetres",
+    "Grilles_fenetres",
+    "Huisseries_portes",
+    "Porte_service",
+    "Porte_entrouverte",
+    "Grille_porte_ouverte",
+    "Toiture",
+    "Bandeaux",
+    "Verriere_cintree",
+    "Charpente_verriere",
+    "Vitrages_verriere",
+    "Enseignes",
+    "Camera_avant_gauche",
+    "Camera_avant_droite",
+    "Camera_laterale_avant",
+    "Camera_laterale_arriere",
+    "Garde_corps",
+    "Cloture_arriere",
+    "Pylone_telecom",
+    "Haubans",
+    "Drapeau",
+    "Massif_vegetal"
+  ],
+  "note": "Vitrages frontaux et latéral issus de trois zones distinctes ; grilles, portes et caméras 3D conservées.",
+  "limits": "Les volumes cachés restent estimés. Les vitrages photographiques sont opaques ; les cadres, ouvertures et volumes conservent leur relief réel. Fidélité non garantie pixel pour pixel."
+}

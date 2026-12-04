@@ -1,0 +1,1444 @@
+{
+  "total_wp_descs": 2618,
+  "tile_actors": 303,
+  "by_prefix": {
+    "SM_marquages_lisses": 76,
+    "SM_bordures_jaunes": 84,
+    "SM_marquages_arrondis": 83,
+    "SM_anfa_routes": 6,
+    "SM_ilots_ville": 80,
+    "SM_el_hank": 2,
+    "SM_074_route": 1,
+    "SM_anfa_cote": 2,
+    "SM_076_route": 1,
+    "SM_073_route": 1,
+    "SM_promenade_hassan2": 2,
+    "SM_marquages_gemini": 1,
+    "SM_ain_diab": 2,
+    "SM_075_route": 1,
+    "SM_corniche_ouest": 2,
+    "SM_grand_chantier": 1
+  },
+  "tile_marq_state": {
+    "M_r8jhh8->M_Casa_Invisible": 269
+  },
+  "tiles_visible_marq_count": 0,
+  "tiles_hidden_marq_count": 269,
+  "tiles_visible_marq_sample": [],
+  "loaded_marq_count": 176,
+  "loaded_marq_mats": {
+    "M_r8jhh8": 160,
+    "prom_plateau_briques": 8,
+    "prom_peinture_blanche": 8
+  },
+  "loaded_marq_list": [
+    {
+      "label": "SM_marquages_lisses_m__2_0",
+      "sm": "SM_marquages_lisses_m__2_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__2_2",
+      "sm": "SM_marquages_arrondis_m__2_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_anfa_routes_C_plateaux",
+      "sm": "SM_anfa_routes_C_plateaux",
+      "vis": true,
+      "mats": [
+        "prom_plateau_briques"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__2_3",
+      "sm": "SM_marquages_lisses_m__2_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_5__2",
+      "sm": "SM_marquages_lisses_m_5__2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_0_6",
+      "sm": "SM_marquages_arrondis_m_0_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_el_hank_marquages",
+      "sm": "SM_el_hank_marquages",
+      "vis": true,
+      "mats": [
+        "prom_peinture_blanche"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_1_6",
+      "sm": "SM_marquages_lisses_m_1_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__2_3",
+      "sm": "SM_marquages_arrondis_m__2_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__4_4",
+      "sm": "SM_marquages_arrondis_m__4_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_prom__6__3",
+      "sm": "SM_marquages_arrondis_m_prom__6__3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_1_2",
+      "sm": "SM_marquages_arrondis_m_1_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__2_5",
+      "sm": "SM_marquages_arrondis_m__2_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_2__1",
+      "sm": "SM_marquages_lisses_m_2__1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_1_1",
+      "sm": "SM_marquages_arrondis_m_1_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__3_2",
+      "sm": "SM_marquages_arrondis_m__3_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_2_1",
+      "sm": "SM_marquages_lisses_m_2_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_1_5",
+      "sm": "SM_marquages_arrondis_m_1_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__5_2",
+      "sm": "SM_marquages_arrondis_m__5_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__4_5",
+      "sm": "SM_marquages_arrondis_m__4_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_4_4",
+      "sm": "SM_marquages_lisses_m_4_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_2_3",
+      "sm": "SM_marquages_lisses_m_2_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_3_5",
+      "sm": "SM_marquages_lisses_m_3_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_1_5",
+      "sm": "SM_marquages_lisses_m_1_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__5_3",
+      "sm": "SM_marquages_lisses_m__5_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_0_1",
+      "sm": "SM_marquages_arrondis_m_0_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__2_5",
+      "sm": "SM_marquages_lisses_m__2_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_0_2",
+      "sm": "SM_marquages_lisses_m_0_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_5_1",
+      "sm": "SM_marquages_lisses_m_5_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_1_3",
+      "sm": "SM_marquages_lisses_m_1_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_0__1",
+      "sm": "SM_marquages_lisses_m_0__1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_3_5",
+      "sm": "SM_marquages_arrondis_m_3_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__3_5",
+      "sm": "SM_marquages_lisses_m__3_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_1_4",
+      "sm": "SM_marquages_lisses_m_1_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_anfa_routes_A_plateaux",
+      "sm": "SM_anfa_routes_A_plateaux",
+      "vis": true,
+      "mats": [
+        "prom_plateau_briques"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_2__1",
+      "sm": "SM_marquages_arrondis_m_2__1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__4_2",
+      "sm": "SM_marquages_lisses_m__4_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_4__2",
+      "sm": "SM_marquages_lisses_m_4__2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__4_3",
+      "sm": "SM_marquages_lisses_m__4_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_anfa_cote_plateaux",
+      "sm": "SM_anfa_cote_plateaux",
+      "vis": true,
+      "mats": [
+        "prom_plateau_briques"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_3_1",
+      "sm": "SM_marquages_lisses_m_3_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_5_3",
+      "sm": "SM_marquages_arrondis_m_5_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_0__1",
+      "sm": "SM_marquages_arrondis_m_0__1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__5_3",
+      "sm": "SM_marquages_arrondis_m__5_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_2_2",
+      "sm": "SM_marquages_lisses_m_2_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_4_0",
+      "sm": "SM_marquages_arrondis_m_4_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__2_6",
+      "sm": "SM_marquages_lisses_m__2_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_4_6",
+      "sm": "SM_marquages_lisses_m_4_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_anfa_routes_B_marquages",
+      "sm": "SM_anfa_routes_B_marquages",
+      "vis": true,
+      "mats": [
+        "prom_peinture_blanche"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_5_2",
+      "sm": "SM_marquages_arrondis_m_5_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_5_4",
+      "sm": "SM_marquages_arrondis_m_5_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_3_1",
+      "sm": "SM_marquages_arrondis_m_3_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_promenade_hassan2_marquages",
+      "sm": "SM_promenade_hassan2_marquages",
+      "vis": true,
+      "mats": [
+        "prom_peinture_blanche"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_2_1",
+      "sm": "SM_marquages_arrondis_m_2_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__2_1",
+      "sm": "SM_marquages_arrondis_m__2_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_el_hank_plateaux",
+      "sm": "SM_el_hank_plateaux",
+      "vis": true,
+      "mats": [
+        "prom_plateau_briques"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_4__1",
+      "sm": "SM_marquages_arrondis_m_4__1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_2_3",
+      "sm": "SM_marquages_arrondis_m_2_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__5_2",
+      "sm": "SM_marquages_lisses_m__5_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_2_2",
+      "sm": "SM_marquages_arrondis_m_2_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_3_0",
+      "sm": "SM_marquages_lisses_m_3_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__3_3",
+      "sm": "SM_marquages_lisses_m__3_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__5_4",
+      "sm": "SM_marquages_lisses_m__5_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__3_6",
+      "sm": "SM_marquages_arrondis_m__3_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_gemini_marquages_quartiers_modifies",
+      "sm": "SM_marquages_gemini_marquages_quartiers_modifies",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_3_0",
+      "sm": "SM_marquages_arrondis_m_3_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_prom__1_0",
+      "sm": "SM_marquages_arrondis_m_prom__1_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_0_4",
+      "sm": "SM_marquages_lisses_m_0_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_2_6",
+      "sm": "SM_marquages_arrondis_m_2_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_2_0",
+      "sm": "SM_marquages_arrondis_m_2_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__3_3",
+      "sm": "SM_marquages_arrondis_m__3_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_5_0",
+      "sm": "SM_marquages_arrondis_m_5_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_ain_diab_lignes_plateaux",
+      "sm": "SM_ain_diab_lignes_plateaux",
+      "vis": true,
+      "mats": [
+        "prom_plateau_briques"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__2__1",
+      "sm": "SM_marquages_arrondis_m__2__1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_4__1",
+      "sm": "SM_marquages_lisses_m_4__1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_1_0",
+      "sm": "SM_marquages_arrondis_m_1_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__1_3",
+      "sm": "SM_marquages_arrondis_m__1_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_3__1",
+      "sm": "SM_marquages_arrondis_m_3__1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__5_5",
+      "sm": "SM_marquages_arrondis_m__5_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_3_3",
+      "sm": "SM_marquages_arrondis_m_3_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_corniche_ouest_marquages",
+      "sm": "SM_corniche_ouest_marquages",
+      "vis": true,
+      "mats": [
+        "prom_peinture_blanche"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__4_2",
+      "sm": "SM_marquages_arrondis_m__4_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_4_5",
+      "sm": "SM_marquages_lisses_m_4_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__1_1",
+      "sm": "SM_marquages_arrondis_m__1_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__4_5",
+      "sm": "SM_marquages_lisses_m__4_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__1_0",
+      "sm": "SM_marquages_arrondis_m__1_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__2_4",
+      "sm": "SM_marquages_arrondis_m__2_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_4_1",
+      "sm": "SM_marquages_arrondis_m_4_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__3_1",
+      "sm": "SM_marquages_lisses_m__3_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_4_4",
+      "sm": "SM_marquages_arrondis_m_4_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__1__1",
+      "sm": "SM_marquages_lisses_m__1__1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__1_4",
+      "sm": "SM_marquages_arrondis_m__1_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_5_3",
+      "sm": "SM_marquages_lisses_m_5_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__3_4",
+      "sm": "SM_marquages_arrondis_m__3_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_2_0",
+      "sm": "SM_marquages_lisses_m_2_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__1_1",
+      "sm": "SM_marquages_lisses_m__1_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_5_2",
+      "sm": "SM_marquages_lisses_m_5_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__1_5",
+      "sm": "SM_marquages_arrondis_m__1_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_4_2",
+      "sm": "SM_marquages_lisses_m_4_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_4__2",
+      "sm": "SM_marquages_arrondis_m_4__2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__4_6",
+      "sm": "SM_marquages_arrondis_m__4_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_3_2",
+      "sm": "SM_marquages_arrondis_m_3_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_ain_diab_lignes_marquages",
+      "sm": "SM_ain_diab_lignes_marquages",
+      "vis": true,
+      "mats": [
+        "prom_peinture_blanche"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__2_0",
+      "sm": "SM_marquages_arrondis_m__2_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_4_2",
+      "sm": "SM_marquages_arrondis_m_4_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_0_5",
+      "sm": "SM_marquages_lisses_m_0_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_3_3",
+      "sm": "SM_marquages_lisses_m_3_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_5_1",
+      "sm": "SM_marquages_arrondis_m_5_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_anfa_routes_A_marquages",
+      "sm": "SM_anfa_routes_A_marquages",
+      "vis": true,
+      "mats": [
+        "prom_peinture_blanche"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__4_3",
+      "sm": "SM_marquages_arrondis_m__4_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__1_6",
+      "sm": "SM_marquages_lisses_m__1_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_4_3",
+      "sm": "SM_marquages_arrondis_m_4_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__3_4",
+      "sm": "SM_marquages_lisses_m__3_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_1_6",
+      "sm": "SM_marquages_arrondis_m_1_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_1_3",
+      "sm": "SM_marquages_arrondis_m_1_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__1_3",
+      "sm": "SM_marquages_lisses_m__1_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_3_4",
+      "sm": "SM_marquages_lisses_m_3_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_5__1",
+      "sm": "SM_marquages_lisses_m_5__1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_2_4",
+      "sm": "SM_marquages_arrondis_m_2_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_anfa_routes_B_plateaux",
+      "sm": "SM_anfa_routes_B_plateaux",
+      "vis": true,
+      "mats": [
+        "prom_plateau_briques"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_5_4",
+      "sm": "SM_marquages_lisses_m_5_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__3_0",
+      "sm": "SM_marquages_lisses_m__3_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__5_6",
+      "sm": "SM_marquages_arrondis_m__5_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_corniche_ouest_plateaux",
+      "sm": "SM_corniche_ouest_plateaux",
+      "vis": true,
+      "mats": [
+        "prom_plateau_briques"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_4_0",
+      "sm": "SM_marquages_lisses_m_4_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_5__2",
+      "sm": "SM_marquages_arrondis_m_5__2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_anfa_routes_C_marquages",
+      "sm": "SM_anfa_routes_C_marquages",
+      "vis": true,
+      "mats": [
+        "prom_peinture_blanche"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_0_3",
+      "sm": "SM_marquages_lisses_m_0_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_3_2",
+      "sm": "SM_marquages_lisses_m_3_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__2_1",
+      "sm": "SM_marquages_lisses_m__2_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_2_4",
+      "sm": "SM_marquages_lisses_m_2_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_0_0",
+      "sm": "SM_marquages_arrondis_m_0_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__2__1",
+      "sm": "SM_marquages_lisses_m__2__1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__3_0",
+      "sm": "SM_marquages_arrondis_m__3_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__1__1",
+      "sm": "SM_marquages_arrondis_m__1__1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__3_1",
+      "sm": "SM_marquages_arrondis_m__3_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__2_6",
+      "sm": "SM_marquages_arrondis_m__2_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_0_5",
+      "sm": "SM_marquages_arrondis_m_0_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_5__1",
+      "sm": "SM_marquages_arrondis_m_5__1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__5_4",
+      "sm": "SM_marquages_arrondis_m__5_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__3_5",
+      "sm": "SM_marquages_arrondis_m__3_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_1_2",
+      "sm": "SM_marquages_lisses_m_1_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_0_2",
+      "sm": "SM_marquages_arrondis_m_0_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_promenade_hassan2_plateaux",
+      "sm": "SM_promenade_hassan2_plateaux",
+      "vis": true,
+      "mats": [
+        "prom_plateau_briques"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__4_1",
+      "sm": "SM_marquages_arrondis_m__4_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__1_6",
+      "sm": "SM_marquages_arrondis_m__1_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_3_4",
+      "sm": "SM_marquages_arrondis_m_3_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_4_3",
+      "sm": "SM_marquages_lisses_m_4_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m__1_2",
+      "sm": "SM_marquages_arrondis_m__1_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_1_0",
+      "sm": "SM_marquages_lisses_m_1_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_0_0",
+      "sm": "SM_marquages_lisses_m_0_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_0_4",
+      "sm": "SM_marquages_arrondis_m_0_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_anfa_cote_marquages",
+      "sm": "SM_anfa_cote_marquages",
+      "vis": true,
+      "mats": [
+        "prom_peinture_blanche"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_4_5",
+      "sm": "SM_marquages_arrondis_m_4_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__4_4",
+      "sm": "SM_marquages_lisses_m__4_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_0_3",
+      "sm": "SM_marquages_arrondis_m_0_3",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_1_4",
+      "sm": "SM_marquages_arrondis_m_1_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_3_6",
+      "sm": "SM_marquages_arrondis_m_3_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__1_0",
+      "sm": "SM_marquages_lisses_m__1_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_2_5",
+      "sm": "SM_marquages_arrondis_m_2_5",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_0_1",
+      "sm": "SM_marquages_lisses_m_0_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__2_4",
+      "sm": "SM_marquages_lisses_m__2_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_0_6",
+      "sm": "SM_marquages_lisses_m_0_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_1__1",
+      "sm": "SM_marquages_lisses_m_1__1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__5_6",
+      "sm": "SM_marquages_lisses_m__5_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_arrondis_m_4_6",
+      "sm": "SM_marquages_arrondis_m_4_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__1_2",
+      "sm": "SM_marquages_lisses_m__1_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__1_4",
+      "sm": "SM_marquages_lisses_m__1_4",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_2_6",
+      "sm": "SM_marquages_lisses_m_2_6",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_1_1",
+      "sm": "SM_marquages_lisses_m_1_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_4_1",
+      "sm": "SM_marquages_lisses_m_4_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__2_2",
+      "sm": "SM_marquages_lisses_m__2_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__4_1",
+      "sm": "SM_marquages_lisses_m__4_1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m__3_2",
+      "sm": "SM_marquages_lisses_m__3_2",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_3__1",
+      "sm": "SM_marquages_lisses_m_3__1",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    },
+    {
+      "label": "SM_marquages_lisses_m_5_0",
+      "sm": "SM_marquages_lisses_m_5_0",
+      "vis": true,
+      "mats": [
+        "M_r8jhh8"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "src": "assets/cars/mercedes_s600.glb",
+  "out": "assets/cars/mercedes_s600_lite.glb",
+  "name": "s600",
+  "game_coat": true,
+  "classes": {"Headlights": "drop", "material": "wheel", "Rotor": "wheel", "Plastic_Rim": "wheel"},
+  "cover_colors": {"Glass_Headlights": [0.46, 0.48, 0.5], "Glass_Taillights_Clear": [0.86, 0.86, 0.86],
+                   "Glass_Taillights_Red": [0.5, 0.02, 0.02], "Glass_Taillights_Amber": [0.9, 0.52, 0.08]},
+  "darken": {"Chrome": 0.5, "Chrome_Mirror": 0.6, "material": 0.68}
+}

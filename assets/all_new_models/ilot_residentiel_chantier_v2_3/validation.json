@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "fenetre_blanche_percee": true,
+    "mur_blanc_solide": true,
+    "chantier_ouvert": true,
+    "poteau_beton_present": true,
+    "dalle_chantier_presente": true,
+    "panneaux_gradins": true,
+    "patine_locale": true,
+    "silhouette_roof_relevee": true,
+    "plateforme_hauteur_relevee": true,
+    "etages_chantier_non_uniformes": true,
+    "textures_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "mats_treillis": true,
+    "plateforme_treillis": true,
+    "volets_geometriques": true,
+    "balcons_presents": true,
+    "linge_geometrique": true
+  },
+  "bytes": 12033220,
+  "sha256": "c66b046bbc20cd4c05170ba74b0acc75064d3e1b5c14b6732285c734a738b4f3",
+  "images": 113
+}

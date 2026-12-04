@@ -1,0 +1,1 @@
+﻿À faire — Profiler le coût CPU des piétons sur la promenade Hassan II. Mesurer séparément les animations, les déplacements et les interactions, puis optimiser le poste le plus coûteux et comparer les FPS sur la même vue en 1080p natif. Référence : 70,6 à 74,8 FPS avec les piétons, 84,7 FPS sans eux, trafic actif. Mesures : resultats_codex/bordure_et_fps_hassan_ii/.

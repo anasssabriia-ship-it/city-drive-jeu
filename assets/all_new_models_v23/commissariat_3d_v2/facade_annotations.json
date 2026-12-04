@@ -1,0 +1,126 @@
+{
+  "key": "commissariat_3d_v2",
+  "image_size": [
+    2048,
+    1143
+  ],
+  "direction": [
+    1,
+    -1.9,
+    0.7
+  ],
+  "patches": [
+    {
+      "name": "vitre_porche",
+      "group": "Vitrages_en_retrait",
+      "axis": 0,
+      "fixed": 1.59,
+      "bounds": [
+        4.35,
+        5.2,
+        1.45,
+        2.93
+      ],
+      "quad": [
+        [
+          752,
+          605
+        ],
+        [
+          782,
+          605
+        ],
+        [
+          782,
+          743
+        ],
+        [
+          752,
+          743
+        ]
+      ],
+      "texture": "textures/vitre_porche.jpg",
+      "texture_size": [
+        64,
+        276
+      ]
+    },
+    {
+      "name": "vitre_angle",
+      "group": "Vitrages_en_retrait",
+      "axis": 0,
+      "fixed": 0.19,
+      "bounds": [
+        10.1,
+        11.92,
+        1.45,
+        2.7
+      ],
+      "quad": [
+        [
+          1224,
+          650
+        ],
+        [
+          1385,
+          652
+        ],
+        [
+          1385,
+          763
+        ],
+        [
+          1224,
+          760
+        ]
+      ],
+      "texture": "textures/vitre_angle.jpg",
+      "texture_size": [
+        322,
+        222
+      ]
+    },
+    {
+      "name": "vitre_laterale",
+      "group": "Vitrages_en_retrait",
+      "axis": 1,
+      "fixed": 11.81,
+      "bounds": [
+        0.065,
+        7.815,
+        1.44,
+        2.71
+      ],
+      "quad": [
+        [
+          1396,
+          652
+        ],
+        [
+          1776,
+          665
+        ],
+        [
+          1776,
+          765
+        ],
+        [
+          1396,
+          765
+        ]
+      ],
+      "texture": "textures/vitre_laterale.jpg",
+      "texture_size": [
+        760,
+        226
+      ]
+    }
+  ],
+  "note": "Vitrages frontaux et latéral issus de trois zones distinctes ; grilles, portes et caméras 3D conservées.",
+  "geometry_fixes": [],
+  "source": "assets/all_new_models/commissariat_3d_v2/commissariat_3d_v2.glb",
+  "source_sha256": "6db43852e0b275b678050400315241d5722b000081729890016226a82a99e96c",
+  "reference": "/home/videtics/Téléchargements/Gemini_Generated_Image_gshxyigshxyigshx.jpeg",
+  "reference_sha256": "03173dc8ef66e45ebe61d3f1b62843a180e2ec691fc9955f5db42ace16246e07",
+  "glb": "commissariat_3d_v2.glb"
+}

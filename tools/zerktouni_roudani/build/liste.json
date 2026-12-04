@@ -1,0 +1,167 @@
+[
+ {
+  "nom": "terre_plein_00",
+  "type": "terre_plein",
+  "triangles": 33198,
+  "bornes": [
+   171.12,
+   1960.19,
+   335.25,
+   2081.62
+  ]
+ },
+ {
+  "nom": "terre_plein_01",
+  "type": "terre_plein",
+  "triangles": 8921,
+  "bornes": [
+   120.38,
+   1930.65,
+   168.28,
+   1960.11
+  ]
+ },
+ {
+  "nom": "terre_plein_02",
+  "type": "terre_plein",
+  "triangles": 110050,
+  "bornes": [
+   -239.08,
+   1501.39,
+   117.39,
+   1922.63
+  ]
+ },
+ {
+  "nom": "terre_plein_03",
+  "type": "terre_plein",
+  "triangles": 41528,
+  "bornes": [
+   -372.35,
+   1280.94,
+   -269.26,
+   1455.94
+  ]
+ },
+ {
+  "nom": "terre_plein_04",
+  "type": "terre_plein",
+  "triangles": 7566,
+  "bornes": [
+   -398.81,
+   1212.09,
+   -376.82,
+   1263.39
+  ]
+ },
+ {
+  "nom": "terre_plein_05",
+  "type": "terre_plein",
+  "triangles": 9130,
+  "bornes": [
+   -424.3,
+   1144.09,
+   -398.4,
+   1207.01
+  ]
+ },
+ {
+  "nom": "terre_plein_06",
+  "type": "terre_plein",
+  "triangles": 27540,
+  "bornes": [
+   -456.41,
+   939.67,
+   -423.54,
+   1134.44
+  ]
+ },
+ {
+  "nom": "terre_plein_07",
+  "type": "terre_plein",
+  "triangles": 41715,
+  "bornes": [
+   -503.66,
+   644.01,
+   -457.3,
+   918.29
+  ]
+ },
+ {
+  "nom": "terre_plein_08",
+  "type": "terre_plein",
+  "triangles": 27425,
+  "bornes": [
+   -535.66,
+   450.81,
+   -502.07,
+   637.54
+  ]
+ },
+ {
+  "nom": "terre_plein_09",
+  "type": "terre_plein",
+  "triangles": 7408,
+  "bornes": [
+   -543.98,
+   392.4,
+   -532.62,
+   443.73
+  ]
+ },
+ {
+  "nom": "terre_plein_10",
+  "type": "terre_plein",
+  "triangles": 40355,
+  "bornes": [
+   -597.48,
+   63.05,
+   -542.12,
+   386.11
+  ]
+ },
+ {
+  "nom": "terre_plein_11",
+  "type": "terre_plein",
+  "triangles": 1223,
+  "bornes": [
+   -576.74,
+   96.26,
+   -571.26,
+   117.31
+  ]
+ },
+ {
+  "nom": "jardin_12",
+  "type": "grands_arbres",
+  "triangles": 24632,
+  "bornes": [
+   -447.68,
+   905.72,
+   -347.45,
+   930.45
+  ]
+ },
+ {
+  "nom": "ilot_1",
+  "type": "ilot_trottoir",
+  "triangles": 25773,
+  "bornes": [
+   -583.2,
+   58.02,
+   -556.43,
+   91.45
+  ]
+ },
+ {
+  "nom": "ilot_2",
+  "type": "ilot_trottoir",
+  "triangles": 17396,
+  "bornes": [
+   -619.66,
+   64.06,
+   -601.31,
+   87.02
+  ]
+ }
+]

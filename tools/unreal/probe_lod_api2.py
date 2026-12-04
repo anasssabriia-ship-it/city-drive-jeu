@@ -1,0 +1,11 @@
+import unreal
+print('--- set_lods doc ---')
+print(unreal.EditorStaticMeshLibrary.set_lods.__doc__)
+opts = unreal.StaticMeshReductionOptions()
+print('--- options props ---')
+print([x for x in dir(opts) if not x.startswith('_')])
+s = unreal.StaticMeshReductionSettings()
+print('--- settings props ---')
+print([x for x in dir(s) if not x.startswith('_')])
+print('--- subsystem classes ---')
+print([x for x in dir(unreal) if 'StaticMesh' in x and ('Subsystem' in x or 'Library' in x)])

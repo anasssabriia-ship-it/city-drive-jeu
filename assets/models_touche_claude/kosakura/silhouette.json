@@ -1,0 +1,66 @@
+{
+  "pipeline": "V3 silhouette first + V2.3 measured facades; Claude-derived method",
+  "reference": "/home/videtics/Téléchargements/Planche architecturale KoSakura multifacette.png",
+  "reference_size": [
+    1536,
+    1024
+  ],
+  "dimensions": {
+    "overall_frontage": 24.0,
+    "main_x0": -12.0,
+    "main_x1": 8.8,
+    "main_height": 8.5,
+    "depth": 11.7,
+    "wood_x1": 12.0,
+    "wood_y0": 1.2,
+    "wood_height": 9.3,
+    "roof_level": 7.4
+  },
+  "plan": {
+    "shape": "rectangular main block with a recessed taller wood-clad right service volume",
+    "radii": 0,
+    "status": "visible; depth estimated"
+  },
+  "volumes": [
+    {
+      "name": "main",
+      "height": 8.5,
+      "status": "approximate dimension stated on reference"
+    },
+    {
+      "name": "wood_service",
+      "width": 3.2,
+      "front_setback": 1.2,
+      "height": 9.3,
+      "status": "visible; dimensions and setback estimated"
+    }
+  ],
+  "overhangs": {
+    "upper_canopy": 0.65,
+    "canopy_thickness": 0.16,
+    "upper_sill": 0.12,
+    "status": "visible; depths estimated"
+  },
+  "recesses": {
+    "glazing": 0.28,
+    "doors": 0.32,
+    "wood_screen": 0.12,
+    "status": "visible; depths estimated"
+  },
+  "signature": [
+    "KōSakura lettering and eight-petal outline emblem in relief",
+    "restaurant japonais subtitle",
+    "vertical cartouche and Japanese text",
+    "six unequal upper bays",
+    "four lower display bays and two entrances",
+    "full-height vertical wood slats",
+    "weathered blank left wall with gray lower coat",
+    "flat technical roof",
+    "bollards and entrance steps"
+  ],
+  "limits": [
+    "24 m is interpreted as the complete frontage, including the right wood volume. Main white frontage is 20.8 m.",
+    "The approximately 8.50 m dimension applies to the white main volume; the wood screen rises to an estimated 9.30 m.",
+    "Plan depth, roof layout, facade recesses and equipment dimensions remain estimates."
+  ]
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "key": "azur_hotel_v3",
+    "previous": "assets/all_new_models/azur_hotel_v3/azur_hotel_hi3d_v3.glb",
+    "output": "assets/all_new_models_v23/azur_hotel_v3/azur_hotel_hi3d_v3.glb",
+    "method": "textures_768_corps_hi3d_65pct_details_conserves",
+    "bytes": 7057368,
+    "sha256": "6652140dfd71622bb75d17df65603819deab3ead949e1dd6a1d05382df2a5b61",
+    "primary_sha256": "e3e7380fd1c04d30bcf81d52038ca73cebaacbfc90e25b1c0875c21697331c37",
+    "images": 10,
+    "reimport_valid": true
+  },
+  {
+    "key": "bab_atlas",
+    "previous": "assets/all_new_models/bab_atlas/bab_atlas_3d_v3_high_draco.glb",
+    "output": "assets/all_new_models_v23/bab_atlas/bab_atlas_3d_v3_leger_v23.glb",
+    "method": "textures_768_corps_hi3d_65pct_details_conserves",
+    "bytes": 7306768,
+    "sha256": "faa1d31027e220250d01f843cbde905866edb9f90a5a70178392a5e3de98fd6d",
+    "primary_sha256": "831c794d57c7758ae94e7844c1721be764d768e71fec98f4108a93e8809e1ab1",
+    "images": 9,
+    "reimport_valid": true
+  },
+  {
+    "key": "commercial_orange",
+    "previous": "assets/all_new_models/commercial_orange/commercial_orange_3d_v3_high_draco.glb",
+    "output": "assets/all_new_models_v23/commercial_orange/commercial_orange_3d_v3_leger_v23.glb",
+    "method": "textures_768_corps_hi3d_65pct_details_conserves",
+    "bytes": 491796,
+    "sha256": "a36338b08e1a2efb9e8b421be4b6e097190f57d66bdca465b696521445dcaf69",
+    "primary_sha256": "5e2f40d34d6e8b20108fe892af00959194f8b80cb699f84ad60c158d337914f5",
+    "images": 13,
+    "reimport_valid": true
+  },
+  {
+    "key": "commissariat_3d_v2",
+    "previous": "assets/all_new_models/commissariat_3d_v2/godot_test/commissariat_3d_v2.glb",
+    "output": "assets/all_new_models_v23/commissariat_3d_v2/godot_test/commissariat_3d_v2.glb",
+    "method": "copie_identique_du_principal_revise",
+    "bytes": 4798608,
+    "sha256": "e4e766bd9895604af6a6770d2074a0a542bf9b158c10195a4fdc0a886a779472",
+    "primary_sha256": "e4e766bd9895604af6a6770d2074a0a542bf9b158c10195a4fdc0a886a779472",
+    "images": 11,
+    "reimport_valid": true
+  },
+  {
+    "key": "eurolux",
+    "previous": "assets/all_new_models/eurolux/eurolux_3d_v3_high_draco.glb",
+    "output": "assets/all_new_models_v23/eurolux/eurolux_3d_v3_leger_v23.glb",
+    "method": "textures_768_corps_hi3d_65pct_details_conserves",
+    "bytes": 1771524,
+    "sha256": "60b7a8cafaa4f407949c75970586fd4bab60b2582cd7dcbb91b51d38cd2aa2ba",
+    "primary_sha256": "98b54ada08619be95265103f48f50ee78c8068c544244f6ced1acba0e2b3ef87",
+    "images": 6,
+    "reimport_valid": true
+  },
+  {
+    "key": "hotel_val_anfa",
+    "previous": "assets/all_new_models/hotel_val_anfa/hotel_val_anfa_allege_v2.glb",
+    "output": "assets/all_new_models_v23/hotel_val_anfa/hotel_val_anfa_allege_v2.glb",
+    "method": "textures_768_corps_hi3d_65pct_details_conserves",
+    "bytes": 13695400,
+    "sha256": "c4c3603856d7d99372ebe27cf5ebfd04ac5fc8f911e57ff7c9afed9007cf737f",
+    "primary_sha256": "d47f5efed1cd9e9f43d572bf1a48cf809910f9138060362092b127a633234ee3",
+    "images": 30,
+    "reimport_valid": true
+  },
+  {
+    "key": "opra",
+    "previous": "assets/all_new_models/opra/opra_3d_v3_high_draco.glb",
+    "output": "assets/all_new_models_v23/opra/opra_3d_v3_leger_v23.glb",
+    "method": "textures_768_corps_hi3d_65pct_details_conserves",
+    "bytes": 7353120,
+    "sha256": "ce3c0e520adf4045575ac8e00088e50b990140e1db78cffacd1f0f5901483c48",
+    "primary_sha256": "a98dc76d898244828be5502a26c7bcd07078cf3732e32fc4240592ef52737eb8",
+    "images": 9,
+    "reimport_valid": true
+  },
+  {
+    "key": "west_la_complex",
+    "previous": "assets/all_new_models/west_la_complex/west_la_restaurant_v2.glb",
+    "output": "assets/all_new_models_v23/west_la_complex/west_la_restaurant_v2.glb",
+    "method": "batiment_separe_revise_centre",
+    "bytes": 2909616,
+    "sha256": "25b2a275f31fd4df2f3215e4bb2ee885e629b753f1ecf5d3d8cb89a36bd91587",
+    "primary_sha256": "118327731e0e8bd96f79ac0c8d53677cd6f202d8ff697d27f08b1553c89cb4bd",
+    "images": 13,
+    "reimport_valid": true
+  },
+  {
+    "key": "west_la_complex",
+    "previous": "assets/all_new_models/west_la_complex/auto_nejma_showroom_v2.glb",
+    "output": "assets/all_new_models_v23/west_la_complex/auto_nejma_showroom_v2.glb",
+    "method": "batiment_separe_revise_centre",
+    "bytes": 6634636,
+    "sha256": "c90986584dbf5658952da695e2fbd63a7d711ccef0d8c2b1978144e8ba5ef1f2",
+    "primary_sha256": "118327731e0e8bd96f79ac0c8d53677cd6f202d8ff697d27f08b1553c89cb4bd",
+    "images": 7,
+    "reimport_valid": true
+  }
+]

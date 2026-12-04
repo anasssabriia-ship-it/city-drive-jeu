@@ -1,0 +1,60 @@
+{
+  "source": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261025/3DGenerator-hi3d-image-2026-10-26-2-png.glb",
+  "reference": "reference.png",
+  "bytes": 9285940,
+  "source_triangles": 1882731,
+  "triangles": 239999,
+  "estimated_dimensions_metres": [
+    8.942415714263916,
+    30.00028705596924,
+    12.26065969467163
+  ],
+  "estimated_length_metres": 30.0,
+  "source_textures_first_resize": [
+    {
+      "name": "Color_186b5c46-3320-4481-a6bd-29f33b7a4c41.jpg",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "NormalGL_186b5c46-3320-4481-a6bd-29f33b7a4c41.png",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "ORM_186b5c46-3320-4481-a6bd-29f33b7a4c41.jpg",
+      "size": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "final_textures": [
+    {
+      "name": "Color_186b5c46-3320-4481-a6bd-29f33b7a4c41.jpg",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "NormalGL_186b5c46-3320-4481-a6bd-29f33b7a4c41.png",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "ORM_186b5c46-3320-4481-a6bd-29f33b7a4c41.jpg",
+      "dimensions": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "notes": "Mesh and textures from supplied Hi3D; simplified for Godot. Absolute size estimated; not reconstructed from reference."
+}

@@ -1,0 +1,57 @@
+{
+ "beige_climatiseurs": [
+  "ocre",
+  "blanc",
+  "sable"
+ ],
+ "beige_court": [
+  "ocre",
+  "blanc",
+  "sable"
+ ],
+ "blanc_antenne": [
+  "ocre",
+  "sable",
+  "blanc"
+ ],
+ "creme_angle": [
+  "ocre",
+  "blanc",
+  "sable"
+ ],
+ "creme_balcons": [
+  "ocre",
+  "sable",
+  "blanc"
+ ],
+ "pluriel": [
+  "ocre",
+  "blanc",
+  "sable"
+ ],
+ "quatre_couleurs": [
+  "ocre",
+  "blanc",
+  "sable"
+ ],
+ "rangee_sans_chantier": [
+  "blanc",
+  "ocre",
+  "creme"
+ ],
+ "saham": [
+  "ocre",
+  "blanc",
+  "sable"
+ ],
+ "villa_opera": [
+  "ocre",
+  "sable",
+  "rose"
+ ],
+ "zzaim_chawarma": [
+  "ocre",
+  "blanc",
+  "sable"
+ ]
+}

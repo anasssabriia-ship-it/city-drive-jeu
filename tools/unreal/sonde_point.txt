@@ -1,0 +1,8 @@
+SM SM_stations_signs | SM_stations_signs | ext 953669 773140 758 | mats ['station_name', 'station_lot']
+SM SM_ilots_ville_asphalte__3_1 | SM_ilots_ville_asphalte__3_1 | ext 85844 79090 1 | mats ['M_MR_Plaque']
+SM SM_ilots_ville_trous__3_1 | SM_ilots_ville_trous__3_1 | ext 71998 65332 0 | mats ['M_MR_Plaque']
+SM SM_presque_gratuit_ecume | SM_presque_gratuit_ecume | ext 1051026 839631 0 | mats ['M_Ecume']
+SM SM_marquages_lisses_m__3_1 | SM_marquages_lisses_m__3_1 | ext 100000 100000 0 | mats ['M_r8jhh8']
+SM SM_bordures_larges_b__2__1 | SM_bordures_larges_b__2__1 | ext 150211 120272 100 | mats ['M_ihuu3v']
+SM SM_tile__5__4 | SM_tile__5__4 | ext 54287 57924 1143 | mats ['M_8i8j9i', 'M_102865n', 'M_xpb4tb', 'M_Casa_Invisible']
+SM SM_marquages_arrondis_m__3_1 | SM_marquages_arrondis_m__3_1 | ext 100176 99003 0 | mats ['M_r8jhh8']

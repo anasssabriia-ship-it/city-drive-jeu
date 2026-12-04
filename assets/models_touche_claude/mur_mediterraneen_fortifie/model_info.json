@@ -1,0 +1,73 @@
+{
+  "key": "mur_mediterraneen_fortifie",
+  "description": "Mur méditerranéen fortifié : enduit à la chaux, merlons arrondis, tour-porte crénelée à arc en plein cintre, portail sous toit de tuiles, bougainvillée.",
+  "dimensions_metres": [
+    32.4,
+    4.0,
+    4.9
+  ],
+  "bounds_blender": [
+    [
+      -0.9681973457336426,
+      -2.200000047683716,
+      -0.010511762462556362
+    ],
+    [
+      32.20000076293945,
+      3.7681970596313477,
+      4.809999942779541
+    ]
+  ],
+  "triangles": 41654,
+  "vertices": 76360,
+  "mesh_objects": 38,
+  "materials": 17,
+  "bytes": 3028032,
+  "features": {
+    "length_m": 32,
+    "wall_heights_m": [
+      2.2,
+      3.0,
+      3.2
+    ],
+    "gate_tower": true,
+    "round_arch_door": true,
+    "tiled_gate_roof": true,
+    "rounded_merlons": true,
+    "bougainvillea": true
+  },
+  "ray_checks": [
+    {
+      "name": "porte_dans_l_arc",
+      "origin": [
+        11,
+        -2,
+        1.2
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 2.3,
+      "expect": "hit_structure",
+      "only_group": "Porte_bois"
+    },
+    {
+      "name": "mur_plein",
+      "origin": [
+        27,
+        -2,
+        1.6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 2.5,
+      "expect": "hit_structure"
+    }
+  ],
+  "limits": "Dimensions approximate from reference; hidden connections and construction details interpreted. No full habitable interiors. Not automatically placed in the city."
+}

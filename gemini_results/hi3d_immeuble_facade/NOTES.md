@@ -1,0 +1,21 @@
+# Reconstruction Architecturale 3D + Enduit Stuc PBR Propre (< 3 Mo) — Façade Hi3D
+
+- **Source** : `C:\Users\anass\Pictures\Hi3D_Modèle de Façade d'Immeuble Résidentiel Urbain 3D Réaliste_allparts_20261203_202403.glb`
+  - Poids : **48,73 Mio** (`51 098 392` octets / `51,10 Mo`), `1 957 088` triangles, 2 textures `8192²`
+- **Résultat final (v4 reconstruit 3D + stuc PBR haute définition)** : [hi3d_immeuble_facade_lite.glb](hi3d_immeuble_facade_lite.glb)
+  - Poids : **2,38 Mio** (`2 499 228` octets / `2,50 Mo`, soit **-95,1 %**, **20,4× plus léger**, bien sous les 3 Mo)
+  - Format : **glTF 2.0 standard** sans Draco (compatible Unreal Engine 5.8, Blender, Three.js, visionneuse Windows)
+  - Géométrie : **21 212 triangles** (`-98,9 %`), **20 812 sommets**, emprise et origine identiques à la source
+  - **Texture murale PBR haute définition (zéro tache / zéro artefact d'inpainting)** :
+    - **Jeu PBR d'enduit taloché marocain raccordable** : `plaster_stucco_albedo.jpg` (`1024²`, 150 Kio) + `plaster_stucco_normal.jpg` (`768²` 4:4:4, 249 Kio) + `plaster_stucco_orm.jpg` (`512²` Roughness/AO, 41 Kio) + `roof_concrete.jpg` (`512²`, 31 Kio).
+    - **Teintes exactes prélevées sur chaque immeuble de l'original** (crème chaud B1/B5/B7, blanc cassé B2/B3, blanc net B4, damier sable chaud B5, gris ardoise B6, ocre loggias B7, colonne gris foncé arrière B3).
+    - **Patine architecturale propre en couleurs aux sommets (`COLOR_0`)** : légère poussière de trottoir en pied de façade + patine de pluie douce sous les acrotères et couvertines.
+    - **Vrais joints architecturaux 3D** sur les pignons gauche et droit (joints d'étages horizontaux, joints verticaux de panneaux, couvertine patinée et claustra/fenêtres hautes basses).
+  - **Fenêtres, balcons & enseignes 3D PBR propres** :
+    - Vraies fenêtres 3D creusées avec cadres, meneaux, appuis, volets à lames 3D, grilles fines et verre PBR réfléchissant (`Roughness 0,048`, `Coat 0,90`).
+    - Vrais balcons 3D lisses : balcons courbes 18 segments en verre turquoise brillant + main courante alu brossé + portes coulissantes visibles (immeuble 4), balcons courbes Art Déco 14 segments (immeuble 1), loggias profondes et garde-corps 3D propres (immeubles 3, 5, 6, 7).
+    - Enseignes & commerces nets (`signage_atlas.jpg`, 207 Kio) : `PHARMACIE` + croix verte 3D, `PARAPHARMACIE`, `XAX` + `ASSURANCES`, `BUREAU DE CHANGE`, rideaux métalliques ondulés et climatiseurs 3D.
+- **Planches comparatives & documentation** :
+  - 5 vues Avant / Après : [planche_avant_apres.jpg](planche_avant_apres.jpg)
+  - Zoom 3 colonnes (Original / Reconstruit uni / Reconstruit + Stuc PBR propre) : [comparaison_lissage_gros_plan.jpg](comparaison_lissage_gros_plan.jpg)
+  - Algorithme détaillé du pipeline : [ALGORITHME.md](ALGORITHME.md)

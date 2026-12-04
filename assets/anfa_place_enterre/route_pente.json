@@ -1,0 +1,66 @@
+{
+ "_doc": "tools/touche_claude/anfa_place_enterre/route_pente.py: the corniche let down by Anfa Place (dip m at the lowest, ramps m at both ends, full m either side of the line, then fade m to none)",
+ "line": [
+  [
+   -3021,
+   830
+  ],
+  [
+   -2985,
+   795
+  ],
+  [
+   -2940,
+   774
+  ],
+  [
+   -2900,
+   765
+  ],
+  [
+   -2875,
+   762
+  ],
+  [
+   -2861,
+   758
+  ],
+  [
+   -2845,
+   735
+  ],
+  [
+   -2825,
+   710
+  ],
+  [
+   -2805,
+   675
+  ],
+  [
+   -2795,
+   640
+  ],
+  [
+   -2780,
+   610
+  ],
+  [
+   -2760,
+   580
+  ],
+  [
+   -2745,
+   560
+  ],
+  [
+   -2735,
+   548.5
+  ]
+ ],
+ "length": 427.19,
+ "dip": -2.0,
+ "ramp": 70.0,
+ "full": 45.0,
+ "fade": 40.0
+}

@@ -1,0 +1,68 @@
+{
+ "yellow": {
+  "center": [
+   -3020.84,
+   829.31
+  ],
+  "radius_m": 6.5
+ },
+ "green": [
+  [
+   -2716.83,
+   530.78
+  ],
+  [
+   -2697.1,
+   528.99
+  ],
+  [
+   -2673.19,
+   598.34
+  ],
+  [
+   -2710.85,
+   610.89
+  ],
+  [
+   -2745.53,
+   591.76
+  ]
+ ],
+ "red": {
+  "center": [
+   -2734.77,
+   548.72
+  ],
+  "radius_m": 5.0
+ },
+ "blue": [
+  [
+   -2830.41,
+   435.73
+  ],
+  [
+   -2761.07,
+   546.33
+  ]
+ ],
+ "_doc": "2026-10-31 user marks (annotations_utilisateur.png) registered on comparaisons/anfa_place_aerien_20261031/aerien_0.png (camera (-2840,520,600) straight down, fov 55, north up), game x,z",
+ "mall_px_corners_note": "mall roof corners read on the annotation: N (545,190), E (655,385), S (540,605), W (300,470)",
+ "mall_corners": [
+  [
+   -2827.42,
+   432.15
+  ],
+  [
+   -2761.67,
+   548.72
+  ],
+  [
+   -2830.42,
+   680.24
+  ],
+  [
+   -2973.89,
+   599.54
+  ]
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "_doc": "tools/hotel_nassa : l'H\u00f4tel Nassa V3 (\u00e9largi, NASSA_EXT) entre la cl\u00f4ture de l'H\u00f4tel Bellevue (u 34,4 du lot) et le commissariat (u 132), fa\u00e7ade sur la rue",
+ "matrix": [
+  -0.409658,
+  0.0,
+  -0.912239,
+  0.0,
+  0.0,
+  1.0,
+  0.0,
+  0.0,
+  0.912239,
+  0.0,
+  -0.409658,
+  0.0,
+  -4188.98,
+  0.0,
+  1288.229,
+  1.0
+ ]
+}

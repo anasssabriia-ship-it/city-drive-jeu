@@ -1,0 +1,150 @@
+
+// (2026-12-01, étape personnage du plan Sleeping Dogs, point 12) Le repos GASP retargeté sur morocco gardait une pose en A
+// (bras écartés, coudes pliés) et des pieds très écartés, symétriques. Superposition procédurale, en repère composant :
+//  - appui sur une jambe qui change lentement (période PeriodeAppui) : hanches décalées vers la jambe d'appui, bassin
+//    basculé (la hanche libre descend), buste en contre-bascule ; pieds replantés par IK, écart ramené à DemiLargeurPieds,
+//    pied libre un peu en avant et en dehors ;
+//  - bras relâchés le long du corps (écart BrasEcart, coude ~Coude degrés), variations lentes et différentes par bras ;
+//  - respiration, lacet du buste et de la tête très légers.
+// En marche, seul l'écart des bras est réduit (BrasMarche) : le balancement reste celui de GASP.
+void FCasaAnimProxy::AppliquerPosture(FPoseContext& Output)
+{
+	if (!Reg.bPosture) return;
+	const float W = FMath::Clamp(PoidsRepos * Reg.Repos, 0.f, 1.f);
+	const float WM = FMath::Clamp(PoidsMarche * Reg.BrasMarche, 0.f, 1.f);
+	if (W < .005f && WM < .005f) return;
+	const FBoneContainer& BC = Output.Pose.GetBoneContainer();
+	static const TCHAR* Noms[17] = { TEXT("Hips"), TEXT("Spine"), TEXT("Chest"), TEXT("Neck"), TEXT("Head"),
+		TEXT("LeftUpLeg"), TEXT("LeftLeg"), TEXT("LeftFoot"), TEXT("RightUpLeg"), TEXT("RightLeg"), TEXT("RightFoot"),
+		TEXT("LeftArm"), TEXT("LeftForeArm"), TEXT("LeftHand"), TEXT("RightArm"), TEXT("RightForeArm"), TEXT("RightHand") };
+	if (!bOsPosture) { for (int32 i = 0; i < 17; ++i) { OsP[i].BoneName = Noms[i]; OsP[i].Initialize(BC); } bOsPosture = true; }
+	TArray<FCompactPoseBoneIndex, TInlineAllocator<17>> I;
+	for (int32 i = 0; i < 17; ++i) { I.Add(OsP[i].GetCompactPoseIndex(BC)); if (I[i] == INDEX_NONE) return; }
+	enum { Hanches, Dos, Torse, Cou, Tete, CuisseG, JambeG, PiedG, CuisseD, JambeD, PiedD, BrasG, AvBrasG, MainG, BrasD, AvBrasD, MainD };
+
+	FCSPose<FCompactPose> CS; CS.InitPose(Output.Pose);
+	const FTransform Vers = Composant.Inverse();
+	const FVector F = Vers.TransformVectorNoScale(AvantPerso).GetSafeNormal();
+	const FVector D = Vers.TransformVectorNoScale(DroitePerso).GetSafeNormal();
+	const FVector H = Vers.TransformVectorNoScale(FVector::UpVector).GetSafeNormal();
+	auto Pos = [&](int32 k) { return CS.GetComponentSpaceTransform(I[k]).GetLocation(); };
+	auto Poser = [&](int32 k, const FTransform& Tr) { const FBoneTransform B(I[k], Tr); CS.SafeSetCSBoneTransforms(MakeArrayView(&B, 1)); };
+	auto Tourner = [&](int32 k, const FQuat& Q) { FTransform Tr = CS.GetComponentSpaceTransform(I[k]); Tr.SetRotation((Q * Tr.GetRotation()).GetNormalized()); Poser(k, Tr); };
+	auto Incline = [&](const FVector& De, const FVector& Vers2, float Deg) { const float R = FMath::DegreesToRadians(Deg); return FQuat::FindBetweenNormals(De, (De * FMath::Cos(R) + Vers2 * FMath::Sin(R)).GetSafeNormal()); };
+	auto Abduction = [&](int32 Epaule, int32 Coude, float Cote)   // angle (degrés) du bras par rapport à la verticale, côté extérieur > 0
+	{
+		const FVector U = (Pos(Coude) - Pos(Epaule)).GetSafeNormal();
+		return FMath::RadiansToDegrees(FMath::Atan2(float(FVector::DotProduct(U, D * Cote)), float(FVector::DotProduct(U, -H))));
+	};
+	const float T = TempsPosture;
+	const float Mesure0[4] = { Abduction(BrasG, AvBrasG, -1.f), Abduction(BrasD, AvBrasD, 1.f),
+		float(FVector::DotProduct(Pos(PiedG) - Pos(Hanches), -D)), float(FVector::DotProduct(Pos(PiedD) - Pos(Hanches), D)) };
+
+	if (W > .005f)
+	{
+		// --- appui : +1 = jambe droite porteuse
+		const float Appui = FMath::Clamp(1.7f * FMath::Sin(2.f * PI * T / FMath::Max(2.f, Reg.PeriodeAppui) + .6f), -1.f, 1.f);
+		const FVector Hanche0 = Pos(Hanches);
+		const FTransform PiedAvant[2] = { CS.GetComponentSpaceTransform(I[PiedG]), CS.GetComponentSpaceTransform(I[PiedD]) };
+		{
+			FTransform TH = CS.GetComponentSpaceTransform(I[Hanches]);
+			TH.AddToTranslation((D * (Appui * Reg.DecalHanche) - H * (Reg.BaisseHanche * FMath::Abs(Appui))) * W);
+			TH.SetRotation((Incline(D, H, Appui * Reg.BascBassin * W) * TH.GetRotation()).GetNormalized());
+			Poser(Hanches, TH);
+		}
+		// buste : contre-bascule, lacet lent, respiration ; tête : petit lacet
+		Tourner(Dos, Incline(D, H, -Appui * Reg.BascBassin * Reg.ContreBuste * .6f * W));
+		Tourner(Torse, Incline(D, H, -Appui * Reg.BascBassin * Reg.ContreBuste * .4f * W)
+			* FQuat(H, FMath::DegreesToRadians(Reg.LacetBuste * W * FMath::Sin(2.f * PI * T / 9.3f)))
+			* Incline(F, H, Reg.Respiration * W * FMath::Sin(2.f * PI * T / 4.4f)));
+		Tourner(Tete, FQuat(H, FMath::DegreesToRadians(Reg.TeteLacet * W * FMath::Sin(2.f * PI * T / 11.7f + 1.f))));
+		// --- jambes : pieds replantés, écart réduit, pied libre en avant / en dehors
+		for (int32 c = 0; c < 2; ++c)
+		{
+			const float Cote = c == 0 ? -1.f : 1.f;   // gauche : -D
+			const int32 A = c == 0 ? CuisseG : CuisseD, B = c == 0 ? JambeG : JambeD, E = c == 0 ? PiedG : PiedD;
+			FVector Cible = PiedAvant[c].GetLocation();
+			const float Lat = FVector::DotProduct(Cible - Hanche0, D * Cote);
+			if (Lat > Reg.DemiLargeurPieds) Cible -= D * Cote * ((Lat - Reg.DemiLargeurPieds) * Reg.ResserrerPieds * W);
+			const float Libre = FMath::Max(0.f, c == 0 ? Appui : -Appui);   // appui à droite -> pied gauche libre
+			Cible += (F * Reg.AvancePiedLibre + D * Cote * 1.5f) * Libre * W;
+			FTransform TA = CS.GetComponentSpaceTransform(I[A]), TB = CS.GetComponentSpaceTransform(I[B]), TE = CS.GetComponentSpaceTransform(I[E]);
+			const FVector Pole = TB.GetLocation() + (F + D * Cote * .15f).GetSafeNormal() * 100.f;
+			AnimationCore::SolveTwoBoneIK(TA, TB, TE, Pole, Cible, false, 1.0, 1.0);
+			TE.SetRotation((FQuat(H, FMath::DegreesToRadians(Reg.PiedLibreDehors * Libre * W * -Cote)) * PiedAvant[c].GetRotation()).GetNormalized());
+			FBoneTransform L[3] = { FBoneTransform(I[A], TA), FBoneTransform(I[B], TB), FBoneTransform(I[E], TE) };
+			CS.SafeSetCSBoneTransforms(TConstArrayView<FBoneTransform>(L, 3));
+		}
+	}
+	// --- bras : écart ramené vers BrasEcart (repos : BrasRepos, marche : BrasMarche), puis au repos direction et coude
+	const float K = FMath::Max(W * Reg.BrasRepos, WM);
+	for (int32 c = 0; c < 2; ++c)
+	{
+		const float Cote = c == 0 ? -1.f : 1.f;
+		const int32 A = c == 0 ? BrasG : BrasD, B = c == 0 ? AvBrasG : AvBrasD, E = c == 0 ? MainG : MainD;
+		const FVector S = D * Cote;
+		FVector U = (Pos(B) - Pos(A)).GetSafeNormal();
+		const float Ul = FVector::DotProduct(U, S), Uh = FVector::DotProduct(U, -H);
+		const float R = FMath::Sqrt(Ul * Ul + Uh * Uh);
+		if (R > .05f && K > .001f)
+		{
+			const float Ang = FMath::Atan2(Ul, Uh), Cible = FMath::Atan2(Reg.BrasEcart, 1.f);
+			const float Nouv = Ang - (Ang - Cible) * K;
+			const FVector U2 = (U - S * Ul + H * Uh + (S * FMath::Sin(Nouv) - H * FMath::Cos(Nouv)) * R).GetSafeNormal();
+			Tourner(A, FQuat::FindBetweenNormals(U, U2));
+			U = U2;
+		}
+		if (W > .005f)
+		{
+			// direction de repos : le long du corps, un peu en avant, variation lente propre à chaque bras
+			const float Var = FMath::Sin(2.f * PI * T / (c == 0 ? 8.1f : 10.6f) + c * 2.1f);
+			const FVector Repos = (-H + F * (Reg.BrasAvant + .05f * Var) + S * Reg.BrasEcart).GetSafeNormal();
+			Tourner(A, FQuat::Slerp(FQuat::Identity, FQuat::FindBetweenNormals(U, Repos), W * Reg.BrasRepos * .6f));
+			// coude : on déplie jusqu'à ~Coude degrés
+			const FVector Ub = (Pos(B) - Pos(A)).GetSafeNormal(), V = (Pos(E) - Pos(B)).GetSafeNormal();
+			const float Pli = FMath::RadiansToDegrees(FMath::Acos(FMath::Clamp(float(FVector::DotProduct(Ub, V)), -1.f, 1.f)));
+			const float But = Reg.Coude + 4.f * Var;
+			const FVector Axe = FVector::CrossProduct(Ub, V).GetSafeNormal();
+			if (Pli > But && !Axe.IsNearlyZero())
+				Tourner(B, FQuat(Axe, -FMath::DegreesToRadians((Pli - But) * Reg.Detendre * W)));
+		}
+	}
+	if (bMesurePosture && W > .9f && T > ProchaineMesure)
+	{
+		ProchaineMesure = T + 1.5f;
+		UE_LOG(LogTemp, Display, TEXT("[posture] t=%.1f bras G/D %.1f/%.1f deg -> %.1f/%.1f ; demi-ecart pieds G/D %.1f/%.1f cm -> %.1f/%.1f"),
+			T, Mesure0[0], Mesure0[1], Abduction(BrasG, AvBrasG, -1.f), Abduction(BrasD, AvBrasD, 1.f), Mesure0[2], Mesure0[3],
+			float(FVector::DotProduct(Pos(PiedG) - Pos(Hanches), -D)), float(FVector::DotProduct(Pos(PiedD) - Pos(Hanches), D)));
+	}
+	FCSPose<FCompactPose>::ConvertComponentPosesToLocalPoses(MoveTemp(CS), Output.Pose);
+}
+
+// (2026-12-01, point 14) mains posées sur un mur : IK à deux os vers les cibles du contrôleur (paume au mur),
+// coude vers le bas et l'extérieur, orientation du poignet gardée par rapport à l'avant-bras.
+void FCasaAnimProxy::AppliquerMainsMur(FPoseContext& Output)
+{
+	if (!Reg.bMainsMur || (Mur.Poids[0] < .005f && Mur.Poids[1] < .005f)) return;
+	const FBoneContainer& BC = Output.Pose.GetBoneContainer();
+	auto Os = [&](const TCHAR* Nom) { FBoneReference R(Nom); R.Initialize(BC); return R.GetCompactPoseIndex(BC); };
+	FCSPose<FCompactPose> CS; CS.InitPose(Output.Pose);
+	const FTransform Vers = Composant.Inverse();
+	const FVector H = Vers.TransformVectorNoScale(FVector::UpVector).GetSafeNormal();
+	const FVector D = Vers.TransformVectorNoScale(DroitePerso).GetSafeNormal();
+	for (int32 c = 0; c < 2; ++c)
+	{
+		const float Pd = FMath::Clamp(Mur.Poids[c], 0.f, 1.f);
+		if (Pd < .005f || Mur.Cibles[c].ContainsNaN()) continue;
+		const FCompactPoseBoneIndex Bras = Os(c == 0 ? TEXT("LeftArm") : TEXT("RightArm")), Coude = Os(c == 0 ? TEXT("LeftForeArm") : TEXT("RightForeArm")), Main = Os(c == 0 ? TEXT("LeftHand") : TEXT("RightHand"));
+		if (Bras == INDEX_NONE || Coude == INDEX_NONE || Main == INDEX_NONE) continue;
+		FTransform A = CS.GetComponentSpaceTransform(Bras), B = CS.GetComponentSpaceTransform(Coude), E = CS.GetComponentSpaceTransform(Main);
+		const FTransform Avant[3] = { A, B, E };
+		const FVector Pole = B.GetLocation() + (D * (c == 0 ? -1.f : 1.f) * .7f - H * .7f).GetSafeNormal() * 100.f;
+		AnimationCore::SolveTwoBoneIK(A, B, E, Pole, Vers.TransformPosition(Mur.Cibles[c]), false, 1.0, 1.0);
+		E.SetRotation(B.GetRotation() * Avant[1].GetRotation().Inverse() * Avant[2].GetRotation());
+		FTransform Res[3]; const FTransform Apres[3] = { A, B, E };
+		for (int32 i = 0; i < 3; ++i) Res[i].Blend(Avant[i], Apres[i], Pd);
+		FBoneTransform L[3] = { FBoneTransform(Bras, Res[0]), FBoneTransform(Coude, Res[1]), FBoneTransform(Main, Res[2]) };
+		CS.SafeSetCSBoneTransforms(TConstArrayView<FBoneTransform>(L, 3));
+	}
+	FCSPose<FCompactPose>::ConvertComponentPosesToLocalPoses(MoveTemp(CS), Output.Pose);
+}

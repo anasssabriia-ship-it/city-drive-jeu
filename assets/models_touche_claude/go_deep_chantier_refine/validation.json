@@ -1,0 +1,86 @@
+{
+  "checks": {
+    "travee_ouverte_droite": {
+      "passed": true,
+      "hit": null,
+      "expected": "clear_structure"
+    },
+    "mur_arriere_beton": {
+      "passed": true,
+      "hit": [
+        -15.0,
+        17.040000915527344,
+        7.0
+      ],
+      "expected": "hit_structure"
+    },
+    "fenetre_H_0_5.35": {
+      "passed": true,
+      "hit": null,
+      "expected": "clear_structure"
+    },
+    "fenetre_H_0_8.7": {
+      "passed": true,
+      "hit": null,
+      "expected": "clear_structure"
+    },
+    "fenetre_H_1_5.35": {
+      "passed": true,
+      "hit": null,
+      "expected": "clear_structure"
+    },
+    "fenetre_H_1_8.7": {
+      "passed": true,
+      "hit": null,
+      "expected": "clear_structure"
+    },
+    "fenetre_H_2_5.35": {
+      "passed": true,
+      "hit": null,
+      "expected": "clear_structure"
+    },
+    "fenetre_H_2_8.7": {
+      "passed": true,
+      "hit": null,
+      "expected": "clear_structure"
+    },
+    "textures_embarquees": {
+      "passed": true
+    },
+    "textures_2048_max": {
+      "passed": true
+    },
+    "sans_extension_obligatoire": {
+      "passed": true
+    },
+    "bounds_conserves": {
+      "passed": true
+    },
+    "geometrie_finie": {
+      "passed": true
+    },
+    "source_claude_intacte": {
+      "passed": true
+    },
+    "textures_source_conservees": {
+      "passed": true,
+      "textures_perdues": []
+    }
+  },
+  "passed": true,
+  "sha256": "a65c3cbba14468ff32b124ef8a8b47d5bcf15a0052dae9cc8f0a37b247556ae3",
+  "bytes": 1919244,
+  "embedded_images": 4,
+  "bounds_after_reimport": [
+    [
+      -27.350000381469727,
+      -0.828000545501709,
+      0.0
+    ],
+    [
+      30.0,
+      17.299999237060547,
+      13.0
+    ]
+  ]
+}

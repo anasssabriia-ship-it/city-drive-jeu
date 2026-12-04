@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "baie_etage_percee": true,
+    "mur_solide": true,
+    "textures_embarquees": true,
+    "geometrie_non_vide": true
+  },
+  "nodes": 22,
+  "embedded_images": 10,
+  "bytes": 2388552,
+  "sha256": "20d89c987d57b17bbdd4d7fef35be01ffd5f3aabd276b81f0f7cefb38c688c05"
+}

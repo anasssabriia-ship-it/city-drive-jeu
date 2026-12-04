@@ -1,0 +1,66 @@
+{
+ "stylized_building": {
+  "file": "stylized_building.glb",
+  "size": [
+   0.8431,
+   0.5349,
+   0.749
+  ]
+ },
+ "auto_repair_facade": {
+  "file": "auto_repair_facade.glb",
+  "size": [
+   0.6716,
+   0.7359,
+   0.6708
+  ]
+ },
+ "moroccan_urban_apartment": {
+  "file": "moroccan_urban_apartment.glb",
+  "size": [
+   0.9524,
+   0.7156,
+   0.9327
+  ]
+ },
+ "moroccan_storefronts": {
+  "file": "moroccan_storefronts.glb",
+  "size": [
+   1.005,
+   0.4772,
+   0.4599
+  ]
+ },
+ "moroccan_urban_block": {
+  "file": "moroccan_urban_block.glb",
+  "size": [
+   0.9051,
+   0.7105,
+   0.4059
+  ]
+ },
+ "moroccan_mixed_facade": {
+  "file": "moroccan_mixed_facade.glb",
+  "size": [
+   0.8083,
+   0.6326,
+   0.6725
+  ]
+ },
+ "stylized_house": {
+  "file": "stylized_house.glb",
+  "size": [
+   0.5057,
+   0.9814,
+   0.4757
+  ]
+ },
+ "stylized_house(1)": {
+  "file": "stylized_house(1).glb",
+  "size": [
+   0.7966,
+   0.8164,
+   0.4087
+  ]
+ }
+}

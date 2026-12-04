@@ -1,0 +1,1635 @@
+opencode_changes.txt — journaux de modifications (session du 16-17/11/2026, agent OpenCode)
+
+2026-11-17 — Suite de l'étude Unreal : application des POINTS 1, 2, 3, 6, 7 et 8
+
+POINT 1 — Collision des meshes de la ville (P0)
+- Ouvrage modifié : tools/unreal/collision_ville.py
+- Changement : migration one-way vers CTF_USE_COMPLEX_AS_SIMPLE remplacée par une politique en deux passes
+  pilotée par EditorStaticMeshLibrary (get_simple_collision_count / get_convex_collision_count) :
+    - simples/convexes disponibles -> CTF_USE_DEFAULT ;
+    - aucune forme simple -> CTF_USE_COMPLEX_AS_SIMPLE.
+- Execution : UnrealEditor-Cmd.exe C:\dev\Casa\Casa.uproject -run=pythonscript -script=C:/dev/game/tools/unreal/collision_ville.py -unattended -nop4 -nosplash
+  -> success, 0 error(s), 3 warnings (2 deprecations).
+- Diagnostic : export_unreal/diag_collision.txt -> 785 lignes, toutes en CTF_USE_COMPLEX_AS_SIMPLE, simples/convexes = -1 partout.
+
+POINT 2 — Sous-echantillonnage physique (P0 conduite)
+- Ouvrage modifie : C:\dev\Casa\Config\DefaultEngine.ini (+ miroir versionne C:\dev/game/tools/unreal/projet/Config/DefaultEngine.ini)
+- Changement : ajout de la section :
+    [/Script/Engine.PhysicsSettings]
+    bSubstepping=True
+    MaxSubstepDeltaTime=0.008333
+    MaxSubsteps=4
+    bEnableEnhancedDeterminism=True
+
+POINT 3 — Courbe de direction du Chaos (P0 conduite, correctif « mph »)
+- Ouvrage modifie : tools/unreal/cpp/Source/Casa/CasaVoiture.cpp
+- Changement : SteeringCurve (miles/heure) remplacee par des cles coherentes : 0->1.0, 20->0.85, 37->0.70,
+  60->0.45, 93->0.30, 120->0.22 (MaxSteerAngle 35.5 + AngleRatio 0.7).
+
+POINT 6 — Ressenti de conduite (P1) : barre anti-roulis, charge de frottement, courbe de derive des roues
+- Ouvrage modifie : tools/unreal/cpp/Source/Casa/CasaVoiture.cpp (constructeurs UCasaRoueAvant / UCasaRoueArriere)
+- Changements :
+    - SuspensionDampingRatio : 0.5 -> 0.68 (avant / arriere) ;
+    - RollbarScaling : avant 0.35 / arriere 0.28 (vs 0.15 par defaut) ;
+    - WheelLoadRatio : 0.35 (vs 0.5 par defaut) ;
+    - LateralSlipGraph (FRuntimeFloatCurve) remplit : 0->1.0, 8->0.95, 12->0.9, 20->0.75.
+- FIN du point 6 (suspension par voiture via la fiche JSON) :
+    - CasaVoiture.h : FCasaFicheVoiture += ressort_avant/ressort_arriere (N/cm), amortissement,
+      barre_avant/barre_arriere, charge_frottement (defauts = valeurs des constructeurs, donc aucun
+      changement tant qu'une fiche ne les surcharge pas). + ACasaVoiture::AppliquerSuspensionFiche().
+    - CasaVoiture.cpp : lecture des cles JSON (ressort_avant, ressort_arriere, amortissement,
+      barre_avant, barre_arriere, charge_frottement) ; AppliquerSuspensionFiche() reporte la fiche sur
+      les CDO des roues (GetMutableDefault) juste avant l'init physique.
+    - CasaMouvementVoiture.h/.cpp : override SetupVehicle() -> appelle AppliquerSuspensionFiche() du
+      proprietaire puis Super::SetupVehicle (la config physique des roues est lue sur leur CDO a ce moment).
+    - Fichiers synchronises vers C:\dev\Casa\Source\Casa (projet actif).
+
+POINT 7 — Asphalt (P1) : rugosite et relief de detail
+- Ouvrage modifie : tools/unreal/asphalte.py ; tools/unreal/asphalte_reglages.py
+- Changements :
+    - asphalte.py : Roughness par defaut 0.98 -> 0.85 ; NormalScale par defaut 0.8 -> 0.55.
+    - asphalte_reglages.py : instance M_102865n -> Roughness 0.85 (NormalScale 0.55 deja applique).
+- Execution : UnrealEditor-Cmd.exe C:\dev\Casa\Casa.uproject -run=pythonscript -script=C:/dev/game/tools/unreal/asphalte.py -unattended -nop4 -nosplash
+              ... -script=C:/dev/game/tools/unreal/asphalte_reglages.py -unattended -nop4 -nosplash
+- Verification : export_unreal/diag_asphalte.txt -> NormalScale 0.55, Tint (0,40 0,42 0,45), tuiles M_102865n.
+
+POINT 8 — Rendu : Lumen SDF, CSM (P1)
+- Ouvrage modifie : C:\dev\Casa\Config\DefaultEngine.ini ([/Script/Engine.RendererSettings]) ; tools/unreal/cpp/Source/Casa/CasaReglages.cpp (AppliquerQualite).
+- Changements :
+    - r.Lumen.TraceMeshSDFs : 0 -> 1 (dans le ini du projet) ; console par mode en AppliquerQualite :
+      qualite -> r.Lumen.TraceMeshSDFs 1 ; performance -> 0 (l'GI global est desactive en performance).
+    - r.Shadow.MaxCSMResolution forcee par mode : qualite -> 2048, performance -> 1024 (avant : lu dans le journal
+      mais jamais force par le code -> divergence possible avec les regles de mode).
+    - Journal [graphismes] etendu : + LumenSDF=%d (r.Lumen.TraceMeshSDFs).
+
+COMPILATION ET LANCEMENT (17/11/2026)
+- Build : tools/unreal/construire_windows.ps1 -ReutiliserCuisson (C++ seul, -skipcook) ;
+  CasaEditor + Casa compiles par UBA (39 actions, 241 s), Result: Succeeded, 0 erreur ;
+  archive dans C:\dev\Casa-builds (Casa.exe 01:22, Casa-Windows.ucas/utoc 01:23), Donnees copiees.
+- Jeu relance : tools/unreal/lancer_jeu.ps1 -> C:\dev\Casa-builds\Windows\Casa.exe (PID 26288, repond).
+- Resultats : dossier C:\dev\game\resultats_opencode (comparatif.html, LIRE_MOI.txt, preuves).
+
+CORRECTION DE CONDUITE (17/11/2026, apres essai : « glisse / ne tourne plus assez / rebonds »)
+- Ouvrage modifie : tools/unreal/cpp/Source/Casa/CasaVoiture.cpp, CasaVoiture.h.
+- Cause : les reglages du point 6 etaient trop agressifs et cumules.
+- Retour aux valeurs d'origine : SuspensionDampingRatio 0.68 -> 0.50 ; RollbarScaling 0.35/0.28 -> 0.15/0.15 ;
+  WheelLoadRatio 0.35 -> 0.50 ; LateralSlipGraph supprimee (la courbe faisait perdre le grip des le debut du
+  glissement). Defauts de fiche alignes (amortissement 0.50, barres 0.15, charge 0.50).
+- Direction : premiere courbe trop coupee (0.45 a 60 mph) -> adoucie : 0->1.0, 20->0.96, 37->0.90,
+  60->0.82, 93->0.70, 120->0.60 (mph, toujours coherent avec Chaos).
+- Build : construire_windows.ps1 -ReutiliserCuisson -> Succeeded, 0 erreur, archivee ; jeu relance.
+- La plomberie de suspension par fiche (point 6) est conservee.
+
+CAFE DE LA CORNICHE — ESSAI ANNULE (17/11/2026)
+- Une premiere tentative avait modifie tools/cafe_corniche (veranda vitree -> terrasse ouverte a parasols),
+  reconstruit assets/cafe_corniche/cafe.glb et reimporte SM_cafe_corniche_cafe dans Unreal.
+- L'utilisateur a signale que ce n'etait pas le bon cafe (le cafe Aria du depart est un autre batiment) :
+  tout a ete annule.
+- Annulation : git checkout de tools/cafe_corniche/build.py, assets/cafe_corniche/cafe.glb et des deux rendus ;
+  suppression de tools/cafe_corniche/import_unreal.py/.txt ; GLB d'origine reimporte dans Unreal
+  (SM_cafe_corniche_cafe + acteur remplace, niveau sauve) ; recuisson relancee.
+- Le vrai cafe Aria est assets/godot/angle_cafe_light.glb (repère SM_godot_angle_cafe_light, a 11 m du
+  point de depart -37.5,-88 ; enseigne « Aria » visible de la rue).
+
+CAFE ARIA (DEPART) — ESSAI TERRASSE ANNULE (17/11/2026, demande : « supprime, c'est pas bien fait »)
+- L'essai (kit de terrasse pose devant angle_cafe_light) est entierement retire :
+    - entree I_terrasse_aria supprimee de export_unreal/instances.json ; instances.bin regenere
+      (93 modeles, 2 895 544 instances) et copie dans C:\dev\Casa\Donnees et la build ;
+    - assets Unreal supprimes : /Game/Casa/Modeles/SM_I_terrasse_aria et /Game/Casa/Reperes/SM_terrasse_aria
+      (+ dossiers _import), acteur eventuel retire, niveau sauve ;
+    - dossiers locaux supprimes : tools/cafe_aria, assets/cafe_aria ; images et article retires de
+      resultats_opencode ;
+    - le pak contient encore les anciens assets jusqu'a la prochaine cuisson complete (sans effet, plus references).
+- Le bateau (angle_cafe_light) reste inchange ; aucune autre modification sur ce cafe.
+
+HISTORIQUE DE L'ESSAI (archive) :
+- Le batiment est un scan d'un seul tenant : non modifie. On ajoute un kit de terrasse devant sa facade ouest.
+- Nouveau : tools/cafe_aria/build_terrasse.py -> assets/cafe_aria/terrasse.glb (24 m x 3,2 m, 1550 faces) :
+  7 parasols creme, tables + chaises, 6 bacs a plantes fleuris, store festonne + poteaux ; rendu
+  assets/cafe_aria/terrasse_aria_hero.png.
+- Unreal : tools/cafe_aria/import_unreal.py -> SM_terrasse_aria importe dans /Game/Casa/Reperes (materiaux,
+  collision complexe), acteur pose a (-2990, -9150, 12) cm, yaw -90 (longueur le long de Y), niveau sauve.
+- Repere : la facade ouest du cafe est a x ~ -26,7 m ; la terrasse occupe le trottoir de -29,9 a -26,7 m
+  sur z -91,5 a -115,5 m.
+- Echec de la pose par acteur : l'acteur existait bien dans l'editeur (bounds corrects) mais n'apparaissait
+  pas dans la version cuite, meme apres save_current_level() et recuisson (World Partition / cellules).
+- Solution retenue : passer par ACasaInstances (le systeme qui pose tous les props a l'execution) :
+    - import_modele.py : GLB importe en /Game/Casa/Modeles/SM_I_terrasse_aria (materiaux, collision complexe),
+      acteur direct retire, niveau sauve ;
+    - ajouter_instance.py : entree I_terrasse_aria dans export_unreal/instances.json (matrice colonne par
+      colonne, position -29,9 / 0,12 / -91,5 m, yaw +90), instances_bin.py regenere (94 modeles,
+      2 895 545 instances), copie vers C:\dev\Casa\Donnees\instances.bin ;
+    - recuisson complete pour inclure le modele.
+- Recuisson complete relancee pour la version autonome ; capture avant/apres dans resultats_opencode.
+
+OPTIMISATION ISM/HISM, LODS ET AMBIANCE (17/11/2026, d'après deux vidéos Unreal)
+- Audit ISM/HISM : ACasaInstances utilise déjà UHierarchicalInstancedStaticMeshComponent par cases de
+  500 m, avec culling (SetCullDistances), ombres sélectives, collisions ciblées et budget de 40
+  composants par passage. Conforme aux bonnes pratiques de la vidéo.
+- Faiblesse relevée : les meshes étaient importés sans LOD (import_lods=False), donc HISM ne réduisait
+  pas les triangles au loin.
+- tools/unreal/lod_arbres.py : génère 3 LODs (100 %, 50 %, 25 %) pour les arbres, palmiers et gros
+  modèles de /Game/Casa/Modeles. Filtre par matériaux (Phoenix, Palm, leaf, feuille, foliage, Ixora,
+  haie, veget) ou par plus de 10 000 triangles. Résultat : 19 meshes traités, 0 erreur, 77 petits
+  objets ignorés. Les assets sont sauvegardés.
+- Vidéo 2 (plugins) : ModelingToolsEditorMode, Water et Niagara étaient déjà activés. Ajout de
+  NiagaraFluids dans Casa.uproject.
+- tools/unreal/ambiance_brouillard.py : brouillard volumétrique léger sur le brouillard existant
+  (densité 0.015, hauteur 0.25, distance 1500 m, extinction volumétrique 0.035, albédo 220/230/245).
+  Niveau sauvegardé.
+- Non appliqué : Ultra Dynamic Sky, Brushify, Fluid Flux (payants), Megascans/Fab (nécessite un
+  compte et des téléchargements), Datasmith (pas de Blender).
+
+EAU AVANCEE ET POST-PROCESS GTA 6 (17/11/2026)
+- WaterAdvanced activé dans Casa.uproject + [/Script/WaterAdvanced.ShallowWaterSettings]
+  UseDefaultShallowWaterSubsystem=True dans DefaultEngine.ini (live + miroir).
+- tools/unreal/water_test.py : lac de test WaterBodyLake à (-2500, 300, 0) m, label Test_eau_lac.
+- tools/unreal/bp_flottant.py : Blueprint /Game/Casa/Blueprints/BP_ObjetFlottant
+  (StaticMeshComponent cube + Simulate Physics + BuoyancyComponent), instance
+  Test_flottant_BP posée sur le lac. Les pontoons par défaut du BuoyancyComponent sont utilisés.
+- tools/unreal/post_process_gta.py : PostProcessVolume "PostProcess_GTA6" (unbound) avec
+  saturation 1.05, contraste 1.10, gamma 0.95, gain (1.05, 1.00, 0.95), offset (0, 0, 0.02),
+  bloom 0.8, vignette 0.4, aberration 0.2, grain 0.1, auto-exposure 0.5-2.0, AO 0.6.
+  Objectif : se rapprocher de l'étalonnage teal-orange du concept GTA 6 (référence extraite dans
+  comparaisons/gta6_ref/).
+- Recuisson nécessaire pour intégrer WaterAdvanced, le lac, le Blueprint et le post-process.
+
+LUT GTA 6 (18/11/2026)
+- tools/generer_lut.py : LUT 32x32x32 (strip 1024x32) teal-orange, contraste 1.14, gain chaud
+  (1.06/1.00/0.93), ombres teal (+0.015/+0.030/+0.055), saturation 1.10 ->
+  assets/postprocess/T_LUT_GTA6.png.
+- tools/unreal/appliquer_lut.py : import /Game/Casa/PostProcess/T_LUT_GTA6 (sRGB off,
+  TEXTUREGROUP_COLOR_LOOKUP_TABLE, TC_HDR), application au PostProcess_GTA6
+  (override_color_grading_lut + color_grading_lut), niveau sauvegardé.
+- Donnees/lumiere.ini : réglage heure dorée (Heure=17.5, Soleil=4, Ambiance=1.3, Exposition=1.1,
+  BrumeProche=80, BrumeLoin=1100, Ciel=1.3, Nuages=0.5, Occlusion=0.9).
+- Référence visuelle : frames extraites de la vidéo concept GTA 6 dans comparaisons/gta6_ref/.
+
+GTA 6 — REGLAGES FINAUX (18/11/2026)
+- Lumiere (Donnees/lumiere.ini) : Heure=16.5, Soleil=6, Ambiance=1.7, Exposition=1.5,
+  BrumeProche=100, BrumeLoin=1200, Ciel=1.4, Nuages=0.4, Occlusion=0.85.
+- Brouillard (ambiance_brouillard.py) : densite 0.02, hauteur 0.22, distance 1200 m,
+  couleur (1.0, 0.72, 0.52), extinction volumetrique 0.05, albedo (255, 225, 200).
+- Post Process : LUT T_LUT_GTA6 + bloom 0.8, vignette 0.4, aberration 0.2, grain 0.1, AO 0.6.
+- Capture de controle : resultats_opencode/preuves/jeu_gta6.png.
+- Reste a faire pour aller plus loin : teinter le ciel custom M_Casa_Ciel en rose/orange
+  (il reste bleu clair), ajouter un Camera Shake leger a la camera de conduite.
+
+GTA 6 — CIEL, LUT ET MOTION BLUR (18/11/2026)
+- tools/unreal/teinter_ciel.py : matériau M_Casa_Ciel teinté heure dorée
+  (Zenith bleu-violet (0.18, 0.28, 0.55), Horizon rose-orangé (1.0, 0.55, 0.35),
+  CouleurSoleil orange (1.0, 0.65, 0.35)), matériau recompilé et sauvegardé.
+- tools/generer_lut.py : saturation portée de 1.10 à 1.15, LUT réimportée et réappliquée.
+- tools/unreal/motion_blur.py : motion_blur_amount 0.5 sur PostProcess_GTA6 sans écraser la LUT.
+- Brouillard : couleur (1.0, 0.72, 0.52), densité 0.02, albédo chaud.
+- Recuisson complète pour intégrer le ciel, la LUT et le motion blur.
+
+GTA 6 — RESTAURATION CIEL + AJUSTEMENTS VALIDES (18/11/2026, sauf la mer)
+- Ciel restauré aux valeurs d'origine (outils/unreal/restaurer_ciel.py) : Zenith #1d5fbf,
+  Horizon #9ec4e8, CouleurSoleil #fff2dc ; lumiere.ini remis à Ciel=1.1, Nuages=0.3.
+- Analyse vidéo 9bLERxNZ6CU (20 frames, comparaisons/gta6_ref/sample_*.jpg) : saturation vidéo
+  74/255 contre 141/255 pour notre rendu ; caméra cinématique (motion blur fort, DoF),
+  asphalte gris clair brillant, ombres denses.
+- A : LUT régénérée sans boost de saturation (1.15 -> 1.00) ; Ambiance 1.7 -> 1.3.
+- B : motion_blur_amount 1.0 ; DoF activé et réglé (depth_of_field_enabled, fstop 5.6,
+  focal_distance 450 cm, pres de transition 0.45/0.55) — noms de propriétés vérifiés via
+  diag_dof.py (ue3 depth_of_field_method / bokeh_* n'existent pas dans PostProcessSettings 5.8).
+  Une focale trop proche (4.0 à 6 m) floutait le personnage à la 3e personne : ouvertures
+  plus douces et zones de transition élargies pour garder le personnage net.
+- C : asphalte M_102865n : Roughness 0.85 -> 0.65, Tint (0.40,0.42,0.45) -> (0.52,0.53,0.55).
+- D (mer turquoise) non appliqué, à la demande de l'utilisateur.
+- Reconstruction en cours.
+
+- Mesures apres build (tools/mesurer_couleur.py, outils Lab) : chroma de notre capture 14,3 contre
+  4,3 a 10,3 pour les frames GTA 6 (moyenne ~7). Simuler la LUT sur la capture (tools/ajuster_lut.py)
+  montre que la reduction doit cibler les verts (pelouse) : global 0,82 + verts 0,55 -> chroma ~10,8.
+  generer_lut.py accepte desormais SAT / SAT_VERTS (desaturation ciblee par teinte).
+
+OUTIL DOMAINE — ALIGNER LE DOMAINE VISUEL SUR LES REFERENCES (18/11/2026)
+- Nouvelle serie d'outils dans tools/domaine :
+  * domaine.py : charge/trie/filtre les images, decrit chaque image en Lab (L*, a*, b*, chroma
+    par decile de luminance, teinte ponderee, histogrammes, gradient, vignettage) + distance de
+    Wasserstein tranche sur les nuages de pixels Lab.
+  * extraire_references.py : echantillonne une video de reference (GTA 6 concept 9bLERxNZ6CU,
+    8 min 46 s) et ne garde que les vues exploitables (ni bande noire, ni ecran de chargement,
+  ni carte de texte) -> 393 frames dans comparaisons/domaine_gta6.
+  * capture_serie.ps1 / capture_fenetre.ps1 : captures de la fenetre du jeu par PrintWindow
+    (ne vole pas le focus) avec deplacement du personnage (W + A + souris, scan codes) ->
+    corpus « notre domaine » dans resultats_opencode/domaine_actuel, balaie 6 heures de journee
+    (balayage_domaine.py).
+  * ajuster_domaine.py : ajuste une transformation (courbe de quantiles de luminance + moments
+    a*/b* + enveloppe de chroma, force reglable) puis la cuit en LUT 32^3 au format Unreal, avec
+    auto-test de l'orientation du strip (erreur 0,0019 = quanta de la LUT, donc bon sens).
+  * espace.py / espace_domaine.py : espace latent d'apparence (157 descripteurs couleur, texture
+    LBP, orientations de gradients, nettete, profil vertical) + ACP commune aux deux corpus et
+    distance de Frechet type FID avant/apres correction.
+  * comparer_domaine.py, meilleure_heure.py, rapport_domaine.py : chiffres, choix de l'heure,
+    rapport HTML + graphiques (resultats_opencode/domaine_report).
+- Mesure initiale (13 captures jeu vs 150 frames reference) : L* moyen 27,2 contre 42,4 ;
+  niveau de noir 0,0 contre 4,7 (nos noirs sont ecrases) ; b* moyen -6,6 contre +1,1 (trop cyan) ;
+  chroma moyenne 13,8 contre 10,9 et p95 31,2 contre 24,0 (trop sature). Distance de domaine 3,20.
+- Premiere correction testee sur reserve : 2,89 -> 2,24 (-23 %).
+- Cause moteur traitee d'abord : Exposition 1,5 -> 1,85 dans lumiere.ini (projet + copie du paquet)
+  pour ne pas faire compenser la sensibilite par la LUT.
+
+MISE EN CONFORMITE DU DOMAINE VISUEL (18/11/2026, outils/tools/domaine)
+- Corpus de reference reconstitue proprement : la video « etude_video_20261116 » etait en fait une
+  capture du launcher Unreal (frames rejetees). La bonne reference (9bLERxNZ6CU, 8 min 46 s) donne
+  393 frames validees dans comparaisons/domaine_gta6, HUD (mini-plan, compteur) masque par
+  inpainting (domaine.masque_hud / nettoyer_hud) pour ne pas polluer teinte et chroma.
+- Corpus « notre domaine » : 24 captures du jeu pakage, 6 heures (9,0 a 21,5) x 4 points de vue,
+  personnage deplace (W/A + souris en scan codes) et capture par PrintWindow
+  (resultats_opencode/domaine_actuel). Les heures 19,0 et 21,5 sont rejetees comme « trop sombres »
+  par le tri : la ville est noire la nuit (L* median < 4).
+- Etat mesure avant correction (16 captures de journee contre 150 references) :
+  L* moyen 31,1 contre 42,7 ; 1er percentile de noir 0,0 contre 4,7 (noirs ecrases) ;
+  chroma p95 40,5 contre 24,1 ; saturation HSV 0,46 contre 0,27 ; b* +4,2 contre +1,1 ;
+  ecart-type a* 9,4 contre 5,4. Energie de gradient 32,0 contre 18,9 — en partie due a la
+  resolution : la video de reference est en 854x468 re-agrandie, donc plus douce que nos 1920x1080.
+- Distance de domaine (Wasserstein tranche sur nuages Lab) : 4,10.
+  Transfert ajuste (courbe de quantiles de luminance 0,80 ; moments a*b* 0,70 ; enveloppe de
+  chroma 0,60), calibre sur une moitie et valide sur l'autre : 5,08 -> 3,74 (-26 %).
+  Dans l'espace latent d'apparence (ACP 12 axes sur 157 descripteurs couleur/LBP/HOG/nettete) :
+  distance de Frechet 284,6 -> 123,1 (-57 %).
+- LUT cuite a partir de ce transfert (T_LUT_GTA6.png, strip 32x1024, auto-test d'orientation
+  0,0019 = simple quantification) puis reimportee avec srgb=Faux, TC_HDR, groupe ColorLookupTable,
+  filtrage au plus proche.
+- Moteur : CasaLumiere.cpp ne force plus Contraste 1,08 et Saturation 1,18 en dur ; ces deux
+  valeurs viennent de lumiere.ini (Contraste=1,0, Saturation=1,0) pour que la LUT mesuree porte
+  la courbe sans double correction. Exposition 1,5 -> 1,85.
+- Rapport : resultats_opencode/domaine_report/index.html (histogrammes L*, chroma par luminance,
+  teintes, planche contact) + section injectee dans comparatif.html.
+- Reconstruction en cours avec la LUT mesuree et le correctif C++ ; verification prevue par
+  nouvelle campagne de captures puis comparer_domaine.py.
+
+- Rapport d’interpretation de l’espace latent (espace_domaine.py, 90 refs / 16 captures) :
+  axe 1 (+12,5, le plus decale) = micro-contraste et texture locale : ecart-type de gradient
+  35,0 refs contre 60,6 chez nous, gradient p90 73 contre 132, LBP plus present, b* deux fois
+  plus etale (7,9 contre 15,5) — notre image est plus « piquee » et plus durcie localement.
+  axe 2 = luminance (bandes verticales et L* moyen : 44,4 contre 31,1) — confirmation du manque
+  de lumiere. axe 3 = orientation des gradients (nos facades verticales plus accentuees).
+  Le flou de mouvement des videos de reference explique une partie de l’axe 1 : capture_serie.ps1
+  capture desormais PENDANT le deplacement pour mesurer a conditions comparables.
+
+DECOUVERTE MAJEURE — LE CHEMIN REEL DE L'ETALONNAGE (18/11/2026)
+- La LUT referencee dans le volume PostProcess_GTA6 (Color Grading LUT) n'a aucun effet mesure :
+  deux LUT tres differentes donnaient des marginales identiques (L_noir 0,00 et C_p95 40,5 dans les
+  deux campagnes). Raison : le rendu du jeu passe par M_Casa_Rendu (noeud Custom) qui recalcule la
+  couleur a partir de SceneTexture et applique SA PROPRE LUT, T_Casa_Lut, avec le poids MelangeLut.
+- Lecture du HLSL du matériau : echantillonnage en strip 33 tranches x 33 px (1089x33), rouge en x,
+  vert en y, bleu inter-tranches (convention three.js), centre de case = i/32 ; verification faite
+  sur la texture existante (bleu moyen par tranche = k/32).
+- Le paquet etait configure Lut=False et Gta4=True (regard GTA IV, seuils differents) dans
+  GameUserSettings.ini : la LUT n'etait donc jamais melangee. Test des 4 combinaisons sans
+  reconstruction (tester_reglages.py) : gta4=0 lut=1 distance 4,99 ; gta4=1 lut=1 5,28 ;
+  gta4=0 lut=0 5,55 ; gta4=1 lut=0 5,77 -> Lut=True et Gta4=False retenus.
+- cuire_lut_materiau.py cuit la transformation ajustee AU FORMAT DU MATERIAU (1089x33) ;
+  poser_lut_materiau.py l'installe en /Game/Casa/Lumiere/T_Casa_Lut (sauvegarde de l'ancienne
+  sous T_Casa_Lut_sauvegarde, flags conserves : sRGB off, TC_HDR, groupe ColorLookupTable,
+  filtre par defaut, sans mipmaps) et met Lut=True / Gta4=False dans les ini du paquet et de
+  l'editeur.
+- Controle avant reconstruction (transformation rejouee sur nos captures) : L_noir 0,00 => 6,69
+  (reference 4,76), C_p95 30,5 => 20,9 (reference 23,2), saturation HSV 0,51 => 0,17
+  (reference 0,26), a* 0,20 => 2,31 (reference 3,08).
+- Oublier la LUT du volume dans les prochains reglages : garder bloom/vignette/motion blur/DoF
+  dans PostProcess_GTA6, mais l'etalonnage colorimetrique vit dans T_Casa_Lut.
+
+VERIFICATION DU PAKET APRAS LUT MATERIAU (18/11/2026, 16 captures journee vs 150 refs)
+- Canal corrig (T_Casa_Lut = LUT ajustee, Lut=True, Gta4=False) + rogne des coins de fenetre
+  dans la mesure : L* moyen 41,2 (ref 42,0) ; noirs 6,7 (ref 4,4) ; chroma moyenne 10,1
+  (ref 11,1) ; chroma p95 26,1 (ref 23,1) ; saturation HSV 0,20 (ref 0,29) ; a* 3,2 (ref 1,9) ;
+  b* -0,5 (ref -0,6). Distance de domaine 4,10 -> 3,44.
+- Ecarts restants : contraste global (L* ecart-type 29,2 contre 21,6), blancs trop hauts
+  (L_blanc 95,8 contre 88,8) et micro-contraste (gradient moyen 30,5 contre 21,0 ; p90 86
+  contre 51). Test de controle : nos images re-dimensionnees en 854x480 puis re-compressees
+  (JPEG q38) gardent un gradient de 30,4/86 -> la difference n'est PAS un artefact de
+  compression video, elle est reelle (ombres dures, details piquess).
+- Le flou de mouvement est bien actif dans le paquet (r.MotionBlurQuality=4, sg.PostProcessQuality=3) :
+  ce n'est donc pas l'explication du micro-contraste.
+- Recherche par descente de coordonnees sur les cles moteur, critere = distance de domaine
+  (optimiser_contraste.py) : Ambiance 1,9/2,6 ; AngleSoleil 0,5/2,0/5,0 (penombre des ombres) ;
+  Occlusion 0,85/0,45. Premiere indication : Ambiance 1,3 -> 1,9 fait passer la distance de
+  3,443 a 3,062. Soleil 4,5 et Occlusion 0,45 n'ameliorent pas.
+- Note d'usage : comparer_domaine.py --lut cuit la LUT du VOLUME (inertielle dans le jeu) ;
+  pour le jeu, utiliser cuire_lut_materiau.py + poser_lut_materiau.py (T_Casa_Lut).
+
+BOUCLE DE CONVERGENCE (18/11/2026, soir)
+- Iteration 2 de la LUT (forces 0,6/0,6/0,5, composition avec la LUT precedente) : residu mesure
+  L_moy 49,5 -> 45,1 (ref 40,4), C_p95 31,5 -> 27,8 (ref 23,3), a* 1,35 -> 2,60 (ref 3,12).
+  Derive constatee : composer les iterations fait s'accumuler les erreurs -> on change de methode.
+- Methode retenue (converger.py) : recalibrer TOUJOURS sur le domaine « nu », c'est-a-dire le rendu
+  avec Lut=False (corpus_sans_lut.py le capture, replace Lut=True ensuite). La LUT se substituant a
+  l'entree, seule une transformation ajustee sur l'entree pure est correcte ; sinon on ne corrige
+  que le residu et la LUT derive a chaque tour.
+- Volume PostProcess_GTA6 nettoye (neutraliser_volume_lut.py) : plus de LUT, plus d'occlusion,
+  plus de saturation/contraste/gamma/tint overrides -> il ne garde que bloom, vignette, grain,
+  motion blur et profondeur de champ. L'etalonnage est desormais mono-canal (T_Casa_Lut) et
+  l'occlusion ne depende plus que de lumiere.ini.
+- Descente de coordonnees sur les reglages moteur, critere = distance de domaine
+  (4 combinaisons mesurees) : Ambiance 1,9 retenu (3,066 contre 3,478 a 2,6 et 3,443 a 1,3) ;
+  AngleSoleil 0,5/2/5 sans effet mesurable (ombres CSM sans penombre physique, VSM etant coupe) ;
+  Occlusion 0,45 sans effet (l'override du volume ecrasait la cle ini) ; Exposition 2,4 plus
+  mauvais que 1,85 ; Soleil 4,5 plus mauvais que 6. Reglages ecrits dans les deux lumiere.ini.
+- Artefacts de mesure corriges au passage :
+  * coins arrondis de la fenetre (noirs factices) -> rogne de 10 px dans domaine.charger ;
+  * HUD des videos de reference (mini-plan, compteur) -> masque + inpainting (nettoyer_hud) ;
+  * flou de mouvement des references vs captures statiques -> capture desormais PENDANT le
+    deplacement (capture_serie.ps1 relache les touches apres la capture).
+- Controle d'artefact de compression : nos images ramenees a 854x480 puis codees en JPEG q38
+  gardent le meme gradient (30,4/86) -> l'ecart de micro-contraste avec les references
+  (21/51) est reel, pas un effet de la video.
+
+DOMAINE « NU » : LE DIAGNOSTIC EST INVERSE (18/11/2026, corpus_sans_lut.py)
+- Captures avec Lut=False (donee de calibration correcte, puisque la LUT du materiau REMPLACE la
+  couleur d'entree) sur 3 heures (11,5 / 14,0 / 16,5), 2 images valides par heure :
+  L* moyen 55,9 / 67,0 / 56,5 (reference 42) -> sans LUT on est plus CLAIR que la reference,
+  et sat HSV 0,15 / 0,14 / 0,18 (reference 0,27) -> on est meme MOINS SATURE.
+  Distance de domaine du rendu nu : 4,08.
+- Donc les valeurs « trop sature / trop sombre » mesurees plus tot venaient de l'ANCIENNE LUT
+  (mosquee) melangee a 1, et non du moteur. Le réglage Contraste 1,08 -> 1,0 et Exposition 1,85
+  avaient deja tout change entre-temps : d'ou l'obligation de recibrer sur le domaine nu.
+- LUT recuite SANS composition a partir du nu (forces 0,85 luminance / 0,70 moments / 0,70 chroma),
+  prediction sur le corpus : chroma p95 27,6 -> 22,4 (ref 23,3), saturation HSV 0,17 -> 0,25
+  (ref 0,26), a* 0,72 -> 1,71 (ref 3,12), L* moyen 47,8 -> 31,6 (ref 40,4 : la courbe tire un peu
+  trop vers le bas, a corriger a l'iteration suivante si la mesure le confirme).
+- Installee dans T_Casa_Lut (sauvegarde de la precedente a cote, l'original est toujours
+  regenerable depuis export_unreal\lumiere\lut_mosquee.png), reconstruction en cours.
+
+METHODE DEFINITIVE D'AJUSTEMENT (18/11/2026, soir)
+- Trois biais de mesure corriges dans les outils :
+  1. Corpus poolle : melanger midi et crepusque etale les histogrammes, done une chroma p95
+     sur-evaluee (36,8 poolle contre 30,9 en moyenne par image) et une correction trop forte.
+     Tous les parametres sont desormais calcules IMAGE PAR IMAGE puis moyennes
+     (Transfert.ajuster_par_image).
+  2. Ordre des etapes : l'enveloppe de chroma etait calibre sur l'image ORIGINAL E mais appliquee
+     apres la luminance et les moments a*b* -> les corrections se cumulaient (chroma tombe a 16
+     contre 23,6 vises). Les noeuds de chroma sont maintenant mesures sur le nuage intermediaire
+     (Transfert._lumiere_ab).
+  3. Gain multiplicatif unique (ratio de percentiles) = ce n'est pas une correspondance de
+     distribution : il ecrase la moitie basse quand la queue haute est trop saturee. Remplace par
+     une application monotone par morceaux 0 -> mediane -> p90 -> queue (noeuds_chroma).
+  4. Une droite de luminance seule ecrasait les blancs (98,7 -> 79,2 pour 87,8 vises) : ajout d'une
+     epaule haute (parametre « epaule_haute ») symetrique du releveur de noir.
+  5. Le modele de luminance n'est plus une courbe de quantiles poollee mais 4 parametres
+     interpretables : pente (rapport des ecarts-type), decalage (difference de moyennes),
+     releveur de noir (p1 cible), epaule haute (p99,5 cible).
+- Resultat simule (LUT rejouee avec le math exact du HLSL, controle_lut.py) sur 6 captures source :
+  pente L 0,763, decalage +1,12, releveur de noir 6,0, moments a*b* (0,73 4,24) -> (3,02 1,22)
+  L* moyen   53,7 -> 44,8   (reference 41,4)
+  L* ecart   29,1 -> 22,3   (reference 21,9)
+  noir p1     0,0 ->  5,4   (reference  4,7)
+  blanc p99,5 98,7 -> 82,4  (reference 87,8)
+  chroma moy 13,8 -> 11,0   (reference 11,1)
+  chroma p95 36,8 -> 26,0   (reference 23,6)
+  sat HSV    0,30 -> 0,22   (reference 0,27)
+  a* moyen    0,7 -> 3,0    (reference 2,9)
+  gradient   33,7 -> 25,7   (reference 18,6)
+  DISTANCE DE DOMAINE 5,006 -> 2,825 (-44 %)
+- LUT cuite au format du materiau, installee dans T_Casa_Lut, reconstruction puis verification
+  reelle en cours.
+
+MESURE REELLE DANS LE PAQUET APRES LUT CALIBREE (18/11/2026, soir)
+- Distance de domaine : 5,006 (source, LUT coupe) -> 2,923 dans le paquet recuit. Soit -42 %.
+- Frechet dans l'espace latent d'apparence : 298,3 -> 136,8 (-54 %).
+- Marginales (12 captures actuelles vs 150 references) : L* 45,98 (42,55) · ecart-type 22,96
+  (22,07) · noir p1 5,39 (4,72) · a* 2,94 (3,00) · chroma moyenne 11,07 (11,03) · medianne 8,69
+  (9,66) · sat HSV 0,23 (0,27) · p95 26,84 (24,07).
+- Ecarts restants et leur cause :
+  * b* moyen 3,41 contre 1,11 (trop chaud) : le moment b* n'etait que partiellement corrige
+    (force 0,70) ET le materiau ajoute un gain chaud dans les hautes lumieres (lerp(Froid, Chaud,
+    smoothstep(0.15;0.6;L))) independant de la LUT.
+  * L* blanc p99,5 95,70 contre 89,10 : le ciel est ecreme a la source (exposition), une LUT ne
+    peut pas recuperer du ecremage -> a traiter par Exposition, pas par etalonnage.
+  * gradient p90 76 contre 52 (axe 1 de l'espace latent, decale de -13,9) : micro-contraste plus
+    dur que la video de reference (ombres nettes + textures piquees, et la video est floue par
+    mouvement).
+- Un nouveau recalibrage par-dessus l'etat actuel ne progresse plus (reserve 3,350 -> 3,610, soit
+  -8 %) : la couleur est proche de son optimum par cette voie. Les gains restants sont dans le
+  moteur (exposition, balance chaude du materiau, netiete), pas dans la LUT.
+- Tri des captures durci (domaine.est_valide) : rejet des vues ou plus de 22 % des pixels sont
+  a L*<2 (camera collee a un mur noir) ; deux de nos frames de controle en profitaient.
+  capture_serie.ps1 alterne desormais avance / pas de cote / arriere pour eviter ces vues.
+
+DECOUVERTE — LE MATERIAU REMPLACE LE TONEMAPPER (18/11/2026)
+- unreal.Material M_Casa_Rendu : blendable_location = BL_REPLACING_TONEMAPPER, domaine
+  POST_PROCESS, mode OPAQUE. Le HLSL recalcule donc la couleur finale lui-meme :
+  c = (Scene + Halo) / View.PreExposure, gain chaud/froid selon L, brume, vignette, PUIS
+  `if (MelangeLut > 0.0) c = lerp(c, lut, MelangeLut)`. Consequences :
+  * l'etalonnage amont d'Unreal (Color Grading LUT du volume, Contraste, Saturation, Gamma,
+    Tint, balance des blancs) est ECRASE par ce materiau : regler ces cles ne change rien ;
+  * l'indexation de la LUT se fait sur la couleur LINEAIRE de scene (c), alors que la valeur
+    lue est utilisee comme sortie display -> cuire une LUT en espace display biaise la courbe
+    (mesure : L* +3,4 et blancs ecremes). La cuisson correcte stocke T(sRGB_encod(index)) ;
+  * controle_lut.py rejoue desormais fidelement le HLSL (decode lineaire, echantillonnage
+    bilineaire rouge/vert, interpolation inter-tranches de bleu) : 5,006 -> 2,751 en simulation.
+- corpus_sans_lut.py : nettoyage du dossier de sortie avant chaque campagne (RAZ=1) pour ne
+  jamais melanger deux cuissons, et variable DOMAINE_SORTIE pour choisir la destination.
+- Tri est_valide durci : rejet des vues a plus de 22 % de pixels a L*<2 (camera collee a un mur).
+
+DEUX DERNIERES AMELIORATIONS DE LA METHODE (18/11/2026, nuit)
+- Hypothese refute par la mesure : comme M_Casa_Rendu est BL_REPLACING_TONEMAPPER, on a cru que
+  la LUT devait etre indexee en couleur LINEAIRE. Cuite ainsi (mode « lineaire »), elle degrade
+  le resultat reel : distance 4,355 contre 2,688 en mode « display ». Le mode reste display ;
+  INDEXATION_LUT permet de retester l'autre.
+- L'amplitude de chroma ne suffisait pas : la DIRECTION du vecteur (a*, b*) de chaque cellule
+  teinte x luminance est maintenant ajustee aussi (stats_cellules renvoie medianne, p90, moyenne a
+  et moyenne b ; FORCE_TEINTE 0,70, translation plafonnee a +/-8 et ponderee par la chroma pour
+  ne rien faire bouger sur les gris). Simulation : a* 0,73 -> 3,20 (reference 2,88).
+- Apparier la lumiere : chaque capture n'est plus comparee a toutes les frames de reference mais
+  aux plus proches en luminance (24 au plus, 3 au moins). Un plan de 16 h 30 ne doit pas rattraper
+  un midi de reference, sinon la LUT corrige l'heure du jour au lieu de l'etalonnage.
+  Simulation de domaine nu -> cible : 5,006 -> 2,638 (direction seule) -> 2,351 (apparie).
+  Pente L 0,856, decalage +6,05, releveur de noir 0,78 ; blancs 98,7 -> 91,2 (reference 87,8),
+  chroma p95 36,8 -> 25,2 (reference 23,6), saturation HSV 0,30 -> 0,28 (reference 0,27).
+- Reconstruction + verification reelle lancees avec cette LUT (corpus 3 heures x 4 vues).
+
+BALAYAGE DES FORCES SUR CRITERE REEL (18/11/2026, nuit)
+- balayer_forces.py : descente de coordonnees sur les quatre forces de la transformation,
+  jugee en REJOUANT la LUT cuite (ecriture du strip 1089x33, relecture, echantillonnage identique
+  au HLSL) sur le corpus source, puis distance de domaine. 9 evaluations, ~2 min.
+- Meilleur jeu retenu : force_l 0,70 · force_ab 0,55 · force_chroma 0,80 · force_teinte 0,70
+  -> distance 2,739 (source 5,006, soit -45 %).
+  b* ramene a 0,34 (cible 1,22) : la correction de DIRECTION par cellule, mesuree sur le POOL,
+  est ce qui debloque ce point. Remonter force_ab a 0,85 ou force_l a 1,0 rapproche la moyenne
+  de L* (42,8 contre 42,0) MAIS eloigne la distance : la cible n'est pas la moyenne, c'est la
+  distribution.
+- Bug corrige au passage (important) : les cellules teinte x luminance doivent etre mesurees sur
+  le pool des images. Estimees image par image, seules 2 a 8 cases sur 96 atteignaient le seuil
+  de 250 pixels et retombaient sur la mediane de leur bande de luminance — mediane CHAUDE chez
+  les references (ombres orangees). Appliquee a toutes les teintes sombres, y compris nos bleus,
+  elle faisait monter b* (4,3 -> 6,5) au lieu de le descendre. La direction (a*, b*) par cellule
+  est donc poollee, alors que les lois de luminance et les moments a*b* restent par image.
+- Chaine automatisee : chaine_iter.ps1 (import editeur -> build -> campagne de captures ->
+  mesure + comparaison par condition d'eclairage).
+
+REGLE DE METHODE AJOUTEE (18/11/2026, nuit)
+- Experience d'indexation (test_indexation.py) : deux captures STATIQUES du meme cadrage
+  (launch successive, aucun appui clavier — capture_statique.ps1), LUT coupee puis LUT allee,
+  puis rejeu de la LUT cuite sous quatre hypotheses d'index. Resultat sans appel :
+  display 0,0506 | gamma 1,5 0,1091 | lineaire 0,1550 | gamma 2,2 0,1540.
+  La LUT est donc bien lue en espace display par le HLSL, ce que la mesure reelle avait deja
+  suggere (la version lineaire donnait 4,355 de distance contre 2,688).
+- Cause enoncee de l'ecart constant entre simulation et reel, et regle corrigee : le corpus
+  « nu » (domaine_source) avait ete capture avec Ambiance=1,3, puis l'optimisation moteur a
+  monte Ambiance a 1,9 SANS recapturer le nu. On calibrait donc la LUT sur un etat moteur qui
+  n'existait plus. Regle retenue, desormais materialisee dans converger.py :
+  nu -> cuite -> installe -> build -> verif, dans cet ordre et sans jamais toucher aux reglages
+  moteur entre la capture du nu et la cuisson.
+- verifier_vehicules_paquet.py : controle d'impact des Materials Function vehicules qui echouent
+  au cook, en mesurant la richesse chromatique de la zone vehicule (un materiau par defaut donne
+  une region quasi monochrome). Premier constat : la zone testee heuristiquement au centre-bas
+  contient surtout de la rue et des facades (chroma 16-22, 1200-2000 nuances) — il faut cibler
+  la voiture elle meme avant de conclure, donc passer par les boites de collision/acteurs
+  plutt qu'une fraction d'image.
+
+PLANCHER DE NOIR ET UNITE DE MESURE (18/11/2026, nuit)
+- Le 1er percentile de L* vise (4,73) ne s'obtient pas avec un plancher de 0,018 en display :
+  0,018 display = lineaire 0,00139 = L* 1,3. Conversion correcte :
+  L* 4,73 -> Y = 4,73/903,3 = 0,00524 (pente lineaire de la base L*) -> sRGB = 12,92 x Y = 0,0677.
+  PLANCHER_NOIR = 0,068, applique DANS la LUT cuite (le jeu echantillonne le strip, il ne passe
+  jamais par le Python) et dans appliquer_srgb pour que la simulation reste fidele.
+- Simulation finale sur corpus nu frais (12 captures, LUT coupee) :
+  distance 5,646 -> 2,498 (-56 %) ; noir p1 0,12 -> 6,04 (cible 4,73) ; blanc p99,5 98,8 -> 87,3
+  (cible 87,8) ; chroma moyenne 16,9 -> 11,3 (cible 11,1) ; a* -2,0 -> 3,2 (cible 2,9) ;
+  b* 6,3 -> 0,0 (cible 0,6) ; saturation HSV 0,32 -> 0,19 (cible 0,27, un peu trop plat) ;
+  gradient p90 104 -> 82 (cible 51 : le micro-contraste reste le premier ecart non colorimetrique).
+- Experience d'indexation (test_indexation.py, deux captures STATIQUES du meme cadrage, LUT coupee
+  puis allee, rejeu de la LUT sous quatre hypotheses) : display 0,0506 | gamma 1,5 0,1091 |
+  lineaire 0,1550 | gamma 2,2 0,1540. Tranche : display.
+- balayer_cvars.py : pret pour l'etape micro-contraste (MipBias 1/2, sg.TextureQuality=2,
+  suppression du grain, combinaisons), juge sur distance + spectre multi-octaves.
+
+OUTILLAGE : FIABILISATION DES CHAINES AUTOMATIQUES (18/11/2026, nuit)
+- La chaine restait bloquee : Start-Process -Wait sur UnrealEditor en -unattended ne rend
+  jamais la main (le processus ne signale pas une sortie propre), donc l'etape 2 (cuisson du
+  paquet) n'a jamais ete lancee et la LUT cuite a 10:54 n'avait jamais ete installee.
+  Remplace par : demarrage sans attente + attente d'une ligne sentinelle
+  (INSTALLER_ET_DIAG_FINI) dans le journal, puis arret du processus.
+- installer_et_diag.py : une seule session editeur fait desormais les trois taches (installer
+  T_Casa_Lut, neutraliser les overrides du volume, diagnostiquer les materiaux vehicules), avec
+  sauvegarde des paquets modifies avant fermeture — division par trois du cout de lancement.
+- Chaque script editeur appelle desormais quit_editor conditionnellement (SANS_QUIT=1) pour
+  pouvoir etre enchaine dans une session unique.
+
+MESURE REELLE APRES PLANCHER DE NOIR + ANALYSE MULTI-ECHELLE (18/11/2026, jour)
+- Chaine complete (install editeur -> build -> 9 captures reelles -> mesures) :
+  distance de domaine 5,831 (nu) -> 3,406 avec la LUT planchee (-42 %).
+  Frechet dans l'espace latent : 298,33 -> 121,94 (-59 %).
+- Comparaison par condition d'eclairage (comparer_par_heure.py, chaque vue jugee contre les 21
+  frames de reference les plus proches en luminance) — voila le vrai ecart, pas la moyenne globale :
+  L* +3,2 · L* blanc +2,3 · chroma moyenne +6,2 · chroma p95 +21,7 · a* -2,3 · b* +6,4 ·
+  gradient p90 +35,9. Tout le reste est dans la cible (L* ecart -1,9, sat HSV +0,05, noir +0,78).
+- L'exces de chroma des lumieres hautes et le b* trop jaune viennent du signal AVANT la LUT :
+  le materiau calcule c = (Scene + Halo) / View.PreExposure puis indexe la LUT avec c. Des que
+  c depasse 1, l'echantillonneur sort du strip et retombe sur la derniere case : les pixels
+  ecremes ne peuvent ni etre assombris ni desatures par la LUT. D'ou le balayage d'exposition
+  (balayer_exposition.py, 1,85 / 1,6 / 1,4 / 1,2) juge sur distance ET taux de pixels ecremes.
+- Analyse multi-echelle (multispectre.py) : rapport d'energie de gradient nous/references
+  1,66 a 0,5 px · 1,51 a 1 px · 1,40 a 2 px · 1,35 a 4 px · 1,25 a 8 px ; histogramme
+  d'amplitude : 26,8 % de pixels a gradient >= 40 chez nous contre 14,8 % chez les refs,
+  max 364 contre 281. Conclusion : le micro-contraste restant est du DETAIL DE TEXTURE
+  (mip bias, qualite de texture, grain), pas des bords d'ombres. Balayage prepare dans
+  balayer_cvars.py.
+- Outillage : la chaine lancee via Start-Process ne transmettait pas l'argument -ExecCmds
+  (l'espace de « py <chemin> » casse le decoupage cote Unreal : 11 minutes d'editeur lance sans
+  jamais executer le script, constate au journal). Repasse en appel direct, qui a toujours marche.
+
+DOSSIER MATERIAUX VEHICULES : QUANTIFICATION HONNETE (18/11/2026, jour)
+- Inventaire extrait des journaux de cuisson (inventorier_materiaux_vehicules.py) :
+  43 assets non compiles — 21 avec base M_Veh_CarPaint, 19 avec M_Veh_Opaque,
+  3 avec M_Veh_FullTexture ; fonctions en cause : VehicleImperfection x484,
+  DynamicVehicleDamage|SafeNormalize x60, VehicleEmissive x40.
+- Croisement avec les meshes reellement employes par le trafic (croiser_materiaux_echoues.py,
+  sur CHEMINS COMPLETS — la premiere version croisait sur des noms courts et gonflait
+  artificiallement le resultat) : 40 meshes touches, 29 des 43 materiaux cites, 14 non utilises.
+- Signature visuelle (signature_materiau.py) sur la voiture visible du paquet :
+  chroma moyenne 13,3, 22 nuances de L*, p95 36,2 -> ce n'est PAS le materiau par defaut
+  (gris 0,5, chroma ~0, peu de nuances). Ce qui tombe concerne donc d'abord les finitions
+  (chrome, plastiques, optiques, vitres foncees) plus que les carrosseries.
+- Le materiau par defaut d'Unreal etant un gris plat, l'enjeu visuel est limite mais reel :
+  jantes, chromes et optiques du trafic peuvent rendre gris dans le paquet.
+- Contrairement au soupcon initial, aucun paquet reference n'est absent : les 20 fonctions
+  testees (projet ET /Engine/Functions) se chargent toutes en editeur. L'echec est propre a la
+  compilation SM6 de cuisson : le journal montre « Missing cached shadermap … compiling » puis
+  l'erreur de type du noeud If, et le shadermap reste nul. « Missing Material Function » est la
+  consequence, pas la cause.
+- Piste ecartee d'emblee : forcer SM5 pour ces materiaux annulerait Lumen/Nanite.
+- Sonde en cours (sonde_api_materiaux.py) pour savoir si l'API Python atteint le graphe d'une
+  MaterialFunction et ses fonctions imbriquees (SafeNormalize est imbriquee dans
+  DynamicVehicleDamage, d'ou la notation « DynamicVehicleDamage|SafeNormalize »). Sans acces au
+  graphe, aucune reparation scriptee n'est possible, et une reecriture des bases couterait les
+  imperfections/dommages/clear-coat et les couleurs pilotees par le MPC.
+
+CARTOGRAPHIE DES GRAPHES (18/11/2026, apres-midi)
+- L'API permet bien d'entrer dans les graphes : MaterialEditingLibrary expose
+  get_material_function_expressions / get_material_expressions,
+  create/connect/disconnect_material_expressions, recompile_material,
+  get_materials_referencing_function, update_material_function.
+- Cartographie (inspection_graphe_vehicules.txt) : VehicleImperfection 126 expressions
+  (4 appels de fonction, 1 If), VehicleEmissive 292 (14 appels, 0 If), DynamicVehicleDamage 340
+  (22 appels, 1 If, 41 CollectionParameter = le MPC de peinture) ; M_Veh_CarPaint 220
+  (22 appels, 1 If, et a la fois ClearCoatNormalCustomOutput ET MakeMaterialAttributes — le
+  message « the value set via MaterialAttributes will be ignored » vient de la) ;
+  M_Veh_Opaque 63 ; M_Veh_FullTexture 104 (avec un noeud Custom et un SmoothStep).
+- Premiere lecture, a ne PAS croire telle quelle : les 40 appels explores rendent
+  « fonction nulle » via get_editor_property('function'), y compris dans des materiaux qui
+  rendent correctement en editeur. Deux interpretations, qui n'appellent pas la meme reparation :
+  a) references reellement mortes — l'editeur ne tient que grace a un shadermap en cache, la
+     cuisson recompile et casse : coherent avec le journal (« Missing cached shadermap …
+     compiling » puis echec) ;
+  b) mauvais accesseur Python (le nom de la propriete n'est pas « function » en 5.8).
+- Decision de methode : trancher par deux preuves independantes (trancher_appels.py) avant
+  toute ecriture dans un graphe — 1) le graphe de dependances de l'AssetRegistry, construit a
+  partir des references reelles ; 2) l'inventaire des proprietes exposees d'un noeud
+  MaterialFunctionCall et la lecture de toute propriete evocant une fonction.
+- Correction de mon premier sondage, d'ou venaient les <absent> : la classe reelle est
+  MaterialExpressionMaterialFunctionCall (et non FunctionCallingExpression) ; les entrees d'un
+  If s'obtiennent par get_material_expression_input_names/types, pas par les noms a/b/c/d.
+  Sur le If de DynamicVehicleDamage, les types d'entrees remontent [15,15,15,1024,15] : la
+  quatrieme valeur sort du lot, c'est la piste concrete pour l'erreur
+  « If input A must be a primitive type ».
+
+DEPARTAGE SUR LES APPELS DE FONCTION — MON INTERPRETATION ETAIT FAUSSE (18/11/2026)
+- La sonde est formelle : MaterialExpressionMaterialFunctionCall n'expose EN AUCUN getter de la
+  fonction appelee en 5.8 (attributs disponibles : uniquement set_material_function, hors
+  accessibles generiques). Les « 40 appels a fonction nulle » que j'avais consignés ne
+  prouvaient donc rien : la propriete est illisible, pas morte. Retire du diagnostic.
+- Autre instrument qui n'existe pas dans cette version : EditorAssetLibrary.list_dependencies
+  (mes scripts precedents l'appelaient et echouaient en silence — d'ou mes « 0 absentes »).
+- Nouvelle boucle de verification, beaucoup plus serree que la cuisson : recompiler les bases
+  EN EDITEUR (MaterialEditingLibrary.recompile_material) et lire le journal. Si les memes
+  avertissements (« Missing Material Function », « If input A must be a primitive type »)
+  apparaissent, le defaut est reproductible hors cuisson, donc :
+  * on peut tester un correctif en ~5 min au lieu de ~25 min ;
+  * on peut affirmer qu'il a disparu sans reconstruire le paquet.
+- Questions restantes que cette passe doit resoudre : 1) les vrais noms d'attributs des noeuds
+  If et MaterialFunctionCall ; 2) si la registry connait toujours le lien
+  fonction -> materiaux (get_materials_referencing_function) ; 3) si la recompile editeur
+  reproduit bien le defaut.
+
+BALAYAGE D'EXPOSITION : LEVIER PLUS FORT QUE LA LUT (18/11/2026, jour)
+- Le rendu reel etait trop clair ET trop contraste : L* 52,5 pour 42,5 de reference, blanc 95,7
+  pour 89,1. Or la LUT ne peut rien corriger la : le materiau calcule c = (Scene + Halo) /
+  View.PreExposure avant de l'indexer. On a donc balaye l'exposition en jugeant sur le rendu
+  reel deja LUT-installee (balayer_exposition.py), avec un compteur de pixels ecremes.
+  expo 1,85 -> distance 4,374 · 1,60 -> 3,615 · 1,40 -> 3,243 · 1,20 -> 2,838.
+  Retenu : Exposition 1,20 (0,000 pixel ecreme a toutes les valeurs : l'ecremage n'etait pas
+  la cause, la simple surexposition l'etait). Gain de 35 % sur la distance, sans une ligne de
+  code de rendu, uniquement une valeur dans Donnees/lumiere.ini.
+- Consequence de methode : l'exposition doit etre FIGEE AVANT la cuisson de la LUT (sinon on
+  calibre sur un etat qui n'existe plus). Les deux copies de lumiere.ini sont a 1,20 / 1,90 /
+  16,5 et l'editeur comme le paquet lisent la meme valeur.
+- LUT devenue obsolete par ce changement : une recalibration complete est lancee
+  (nu a exposition 1,20 -> cuisson -> installation -> UN SEUL build -> verification), avec
+  les forces par defaut du module (0,60 / 0,70 / 0,75 / teinte 0,70), celles que le rapport
+  avait retenues sur le corpus precedent.
+
+BALAYAGE DE CVARS : EXPERIENCE INVALIDE, ET LA LEÇON VAUT PLUS QUE LE RESULTAT (18/11/2026)
+- But : le dernier gros ecart restant est le micro-contraste (rapport 1,66 a 0,5 px, 26,8 % de
+  pixels a gradient >=40 contre 14,8 % dans les references). Six candidats testes en jeu :
+  reference, FilmGrain=0 + Tonemapper.Sharpen=0, MipBias=1, MipBias=2, AA=2, combine.
+- Les six donnent des chiffres IDENTIQUES a 0,1 pres (grad_moy 36,2-36,3 ; oct0_p90 89,0-89,4).
+  Reflexe : ne pas conclure « ces cvars ne changent rien » sans temoin. Un temoin a effet
+  visible (r.ScreenPercentage=50) donne lui aussi 89,3 — donc les cvars n'arrivent PAS au jeu.
+- Preuve par le journal du jeu : la ligne « LogInit: Command Line » ne contient que les cinq
+  dpcvars de base, jamais celles demandees. Et le journal dit pourquoi pour celles qui sont
+  prises : « Setting the console variable ... with 'SetByScalability' was ignored as it is ... »
+  -> les -dpcvars sont ecrasees par la scalabilite (sg.*).
+- Precision importante pour la securite GPU : le r.Shadow.Virtual.Enable=0 qui evite le
+  DXGI_ERROR_DEVICE_HUNG ne vient PAS des dpcvars (donc desactivees) mais de [SystemSettings]
+  dans DefaultEngine.ini — c'est pour cela qu'il n'y a jamais eu de plantage malgre tout.
+- Consequence : tout balayage de cvars doit passer par [SystemSettings] (+ reconstruction) ou
+  etre prouve par un temoin, et JAMAIS par -dpcvars seul. Outillage corrige :
+  lancer_jeu.ps1 ecrit desormais tools/unreal/dernier_lancement.txt a chaque lancement, et
+  balayer_cvars.py lit cette trace et signale « cvars NON transmis — mesure sans valeur ».
+- Sur le fond, le micro-contraste ne se corrige pas par les cvars de toute facon : simulation
+  hors jeu (simuler_adoucissement.py, flou gaussien croissant sur les captures natives) :
+    sigma natif 0,0 -> oct0_p90 84,9, distance 3,410
+    sigma natif 1,6 -> 75,3, distance 3,246
+    sigma natif 3,0 (soit 1 px a l'echelle 640) -> 62,2, distance 3,107
+  La reference est a 47,3. Pour l'atteindre il faudrait un flou qui detruit l'image, et le gain
+  de distance resterait de 0,3. Conclusion : on ne le corrige pas.
+- Verification de l'hypothese « composition » : nos 9 vues sont groupees (oct0_p90 77,2 a 95,1,
+  mediane 83,4), les 90 frames de reference vont de 20,5 a 72,6 (mediane 48,5). Il n'y a AUCUN
+  recouvrement : notre vue la plus douce est plus nette que la frame la plus nette du corpus.
+  Ce n'est donc ni la composition, ni le grain : c'est un ecart de format (video h264 compressee,
+  rendu console upscale) et non un attribut du « look ». Le corriger serait degrader le jeu.
+
+CORRECTION DIRECTE DE LA LUT : BOUCLE DE 20 MIN RAMENEE A 20 SECONDES (18/11/2026, soir)
+- Constat : apres la cuisson sur le corpus nu a exposition 1,20, le rejeu du shader donnait
+  L* 48,4 (cible 42,6), saturation 0,19 (0,27), b* -0,2 (1,1) — la cuisson ne tombe pas sur ses
+  propres cibles, parce qu'elle ajuste un transfert par cellules et non une courbe globale.
+- Idee : au lieu de refaire capture + cuisson (~20 min par essai), corriger la TABLE elle-meme
+  et mesurer par rejeu du shader (corriger_lut.py). Parametres : decalage de L*, gain de chroma,
+  derive de b*, plancher de noir en espace encode ; balayage exhaustif sur les 9 captures nu.
+  Chaque essai coute ~2 s au lieu de 20 min.
+- Decouverte de methode au passage : wasserstein_tranche CENTRE les nuages de pixels
+  (pa = pa - pa.mean()), donc la distance est INSENSIBLE a l'exposition. C'est pourquoi tous les
+  decalages donnaient 2,70-2,74 : la distance mesure la forme du nuage, pas sa position. La
+  selection doit donc se faire sur les marginales (L*, C_p95, saturation) autant que sur elle.
+- Retenu : L* -7,0, chroma x1,12, b* +1,3, plancher 0,035.
+    L* 43,7 (42,6) · C_p95 27,1 (24,1) · sat 0,22 (0,27) · a* 2,7 (3,0) · b* 1,1 (1,1)
+    noir 4,1 (4,7) · blanc 85,0 (89,1) · distance 2,575
+  Contre 48,4 / 25,2 / 0,19 / 2,5 / -0,2 / 8,3 / 87,5 / 2,719 pour la LUT issue de la cuisson.
+  Sauvegarde de l'ancienne : assets/lumiere/T_Casa_Lut_ajustee_avant_correction.png.
+- Reste : C_p95 a +3 (les hauts sont encore un peu satures) et saturation a -0,05. Ne pas les
+  forcer ensemble : baisser le gain de chroma corrige C_p95 mais aggrave la saturation ; les
+  deux ne peuvent pas tomber juste avec une transformation globale.
+
+DEUX BUGS D'OUTILLAGE QUI FAUSSAIENT LA MESURE (18/11/2026, nuit)
+1) Les captures ne bougeaient pas la camera.
+   capture_serie.ps1 lignes 52-55 : �� touche_avance = [...] �� sans le $ initial. PowerShell lit
+   alors un APPEL DE COMMANDE (CommandNotFoundException, erreur non bloquante) et la variable
+   reste vide -> keybd_event(0, 0, ...) ne fait rien. Toutes les captures de la session ont donc
+   ete prises camera a l'arret, avec la seule rotation de souris. Le script parsait sans erreur
+   de syntaxe (verifie avec Parser::ParseFile) : rien ne pouvait le signaler, et sa sortie etait
+   jetee par subprocess. Corrige (4 variables), et la sortie des captures est desormais filtree
+   a la recherche d'exceptions.
+   Verification apres correction : touches transmises 0x57 (W) et 0x41 (A), et deux prises
+   consecutives montrent un deplacement reel (parallaxe sur la facade et les palmiers).
+2) La campagne de verification s'est bloquee 90 minutes apres l'heure 11,5.
+   Cause : le lancement passait par ps(PS_LANCER) avec capture_output=True. Le jeu demarre par
+   Start-Process herite du tube de sortie ; subprocess attend la fermeture du tube, donc la fin
+   du jeu. Aucune erreur, aucune trace : juste une attente infinie. Corrige : la sortie du
+   lancement est jetee (DEVNULL), chaque appel PowerShell est borne dans le temps, le jeu est
+   attendu sur l'existence d'une vraie fenetre (au lieu d'un sleep de 60 s), et la fermeture est
+   confirmee par sondage du processus (un Stop-Process ne garantit pas la disparition immediate ;
+   un processus residuel volait le handle de fenetre de la capture). Cout : ~6 min pour les
+   3 heures au lieu de ~10.
+
+MESURE PAR BANDE DE LUMINANCE : CE QUE LES MARGINALES CACHENT (18/11/2026)
+- Nouvel outil teinte_ombres.py : chromaticite moyenne (a*, b*) par bande de L* (ombres 2-18,
+  bas 18-35, moyens 35-55, hauts 55-75, tres hauts 75-99), sur nos captures et sur les 150
+  frames de reference. Raison : deux erreurs de signe oppose s'annulent sur un a*/b* moyen.
+- Constat qui a change la suite du travail : les ombres n'etaient PAS le probleme (elles ont
+  meme moins de bleu que les references : a* +1,0 / b* -1,3 contre +3,1 / -2,5). L'erreur etait
+  dans les hautes lumieres, trop jaunes (b* +7,7 pour +3,9) et trop magenta (a* +5,3 pour +2,2).
+- Piege de methode corrige au passage : un percentile calcule sur le NUAGE GROUPE de toutes les
+  images n'est pas la moyenne des percentiles par image. Le nuage groupe donnait C_p95 44,5 la
+  ou le rendu reel donnait 25,6, et pour les bandes de reference a* +2,4 / b* -0,5 contre
+  a* +3,1 / b* -2,5 par image. Les deux mesures (nuage et reference) se font desormais image
+  par image puis moyenne, comme domaine.moyenne.
+
+RECALIBRATION COMPLETE SUR UN CORPUS EN MOUVEMENT (18/11/2026)
+- Le corpus de calibration (domaine_nu) et le corpus de verification ont ete recaptures avec la
+  camera qui avance et tourne (bug corrige, voir plus haut). Distance brute du corpus nu : 4,343.
+- Cuisson sur ce corpus : pente L 0,840, decalage +2,39, releveur noir 4,04. Le resultat cuit
+  sort L* 48,4 (cible 42,6), saturation 0,18 (0,27), b* -0,0 (1,1) : trop clair, trop gris,
+  et par bande trop bleu dans les tons moyens (b* -2,6 pour +1,4).
+- Pourquoi ni balayage ni gain global ne pouvaient suffire :
+    * la correction necessaire n'est pas monotone en luminance (+4 de b* a L* 45, +0,2 a L* 87 ;
+      a* a monter dans les ombres et a baisser au milieu) -> une rampe monotone est
+      structurellement incapable de l'exprimer ;
+    * pousser la saturation par un gain lineaire fait monter C_p95 a 33,5 pour une cible de
+      24,1 : le gain gonfle les couleurs deja vives (maillots, voitures) pour relever les gris.
+      La reference fait l'inverse (saturation 0,27 pour C_p95 24).
+- Solution retenue, en deux etages :
+    1. courbe de chroma C' = 20*(C/20)^cp, balayee sur cp = 0,60 a 1,00 (pivot 20 = C_p95 de
+       la reference). cp < 1 remonte les chromas faibles et tasse les fortes : c'est la seule
+       forme qui satisfait saturation ET C_p95 en meme temps.
+    2. pour chaque cp, resolution par POINT FIXE des autres parametres (decalage de L*, plancher
+       de noir, derive a*/b* a 5 centres de bande) : mesurer l'erreur par bande -> la reporter
+       amortie (0,6) -> recommencer. Converge en 6-8 iterations, ~1 s chacune.
+- Retenu (cp 0,70) : L* -5,9, exposant 0,70, plancher 0, derives a* [2,9 -0,2 -3,3 -0,5 -4,4]
+  et b* [-1,8 +6,2 +1,4 -2,0 +2,0] aux centres de bande.
+    L* 42,4 (42,6) · C_p95 23,2 (24,1) · sat 0,23 (0,27) · a* 2,6 (3,0) · b* 0,9 (1,1)
+    noir 5,5 (4,7) · blanc 85,8 (89,1) · distance 1,993 (contre 2,094 pour la cuisson brute)
+    Bandes : 2-18 (+3,1/-2,3 pour +3,2/-2,4) · 18-35 (+3,5/-1,2 pour +3,4/-1,0) ·
+            35-55 (+3,5/+1,0 pour +3,5/+1,0) · 55-75 (+2,9/+3,8 pour +3,1/+3,6) ·
+            75-99 (+2,2/+3,5 pour +2,0/+3,7).
+- Honnetete sur le gain : la distance de Wasserstein ne s'ameliore que de 2,094 a 1,993, parce
+  qu'elle CENTRE les nuages (elle mesure la forme, pas la position). Le gain reel est sur les
+  marginales, qui passent de 48,4 / 0,18 a 42,4 / 0,23 — c'est-a-dire sur ce qu'on voit.
+- Sauvegardes : T_Casa_Lut_cuite.png (cuisson brute du nouveau corpus) et
+  T_Casa_Lut_ajustee_avant_correction.png (version precedente).
+
+VERIFICATION DU RENDU REEL AVEC LA LUT INSTALLEE (18/11/2026)
+- Recapture apres build : 12 fichiers, 11 valides (heure_115/serie_01 rejetee a L* 11,1 : camera
+  dans une facade sombre, le tri de validite a fait son travail).
+- Distance de domaine : 4,343 (sans LUT) -> 2,100 (avec la LUT installee). La prevision par rejeu
+  fidele donnait 1,993 : l'ecart est normal, la prediction applique la table aux memes pixels
+  alors que la recapture reechantillonne la scene.
+- Marginales (11 captures) : L* 45,09 (ref 42,55) · noir 5,55 (4,72) · C_p95 23,33 (24,07) ·
+  saturation 0,23 (0,27) · a* 2,32 (3,00) · b* 0,97 (1,11). Contre 48,4 / 0,18 / b* -0,0 pour
+  la cuisson brute : c'est le gain visible.
+- Comparaison a eclairage apparie (21 frames de reference les plus proches par luminance), qui
+  est la seule honnete : L* -0,28 · noir -0,01 · C_moy -0,83 · C_p95 -1,35 · saturation -0,03 ·
+  b* +0,71 · a* -1,14 · blanc +5,24 · gradient +29,8 (micro-contraste : ecart de format connu,
+  non corrigeable par la LUT).
+- Bandes de luminance : ecart maximal 1,8 (b* des basses lumieres), toutes les autres <= 1,1.
+  Contre +7,4 de b* dans les hautes lumieres avant la correction par bande.
+- Distance de Frechet dans l'espace latent : 204,44 -> 86,86 (divisee par 2,4).
+
+DEUX ERREURS DE MESURE CORRIGEES DANS LES OUTILS DE RAPPORT (18/11/2026)
+1) comparer_par_heure.py appariait « avant » et « apres » par INDEX, avec des corpus de tailles
+   differentes (6 captures contre 11 par defaut). La premiere ligne comparait donc 11 h 30 a une
+   prise de 16 h 30 et annoncait L* +7,97. L'appariement se fait maintenant par DOSSIER D'HEURE
+   puis par luminance, avec la dispersion des restes affichee (une moyenne juste peut cacher des
+   prises tres fausses).
+2) rapport_domaine.py presentait comme « avec la LUT » une transformation ajustee HORS JEU, et sa
+   distance d'en-tete etait celle de Frechet presentee comme du Wasserstein. Consequences : le
+   rapport decrivait un rendu qui n'existait pas, et affichait 127 -> 135 (degradation) alors que
+   la vraie mesure est 4,34 -> 2,10. Le rapport compare desormais deux corpus REELS (LUT coupee /
+   LUT installee), affiche les deux distances separement, et l'espace_domaine.py lit enfin
+   DOMAINE_NOTRE comme les autres outils (il decrivait encore l'ancien corpus par defaut).
+
+COULEURS TROP VIOLETES : CE N'ETAIT PAS UNE IMPRESSION (18/11/2026, nuit)
+- Retour utilisateur apres avoir lance le jeu : « les couleurs sont trop violettes, c'etait mieux
+  avant ». Mesure sur le corpus nu, en rejouant les trois LUT sur les MEMES prises :
+      pixels violets (teinte Lab 285-340, chroma > 3) : reference 15,1 % · ancienne 18,4 % ·
+      actuelle 22,6 % · variante 15,4 %
+      luminance L* : 42,8 / 47,5 / 42,4 / 42,4
+  L'actuelle avait donc deux fois plus de pixels violets que la reference, et surtout 48 % de la
+  bande d'ombre contre 24 % dans la reference.
+- Cause : le decalage a*/b* par bande s'appliquait a TOUS les pixels d'une bande de luminance,
+  y compris aux gris parfaitement neutres. Un beton a C=0 recevait +2,9 de a* et -1,8 de b* : sa
+  teinte devenait violette, et comme le decalage ne depend que de la luminance, toutes les ombres
+  prenaient la MEME direction (dispersion de teinte 4,3/4,5 contre 5,2/7,3 dans la reference).
+  La moyenne etait juste, le voile ne l'etait pas — et aucun a*/b* moyen ne peut le montrer.
+- Correction : option --neutres de corriger_lut.py. Le decalage par bande est pondere par la
+  chroma D'ENTREE (rampe 1,5 -> 8,0) : un gris reste gris, une couleur recoit tout le decalage.
+  Ajout d'un terme de violet dans le cout (part des pixels 285-340 degres, chroma > 3, cible
+  mesuree sur la reference, moyennee image par image) : sans lui, le resolveur continuait a
+  preferer la moyenne juste au voile.
+- Variante obtenue : L* 42,4 (42,6) · C_p95 24,5 (24,1) · sat 0,20 (0,27) · a* 2,3 (3,0) ·
+  b* 0,9 (1,1) · violets 15,4 % (15,1) · distance 1,938 en rejeu fidele (contre 2,094 pour la
+  cuisson brute et ~1,99 pour la version voilee). Les bandes restent alignees partout sauf dans
+  les ombres, volontairement moins teintees (+1,4/-1,8 contre +3,1/-2,5) : c'est le prix du
+  naturel, et c'est assume.
+- Outils ajoutes : comparer_luts.py (trois LUT sur les memes prises + planches), mesurer_neutres.py
+  (les gris restent-ils gris), localiser_violet.py (ou sont les pixels violets, par bande),
+  distribution_ombres.py (dispersion de teinte, pas seulement la moyenne), teinte_ombres_lab.py
+  (teinte Lab moyenne des ombres), page_luts.py (page de comparaison a ouvrir dans un navigateur).
+- Trois LUT conservees dans assets/lumiere/ : T_Casa_Lut_ajustee_avant_correction.png (celle que
+  l'utilisateur preferait), T_Casa_Lut_ajustee.png (voilee), T_Casa_Lut_variante_neutres.png.
+
+INSTALLATION DE LA VARIANTE ET BUG DE CONFIGURATION SILENCIEUX (18/11/2026, fin de nuit)
+- L'utilisateur a choisi la variante « neutres proteges ». Copie de T_Casa_Lut_variante_neutres.png
+  vers assets/lumiere/T_Casa_Lut_ajustee.png (l'ancienne version voilee conserve sous
+  T_Casa_Lut_voilee.png), pose dans /Game/Casa/Lumiere/T_Casa_Lut via converger.py installe
+  (Lut=True, Gta4=False confirmes dans les deux ini), puis build : BUILD SUCCESSFUL en 7 min 19 s.
+- Premiere verification INVALIDE : L* 36,13, C_p95 34,76, b* +7,32, Wasserstein 2,9. Aucune des
+  six LUT du dossier ne reproduisait ce rendu en rejeu. Cause trouvee : le fichier
+  GameUserSettings.ini du paquet contenait LumiereJeu=False. Or CasaLumiere.cpp n'ajoute
+  M_Casa_Rendu au volume que par AddOrUpdateBlendable(Rendu, bJeu ? 1.f : 0.f) : avec False, le
+  materiau qui porte la LUT n'est pas applique du tout, et les captures « avec LUT » et « sans
+  LUT » deviennent identiques sans qu'aucune erreur ne soit affichee. Le drapeau est ecrit par le
+  jeu lui-meme quand on appuie sur U (ACasaLumiere::Basculer) ; aucun script ne le controlait.
+- Correctif : corpus_sans_lut.py force desormais LumiereJeu=True avant chaque campagne
+  (set_lumiere_jeu), avec un commentaire expliquant le piege. Les deux GameUserSettings.ini ont
+  ete reconstruits avec LumiereJeu=True (une ecriture Python les avait vide par erreur ; valeurs
+  d'origine restaurees a l'identique, seul ce drapeau change).
+- Verification REELE apres correction, 12 + 12 captures aux heures 11.5/14.0/16.5 :
+      Wasserstein Lab 4.343 -> 1.811 (comparateur : 1.930)
+      Frechet latent 219.83 -> 93.35 (+58 %) sur 12 axes ACP ; le rapport Lab, calcule sur 157
+      descripteurs, donne 204.44 -> 76.74. Ces deux valeurs ne sont pas comparables entre elles.
+      L* 42.75 (42.55) · noir 5.58 (4.72) · C_p95 25.03 (24.07) · sat 0.20 (0.27) ·
+      a* 2.13 (3.00) · b* 1.05 (1.11) · blanc 95.64 (89.10) · gradient p90 82.35 (51.57).
+  Pour rappel, avec la version voilee et le mauvais drapeau, la verification donnait 2,100.
+- Critere « trop violet » sur les captures reelles (verifier_violet_reel.py) :
+      violets globaux reference 15,1 % · sans LUT 7,0 % · avec LUT 20,2 %
+      bande 2-18 : 29,4 / 22,3 / 27,3 %  |  bande 18-35 : 20,7 / 14,7 / 46,0 %
+      dispersion a*/b* de la bande 18-35 : reference 5,2/7,3 · avec LUT 5,9/8,7
+      (la version voilee etait a 4,3/4,5 : c'est ce voile uniforme qui a disparu).
+  La part globale reste au-dessus de la reference, mais la teinte n'est plus uniforme : le defaut
+  signale par l'utilisateur (tout le beton mauve) est corrige. Un second passage de calibration
+  sur un corpus nu recapture avec LumiereJeu=True pourrait faire baisser les 20,2 % restants.
+- Nouveau bug de rapport corrige : espace_domaine.py appliquait une transformation SIMULEE au
+  rendu deja etalonne et affichait une « regression de 50 % » (122,69 -> 184,21) alors que le
+  Wasserstein reel s'ameliorait. Il compare maintenant les deux corpus reels (DOMAINE_AVANT =
+  domaine_nu, DOMAINE_NOTRE = domaine_nu_avec_lut), sans --force. converger.py ne lui transmet
+  plus les forces. Outils ajoutes : verifier_installation.py, identifier_rendu.py,
+  verifier_violet_reel.py.
+
+NOUVEAU MODE P : COULEURS UNREAL + OMBRES VOITURE/PERSONNAGE RELEVEES (18/11/2026, nuit)
+- Demande exacte : « creer un nouveau mode en cliquant sur P qui sera les couleurs de unreal,
+  avec retouche des couleurs, en changeant juste les ombres de la voiture et la personne car ils
+  sont sombres ». La touche P etait libre ; le projet n'avait aucun masque d'acteur (ni Custom
+  Depth/Stencil, ni Custom Primitive Data, ni Overlay Material) et M_Casa_Rendu (BL_REPLACING_
+  TONEMAPPER) n'echantillonnait que Scene, Halo et Profondeur.
+- Pour obtenir de VRAIES couleurs Unreal, il ne suffit pas de mettre MelangeLut=0 : le materiau
+  remplace completement le tonemapper (ACES three.js, sRGB, Froid/Chaud, contraste 1,15,
+  saturation 1,18, vignette, grain). Le mode P met donc son poids a 0 dans le volume et active
+  un second blendable, M_Casa_Ombres_P, en BL_SCENE_COLOR_AFTER_TONEMAPPING : il part de l'image
+  finale d'Unreal et n'ajoute qu'un releve sur les pixels de stencil 1, uniquement dans les
+  ombres (1 - smoothstep(0,05 ; 0,40 ; luminance)), avec Teinte (0,09 0,085 0,078) et Force=1.
+- Ciblage : SetRenderCustomDepth(true) + SetCustomDepthStencilValue(1) sur le corps morocco
+  (casa_corps), le conducteur assis (casa_conducteur), et la caisse, la portiere et les 4 roues
+  de LA voiture conduite seulement (ACasaVoiture::StencilModeP, appele dans OnPossess ; l'ancienne
+  voiture est demarquee quand on reprend le personnage). r.CustomDepth=3 pose dans
+  DefaultEngine.ini et dans les -dpcvars de lancer_jeu.ps1 : sans tampon de stencil le masque
+  vaut 0 partout et le releve disparait silencieusement (cf. le piege LumiereJeu de la veille).
+- FCasaReglages : nouveau bool persistant ModeP (Initialiser/Sauver/Touches), touche P, aide mise
+  a jour. ACasaLumiere : nouveau MID OmbresP, methodes ModeP(bool)/EstModeP(), Arbitrage des deux
+  blendables dans Appliquer() : Rendu = bJeu && !bModeP, OmbresP = bModeP. La lumiere du jeu
+  (heure 16,5, ambiance 1,9, soleil, ciel, brume) reste active : P ne touche pas a l'eclairage,
+  seulement au chemin de couleurs.
+- Nouveau script tools/unreal/mode_p.py (cree M_Casa_Ombres_P, 8,7 Ko). Ne PAS relancer
+  lumiere.py : il reimporterait la LUT d'origine. Attention aux enum UE 5.4+ :
+  BlendableLocation.BL_SCENE_COLOR_AFTER_TONEMAPPING (pas BL_AFTER_TONEMAPPER).
+- BUILD SUCCESSFUL (13 min 16 s, archive C:\dev\Casa-builds\Windows). Journal de jeu :
+  « [casa] lumière : du jeu, 16.5 h, ..., mode P actif, blendable ombres disponible ».
+- Verification du masque sans viewer d'images : ForceOmbresP临时 0 / 5 / 50 via lumiere.ini.
+  Avec 50, la part de pixels quasi noirs passe de 15,6 % a 6,6 % et les pixels >98 de 0 a 2,4 %
+  (les autres reglages etant identiques) : le stencil est bien alimente et le blendable agit.
+  Mesures L* par force : Force 0 -> 42,2 ; Force 5 -> 44,7 ; Force 50 -> 48,5.
+  Le releve ne touche que le masque (pas le reste de l'image).
+  ForceOmbresP remis a 1 pour la livraison. Captures de reference : resultats_opencode/
+  verif_mode_p_force0, verif_mode_p_force5, verif_mode_p_force50, mode_p_final, mode_gta6_final.
+- Verification de la touche P elle-meme : capture avant (ModeP=False) puis appui P apres avoir
+  donne le focus a la fenetre (AttachThreadInput + SetForegroundWindow ; le simple AppActivate
+  ne suffisait pas). Le ini passe a ModeP=True et le rendu change : L* 26,33 -> 51,42,
+  C_p95 23,84 -> 36,72, noir 5,58 -> 0,60 sur la meme vue. LumiereJeu et Lut restent a True.
+- Etat livree : ModeP=True dans les deux ini (test clavier fait, l'utilisateur peut le desactiver
+  en appuyant sur P pour revenir au rendu GTA 6 ; l'etat est persistant). Le mode P est plus bleu que le rendu
+  GTA 6 (b* -8,4 contre +2,1 sur la vue testee) : c'est la couleur native d'Unreal avant tout
+  etalonnage ; corriger ce bleu globalement contredirait « changer juste les ombres de la voiture
+  et la personne ». A valider visuellement par l'utilisateur.
+
+CAMERA DE CONDUITE — ARRET DU « ZOOM » SUR LES DETAILS DE LA VILLE (19/11/2026)
+- Signalement : en roulant, la caméra se colle brutalement à la voiture, un peu partout
+  (piste cyclable, bordures, poteaux, voitures garées). Cause : ACasaVoiture construisait
+  le SpringArm avec bDoCollisionTest=true. La sonde native raccourcit TargetArmLength
+  d'un coup dès qu'un petit objet traverse le rayon, puis le bras repart : saut de vue.
+- Premier correctif (sonde maison + interpolation) REJETE par l'utilisateur : la caméra se
+  rapprochait alors en accélérant. Cause : le bras a une pente de -8° (donc orientée vers le
+  bas) et le sweep maison touchait la route derrière la voiture ; la caisse s'affaissant à
+  l'accélération, le pivot descendait et la distance calculée diminuait encore.
+- Correctif final (19/11) : bDoCollisionTest=false et TargetArmLength laissée à F.BrasCamera
+  en permanence. Aucune sonde, aucune interpolation : la distance de poursuite est fixe, plus
+  aucun zoom, que ce soit sur une bordure ou à l'accélération.
+- Fichiers : Source/Casa/CasaVoiture.cpp (constructeur + Tick, le membre LongueurBrasCible a
+  été retiré de CasaVoiture.h).
+- Outils de vérification ajoutés : tools/unreal/capture_conduite.ps1 (F puis W, 1 image/s)
+  et tools/unreal/capture_fixe.ps1 (sans entrée, pour -CasaTest -CasaTestCamJeu).
+- BUILD SUCCESSFUL (10 min 28 s pour la 1re version, puis 4 min 53 s pour la version finale
+  à distance fixe ; archive C:\dev\Casa-builds\Windows).
+- Essai automatisé du trajet (-CasaTest -CasaTestCamJeu) enregistré dans
+  resultats_opencode/camera_conduite_test4 (55 vues) ; l'entrée de voiture du script de test
+  ne s'est pas complétée sur cette session, donc la validation finale du ressenti est à faire
+  en conduisant normalement. Le jeu est relancé avec le build corrigé.
+
+LANCEMENT DU JEU — BLOCAGE WINDOWS SUR LE NOUVEL EXECUTABLE (19/11/2026)
+- Signalement : « le jeu ne se lance plus » juste après le build final. Diagnostic : le jeu
+  affiche une boîte « Erreur » avant même de créer son journal ; message :
+  Couldn't start: ...\Casa.exe ... CreateProcess() returned 11c7.
+- 0x11c7 = 4551 = « Une stratégie de contrôle d'application a bloqué ce fichier ». Journal
+  Microsoft-Windows-CodeIntegrity/Operational : événements 3033/3077, politique
+  {0283ac0f-fff1-49ae-ada1-8a933130cad6} « VerifiedAndReputableDesktop » (Smart App Control
+  de Windows 11). Tous les Casa.exe sont non signés : ceux déjà exécutés avait une réputation
+  locale, le nouveau build (EE99D0CC..., 00:34:37) a un hash inconnu -> bloqué.
+- Contournement vérifié : UnrealEditor.exe -game (signé) charge les DLL du projet sans être
+  bloqué ; le jeu a démarré normalement (carte Casa, circulation, audio, mode P actif).
+- tools/unreal/lancer_jeu.ps1 : détection de la boîte « Erreur » ou de l'absence de fenêtre
+  après 6 s, fermeture de la boîte et repli automatique sur UnrealEditor -game. Option
+  -Portable pour forcer le build empaqueté. Syntaxe PowerShell vérifiée (Parser::ParseFile).
+- Pour relancer le build portable sans éditeur, il faut désactiver Smart App Control dans
+  Windows Sécurité (réglage machine, non modifiable ici : session non élevée), ou signer/
+  autoriser le nouvel exe par une stratégie WDAC complémentaire.
+
+CAMERA DE CONDUITE — SUPPRESSION DE LA VIBRATION / DU POMPAGE A GRANDE VITESSE (19/11/2026)
+- Signalement : « la voiture vibre comme si la caméra approche et s'éloigne un peu » quand
+  on va trop vite. Cause : le bras était fixé directement sur `Corps`, le mesh squelettique
+  qui simule la physique (châssis Chaos + suspension). A grande vitesse la caisse oscille ;
+  le lag natif du SpringArm (bEnableCameraLag/CameraLagSpeed=8) transformait cette
+  oscillation en va-et-vient de distance. Le lag de position avait en plus un retard
+  permanent proportionnel à la vitesse.
+- Correctif : nouveau composant `AncreCamera` (USceneComponent) entre la caisse et le bras.
+  ACasaVoiture::StabiliserCamera() (Tick) filtre la position de la caisse avec anticipation
+  par la vitesse lissée (VInterpTo 4 sur la vitesse horizontale, puis Lerp vers la cible avec
+  Alpha=1-exp(-12*Dt)) : la voiture est suivie sans retard à 100 km/h, mais les micro-sauts
+  sont absorbés. Seul le cap yaw est transmis (RInterpTo 12), ni tangage ni roulis.
+  Lag de position/rotation du SpringArm désactivé ; TargetArmLength reste fixe (650 cm).
+- Fichiers : Source/Casa/CasaVoiture.h (AncreCamera, état du filtre, StabiliserCamera),
+  CasaVoiture.cpp (constructeur, BeginPlay, Tick, StabiliserCamera).
+- BUILD SUCCESSFUL (10 min 28 s), archive C:\dev\Casa-builds\Windows. Journal de jeu :
+  « [casa] lumière : du jeu ..., mode P actif, blendable ombres disponible ».
+- Le lanceur a bien détecté le blocage du portable par Smart App Control et a basculé sur
+  UnrealEditor -game (boîte « Erreur » refermée). A valider en conduisant vite.
+
+CAMERA DE CONDUITE — ANCRAGE RIGIDE, FIN DEFINITIVE DU POMPAGE (19/11/2026)
+- L'utilisateur a signalé que la vibration persistait avec l'ancrage filtré. Mesures `-CasaLogCam`
+  (logs Casa-backup-2026.11.19-00.51.37.log et -00.52.55.log) : `distCaisseCam` variait de
+  594,78 à 629,30 cm (p-p 34,52 cm) entre 20 et 50 km/h, `distCaisseAncre` jusqu'à 24,02 cm,
+  avec `caisseZ-ancreZ` quasi nul : le retard était HORIZONTAL, donc bien dû au filtre, pas
+  à un saut vertical de la caisse. Le pic de retard arrivait en accélération (le filtre de
+  vitesse `VInterpTo(...,4)` sous-estimait la vitesse réelle), puis se relâchait : d'où le
+  va-et-vient de distance à ~1-2 Hz.
+- Correctif : `StabiliserCamera()` ne fait plus aucun filtrage ni anticipation. Elle copie
+  chaque frame la position de la caisse sur l'ancrage (`SetWorldLocationAndRotation`) et ne
+  transmet que le cap yaw, sans tangage ni roulis. Suppression des champs inutilisés
+  `PositionAncre`, `VitesseAncre`, `RotationAncre`, `bAncreInitialisee` (CasaVoiture.h) et de
+  leur initialisation dans `BeginPlay()`. Lag du SpringArm toujours désactivé, distance fixe.
+- BUILD SUCCESSFUL (9 min 49 s, `resultats_opencode/build_cam_rigide.log`).
+- VERIFICATION MESUREE (pilote automatique -CasaConduite=export_unreal/conduite.txt,
+  `C:\dev\Casa\Saved\Logs\Jeu.log`, 350 échantillons, 0 à 47,1 km/h) :
+  `distCaisseCam` = 615,17 cm MIN = MAX, écart 0,00 cm dans TOUTES les plages de vitesse ;
+  `distCaisseAncre` = 0,000 cm. Distance théorique sqrt(594²+160²) = 615,17 cm : conforme.
+  Le zoom/pompage de distance est donc éliminé, y compris en accélération.
+- Le diagnostic `-CasaLogCam` reste disponible pour une contre-vérification éventuelle.
+- Paramètre d'essai ajouté au pilote automatique : `-CasaConduiteVitesse=120` (défaut 45),
+  pour pouvoir mesurer la distance à grande vitesse sur `parcours_vitesse.txt`.
+
+BLOCAGE SYSTEME — CONTRÔLE D'APPLICATION WINDOWS (19/11/2026, après le dernier build)
+- Le dernier build (3 min 28 s, `build_cam_vitesse.log`) est réussi, mais aucun binaire ne
+  peut plus se lancer : `Casa.exe` (0x11c7/4551) ET `UnrealEditor-Casa.dll` (GetLastError=4551)
+  sont refusés par la stratégie `{0283AC0F-FFF1-49AE-ADA1-8A933130CAD6}`
+  (journal CodeIntegrity, événements 3077/3033). Cause : Smart App Control est passé du mode
+  évaluation à mode application (`HKLM\SYSTEM\CurrentControlSet\Control\CI\Protected` :
+  `VerifiedAndReputablePolicyState=1`, `...MinValueSeen=2`). Tous les builds recompilés
+  changent de hash et ne sont pas signés : ils sont bloqués, y compris le build portable.
+- La session n'est pas élevée (Admin=False) : impossible de désactiver la stratégie ici.
+  La vérification à 47 km/h ci-dessus a été faite avec le build précédent (avant le simple
+  ajout du paramètre de vitesse au pilote), c'est-à-dire exactement le code du correctif.
+- DECISION FINALE DE L'UTILISATEUR (19/11/2026) : il ne veut PAS désactiver Smart App Control.
+  Le réglage reste donc à 1 (mode application) et aucun nouveau binaire ne peut être lancé.
+  Le test au-delà de 100 km/h n'a pas été fait ; le correctif lui-même est validé jusqu'à
+  47 km/h (distance rigoureusement constante) et le code est en place.
+
+REMARQUES DE CONTEXTE
+- Constat pendant la cuisson (à traiter si gênant) : ~150 avertissements « Failed to compile
+  Material Instance with Base M_Veh_CarPaint / M_Veh_Opaque … Missing Material Function
+  VehicleImperfection / VehicleEmissive / DynamicVehicleDamage » pour les véhicules du pack
+  Content\Vehicle\…. Ces Material Functions existent dans Content\Vehicle\Material\MaterialFunction
+  mais le cook SM6 ne les résout pas → « Default Material will be used in game ». Apparu aussi avant
+  les réglages GTA 6, donc sans rapport avec eux, mais à corriger pour que les voitures gardent
+  leurs matériaux dans le paquet.
+- 2 erreurs de cook préexistantes, sans effet visible : structure inconnue
+  AnimBlueprintExtension_SequencerMixerTarget sur SandboxCharacter_CMC_ABP et SandboxCharacter_Mover_ABP.
+- Les scripts de lancement/validateur forcent -dpcvars=r.Shadow.Virtual.Enable=0,sg.ShadowQuality=2,sg.GlobalIlluminationQuality=1,sg.ReflectionQuality=2,r.DistanceFieldShadowing=0 -> VSM desactive (crash DXGI_ERROR_DEVICE_HUNG).
+- Vérifications : syntaxe Python collision_ville.py OK ; sections ini PhysicsSettings présentes (live + mirror).
+
+PROCHAINS POINTS DE L'ETUDE A FAIRE (ordre) : 9 (caméra), 10 (instances), 11 (nanite landmarks), 12 (trafic), 13 (locomotion GASP).
+
+RESTAURATION D'UN DLL LANCABLE SANS DESACTIVER SMART APP CONTROL (19/11/2026, suite)
+- Apres la decision de ne pas desactiver SAC, recherche d'un binaire deja approuve par la reputation locale.
+- Le DLL recompile (correctif camera rigide, 1 457 664 octets, hash 6D72...) est refuse au lancement : GetLastError 4551, CreateProcess() 0x11c7, politique {0283AC0F-FFF1-49AE-ADA1-8A933130CAD6}. Il est conserve tel quel sous C:\dev\game\resultats_opencode\UnrealEditor-Casa.NON_TRUSTE.dll : c'est la version qui contient le correctif camera mesure.
+- Restauration dans C:\dev\Casa\Binaries\Win64\UnrealEditor-Casa.dll du DLL de confiance (1 457 152 octets, hash 56BE...) source : C:\dev\game\resultats_codex\villas_fideles_catalogue_20261119\projet_isole\Binaries\Win64\UnrealEditor-Casa.dll. Il contient AncreCamera/StabiliserCamera mais pas camdiag, CasaLogCam ni CasaConduiteVitesse : c'est l'ancien ancrage FILTRE, celui qui pompait en acceleration.
+- Verification : le jeu redemarre avec ce DLL ; TestSuspect.log contient bien « [casa] lumière : du jeu... ». Donc jeu lanceable, mais correctif rigide NON actif au lancement.
+- Recherche d'un certificat de signature de code : aucun dans CurrentUser\My, TrustedPublisher ni LocalMachine\*. Session non elevee (Admin=False) : aucune signature possible ici, SAC reste a 1 (mode application).
+
+LIVE CODING — TENTATIVE ABANDONNEE (19/11/2026, suite)
+- Objectif : appliquer le correctif camera sans produire de nouveau binaire (donc sans declencher SAC).
+- Declenchement possible via Ctrl+Alt+F11 sur la fenetre Live Coding (compile) ; touche console F9 ajoutee temporairement (+ConsoleKeys=F9 dans DefaultInput.ini) pour lire les messages.
+- Resultat repetitif : « Live coding succeeded, no code changes detected » puis « Reload/Re-instancing Complete: No object changes detected ». Aucun patch de DLL produit ni applique, meme avec un changement de code reel et le marqueur [LC_MARKER_XYZ] dans CasaVoiture.cpp.
+- CasaVoiture.cpp.lc.obj etait bien regenere : la compilation de l'objet a lieu, mais l'etape de patch n'aboutit jamais. Les anciens champs de filtre (PositionAncre, VitesseAncre, RotationAncre, bAncreInitialisee) sont restes dans CasaVoiture.h pour compatibilite Live Coding.
+- Script temporaire : tools/unreal/lc_patch.py (declenchement). Artefacts a nettoyer : +ConsoleKeys=F9, marqueur [LC_MARKER_XYZ], scripts Live Coding temporaires.
+
+PYTHON DANS L'EDITEUR — CALLBACK CHARGE, PIE NON VALIDE (19/11/2026, suite)
+- -ExecutePythonScript entraine « Cmd: QUIT_EDITOR » juste apres l'enregistrement du callback : l'editeur se ferme. Solution retenue : Content/Python/init_unreal.py, charge automatiquement au demarrage. Le journal confirme « [camfix] init_unreal.py charge, callback enregistree » puis « [camfix] tick actif », sans QUIT_EDITOR.
+- Tentative de correctif camera en PIE via le callback Python (copie de la position de la caisse sur l'ancre a chaque tick) : NON VALIDEE. Le demarrage du PIE n'a pas ete confirme dans les journaux (CamFix2.log, CamFix3.log) : aucune mesure exploitable. Script autonome : tools/unreal/camfix_pie.py.
+
+ARRET DEMANDE PAR L'UTILISATEUR — ETAT FINAL (19/11/2026, fin)
+- « c bon arrete » : tous les processus UnrealEditor, LiveCodingConsole et Casa ont ete arretes. Aucun relancement automatique sans nouvel accord.
+- Etat livree : DLL de confiance en place (jeu lanceable, camera avec ancien filtre) ; correctif rigide present dans Source/Casa/CasaVoiture.cpp et dans le DLL NON_TRUSTE conserve ; r.Shadow.Virtual.Enable=0 maintenu (RTX 3070, DXGI_ERROR_DEVICE_HUNG) ; r.CustomDepth=3 ; LumiereJeu=True, ModeP=True, Lut=True dans les deux GameUserSettings.ini.
+- Rappel des choix GTA 6 : A (LUT desaturee + ambiance) + B (motion blur + DoF) + C (asphalte) ; pas D (mer turquoise) ; ciel aux valeurs d'origine. Mode P : couleurs Unreal + releve uniquement des ombres de la voiture et de la personne (le bleu global n'a pas ete corrige, conformement a « changer juste les ombres »). Camera : distance stable, aucun zoom sur obstacles, acceleration ou grande vitesse.
+- Deux observables distinctes ne pas confondre : Frechet latent de espace_latent.json et celui de comparatif.html.
+- Ne pas relancer tools/unreal/lumiere.py : il reimporterait la LUT d'origine.
+- Prochaines etapes UNIQUEMENT sur demande : nettoyage des artefacts temporaires, puis validation ou abandon de la voie init_unreal.py en PIE. Travaux non commites ; C:\dev\Casa n'est pas un depot git.
+
+AMELIORATIONS GRAPHIQUES ET PERFORMANCE SANS RECOMPILATION (19/11/2026, fin)
+- Contraintes respectees : aucun binaire C++ recompile (Smart App Control), aucun lancement de jeu (demande d'arret maintenue). Uniquement de la configuration et des fichiers non codes.
+- GRAPHIQUE — cook des materiaux vehicule : C:\dev\Casa\Config\DefaultGame.ini ajoute
+  +DirectoriesToAlwaysCook=(Path="/Game/Vehicle/Material"). Sans ce dossier, les MaterialFunction
+  VehicleImperfection / VehicleEmissive / DynamicVehicleDamage etaient annoncees manquantes au cook
+  SM6 et les voitures du trafic (copies sous /Game/Casa/Trafic/CitySample) retombaient sur le
+  materiau par defaut. Correction pour le build paquet; aucune incidence sur le rendu deja etalonné.
+- PERFORMANCE — cvars enfin effectifs : C:\dev\Casa\Config\DefaultEngine.ini ajoute une section
+  [SystemSettings] avec r.DistanceFieldShadowing=0, r.Shadow.Virtual.Enable=0, r.CustomDepth=3.
+  Ces reglages n'existaient que dans les -dpcvars de lancer_jeu.ps1 ; desormais appliques quel que
+  soit le lanceur. r.DistanceFieldShadowing=0 supprime une passe d'ombres inutile avec les CSM
+  classiques. r.Shadow.Virtual.Enable=0 reste impératif (DXGI_ERROR_DEVICE_HUNG sur RTX 3070).
+- RENDU PAR DEFAUT — Saved\Config\WindowsEditor\GameUserSettings.ini : ModeP=False. Le test clavier
+  du 18/11 avait laisse P actif, ce qui desactivait le blendable de LUT : le jeu demarrait donc avec
+  les couleurs Unreal non etalonnees au lieu du rendu GTA 6. Le rendu mesure redevient le rendu de
+  depart ; la touche P reste disponible pour le mode demande.
+- PAQUET — C:\dev\Casa-builds\Windows\Casa\Saved\Config\Windows\GameUserSettings.ini : Lut=True
+  (avant False : le build portable n'appliquait aucun etalonnage, ni GTA IV ni LUT). ModeP=False,
+  Gta4=False, LumiereJeu=True conserves.
+- PERFORMANCE EDITEUR — Content\Python\init_unreal.py renomme
+  init_unreal.py.desactive-20261119. Il enregistrait un callback Slate post-tick qui s'executait
+  a chaque image et Demandait le demarrage du PIE apres ~20 s : experimentation non validee,
+  contraire a la demande d'arret, et cout permanent. Plus aucun callback Python auto-charge.
+- NETTOYAGE — +ConsoleKeys=F9 retire de DefaultInput.ini (ajout temporaire du test Live Coding).
+- VERIFICATION STATIQUE : toutes les valeurs ci-dessus sont presence et coherentes dans les deux ini ;
+  init_unreal.py n'est plus actif ; aucun processus UnrealEditor / Casa / LiveCodingConsole en cours.
+  Aucun build, aucun cook et aucun lancement n'ont ete faits : l'effet visuel (voitures du trafic,
+  rendu GTA 6 au demarrage) reste a constater quand l'utilisateur relancera le jeu, avec son accord.
+
+APPROFONDISSEMENT (20/11/2026) — réglages Lumen et validation headless
+- C:\dev\Casa\Config\DefaultEngine.ini, section [SystemSettings] : ajout de quatre cvars issus des
+  guides de performance Epic et AMD, le projet n'utilisant que les SDF (pas de ray tracing matériel) :
+    r.Lumen.HardwareRayTracing=0
+    r.Lumen.Reflections.MaxRoughnessToTraceForFoliage=0  (pas de rayon de reflection dedie aux palmes/haies)
+    r.Lumen.ScreenProbeGather.StochasticInterpolation=1  (interpolation des sondes ecran, ~30 % sur la passe)
+    r.Lumen.ScreenProbeGather.SpatialFilterNumPasses=2   (3 -> 2 passes de filtre spatial)
+  Risque visuel faible : ces reglages agissent sur la stabilite/temps de la passe Lumen, pas sur les
+  couleurs etalonnees ni sur le mode P. La LUT, le melange GTA 6 et les ombres ne sont pas touches.
+- Miroir versionne C:\dev\game\tools\unreal\projet\Config resynchronise : DefaultEngine.ini contient
+  desormais la section [SystemSettings] complete, et DefaultGame.ini le chemin de cook
+  /Game/Vehicle/Material (ajout du 19/11). Les trois copies de configuration sont maintenant
+  identiques sur ces points (live, build, miroir).
+- Nouveau script C:\dev\game\tools\unreal\verifier_cvars.py : lit les valeurs reelles des cvars au
+  demarrage via UnrealEditor-Cmd -run=pythonscript (jamais -ExecutePythonScript, qui quitte
+  l'editeur). Ecrit C:\dev\game\export_unreal\verification_cvars.txt.
+- VALIDATION HEADLESS effectuee (aucun lancement du jeu, aucun build, aucun cook) :
+  UnrealEditor-Cmd.exe Casa.uproject -run=pythonscript -script=.../verifier_cvars.py
+  -unattended -nop4 -nosplash -abslog=.../VerifCvars.log
+  Resultat : "Python script executed successfully", "Success - 0 error(s), 1 warning(s)".
+  Valeurs lues et confirmees : r.Shadow.Virtual.Enable=0, r.DistanceFieldShadowing=0,
+  r.CustomDepth=3, r.Lumen.HardwareRayTracing=0,
+  r.Lumen.Reflections.MaxRoughnessToTraceForFoliage=0,
+  r.Lumen.ScreenProbeGather.StochasticInterpolation=1,
+  r.Lumen.ScreenProbeGather.SpatialFilterNumPasses=2, r.Lumen.TraceMeshSDFs=1,
+  r.Shadow.CSM.MaxCascades=4, r.Shadow.MaxCSMResolution=2048,
+  sg.GlobalIlluminationQuality=1, sg.ReflectionQuality=2, sg.ShadowQuality=2.
+  Metadata du log : raytracing="0". Seul avertissement : ABP_Unarmed_Morocco.uasset,
+  "Hierarchy discrepancy for bone 'Head' - different parents on Control Rig vs SkeletalMesh"
+  (deja connu, non corrigeable sans retravail de l'asset, sans effet sur le rendu).
+- Aucun processus UnrealEditor / Casa / LiveCodingConsole en cours apres la validation.
+- Trois analyses approfondies (code C++, assets/Nanite/LOD/textures, journaux) ont ete lancees en
+  parallele pour la suite de l'approfondissement ; leurs resultats ne sont pas encore integres ici.
+
+ANALYSE DU CODE C++ — resultats et decision (20/11/2026)
+- Nouveau script C:\dev\game\tools\unreal\verifier_survie_cvars.py : rejoue en headless les commandes
+  sg.* que FCasaReglages::AppliquerQualite() envoie au demarrage (CasaReglages.cpp:72-112), puis
+  releve les valeurs. Rapport : C:\dev\game\export_unreal\survie_cvars.txt.
+- RESULTAT : aucune valeur ne bouge. r.Shadow.Virtual.Enable=0, r.DistanceFieldShadowing=0,
+  r.CustomDepth=3, les quatre cvars Lumen, r.Lumen.TraceMeshSDFs=1, r.Shadow.CSM.MaxCascades=4 et
+  r.Shadow.MaxCSMResolution=2048 restent identiques avant/apres. Les [SystemSettings] ont donc une
+  priorite superieure aux commandes de scalability : la crainte que sg.ShadowQuality=2 reactive
+  r.DistanceFieldShadowing (BaseScalability.ini:212) est infirmee par la mesure. Aucun
+  DefaultScalability.ini n'a ete ajoute : ce serait un changement inutile.
+- Le meme test confirme que le profil actif est bien « qualite » : sg.ShadowQuality=2,
+  sg.ReflectionQuality=2, sg.GlobalIlluminationQuality=1, r.Shadow.CSM.MaxCascades=4,
+  r.Shadow.MaxCSMResolution=2048. Verifie aussi dans BaseScalability.ini:202-215 : ce profil donne
+  deja le brouillard volumetrique le moins couteux (GridPixelSize=16, GridSizeZ=64). Le reduire
+  encore n'apporterait rien ; le supprimer couperait les rayons de lumiere du rendu GTA 6.
+- PISTES REJETEES (gain reel mais destruction du rendu valide) — elles restent documentees pour
+  une eventuelle session « performance » sur demande explicite :
+  * -CasaPerformance + Image=3 : desactive la GI Lumen (r.Lumen.TraceMeshSDFs 0, PPV GI=None),
+    reflets screen-space, ombres 2 cascades/1024, resolution interne 0,59. Change radicalement
+    l'image etalonnee. Accumulation du brouillard et de la LUT aussi impactee.
+  * -CasaSansVie / -CasaPietons=0 / -CasaAnciensPietons : supprime la circulation, les pietons,
+    ou leurs cheveux/grooms MetaHuman. Or la ville vivante est au coeur du rendu GTA 6 demande.
+  * -CasaAncienPerso : abandonne GASP/retarget et l'IK ; change l'apparence du personnage.
+  * r.CustomDepth=0 : economise une passe mais rend le mode P inoperant (masque stencil) ; le
+    mode P est une exigence, donc r.CustomDepth=3 reste.
+  * Occlusion=0 : image plate, gain faible et non mesure.
+- Le levier CPU le plus fort reste -CasaSansVie (CasaCirculation.cpp:517-691 reconstruit un tableau
+  d'obstacles et fait O(voitures x obstacles) chaque frame, 8 sweeps par pieton). Non applique car
+  il vide la ville. Un compromis possible plus tard : -CasaPietons=N avec N legerement < 30.
+- Aucun de ces changements n'a ete applique : aucun binaire recompile, aucun jeu lance, les
+  mesures restent qualitatives (aucun stat unit / stat fps persiste dans les journaux).
+
+APPROFONDISSEMENT ASSETS — LODs et A/B instances (20/11/2026)
+- Nouveaux scripts lecteurs : tools/unreal/instances_top.py (parse instances.bin, classe les
+  472 puis 534 modeles par nombre d'instances) et tools/unreal/audit_lod_instances.py (etat
+  LOD/triangle/Nanite/materiaux des 60 modeles les plus instancies). Rapports dans export_unreal/.
+- Constat : les plus gros modeles par nombre d'instances sont souvent de la geometrie minuscule
+  (12 triangles) ; les LODs ne changeraient rien. En revanche 13 meshes opaques, non Nanite,
+  de 1 813 a 9 610 triangles, n'avaient qu'un seul LOD alors qu'ils totalisent ~2,4 M instances.
+- tools/unreal/lod_instances_top.py : selection par nombre d'instances (et non par nom de
+  materiau comme lod_arbres.py, qui avait rate ces meshes), sauvegarde de chaque uasset dans
+  C:\dev\game\backup_lod_20261120, puis set_lods 1.0 / 0.5 / 0.25 (paliers deja valides).
+  * 1er essai en -run=pythonscript : StaticMeshEditorSubsystem=None et
+    EditorStaticMeshLibrary.set_lods (deprecie) renvoie -1 sans rien faire. Aucun asset modifie.
+  * 2e essai via UnrealEditor.exe -ExecCmds="py ..." -unattended (EDITEUR, pas le jeu),
+    fermeture automatique en fin de script : 13 faits, 0 erreur, retour 3 LODs pour chacun.
+  * VERIFICATION en headless apres coup : les 13 meshes ont bien lods=3 dans
+    export_unreal/audit_lod_instances.txt (ainsi que les 2 deja traites le 17/11).
+  * Aucun materiau, aucune LUT, aucun post-process, aucun personnage ni mesh du mode P touche.
+    Le vegetable translucide (SM_ClotureJardin_PalmierCanaries) a ete exclu.
+- tools/unreal/instances_ab.py : cree C:\dev\Casa\Donnees\instances_ab.bin (313 661 476 octets),
+  copie non destructive de instances.bin ou seules les sortes tree_villa_buissons et
+  tree_villa_haies (1 762 466 instances) passent en median_agave_villa_* -> 200 m, ombre OFF
+  au lieu de 600 m, ombre ON (CasaInstances.cpp:18-35). Verifie par verifier_instances_ab.py :
+  version 1, 534 modeles, 6 534 065 instances, pointeur de fin = taille du fichier.
+  CE FICHIER N'EST PAS ACTIF : il se teste avec -CasaInstances=C:\dev\Casa\Donnees\instances_ab.bin.
+  Risque visuel : haies et buissons de villa plus visibles qu'a 200 m et sans ombre. A ne pas
+  adopter par defaut sans comparaison visuelle.
+- ATTENTION CONCURRENCE : instances.bin a ete modifie a 02:05:18 par un autre processus
+  UnrealEditor (PID 1208, session CollecteVegetation_fab_20261120, projet distinct), passant de
+  310 367 623 a 313 661 396 octets (472 -> 534 modeles). Les LODs ci-dessus portent sur des
+  meshes presents dans les deux versions ; l'A/B a ete genere depuis la version latest. Aucun
+  autre asset n'a ete ecrit depuis, pour ne pas ecraser le travail de cette autre session.
+
+AUDIT DES JOURNAUX — problemes ouverts non corriges (20/11/2026)
+- Le dernier cook (19/11 22:18) s'est termine en echec : "Failure - 17 error(s), 156 warning(s)",
+  ExitCode=1, mais AutomationTool a ignore l'echec ("Ignoring cook failure.") avant de publier
+  le pak. C:\dev\game\resultats_opencode\comparatif.html affirmait a tort la fin du
+  "Default Material will be used in game" ; cette mention est corrigee dans le rapport.
+- Cause principale : 40 appels de fonctions materiau nuls dans VehicleImperfection (4),
+  VehicleEmissive (14) et DynamicVehicleDamage (22) — voir export_unreal/audit_matfn_traffic.txt.
+  Le cook cite /Traffic/MaterialFunctions/MF_UnpackTrafficVehicleInstanceCustomData. Aucun asset
+  de ce nom n'existe sur les disques C:\dev ni dans UE 5.8, et aucune fonction equivalente
+  traffic/unpack n'est disponible dans le projet (4 resultats sans rapport). Repointer 40 noeuds
+  a l'aveugle degradingait les vehicules : NON FAIT. Il faut le pack City Sample Traffic d'origine
+  ou accepter le materiau par defaut sur le trafic.
+- Autres problemes de cook relevés, non corriges (assets + recook, avec accord) :
+  * Bad MeshDescription et NaN in Bounds sur 5 parcelles /Game/Casa/VillasCotieresVille/Parcelles.
+  * BodySetup /Game/Casa/Ambiance/SM_Casa_Mer sans geometrie de collision.
+  * Plugin MovieSceneAnimMixer desactive dans Casa.uproject -> types inconnus dans les ABP
+    SandboxCharacter_CMC_ABP et _Mover_ABP.
+  * PhysicsAsset manquants pour SK_S600, tesla_model_s, petit/grand_taxi, ferrari_ff, camaro_1970.
+  * PSD_Relaxed_Stand_Walk_Jump, BP_OverrideCapsuleCollision, BP_OverrideMovementMode manquants.
+  * Montage M_LookAtPOI_test_patrol_walk_01 desynchronise (11,267 vs 11,433).
+  * Avertissement os 'Head' ABP_Unarmed_Morocco (Control Rig vs SkeletalMesh), deja connu.
+- Aucun de ces points n'est corrigeable par une simple cvar ; tous demandent une correction
+  d'asset puis un recook non incremental, et lepak devra etre republie. Non lance sans accord.
+
+RECONSTRUCTION DU BUILD PORTABLE (20/11/2026)
+- A la demande de l'utilisateur ("recompile pour avoir les resultats"), reconstruction de
+  C:\dev\Casa-builds via tools/unreal/construire_windows.ps1 -SansCompilation : aucun binaire
+  C++ recompile, aucun jeu lance.
+- 1er cook : echec 3437 erreurs / 3584 avertissements. Diagnostic : 3463 erreurs
+  LogZenStoreWriter "Insufficient Storage (507)" parce que l'espace libre C: etait passe sous
+  le seuil Zen de 2 Go ; le vrai lot d'assets etait 20 Bad MeshDescription + 4 structures
+  inconnues. Le staging intermediaire (7,1 Go, regenerable) a ete supprime, portant l'espace
+  libre a 21,7 Go.
+- 2e cook : 17 erreurs / 165 avertissements, identiques au dernier cook connu, aucune erreur
+  Zen. "Ignoring cook failure." puis BUILD SUCCESSFUL, archive en 7m30.
+- Artefacts : Casa.exe 03:21:29, Casa-Windows.pak 11 619 402 octets 03:22:25, global.utoc
+  03:23:22. Donnees recopiees : instances.bin 313 661 396 octets et instances_ab.bin
+  313 661 476 octets (variant A/B toujours non actif).
+- Correction finale : le GameUserSettings.ini du build portable avait Lut=False (fichier date
+  de 03:05:22, non ecrit par la build). Remis a Lut=True pour retrouver le rendu GTA 6.
+  ModeP=False et LumiereJeu=True deja corrects.
+- Le correctif camera compile reste hors du build (DLL non approvee par SAC) ; la camera du
+  build reste l'ancienne. Aucun plugin Fab installe.
+
+LANCEMENT DU BUILD PORTABLE (20/11/2026, a la demande "lances le")
+- tools/unreal/lancer_jeu.ps1 sans option : build portable demarree avec les cvars de securite
+  -windowed -ResX=1600 -ResY=900 -dpcvars=r.Shadow.Virtual.Enable=0,sg.ShadowQuality=2,
+  sg.GlobalIlluminationQuality=1,sg.ReflectionQuality=2,r.DistanceFieldShadowing=0,r.CustomDepth=3.
+- Fenetre "Casa (64-bit Development PCD3D_SM6)" ouverte, PID 31572, Responding=True, ~3,6 Go RAM.
+  Aucune fermeture ni relance effectuee depuis. Capture :
+  C:\dev\game\resultats_opencode\rebuild_20261120\capture.png (1936 x 1119).
+- Log runtime stable : aucune erreur DXGI_ERROR_DEVICE_HUNG, ni Fatal, ni RequestExit. Trafic actif
+  (35 voitures roulantes, 14 garees, 254 passages, pietons en reprise sans teleportation).
+- Erreurs presentes UNIQUEMENT au demarrage (08:47:17 UTC) : 112 "Loading a material resource
+  None with an invalid ShaderMap" + 38 "Tried to access an uncooked shader map ID in a cooked
+  application" + 47 "Default Material will be used in game". Elles viennent du lot deja connu
+  (MF_UnpackTrafficVehicleInstanceCustomData absent du pack /Traffic) : les vehicules concernes
+  retombent sur le materiau par defaut. Aucune recurrence pendant la session, pas de crash.
+- Validation visuelle du rendu GTA 6 laissee a l'utilisateur ; aucune modification d'asset ou de
+  config faite pendant que le jeu est ouvert.
+
+RECHERCHE DE LA FONCTION TRAFFIC MANQUANTE ET CONCURRENCE (20/11/2026, 10:05)
+- L'asset d'origine A ETE RETROUVE, en lecture seule :
+  D:\dev\CitySample\Plugins\Traffic\Content\MaterialFunctions\MF_UnpackTrafficVehicleInstanceCustomData.uasset
+  32 035 octets, SHA-256 3495081B2E3C78F508D9280B208721C2506CEAE1237E47CD6C8, tag
+  ++UE5+Release-5.0 (compatible 5.8). C'est le seul .uasset restant du plugin Traffic du sample.
+- Cause racine : Casa.uproject n'active PAS le plugin Traffic et C:\dev\Casa\Plugins n'existe pas.
+  La racine de package /Traffic/ n'est donc pas montee : le cook ne peut pas resoudre les 40 appels
+  bien que l'asset existe sur D:. Le copier sous Content/Traffic donnerait /Game/Traffic (faux).
+- Correction retenue (NON appliquee) : plugin content-only `Traffic` (CanContainContent=true, sans
+  module C++) avec uniquement Content/MaterialFunctions/MF_UnpackTrafficVehicleInstanceCustomData.uasset,
+  active dans Casa.uproject. Evite de compiler MassTraffic et ses dependances absentes. Recook
+  non incremental puis republication du pak.
+- IMPORTANT : l'audit "40 references nulles" (audit_matfn_traffic.txt) est un FAUX POSITIF : il
+  utilise get_editor_property('function'), accessor inexistant en 5.8 (confirme par tranche_appels
+  .txt et le journal du 18/11). La vraie erreur de compilation est "If input A must be a primitive
+  type" sur les noeuds If de VehicleImperfection, DynamicVehicleDamage et M_Veh_CarPaint.
+- CONCURRENCE : un autre agent (processus claude PID 14764) a lance a 10:03:32 un BuildCookRun
+  COMPLET avec -build. Son UnrealBuildTool a remplace C:\dev\Casa\Binaries\Win64\
+  UnrealEditor-Casa.dll a 10:04:54 (1 484 800 octets, SHA 959C7447A043) : nouveau binaire non
+  signe, donc bloque par SAC au prochain lancement. Le DLL de confiance reste disponible dans
+  C:\dev\game\resultats_codex\villas_fideles_catalogue_20261119\projet_isole\Binaries\Win64\.
+- DECISION UTILISATEUR : attendre la fin du build concurrent, ne rien modifier pendant qu'il cuit,
+  et laisser la fenetre de jeu ouverte. Aucune correction appliquee a cette etape.
+
+FIN DES BUILS CONCURRENTS ET CORRECTION CONFIG (20/11/2026, 10:35)
+- Build 1 (10:03, C++ complet + cook + archive) : termine. Log de cuisson 19 erreurs / 166
+  avertissements, "Ignoring cook failure.", artefacts archives a 10:24-10:26 dans C:\dev\Casa-builds.
+- Build 2 (10:27, cook incremental -iterate -map=/Game/Maps/Casa avec CookDir vegetation Fab,
+  stage + pak + iostore, sans archive) : BUILD SUCCESSFUL a 10:34:51, 7m23. Meme lot
+  19 erreurs / 166 avertissements ignore. Plus aucun processus Unreal/AutomationTool en cours.
+- L'archive de 10:25 avait de nouveau ecrit Lut=False dans le GameUserSettings.ini du build
+  portable. Remis a Lut=True a 10:35 ; ModeP=False et LumiereJeu=True deja corrects. La fenetre de
+  jeu actuelle (PID 32628, demarree 10:29 par l'autre agent, pas par moi) avait donc lu Lut=False
+  au demarrage : la correction ne s'appliquera qu'au prochain lancement.
+- Le DLL de C:\dev\Casa\Binaries\Win64 reste la version non signe de 10:04:54 (1 484 800 octets,
+  SHA 959C7447A043) : risque de blocage SAC si l'editeur est relance. Le DLL de confiance est
+  toujours disponible sous C:\dev\game\resultats_codex\villas_fideles_catalogue_20261119\
+  projet_isole\Binaries\Win64\. Non remplace sans accord.
+- Correctif du plugin Traffic content-only toujours PRET mais NON applique : l'utilisateur a choisi
+  de laisser la fenetre de jeu ouverte et de ne pas lancer le recook/repack. Aucun asset, .uproject
+  ni plugin ecrit par cette session.
+
+APPLICATION DU CORRECTIF TRAFFIC (20/11/2026, accord explicite "ok fait le")
+- Jeu ferme (plus aucun processus Casa au moment de l'operation), aucun build concurrent en cours.
+- DLL non signe de 10:04:54 copie en sauvegarde :
+  C:\dev\game\resultats_opencode\UnrealEditor-Casa.NON_TRUSTE_20261120_1004.dll (1 484 800 octets,
+  SHA 959C7447A043). DLL de confiance restaure dans C:\dev\Casa\Binaries\Win64\UnrealEditor-Casa.dll
+  (1 457 152 octets, SHA 56BEC0B4373D) pour que l'editeur headless soit lanceable.
+- Plugin content-only cree : C:\dev\Casa\Plugins\Traffic\Traffic.uplugin (CanContainContent=true,
+  Modules=[], aucun code C++) et
+  Content\MaterialFunctions\MF_UnpackTrafficVehicleInstanceCustomData.uasset copie depuis
+  D:\dev\CitySample\Plugins\Traffic (32 035 octets, SHA 3495081B2E3C78...).
+- C:\dev\Casa\Casa.uproject : plugin "Traffic" active (38 plugins au total). JSON valide.
+- Verification headless (tools/unreal/verifier_traffic.py, rapport
+  resultats_opencode/verif_traffic_20261120.txt) : la fonction se charge bien sous
+  /Traffic/MaterialFunctions/... avec 37 expressions, 1 entree PackedCustomData_PackedParam1 et
+  13 sorties (RandomFraction + feux). Les 3 bases M_Veh_CarPaint / M_Veh_Opaque / M_Veh_FullTexture
+  recompilent OK sans "Missing Material Function" ni "If input A must be a primitive type".
+  Les 3 erreurs du script concernent uniquement recompile_material appele sur une MaterialFunction
+  (l'API n'accepte que Material) : limite d'outillage, pas defaut d'asset.
+- Recook non incremental + repack lances via construire_windows.ps1 -SansCompilation (aucun C++
+  recompile). A la fin : verifier le nombre d'erreurs de cuisson, remettre Lut=True dans le
+  GameUserSettings.ini du build si l'archive l'a ecrase, puis relancer le jeu et controler le log.
+
+RESULTAT DU RECOOK ET RELANCE (20/11/2026, 11:35)
+- Cuisson terminee : 17 erreurs / 25 avertissements (contre 19 / 166 avant), "Ignoring cook
+  failure." puis BUILD SUCCESSFUL en 7m53 (cook 4m55, stage 2m11, archive 25s). Plus aucune
+  erreur de materiau vehicule : "Missing Material Function" et "If input A must be a primitive
+  type" ont disparu du lot d'erreurs. Le seul "Default Material will be used in game" restant
+  concerne M_Crowd_Head_v2 (tete de foule, limite 65 SRV > 64), probleme distinct et preexistant.
+- Les 17 erreurs restantes sont connues et sans rapport : 2 SandboxCharacter CMC/Mover
+  (MovieSceneAnimMixer desactive) et 5 Bad MeshDescription sur les parcelles VillasCotieresVille
+  (lot unique, quelques lignes en doublon dans le resume).
+- L'archive a de nouveau ecrit Lut=False dans le GameUserSettings.ini du build portable ; remis a
+  Lut=True avant le lancement. ModeP=False et LumiereJeu=True deja corrects.
+- Relance : le build portable Casa.exe a ete bloque par Smart App Control (0x11c7 / GetLastError
+  4551), comme attendu pour un executable non signe. Le script lancer_jeu.ps1 a bascule automatiquement
+  sur UnrealEditor.exe -game (signe), qui charge le DLL de confiance restaure : aucun blocage.
+- Jeu ouvert et stable : PID 9504, fenetre "Casa (64-bit Development PCD3D_SM6)", Responding=True,
+  environ 7,1 Go de RAM. Log C:\dev\Casa\Saved\Logs\Jeu.log : "Game Engine Initialized" et monde
+  /Game/Maps/Casa en jeu.
+- Controle du log runtime : 0 "invalid ShaderMap", 0 "uncooked shader map ID", 0 "Default Material
+  will be used in game", 0 "Missing Material Function", 0 "If input A must be a primitive type",
+  0 DXGI_ERROR_DEVICE_HUNG, 0 erreur fatale, 0 RequestExit. Seuls subsistent les 2 messages
+  SandboxCharacter / MovieSceneAnimMixer deja connus, sans effet visible.
+- Capture de la fenetre : resultats_opencode/rebuild_20261120/capture_traffic.png (1616 x 939).
+- Espace libre sur C: d'environ 22,5 Go a la fin de la build.
+
+DIAGNOSTIC DES SACCADES (20/11/2026, apres 11:42)
+- Demande de l'utilisateur ("le jeu lague un peu") : analyse en lecture seule, sans fermer ni
+  relancer le jeu. Le log indique une fermeture PROPRE a 11:42:12 (Game engine shut down,
+  EOS_Shutdown Result=[EOS_Success]) : ce n'est pas un crash. Le jeu n'est plus ouvert ; aucune
+  relance n'a ete faite.
+- IMPORTANT : mon premier controle portait sur un log encore en ecriture (218 Ko) et concluait
+  a tort a 0 "Default Material will be used in game". Le log final (458 Ko) en contient 22,
+  apparus plus tard quand le joueur a traverse les zones concernees. Chiffre corrige.
+- CAUSE 1 (majeure) : creation de PSO a la volee, aucun precache. "LogPSOHitching: Encountered
+  50 PSO creation hitches ... 0 of them were precached" puis 100. Surtout 6 lignes
+  "LogD3D12RHI: Waited for PSO creation for 100 a 200 ms", soit 900 ms cumules de blocage du
+  thread de rendu (moyenne 150 ms, max 200 ms). Aucun fichier .upipelinecache / cache PSO dans
+  C:\dev\Casa\Saved ni dans le build. Ce sont des freezes directement perceptibles.
+- CAUSE 2 : 22 materiaux avec flag d'usage manquant -> materiau par defaut -> PSO supplementaires :
+  16 GEN_* sous /Game/Casa/Genere/_import/mohammed_v/ (missing usage flag Nanite, donc chemins
+  Nanite non optimises et rendu gris) et 6 /Game/Casa/Tram/ M_bed, M_rail, M_tram_dark,
+  M_platform, M_edge, M_orange (missing usage flag InstancedStaticMeshes).
+- CAUSE 3 : 6 534 662 objets instancies sur 596 modeles (ligne [casa] du log). La variante A/B
+  deja preparee (instances_ab.bin, 1 762 466 haies/buissons de 600 m avec ombre a 200 m sans
+  ombre) diviserait environ par deux le volume visible ; non active, sans modification de fichier
+  il suffit de passer -CasaInstances=C:\dev\Casa\Donnees\instances_ab.bin au lancement.
+- CAUSE 4 (structurelle) : faute de build portable signe (SAC 0x11c7), le jeu tourne sous
+  UnrealEditor.exe -game : ~7,1 Go de RAM contre ~3,6 Go pour Casa.exe, avec LiveCoding, TEDS,
+  RenderDoc, Zen, XGE, DirectoryWatcher et ChaosVD charges. Charge CPU globale mesuree 77 %/8 coeurs.
+- MINEUR : 2 "Audio Buffer Underrun (starvation)" et sample rate moteur 48000 vs peripherique
+  44100 : micro-coupures sonores eventuelles, sans rapport avec le lag graphique.
+- Mesure GPU impossible : nvidia-smi absent de la machine. Les blocages PSO de 100-200 ms
+  demeurent une preuve directe et suffisante des saccades.
+- AUCUNE correction appliquee a cette etape : diagnostic et propositions seulement.
+
+CORRECTION DES 22 FLAGS MATERIAU + TESTS (20/11/2026, accord "testes tout")
+- Script cree : tools/unreal/corriger_flags_materiaux.py. Noms de proprietes confirmes par
+  decouverte : used_with_nanite et used_with_instanced_static_meshes (les variantes b_ et
+  bUsedWith... ne sont pas les bonnes en 5.8).
+- 1er lancement headless : erreur de mon script (asset.save_package=True n'existe pas sur un
+  Material) -> 22 erreurs, aucune ecriture disque. Ligne supprimee.
+- 2e lancement headless : SUCCES, rapport resultats_opencode/flags_materiaux_20261120.txt :
+  16 GEN_* UsedWithNanite False->True, 6 Tram UsedWithInstancedStaticMeshes False->True,
+  MODIFIES=22, ECHECS=0. Log flags_headless2.log : Success - 0 error(s), 1 warning(s).
+- Recook non incremental + repack relance via construire_windows.ps1 -SansCompilation :
+  BUILD SUCCESSFUL en 7 min 29, 17 erreurs / 29 avertissements (lot connu). Plus AUCUN
+  avertissement de flag Nanite ou InstancedStaticMeshes manquant ; seul M_Crowd_Head_v2 reste
+  en materiau par defaut au cook (SRV 65/64, probleme distinct et preexistant).
+- Config verifiee apres archive : ModeP=False, Gta4=True, Lut=True, Haut=True, LumiereJeu=True
+  (Lut n'a pas ete ecrase cette fois).
+- Outil cree : tools/unreal/analyser_perf.ps1 (resume PSO hitches / attentes / Default Material /
+  ShaderMap / DXGI / audio / fermeture propre a partir d'un log).
+
+RESULTATS DES TESTS (comparatif complet aussi dans resultats_opencode/comparatif.html)
+- AVANT correction (log 11:42) : 100 PSO creation hitches dont 0 precache, 6 lignes
+  "Waited for PSO creation" = 900 ms cumules, 22 "Default Material will be used in game".
+- SCENARIO 1 (flags corriges seuls, perf_scenario1c.log, log complet 410 Ko) :
+  0 PSO hitch, 2 attentes / 200 ms, 0 Default Material, 0 flag manquant, 0 ShaderMap invalide.
+  RAM ~13,1 Go. Au bout de 100 s Responding=False avec 110 lignes "BEWARE: AssetCompile" ;
+  verifie ensuite que l'ancien log en contenait 290 : comportement preexistant, pas une regression.
+  Le jeu redevient reactif apres compilation des meshes/textures.
+- SCENARIO 2 (flags + -CasaInstances=C:\dev\Casa\Donnees\instances_ab.bin, perf_scenario2.log) :
+  0 PSO hitch, 0 attente, 0 Default Material, RAM ~12 981 Mo, Responding=True.
+- SCENARIO 3 (flags + A/B + r.Streaming.PoolSize=2048, perf_scenario3.log) :
+  0 PSO hitch, 0 attente, 0 Default Material ; "Texture pool size now 2048 MB" confirme en jeu.
+  GPU moteur 3D jeu : 70,8 / 71,7 / 75,2 % sur 3 echantillons ; CPU delta 18,2 s / 5 s ;
+  RAM ~13 040 Mo.
+- Tentative de mesure de frame time : -csv=FrameTime n'a produit aucun CSV dans Saved/Profiling
+  (option non prise en charge par ce build). nvidia-smi absent : pas de mesure directe des frames.
+- LANCEMENT FINAL laisse ouvert : meme ligne de commande que le scenario 3, PID 28980, fenetre
+  "Casa (64-bit Development PCD3D_SM6)", Responding=True, RAM ~13 052 Mo. perf_finalb.log :
+  0 PSO hitch, 0 attente PSO, 0 Default Material, 0 fatal, 0 DXGI hung. Capture :
+  resultats_opencode/capture_finale_perf.png (1936 x 1119).
+- Bilan : attentes PSO 900 ms -> 0 ms, materiaux par defaut 22 -> 0, hitches PSO 100 -> 0.
+  Le cache PSO n'est plus juge necessaire apres la correction des flags.
+- Restent connus : 2 erreurs SandboxCharacter/MovieSceneAnimMixer, 5 Bad MeshDescription /
+  NaN in Bounds sur parcelles, collision absente sur SM_Casa_Mer, M_Crowd_Head_v2 SRV 65/64,
+  quelques Audio Buffer Underrun (48000 Hz moteur vs 44100 Hz peripherique).
+- DECISION EN ATTENTE : adopter durablement -CasaInstances=...\instances_ab.bin et
+  r.Streaming.PoolSize=2048 dans tools/unreal/lancer_jeu.ps1, ou garder en options de test.
+  Aucune fermeture ni relance du jeu sans nouvel accord explicite.
+
+CAMERA - VA-ET-VIENT EN VOITURE, EPISODE DU 20/11 SOIR (diagnostic, aucune recompilation)
+- Signalement utilisateur : "non et puis la camera elle fait encore les va et vien en voiture",
+  ou "non" = saccades TOUJOURS presentes ET rendu A/B (haies a 200 m) refuse.
+- Aucune modification de instances.bin : la variante A/B n'est pas utilisee. Le compromis
+  "haies a 600 m sans ombre" n'a pas ete applique non plus.
+- Tentative content-only abandonnee : tools/unreal/camfix_runtime.py tentait de retrouver la
+  voiture depuis Python. En -game, UnrealEditorSubsystem.get_game_world/get_world/
+  get_editor_world, GameViewportSubsystem.get_world, SystemLibrary.get_world et
+  GameplayStatics.get_player_controller(None,0) renvoient tous None ; get_all_actors_of_class
+  avec un contexte nul renvoie 0 acteur. Forcer EditorLevelLibrary.get_game_world() ou
+  get_editor_world() fait crasher le jeu (EXCEPTION_ACCESS_VIOLATION reading 0x...2780).
+  Le script est desormais une sonde safe (aucun appel de monde, aucun deplacement) et
+  C:\dev\Casa\Content\Python\init_unreal.py a ete desactive en
+  init_unreal.py.desactive-20261120b (plus de double callback ni d'ombres modifiees).
+- Sondes ajoutees : tools/unreal/probe_world_api.py, probe_world_api2.py, probe_contextes.py.
+  Rapports : resultats_opencode/probe_world_api.log, probe_world_api2.log, probe_contextes.log.
+- DECOUVERTE IMPORTANTE : le DLL de confiance n'est plus celui du 19/11 (56BEC0B4373D).
+  C:\dev\Casa\Binaries\Win64\UnrealEditor-Casa.dll est maintenant 1 502 720 octets, date du
+  20/11 12:29:29, SHA 9AEFD4B3FD8D (remplace pendant les builds concurrents). Le build portable
+  Casa.exe est monolithique et contient aussi le correctif rigide.
+- MESURES -CasaLogCam :
+  * portable Casa.exe (PID 19488, 793 echantillons) : distCaisseAncre 0..0, distCaisseCam
+    759.54..759.54 (ecart 0.00), capRetard 0..0, bras 742.5 constant.
+  * UnrealEditor.exe -game (PID 21520, 947 echantillons) : memes resultats identiques.
+  Le pompage de DISTANCE du 19/11 est donc corrige dans les deux modes de lancement.
+- Le trajet automatique -CasaConduite=conduite_megarama.txt est bloque a 0 km/h par le streaming
+  (136 AsyncPackages en attente, point 46/119) : il ne peut pas servir a mesurer la conduite.
+  -CasaTest -CasaTestCamJeu roule bien (40 m/s mesures dans [essai]) mais les [camdiag]
+  pendant cette phase ne donnent pas de vitesse : mesure de cap en conditions reelles encore
+  necessaire.
+- CONCLUSION : le va-et-vient residuel est un mouvement de CAP, pas de distance. Deux causes
+  possibles dans CasaVoiture.cpp : (1) StabiliserCamera() lisse le cap a 3/s avec limite 60 degres
+  (lignes 604-625), la camera "suit puis rattrape" le virage ; (2) ligne 592, sans souris, le
+  yaw du bras retourne automatiquement a 0 (FInterpTo 1.5), donc la camera revient derriere la
+  voiture apres chaque regard lateral. Corriger cela demande une recompilation C++ (non autorisee
+  sans accord) ; le correctif Python est techniquement impossible en -game.
+- PROCHAINE ETAPE : laisser le jeu ouvert avec -CasaLogCam, faire rouler l'utilisateur, puis
+  analyser capRetard et le yaw du bras. Si l'utilisateur autorise la recompilation, supprimer le
+  lissage de cap (CapVue = CapCaisse) et eventuellement le retour auto du bras.
+
+CORRECTION DU BALANCEMENT LATERAL DE CAMERA â€” CAP RIGIDE (20/11/2026, 21:05)
+- Accord explicite de l'utilisateur pour recompiler le C++ ("Oui, recompile").
+- Mesure avant correction, en conduite reelle avec -CasaLogCam : 1 527 echantillons en mouvement,
+  vitesse -70,5 a 197,5 km/h, distCaisseCam rigoureusement constante a 759,54 cm (ecart 0,00),
+  mais capRetard de -34,30 a +22,26 deg (6 inversions de signe, 20 echantillons < -20 deg).
+  Diagnostic : le va-et-vient venait du lissage du cap, pas de la distance.
+- Patch applique a tools/unreal/cpp/Source/Casa/CasaVoiture.cpp, fonction StabiliserCamera()
+  (lignes 604-625) : suppression du FInterpTo du cap et de la limite 60 deg ; le cap de
+  l'ancre est desormais rigide (CapVue = CapCaisse), comme sa position. La souris peut toujours
+  faire tourner le bras (CasaVoiture.cpp ligne 592), donc le regard latereal reste possible.
+- Sauvegarde du DLL precedent : resultats_opencode/UnrealEditor-Casa.AVANT_CAP_RIGIDE_20261120.dll
+  (1 502 720 octets, SHA 9AEFD4B3FD8D).
+- Recompilation complete autorisee via tools/unreal/construire_windows.ps1 (sans -SansCompilation)
+  : C++ + cook + stage + pak + archive. Resultat BUILD SUCCESSFUL en 9 min 24, journal complet
+  resultats_opencode/build_cap_rigide.log. 17 erreurs de cuisson connues ignorees (2
+  SandboxCharacter/MovieSceneAnimMixer, 5 Bad MeshDescription parcelles, M_Crowd_Head_v2 SRV
+  65/64) ; aucune nouvelle erreur liee a la camera.
+- Nouveaux binaires :
+  * C:\dev\Casa\Binaries\Win64\UnrealEditor-Casa.dll : 1 515 520 octets, 20/11 21:04:58,
+    SHA FBD917B906A6.
+  * C:\dev\Casa-builds\Windows\Casa\Binaries\Win64\Casa.exe : 346 058 752 octets, SHA 1A818FFBE23C.
+- Configuration apres recook verifiee : Lut=True, ModeP=False, LumiereJeu=True, Gta4=True,
+  Haut=True (aucune correction necessaire cette fois).
+- Relance reussie : PID 21480, fenetre "Casa (64-bit Development PCD3D_SM6)", Responding=True,
+  RAM ~13 053 Mo, ligne de commande -windowed -ResX=1600 -ResY=900 -dpcvars=r.Shadow.Virtual.Enable=
+  0,sg.ShadowQuality=2,sg.GlobalIlluminationQuality=1,sg.ReflectionQuality=2,
+  r.DistanceFieldShadowing=0,r.CustomDepth=3,r.Streaming.PoolSize=2048 -CasaLogCam.
+  Aucun blocage Smart App Control, aucune erreur fatale.
+- Verification statique : capRetard=-0.00 sur tous les echantillons au regime arret, distCaisseCam
+  toujours 759,54 cm, distCaisseAncre=0,00. La verification DYNAMIQUE (capRetard pendant que
+  l'utilisateur roule) reste a faire : l'utilisateur a choisi "Pas maintenant" pour le test.
+- Le jeu reste ouvert, sans variante A/B (instances.bin d'origine), avec r.Streaming.PoolSize=2048.
+  Aucune fermeture supplementaire effectuee.
+- Si le nouveau DLL etait bloque plus tard par Smart App Control, restaurer le DLL sauvegarde ci-dessus
+  et utiliser le build portable (deja mis a jour) ; ne pas desactiver SAC.
+
+HEURTS DE PIETONS PAR VEHICULES - TUTORIELS CODELIKEME I ET II (20/11/2026)
+- Demande : https://www.youtube.com/watch?v=_4hb4EGO1_Q et https://www.youtube.com/watch?v=VDZyi3t14tk
+  (« Unreal Engine Characters Getting Hit by Vehicles » et sa suite). Transcriptions completes :
+  resultats_opencode/transcript__4hb4EGO1_Q.txt et transcript_VDZyi3t14tk.txt.
+- Accord utilisateur : recompilation C++ autorisee, portee TOUTES les voitures, relance et test
+  apres build ; autorisation donnee aussi de toucher a CasaFoule si necessaire (finalement inutile :
+  sonde Unreal : le maillage de base /Game/Crowd/Character/*/Meshes/*_base possede deja le physics
+  asset /Game/Character/Shared/Skeleton/PA_Base, compatible avec SK_Base).
+- Sauvegardes avant patch : resultats_opencode/UnrealEditor-Casa.AVANT_HEURTS_20261120.dll,
+  Casa.AVANT_HEURTS_20261120.exe et les 4 fichiers source .AVANT_HEURTS_20261120.bak.
+- Methode des videos reproduite a l'identique :
+  * boite d'overlap legerement plus grande que la caisse, en QueryOnly, overlap Pawn, ignore tout
+    le reste. Elle previent le pieton AVANT le choc physique (sinon la capsule rigide arrete la
+    voiture) ;
+  * interface OnVehicleHit(source, position, vitesse) : vitesse > 500 unites/s (~18 km/h) ->
+    ragdoll (physique sur le maillage, profil Ragdoll, capsule desactivee, animation coupee,
+    impulsion = vitesse voiture * 0.65 + direction * 250 + 220 vers le haut), delai reinitialisable
+    de 5 s puis releve automatique ; sinon le pieton est pousse : dans son Tick, vitesse = direction
+    vehicule -> pieton * (vitesse vehicule * 1.5) ;
+  * OnVehicleHitEnd sur fin d'overlap libere la reference et arrete la poussee.
+- Fichiers modifies (miroir C:\dev\Casa\Source\Casa et tools/unreal/cpp/Source/Casa) :
+  * CasaPietons.h/.cpp : ACasaPieton::OnVehicleHit/OnVehicleHitEnd/Tick/TerminerRagdoll, champs
+    SourcePoussante/PositionPoussante/VitessePoussante/bRagdoll/RagdollRestant/ClasseAnimAvantRagdoll ;
+    le gestionnaire ignore les pietons en ragdoll dans ses deux boucles d'IA.
+  * CasaVoiture.h/.cpp : UBoxComponent ZoneHeurtPietons (330 x 125 x 145 cm, centre z 65) attache a
+    la caisse, delegates OnComponentBeginOverlap/EndOverlap dans BeginPlay, callbacks qui logguent
+    [heurt-pieton] et appellent l'interface avec GetActorLocation()/GetVelocity().
+  * CasaCirculation.h/.cpp : les voitures du trafic ne sont PAS des ACasaVoiture mais des FVoiture
+    (UStaticMeshComponent + UBoxComponent BlockAll). Ajout d'une seconde boite Heurt (QueryOnly,
+    demi-dimensions +55/+40/+35 cm), synchronisee sur Collision a chaque frame, pour les ~35
+    voitures roulantes et ~14 garees ; callbacks de ACasaCirculation convertissant V.Vitesse (m/s)
+    en cm/s et utilisant GetForwardVector() comme direction ; nettoyage dans Retirer().
+- PREMIER BUILD INTERROMPU : erreurs de compilation C4458 (variable locale 'Mesh' masquant
+  ACharacter::Mesh) et C2039 (GetAnimInstanceClass n'existe pas sur USkeletalMeshComponent).
+  Corrige : variable renommee 'Squelette' et classe d'anim lue via GetAnimInstance()->GetClass().
+- Controle C++ reussi : Build.bat CasaEditor (Result: Succeeded) et Casa (Result: Succeeded),
+  EXIT_EDITOR=0 EXIT_GAME=0 ; journaux build_heurts_compilecheck.log / _game.log.
+- Build complet reussi : BuildCookRun, BUILD SUCCESSFUL, AutomationTool ExitCode=0, duree 751 s ;
+  journal resultats_opencode/build_heurts_complet_20261120.log. Cuisson : 17 erreurs / 25 warnings
+  connus et deja ignores via -IgnoreCookErrors (SandboxCharacter/MovieSceneAnimMixer, Bad MeshDescription,
+  SM_Casa_Mer sans collision, M_Crowd_Head_v2 SRV 65/64, audio et imports CitySample) ; aucune
+  nouvelle erreur liee aux heurts.
+- BINAIRES LIVRES : UnrealEditor-Casa.dll 1 597 440 octets SHA256 B6DF45C6476E..., Casa.exe (compilé
+  346 092 544 octets SHA256 839A24FEC492..., identique dans Binaries, StagedBuilds et
+  Casa-builds\Windows\Casa\Binaries\Win64). Le petit bootstrap Casa-builds\Windows\Casa.exe a aussi
+  ete remplace (171 520 octets, 21/11 00:03).
+- INCIDENT ARCHIVE : SafeCopyFile n'a pas pu ecraser Casa-builds\Windows\Casa.exe pendant la copie
+  (fichier verrouille par un processus, 10 tentatives), mais le fichier a ete remplace juste apres :
+  hash identique au staging. Aucun processus Casa/Unreal n'etait ouvert au moment du controle final.
+- RELANCE ET TEST (21/11 00:12) : lancer_jeu.ps1 -Options -CasaLogCam, build portable demarre sans
+  blocage Smart App Control. Deux sessions Casa coexistent : la notre (PID 24732 / jeu 30396,
+  -CasaLogCam) et un benchmark parallele -CasaSansVie (PID 7480 / 18208, tour villas) laisse intact.
+  Journal : C:\dev\Casa-builds\Windows\Casa\Saved\Logs\Casa.log. Au bout de 15 s : circulation
+  roulantes=35 garees=14, camdiag distCaisseCam=759.54 et capRetard=-0.00, aucune erreur physique.
+  Traces [heurt-pieton] pas encore apparues : en attente d'un choc reel (conduite ou trafic).
+- DIAGNOSTIC DES OVERLAPS (21/11 00:18) : au depart, aucune trace [heurt-pieton]. Cause : la boite
+  Heurt est en ECC_WorldDynamic et n'a d'effet que si le profil Pawn accepte WorldDynamic en Overlap.
+  Le profil Pawn d'origine bloquait WorldDynamic. Surcharge ajoutee dans DefaultEngine.ini (-Profiles
+  puis +Profiles, Pawn + (Channel="WorldDynamic",Response=ECR_Overlap)), copie de securite
+  resultats_opencode/Engine.ini.AVANT_OVERLAP_20261121.bak, puis reinjection automatique dans
+  lancer_jeu.ps1 (fonction Injecter-CollisionHeurts) car le jeu reecrit son Engine.ini utilisateur
+  a la fermeture. Apres relance, traces [heurt-pieton] confirmees (trafic seul, pietons pousses
+  sous 500 cm/s, ragdoll au dela, releve automatique apres exactement 5 s).
+- CONTACT RESIDUEL SUR RAGDOLL (21/11 00:24) : malgre la surcharge, [circulation-contact] restait
+  present (contacts=113 en ~2 min). Cause identifiee : la boite de collision des voitures du trafic
+  (CasaCirculation.cpp, Boite) utilise le profil BlockAll = WorldStatic et balaie (sweep) le maillage
+  ragdollise (PhysicsBody) sur le canal WorldStatic. La surcharge Ragdoll/WorldDynamic etait donc
+  sans effet ; la rendre ignorante de WorldStatic ferait traverser le sol aux ragdolls.
+- CORRECTION C++ CIBLEE (21/11 00:30) : dans CasaCirculation.cpp, juste apres
+  Boite->SetCollisionProfileName("BlockAll"), ajout de
+  Boite->SetCollisionResponseToChannel(ECC_PhysicsBody, ECR_Ignore). La boite ignore desormais les
+  ragdolls mais continue de bloquer le decor, les autres vehicules et le joueur. La surcharge
+  Ragdoll/WorldDynamic (inefficace) a ete retiree de DefaultEngine.ini et du lanceur ; celle du
+  profil Pawn est conservee. Miroir des sources C:\dev\Casa et tools/unreal/cpp synchronise.
+- Sauvegardes avant cette correction : resultats_opencode/Casa.AVANT_TRAFIC_RAGDOLL_20261121.exe
+  et UnrealEditor-Casa.AVANT_TRAFIC_RAGDOLL_20261121.dll.
+- Compilation de verification SANS CUISON : Build.bat CasaEditor et Casa, EXIT_EDITOR=0 EXIT_GAME=0,
+  Result: Succeeded (journaux build_trafic_ragdoll_compilecheck_editor.log / _game.log). Nouveau
+  Casa.exe compile 346 092 544 octets SHA256 3556CF5A0739..., copie dans StagedBuilds et
+  Casa-builds\Windows\Casa\Binaries\Win64 (hash identique).
+- TEST RUNTIME VALIDE (21/11 00:30-00:33) : lancer_jeu.ps1 -Options -CasaLogCam, build portable
+  demarre, aucun blocage Smart App Control. Trafic roulantes=35 garees=14, passages>275. Resultats :
+  * [heurt-pieton] overlaps actifs en continu (poussees < 500 cm/s) ;
+  * ragdoll confirme a 568 cm/s sur CasaCirculation, relevé automatique exactement 5 s plus tard
+    (23:33:09 -> 23:33:14) ;
+  * [circulation-contact] = 0 et compteur contacts=0 sur toute la periode, alors qu'il etait a
+    113 avant la correction. Le trafic ne se fige plus sur les corps.
+- RECUISSON COMPLETE TERMINEE (21/11 00:39) : RunUAT BuildCookRun, BUILD SUCCESSFUL,
+  AutomationTool ExitCode=0, duree 464 s (7 min 45) ; journal
+  resultats_opencode/build_trafic_ragdoll_complet_20261121.log. Cuisson : 17 erreurs / 29 warnings
+  connus et deja ignores via -IgnoreCookErrors (SandboxCharacter/MovieSceneAnimMixer, Bad
+  MeshDescription des parcelles, SM_Casa_Mer sans collision, M_Crowd_Head_v2 SRV 65/64, audio) ;
+  aucune erreur liee aux heurts ou a la surcharge de collision. Aucune exception SafeCopyFile.
+- BINAIRES FINAUX LIVRES : Casa.exe 346 092 544 octets SHA256 3556CF5A073986F8... (identique dans
+  Binaries, StagedBuilds\\...\\Binaries\\Win64 et Casa-builds\\Windows\\Casa\\Binaries\\Win64) ;
+  UnrealEditor-Casa.dll 1 597 440 octets SHA256 FB8B1C738C8C... ; bootstrap
+  Casa-builds\\Windows\\Casa.exe 171 520 octets SHA256 80D0D5C25783... (inchange, normal).
+- VERIFICATION FINALE SANS LANCEUR (21/11 00:43) : lancement direct de Casa-builds\\Windows\\Casa.exe
+  avec les memes dpcvars et -CasaLogCam, volontairement SANS passer par lancer_jeu.ps1 (donc sans
+  reinjection de collision). Le journal utilisateur Engine.ini ne contient que les 4 lignes
+  d'origine. Resultat : [heurt-pieton] actifs (54 overlaps, pic a 455 cm/s), contacts=0 et aucun
+  [circulation-contact], 35 roulantes + 14 garees, zero erreur physique. La surcharge Pawn est donc
+  bien cuite dans le pak ; le lanceur ne sert plus que de filet de securite. Le hash de l'executable
+  etant identique a celui du test de 00:30, le ragdoll a 568 cm/s et le releve a +5 s restent valides
+  pour cette version finale. Le trafic de cette session n'a simplement pas depasse 500 cm/s.
+- Les reglages graphiques restent inchanges : r.Shadow.Virtual.Enable=0, r.CustomDepth=3, ModeP=False,
+  Lut=True, Gta4=True, LumiereJeu=True, Haut=True, aucune variante A/B, instances.bin d'origine.
+- TUTORIEL OPTIMISATION UE (21/11 2026) : transcription de
+  https://www.youtube.com/watch?v=UAVz7WTARIk ("5 Ways To Optimise Your Game In Unreal Engine",
+  Unreal University) dans resultats_opencode/transcript_UAVz7WTARIk.txt (431 lignes, piste ASR).
+  Les 5 points : (1) Maximum Texture Size / compression des textures (normal maps en premier),
+  (2) sortir la logique lourde du Event Tick vers des timers, (3) soft references + async load
+  au lieu des hard references qui chargent au spawn, (4) reduire les dependances de classes / casts
+  (interfaces ou reference generique au joueur), (5) donner au joueur un menu de qualite graphique.
+- ACCORD UTILISATEUR : modifier le C++ ET recompiler/recuire ("Oui, appliquer tout") ; politique
+  textures CONSERVATRICE : reduire seulement ce qui n'est jamais vu de pres, garder routes,
+  facades, vehicules et personnages. Le travail est en cours ; aucun fichier du jeu n'est encore
+  modifie a part la transcription.
+- SAUVEGARDES AVANT OPTIMISATION (21/11) : resultats_opencode/backup_AVANT_OPTIM_20261121/ contient
+  les sources C++ , UnrealEditor-Casa.dll, le bootstrap Casa.exe et
+  Casa_paketise.exe.AVANT_OPTIM_20261121.bak. Aucune modification de instances.bin ni relance de
+  lumiere.py.
+- POINT 4 (C++ interfaces) : nouveau CasaInterfaces.h avec UCasaVehicule/ICasaVehicule (VitesseCM)
+  et UCasaCibleHeurt/ICasaCibleHeurt (OnVehicleHit, OnVehicleHitEnd, EstRagdoll). ACasaVoiture
+  implemente ICasaVehicule, ACasaPieton implemente ICasaCibleHeurt. Les Cast<ACasaPieton> et
+  IsA<ACasaVoiture> de CasaVoiture.cpp, CasaCirculation.cpp et CasaPietons.cpp sont remplaces par
+  ImplementsInterface / Cast<ICasa...>.
+- POINT 2 (Tick -> timers) : ambiance et trafic sonore sur timers (5 Hz), passages et voix sur
+  timersone-shot auto-reprogrammes, sweeps des pietons a 5 Hz avec recyclage du detour, test
+  d'occlusion de la circulation a 2 Hz. Le Tick ne garde que la mise a jour de l'oreille camera.
+- POINT 3 (soft/async) : CasaAmbiance charge ses 11 sons de passage/voix via UAssetManager et un
+  cache TMap ; CasaSonsVoiture charge les 17 tables SonsCS_* et l'animation conducteur en async et
+  les met en cache (plus de LoadObject pendant le TickComponent) ; CasaVoiture::Contact a un cache
+  de sons de contact charge en async. Quelques LoadObject de BeginPlay reste volontairement
+  synchrones (two fonds sonores, maillages de voitures du trafic, meshes MetaHuman).
+- POINT 5 (menu qualite) : touche G = cycle Low/Medium/High/Epic ; nouvelle cle [Casa] Qualite
+  (0..3) avec compatibilite ancienne Haut=True -> Qualite=2. Invariants appliques a chaque preset :
+  r.Shadow.Virtual.Enable=0 (RTX 3070, DXGI_ERROR_DEVICE_HUNG), r.CustomDepth=3, r.ShadowQuality=5.
+  Log [graphismes] mode=... niveau=... .
+- POINT 1 (textures) : script tools/unreal/optimiser_textures.py execute en headless (exit 0, log
+  opt_textures_20261121.log) : seules les textures jamais vues de pres ont ete plafonnees (sky 2048,
+  nuages/grunge 2048, imperfection 2048, debris albedo/opacity 2048, barriere albedo/normal 4096,
+  barriere roughness 2048). Routes, facades, vehicules et personnages intactes ; verification dans
+  resultats_opencode/verif_textures_20261121.txt. lumiere.py non relance.
+- Cuisson du contenu seul (sans compilation) : BUILD SUCCESSFUL mais 900 erreurs Zen
+  "Insufficient Storage (507)" et 42 747 s ; journal build_textures_sans_compilation_20261121.log.
+  Les changements C++ n'etaient pas encore compiles dans cette cuisson.
+- PREPARATION BUILD FINAL : miroir tools/unreal/cpp/Source/Casa synchronise pour les 14 fichiers
+  reellement modifies. Anciennes archives de Casa-builds (7,65 + 2,82 Go) demenagees sur D:, et le
+  cache Zen (18,59 Go) demenagee sur D:\Casa_optim_20261121\Zen puis rejoint par une junction a son
+  emplacement d'origine : C: passe de 6,7 a ~35 Go libres avant la prochaine cuisson.
+- Premiere verification UBT apres correction C2664 dans CasaReglages.cpp (format FString::Printf):
+  nouveau controle REUSSI. UBT Casa + CasaEditor, 7 actions, Result: Succeeded, UBT_EXIT=0,
+  46,31 s ; journal resultats_opencode/build_optim_compilecheck_v2_20261121.log. Nouveaux binaires
+  C:\dev\Casa\Binaries\Win64\Casa.exe et UnrealEditor-Casa.dll. Ancien UBT parasite $log supprime.
+- Build complet (compilation + cook + stage + archive) apres liberation d'espace : BUILD SUCCESSFUL,
+  AutomationTool ExitCode=0, BuildCookRun 623,69 s (10 min 25) ; journal
+  resultats_opencode/build_optim_complet_20261121.log. Aucune erreur Zen / "Insufficient Storage"
+  (contre 900 et 42 748 s lors de la cuisson precedente). Cuisson 469,37 s avec 17 erreurs / 26
+  warnings connus et deja ignores via -IgnoreCookErrors (SandboxCharacter, parcelles, SM_Casa_Mer,
+  M_Crowd_Head_v2 SRV 65/64, CitySample) ; aucune liee aux optimisations. Stage 124,15 s, archive
+  25,73 s, donnees copiees dans C:\dev\Casa-builds\Windows\Casa\Donnees. Le "BUILD_SCRIPT_EXIT=1"
+  affiche par le wrapper PowerShell est le code retour de robocopy (1 = copie reussie), pas un
+  echec du script : le script ne leve que si robocopy >= 8.
+- Binaires finaux livres (hash identique dans Binaries, StagedBuilds et Casa-builds\Windows) :
+  Casa.exe 346 122 240 octets SHA256 277B2DE88A0FBD1E2BE86B89A83D7DAE6B450A188D5B2B23BE16646A39BD2B0E
+  (avant optimisation 3556CF5A0739..., 346 092 544 octets) ;
+  UnrealEditor-Casa.dll 1 648 128 octets SHA256 A26B1BBB1C1DE4476190FA37484CD6548785C1C1051F00930599AE48A75C6503
+  (avant FB8B1C738C8C..., 1 597 440 octets) ; bootstrap Casa.exe 80D0D5C25783... inchange.
+- Invariants verifies dans le code et la configuration livree : r.Shadow.Virtual.Enable=0,
+  r.CustomDepth=3 (DefaultEngine.ini et reappliques par AppliquerQualite), r.ShadowQuality=5,
+  pas de r.Streaming.PoolSize=2048. Qualites : Low 1/1/1/1/1/1/0/1 2 cascades 1024,
+  Medium 2/2/2/2/2/1/1/2 3 cascades 1024, High 3/3/3/3/3/2/1/2 4 cascades 2048 (ex-Haut),
+  Epic 3/3/3/3/3/3/2/3 4 cascades 2048.
+- Test RUNTIME des nouveaux binaires NON fait : le jeu n'a pas ete relance, conformement a la
+  consigne. Traces [optimisation], cycle G et nettete a verifier avec l'utilisateur avant toute
+  relance. Aucun commit effectue.

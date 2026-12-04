@@ -1,0 +1,34 @@
+{
+  "id": 17,
+  "palette": "Gris_bleute",
+  "architecture": "Etage_en_retrait",
+  "source_catalogue_model": 17,
+  "maison": {
+    "file": "maison_17.glb",
+    "dimensions_blender_m": [
+      12.402119047164916,
+      22.52383967590332,
+      7.749999821186066
+    ],
+    "source_translation_blender": [
+      21.991499482154847,
+      18.37967980194092,
+      0.44999998807907104
+    ],
+    "triangles": 6574
+  },
+  "portail": {
+    "file": "portail_17.glb",
+    "dimensions_blender_m": [
+      4.019998550415039,
+      0.21000003814697266,
+      2.040000021457672
+    ],
+    "source_translation_blender": [
+      19.199999809265137,
+      2.115000009536743,
+      0.18000000715255737
+    ],
+    "triangles": 344
+  }
+}

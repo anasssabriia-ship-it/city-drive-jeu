@@ -1,0 +1,2 @@
+maillage /Game/Casa/ReperesTraites/SM_sys_median_corps.SM_sys_median_corps ; acteurs existants 0
+posés 1, sautés (editions.json) 0, id reperes_traites/sys_median_corps.glb@12.7,0.0,703.7, transform <Struct 'Vector' (0x000001631391F0E0) {x: 1271.368000, y: 70367.908000, z: 0.000000}>

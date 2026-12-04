@@ -1,0 +1,43 @@
+{
+  "model": "vespucci_beach_cafe",
+  "dimensions_metres": [
+    38,
+    7.2,
+    3.6
+  ],
+  "views": [
+    "front",
+    "side/rear",
+    "aerial"
+  ],
+  "description": "Café reconstruit en volume depuis la planche fournie. Stores bleus, sept baies ouvertes, vitrines transparentes, cuisine, enseigne et menu en relief. Détails et profondeur intérieure estimés. Hauteur parapet 3,6 m, équipements de toiture au-dessus.",
+  "vertices": 73784,
+  "triangles": 112840,
+  "geometry_groups": [
+    "Base",
+    "Paving_joints",
+    "Floor",
+    "Walls",
+    "Service_door",
+    "Roof",
+    "Roof_details",
+    "Fascia",
+    "Enseignes",
+    "Vents",
+    "Counters",
+    "Display_cases",
+    "Glass",
+    "Interior_props",
+    "Awnings",
+    "Awning_frame",
+    "Lights",
+    "Kitchen",
+    "Appliances",
+    "Posts",
+    "Menu",
+    "Roof_equipment",
+    "Rear_details"
+  ],
+  "ray_checks": [],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

@@ -1,0 +1,59 @@
+﻿{
+	"devices": [
+		{
+			"deviceName": "ANASS",
+			"instance": "4ADFFD044981AE0CF00CAD8293011DCF",
+			"instanceName": "ANASS-19124",
+			"platform": "WindowsEditor",
+			"oSVersion": "Windows 11 (24H2) [10.0.26100.9711] ",
+			"model": "Default",
+			"gPU": "NVIDIA GeForce RTX 3070",
+			"cPUModel": "Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz",
+			"rAMInGB": 32,
+			"renderMode": "SM6",
+			"rHI": "",
+			"appInstanceLog": ""
+		}
+	],
+	"reportCreatedOn": "2026.11.12-22.33.30",
+	"succeeded": 2,
+	"succeededWithWarnings": 0,
+	"failed": 0,
+	"notRun": 0,
+	"inProcess": 0,
+	"totalDuration": 0.0094705000519752502,
+	"comparisonExported": false,
+	"comparisonExportDirectory": "",
+	"tests": [
+		{
+			"testDisplayName": "LectureBornee",
+			"fullTestPath": "Casa.Donnees.LectureBornee",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"4ADFFD044981AE0CF00CAD8293011DCF"
+			],
+			"duration": 0.0011746995151042938,
+			"dateTime": "2026.11.12-22.33.30",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		},
+		{
+			"testDisplayName": "RecompenseUnique",
+			"fullTestPath": "Casa.Livraison.RecompenseUnique",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"4ADFFD044981AE0CF00CAD8293011DCF"
+			],
+			"duration": 0.0082958005368709564,
+			"dateTime": "2026.11.12-22.33.30",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		}
+	]
+}

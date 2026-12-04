@@ -1,0 +1,65 @@
+{
+  "diesel": {
+    "layers": [
+      {
+        "url": "assets/audio/engines/diesel_0.wav",
+        "rpm": 990,
+        "sourceStart": 6.0,
+        "sourceDuration": 5.0
+      },
+      {
+        "url": "assets/audio/engines/diesel_1.wav",
+        "rpm": 3000,
+        "sourceStart": 5.0,
+        "sourceDuration": 2.0
+      }
+    ],
+    "title": "LaSonotheque.org (CC0, Joseph SARDIN)",
+    "sources": [
+      "assets/audio/sonotheque/0967_diesel_kia_carnival_2_9.mp3",
+      "assets/audio/sonotheque/1147_diesel_camionnette_grandes_accelerations.mp3"
+    ]
+  },
+  "essence": {
+    "layers": [
+      {
+        "url": "assets/audio/engines/essence_0.wav",
+        "rpm": 850,
+        "sourceStart": 21.0,
+        "sourceDuration": 6.0
+      },
+      {
+        "url": "assets/audio/engines/essence_1.wav",
+        "rpm": 2300,
+        "sourceStart": 18.0,
+        "sourceDuration": 6.0
+      }
+    ],
+    "title": "LaSonotheque.org (CC0, Joseph SARDIN)",
+    "sources": [
+      "assets/audio/sonotheque/0187_normale_arrivee_ralenti_depart_saxo.mp3",
+      "assets/audio/sonotheque/1286_normale_sur_route_107.mp3"
+    ]
+  },
+  "sport": {
+    "layers": [
+      {
+        "url": "assets/audio/engines/sport_0.wav",
+        "rpm": 1000,
+        "sourceStart": 14.0,
+        "sourceDuration": 5.5
+      },
+      {
+        "url": "assets/audio/engines/sport_1.wav",
+        "rpm": 3800,
+        "sourceStart": 1.45,
+        "sourceDuration": 0.9
+      }
+    ],
+    "title": "LaSonotheque.org (CC0, Joseph SARDIN)",
+    "sources": [
+      "assets/audio/sonotheque/0534_sport_moteur_ac_cobra_427.mp3",
+      "assets/audio/sonotheque/0600_sport_acceleration_aston_martin.mp3"
+    ]
+  }
+}

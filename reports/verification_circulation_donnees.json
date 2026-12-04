@@ -1,0 +1,17 @@
+{
+  "instances.bin": {
+    "identique": true,
+    "taille": 135480959
+  },
+  "routes.bin": {
+    "identique": true,
+    "taille": 7018876
+  },
+  "sol.bin": {
+    "identique": true,
+    "taille": 10504
+  },
+  "lumiere.ini": {
+    "parametres_identiques": true
+  }
+}

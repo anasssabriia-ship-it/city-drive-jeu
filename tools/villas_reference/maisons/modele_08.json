@@ -1,0 +1,34 @@
+{
+  "id": 8,
+  "palette": "Sable",
+  "architecture": "Pergola_de_jardin",
+  "source_catalogue_model": 8,
+  "maison": {
+    "file": "maison_08.glb",
+    "dimensions_blender_m": [
+      22.889709195137026,
+      21.712599687576294,
+      8.199999630451202
+    ],
+    "source_translation_blender": [
+      16.643864411830904,
+      17.717699809074404,
+      0.44999998807907104
+    ],
+    "triangles": 3498
+  },
+  "portail": {
+    "file": "portail_08.glb",
+    "dimensions_blender_m": [
+      4.019998550415039,
+      0.21000003814697266,
+      2.040000021457672
+    ],
+    "source_translation_blender": [
+      19.199999809265137,
+      2.115000009536743,
+      0.18000000715255737
+    ],
+    "triangles": 180
+  }
+}

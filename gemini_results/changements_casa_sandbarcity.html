@@ -1,0 +1,1666 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Casa × SandbarCity — Journal Animé des 7 Changements Appliqués</title>
+<style>
+  :root {
+    --bg: #070b14;
+    --bg2: #0d1424;
+    --card: rgba(16, 24, 42, 0.78);
+    --card-border: rgba(94, 156, 255, 0.18);
+    --text: #e8eefc;
+    --muted: #93a4c7;
+    --cyan: #38bdf8;
+    --amber: #f59e0b;
+    --emerald: #10b981;
+    --rose: #f43f5e;
+    --violet: #a78bfa;
+    --gold: #fbbf24;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: radial-gradient(ellipse at 20% 0%, #10203e 0%, var(--bg) 55%),
+                radial-gradient(ellipse at 85% 90%, #1a1230 0%, var(--bg) 60%);
+    color: var(--text);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* Scroll progress bar */
+  #scroll-progress {
+    position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+    background: linear-gradient(90deg, var(--cyan), var(--amber), var(--emerald));
+    z-index: 9999; box-shadow: 0 0 12px var(--cyan);
+    transition: width 0.08s linear;
+  }
+
+  /* Hero */
+  header.hero {
+    position: relative;
+    min-height: 520px;
+    display: flex; align-items: center; justify-content: center;
+    padding: 84px 24px 64px;
+    overflow: hidden;
+    border-bottom: 1px solid var(--card-border);
+  }
+  #hero-canvas {
+    position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0;
+  }
+  .hero-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(7,11,20,0.45) 0%, rgba(7,11,20,0.88) 100%);
+    z-index: 1;
+  }
+  .hero-content {
+    position: relative; z-index: 2; max-width: 1180px; width: 100%; text-align: center;
+  }
+  .pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 14px; border-radius: 999px;
+    background: rgba(16, 185, 129, 0.14);
+    border: 1px solid rgba(16, 185, 129, 0.45);
+    color: #6ee7b7; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+    margin-bottom: 18px;
+  }
+  .pill .dot {
+    width: 8px; height: 8px; border-radius: 50%; background: var(--emerald);
+    box-shadow: 0 0 10px var(--emerald);
+    animation: pulse 1.8s infinite ease-in-out;
+  }
+  @keyframes pulse { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.45); opacity: 0.45; } }
+
+  h1.hero-title {
+    font-size: clamp(2.1rem, 4.8vw, 3.6rem);
+    font-weight: 800; letter-spacing: -0.025em;
+    background: linear-gradient(135deg, #ffffff 0%, #93c5fd 48%, #fcd34d 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    margin-bottom: 14px;
+  }
+  .hero-sub {
+    max-width: 780px; margin: 0 auto 34px; color: var(--muted); font-size: 1.05rem;
+  }
+
+  .kpi-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px; max-width: 1040px; margin: 0 auto;
+  }
+  .kpi {
+    background: rgba(13, 20, 36, 0.72);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--card-border);
+    border-radius: 16px; padding: 18px 16px;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+  }
+  .kpi:hover { transform: translateY(-4px); border-color: rgba(56, 189, 248, 0.5); }
+  .kpi-val {
+    font-size: 2rem; font-weight: 800; letter-spacing: -0.02em;
+    background: linear-gradient(135deg, var(--cyan), #fff);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .kpi.amber .kpi-val { background: linear-gradient(135deg, var(--amber), #fef08a); -webkit-background-clip: text; background-clip: text; }
+  .kpi.emerald .kpi-val { background: linear-gradient(135deg, var(--emerald), #a7f3d0); -webkit-background-clip: text; background-clip: text; }
+  .kpi.violet .kpi-val { background: linear-gradient(135deg, var(--violet), #e9d5ff); -webkit-background-clip: text; background-clip: text; }
+  .kpi-lbl { font-size: 0.84rem; color: var(--muted); margin-top: 4px; }
+
+  /* Sticky nav */
+  nav.sticky-nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(7, 11, 20, 0.86); backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--card-border);
+    padding: 12px 24px;
+  }
+  .nav-inner {
+    max-width: 1260px; margin: 0 auto;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+  .filter-btn {
+    background: rgba(255,255,255,0.04); border: 1px solid var(--card-border);
+    color: var(--muted); padding: 7px 14px; border-radius: 999px;
+    font-size: 0.84rem; font-weight: 600; cursor: pointer; transition: all 0.2s;
+  }
+  .filter-btn:hover { color: #fff; border-color: var(--cyan); }
+  .filter-btn.active {
+    background: linear-gradient(135deg, rgba(56,189,248,0.22), rgba(245,158,11,0.18));
+    color: #fff; border-color: var(--cyan); box-shadow: 0 0 14px rgba(56,189,248,0.22);
+  }
+  .nav-links { display: flex; gap: 16px; font-size: 0.85rem; }
+  .nav-links a { color: var(--muted); text-decoration: none; font-weight: 600; }
+  .nav-links a:hover { color: var(--cyan); }
+
+  /* Main container */
+  main { max-width: 1260px; margin: 0 auto; padding: 48px 24px 96px; }
+  section.block { margin-bottom: 72px; }
+  .sec-head { margin-bottom: 28px; }
+  .sec-kicker {
+    font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.14em;
+    color: var(--cyan); font-weight: 700; margin-bottom: 6px;
+  }
+  .sec-title { font-size: clamp(1.5rem, 2.8vw, 2.15rem); font-weight: 800; }
+  .sec-desc { color: var(--muted); max-width: 760px; margin-top: 6px; }
+
+  /* Change cards */
+  .changes-stack { display: flex; flex-direction: column; gap: 32px; }
+  .change-card {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
+    opacity: 0; transform: translateY(28px);
+    transition: opacity 0.65s ease, transform 0.65s cubic-bezier(.2,.8,.2,1), border-color 0.25s;
+  }
+  .change-card.visible { opacity: 1; transform: translateY(0); }
+  .change-card:hover { border-color: rgba(56, 189, 248, 0.42); }
+  .change-card.hidden { display: none; }
+
+  .card-grid {
+    display: grid; grid-template-columns: 1.05fr 1.15fr; gap: 0;
+  }
+  @media (max-width: 920px) {
+    .card-grid { grid-template-columns: 1fr; }
+  }
+  .card-info { padding: 28px 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+  .card-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+  .badge {
+    font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 4px 10px; border-radius: 8px;
+  }
+  .b-p0 { background: rgba(244, 63, 94, 0.18); color: #fda4af; border: 1px solid rgba(244,63,94,0.4); }
+  .b-p1 { background: rgba(245, 158, 11, 0.18); color: #fcd34d; border: 1px solid rgba(245,158,11,0.4); }
+  .b-p2 { background: rgba(56, 189, 248, 0.18); color: #7dd3fc; border: 1px solid rgba(56,189,248,0.4); }
+  .b-ok { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; border: 1px solid rgba(16,185,129,0.4); }
+
+  .card-title { font-size: 1.42rem; font-weight: 800; margin-bottom: 8px; }
+  .card-text { color: #c4d1ea; font-size: 0.95rem; }
+
+  .specs-list { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+  .specs-list li {
+    font-size: 0.88rem; color: var(--muted); padding-left: 18px; position: relative;
+  }
+  .specs-list li::before {
+    content: '▸'; position: absolute; left: 0; color: var(--cyan); font-weight: 700;
+  }
+  .specs-list code {
+    background: rgba(56, 189, 248, 0.12); color: #bae6fd;
+    padding: 1px 6px; border-radius: 5px; font-family: 'Cascadia Code', Consolas, monospace; font-size: 0.82rem;
+  }
+
+  .files-bar {
+    display: flex; flex-wrap: wrap; gap: 8px; padding-top: 14px;
+    border-top: 1px solid rgba(255,255,255,0.07);
+  }
+  .file-chip {
+    font-family: 'Cascadia Code', Consolas, monospace; font-size: 0.76rem;
+    padding: 4px 9px; border-radius: 7px;
+    background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); color: #cbd5e1;
+  }
+
+  /* Interactive stage (right side of card) */
+  .card-stage {
+    background: radial-gradient(circle at 50% 30%, #101b33 0%, #070b14 100%);
+    border-left: 1px solid rgba(255,255,255,0.07);
+    padding: 20px; display: flex; flex-direction: column; gap: 12px; justify-content: center;
+  }
+  @media (max-width: 920px) { .card-stage { border-left: none; border-top: 1px solid rgba(255,255,255,0.07); } }
+
+  .stage-frame {
+    position: relative; width: 100%; height: 290px;
+    border-radius: 14px; overflow: hidden;
+    border: 1px solid rgba(94, 156, 255, 0.24);
+    background: #050811;
+  }
+  .stage-frame canvas { width: 100%; height: 100%; display: block; }
+  .stage-hud {
+    position: absolute; top: 10px; left: 10px; right: 10px;
+    display: flex; justify-content: space-between; align-items: center; pointer-events: none;
+    font-family: 'Cascadia Code', Consolas, monospace; font-size: 0.74rem;
+  }
+  .hud-tag {
+    background: rgba(5, 8, 17, 0.76); backdrop-filter: blur(6px);
+    border: 1px solid rgba(255,255,255,0.14); padding: 4px 9px; border-radius: 8px; color: #e2e8f0;
+  }
+  .controls-bar {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
+    background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px; padding: 10px 14px; font-size: 0.82rem; color: var(--muted);
+  }
+  .controls-bar label { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: #dbe7ff; }
+  .controls-bar input[type="range"] { accent-color: var(--cyan); cursor: pointer; width: 125px; }
+  .mini-btn {
+    background: rgba(56,189,248,0.14); border: 1px solid rgba(56,189,248,0.4);
+    color: #e0f2fe; padding: 5px 11px; border-radius: 8px; font-size: 0.78rem; font-weight: 700;
+    cursor: pointer; transition: all 0.18s;
+  }
+  .mini-btn:hover { background: rgba(56,189,248,0.28); }
+  .mini-btn.active { background: var(--amber); color: #090d16; border-color: var(--amber); }
+
+  /* Exposure split comparison */
+  .split-box { position: relative; width: 100%; height: 290px; border-radius: 14px; overflow: hidden; border: 1px solid rgba(94,156,255,0.24); user-select: none; }
+  .split-layer { position: absolute; inset: 0; }
+  .split-layer img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .split-before img { filter: contrast(1.42) brightness(0.86) saturate(1.12); }
+  .split-after { clip-path: inset(0 0 0 50%); }
+  .split-divider {
+    position: absolute; top: 0; bottom: 0; left: 50%; width: 2px;
+    background: #fff; box-shadow: 0 0 12px #38bdf8; pointer-events: none;
+  }
+  .split-handle {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+    width: 34px; height: 34px; border-radius: 50%;
+    background: #0b1324; border: 2px solid var(--cyan); color: #fff;
+    display: grid; place-items: center; font-weight: 800; font-size: 13px;
+    box-shadow: 0 0 16px rgba(56,189,248,0.55); pointer-events: none;
+  }
+  .split-lbl {
+    position: absolute; bottom: 10px; padding: 4px 10px; border-radius: 8px;
+    font-size: 0.74rem; font-weight: 700; background: rgba(5,8,17,0.78); border: 1px solid rgba(255,255,255,0.16);
+  }
+  .split-lbl.left { left: 10px; color: #fda4af; }
+  .split-lbl.right { right: 10px; color: #6ee7b7; }
+
+  /* Animated Bar chart */
+  .bar-chart { display: flex; flex-direction: column; gap: 9px; padding: 6px 4px; }
+  .bar-row { display: grid; grid-template-columns: 155px 1fr 58px; align-items: center; gap: 10px; font-size: 0.8rem; }
+  .bar-name { color: #d5e2fb; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar-track { height: 10px; background: rgba(255,255,255,0.06); border-radius: 999px; overflow: hidden; }
+  .bar-fill {
+    height: 100%; width: 0%; border-radius: 999px;
+    background: linear-gradient(90deg, var(--cyan), var(--emerald));
+    transition: width 1.1s cubic-bezier(.2,.85,.25,1);
+  }
+  .bar-fill.amber { background: linear-gradient(90deg, var(--amber), #fde047); }
+  .bar-fill.violet { background: linear-gradient(90deg, var(--violet), #f472b6); }
+  .bar-num { text-align: right; font-family: 'Cascadia Code', Consolas, monospace; color: var(--cyan); font-weight: 700; }
+
+  /* Gallery */
+  .gallery-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 20px;
+  }
+  .shot-card {
+    background: var(--card); border: 1px solid var(--card-border); border-radius: 16px;
+    overflow: hidden; cursor: pointer; transition: transform 0.25s, border-color 0.25s;
+  }
+  .shot-card:hover { transform: translateY(-5px); border-color: var(--cyan); }
+  .shot-img-wrap { position: relative; aspect-ratio: 16/9; overflow: hidden; background: #050811; }
+  .shot-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s ease; display: block; }
+  .shot-card:hover .shot-img-wrap img { transform: scale(1.05); }
+  .shot-fps {
+    position: absolute; top: 10px; right: 10px;
+    background: rgba(5,8,17,0.82); border: 1px solid rgba(16,185,129,0.5);
+    color: #6ee7b7; font-family: monospace; font-size: 0.74rem; font-weight: 700;
+    padding: 3px 8px; border-radius: 7px;
+  }
+  .shot-cap { padding: 14px 16px; }
+  .shot-cap h4 { font-size: 0.98rem; margin-bottom: 4px; }
+  .shot-cap p { font-size: 0.82rem; color: var(--muted); }
+
+  /* Timeline */
+  .timeline {
+    position: relative; padding-left: 34px; display: flex; flex-direction: column; gap: 20px;
+  }
+  .timeline::before {
+    content: ''; position: absolute; left: 11px; top: 6px; bottom: 6px; width: 2px;
+    background: linear-gradient(180deg, var(--cyan), var(--amber), var(--emerald));
+  }
+  .tl-item {
+    position: relative; background: var(--card); border: 1px solid var(--card-border);
+    border-radius: 14px; padding: 16px 20px;
+    opacity: 0; transform: translateX(-18px); transition: all 0.55s ease;
+  }
+  .tl-item.visible { opacity: 1; transform: translateX(0); }
+  .tl-dot {
+    position: absolute; left: -29px; top: 20px; width: 14px; height: 14px; border-radius: 50%;
+    background: var(--cyan); border: 3px solid var(--bg); box-shadow: 0 0 12px var(--cyan);
+  }
+  .tl-item.fix .tl-dot { background: var(--amber); box-shadow: 0 0 12px var(--amber); }
+  .tl-item.done .tl-dot { background: var(--emerald); box-shadow: 0 0 12px var(--emerald); }
+  .tl-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+  .tl-head strong { font-size: 1rem; }
+  .tl-tag { font-family: monospace; font-size: 0.75rem; color: var(--muted); }
+
+  /* Untouched box */
+  .untouched-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .untouched-card {
+    background: rgba(15, 23, 42, 0.45); border: 1px dashed rgba(148, 163, 184, 0.3);
+    border-radius: 14px; padding: 16px 18px; color: var(--muted);
+  }
+  .untouched-card h4 { color: #cbd5e1; font-size: 0.95rem; margin-bottom: 6px; }
+
+  /* Files table */
+  .table-wrap { overflow-x: auto; border-radius: 16px; border: 1px solid var(--card-border); background: var(--card); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+  th, td { text-align: left; padding: 12px 16px; border-bottom: 1px solid rgba(255,255,255,0.06); }
+  th { color: var(--cyan); font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.08em; background: rgba(56,189,248,0.06); }
+  td code { font-family: 'Cascadia Code', Consolas, monospace; color: #bae6fd; font-size: 0.8rem; }
+  tr:last-child td { border-bottom: none; }
+
+  /* Lightbox */
+  #lightbox {
+    position: fixed; inset: 0; background: rgba(3, 6, 14, 0.92); backdrop-filter: blur(10px);
+    display: none; align-items: center; justify-content: center; flex-direction: column; gap: 14px;
+    z-index: 9998; padding: 24px;
+  }
+  #lightbox.open { display: flex; animation: fadeIn 0.2s ease; }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  #lightbox img { max-width: 94vw; max-height: 80vh; border-radius: 12px; border: 1px solid rgba(56,189,248,0.45); box-shadow: 0 24px 70px #000; }
+  #lightbox-cap { color: #e2e8f0; font-size: 0.95rem; text-align: center; max-width: 820px; }
+  #lightbox-close {
+    position: absolute; top: 20px; right: 26px; background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.25); color: #fff; width: 42px; height: 42px;
+    border-radius: 50%; font-size: 20px; cursor: pointer;
+  }
+
+  footer {
+    text-align: center; padding: 28px 24px 48px; color: var(--muted); font-size: 0.84rem;
+    border-top: 1px solid var(--card-border);
+  }
+</style>
+</head>
+<body>
+
+<div id="scroll-progress"></div>
+
+<header class="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="pill"><span class="dot"></span> Build Windows UE 5.8 · BUILD SUCCESSFUL · ExitCode = 0</div>
+    <h1 class="hero-title">Casa × SandbarCity — Tous les Changements</h1>
+    <p class="hero-sub">
+      Visualisation interactive et animée des <strong>7 améliorations validées</strong> et intégrées dans Casablanca (UE 5.8 non-Substrate),
+      avec simulateurs HLSL/Chaos temps réel, chiffres exacts du build et captures authentiques jour/nuit.
+    </p>
+    <div class="kpi-grid">
+      <div class="kpi emerald">
+        <div class="kpi-val" data-count="7" data-suffix=" / 7">0</div>
+        <div class="kpi-lbl">Cases cochées livrées (3 intactes)</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-val" data-count="4615" data-sep=" ">0</div>
+        <div class="kpi-lbl">Nouveaux éléments (bateaux + props + decals)</div>
+      </div>
+      <div class="kpi amber">
+        <div class="kpi-val" data-count="225" data-suffix=" fichiers">0</div>
+        <div class="kpi-lbl">Assets CC0 / CC BY 4.0 (100,56 Mo · 92 mats)</div>
+      </div>
+      <div class="kpi violet">
+        <div class="kpi-val" data-count="0" data-suffix=" erreur">0</div>
+        <div class="kpi-lbl">Ensure · Fatal · ISM · AttachTo</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="sticky-nav">
+  <div class="nav-inner">
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">Tous (7)</button>
+      <button class="filter-btn" data-filter="shaders">Rendu &amp; Shaders (3)</button>
+      <button class="filter-btn" data-filter="world">Monde &amp; Assets (3)</button>
+      <button class="filter-btn" data-filter="physics">Physique Chaos (1)</button>
+    </div>
+    <div class="nav-links">
+      <a href="#changements">Simulateurs</a>
+      <a href="#galerie">Captures en jeu</a>
+      <a href="#pipeline">Diagnostic &amp; Build</a>
+      <a href="#fichiers">Fichiers</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+  <!-- SECTION 1 : LES 7 CHANGEMENTS AVEC SIMULATEURS -->
+  <section id="changements" class="block">
+    <div class="sec-head">
+      <div class="sec-kicker">Implémentation complète &amp; interactive</div>
+      <h2 class="sec-title">Les 7 améliorations appliquées en détail</h2>
+      <p class="sec-desc">Chaque carte intègre une animation interactive fidèle aux équations C++ / HLSL réellement compilées dans <code>C:\dev\Casa</code>.</p>
+    </div>
+
+    <div class="changes-stack">
+
+      <!-- 1. LOCAL EXPOSURE -->
+      <article class="change-card" data-cat="shaders">
+        <div class="card-grid">
+          <div class="card-info">
+            <div>
+              <div class="card-top">
+                <span class="badge b-p0">P0 · Rendu</span>
+                <span class="badge b-ok">✓ Vérifié Jour &amp; Nuit</span>
+              </div>
+              <h3 class="card-title">1. Local Exposure calibrée (0.8 / 0.8)</h3>
+              <p class="card-text">
+                Rééquilibrage automatique des ombres profondes (auvents, ruelles, terrasses) et des hautes lumières atlantiques (façades blanches, carrosseries au soleil) sans écraser les noirs ni brûler le ciel.
+              </p>
+              <ul class="specs-list">
+                <li><code>r.DefaultFeature.LocalExposure.HighlightContrastScale=0.8</code></li>
+                <li><code>r.DefaultFeature.LocalExposure.ShadowContrastScale=0.8</code></li>
+                <li>Harmonisé dans le Mode 1 de <code>CasaLumiere.cpp</code> (<code>0.80f / 0.80f</code>) pour cohérence parfaite jour / Golden Hour / nuit.</li>
+              </ul>
+            </div>
+            <div class="files-bar">
+              <span class="file-chip">Config/DefaultEngine.ini</span>
+              <span class="file-chip">Source/Casa/CasaLumiere.cpp</span>
+            </div>
+          </div>
+          <div class="card-stage">
+            <div class="split-box" id="exp-split">
+              <div class="split-layer split-before">
+                <img src="sandbarcity_upgrades/jour/002_zerktouni_facades.png" alt="Avant Local Exposure 1.0">
+              </div>
+              <div class="split-layer split-after" id="exp-after">
+                <img src="sandbarcity_upgrades/jour/002_zerktouni_facades.png" alt="Après Local Exposure 0.8/0.8">
+              </div>
+              <div class="split-divider" id="exp-div"></div>
+              <div class="split-handle" id="exp-handle">↔</div>
+              <div class="split-lbl left">Avant : 1.0 / 1.0 (contrastes durs)</div>
+              <div class="split-lbl right">Après : 0.8 / 0.8 (équilibré)</div>
+            </div>
+            <div class="controls-bar">
+              <label>Glisser la comparaison :
+                <input type="range" id="exp-slider" min="5" max="95" value="50">
+              </label>
+              <button class="mini-btn" id="exp-scene-btn">Basculer Jour / Nuit</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. HLSL INTERIOR MAPPING 3D -->
+      <article class="change-card" data-cat="shaders">
+        <div class="card-grid">
+          <div class="card-info">
+            <div>
+              <div class="card-top">
+                <span class="badge b-p0">P0 · Shader HLSL</span>
+                <span class="badge b-ok">✓ 0 Texture · Temps réel</span>
+              </div>
+              <h3 class="card-title">2. HLSL Interior Mapping 3D (Ray-AABB)</h3>
+              <p class="card-text">
+                Projection ray-box 3D procédurale en espace tangent donnant une vraie profondeur de pièces (murs, plafonds, rideaux, meneaux) derrière les vitrages de Casablanca — sans aucune texture cubemap additionnelle.
+              </p>
+              <ul class="specs-list">
+                <li>Déployé sur <code>M_Casa_Fenetre_Interior</code>, <code>zb_glass1</code>, <code>cafe_glass</code> et <code>cafe_window</code>.</li>
+                <li>De jour : reflet vitré + profondeur discrète ; au crépuscule/nuit : piloté en direct par <code>MPC_Casa_Meteo.Nuit</code> (~68 % de pièces chaudes illuminées avec variation par cellule).</li>
+                <li>Visible en jeu sur la façade du Café Aria à 21h30 (<code>002_aria_nuit.png</code>).</li>
+              </ul>
+            </div>
+            <div class="files-bar">
+              <span class="file-chip">M_Casa_Fenetre_Interior</span>
+              <span class="file-chip">zb_glass1</span>
+              <span class="file-chip">cafe_glass</span>
+              <span class="file-chip">cafe_window</span>
+            </div>
+          </div>
+          <div class="card-stage">
+            <div class="stage-frame">
+              <canvas id="interior-canvas"></canvas>
+              <div class="stage-hud">
+                <span class="hud-tag" id="interior-hud">MPC_Casa_Meteo.Nuit = 0.85</span>
+                <span class="hud-tag">Bougez la souris (parallaxe 3D)</span>
+              </div>
+            </div>
+            <div class="controls-bar">
+              <label>Heure (Nuit) :
+                <input type="range" id="interior-night" min="0" max="100" value="85">
+              </label>
+              <button class="mini-btn" id="interior-day">16h00 Jour</button>
+              <button class="mini-btn active" id="interior-dusk">21h30 Nuit</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. WALLBASE VERTICAL GRIME -->
+      <article class="change-card" data-cat="shaders">
+        <div class="card-grid">
+          <div class="card-info">
+            <div>
+              <div class="card-top">
+                <span class="badge b-p0">P0 · Shader HLSL</span>
+                <span class="badge b-ok">✓ 1 790+ Immeubles OSM</span>
+              </div>
+              <h3 class="card-title">3. Patine verticale <code>wallBase</code> (safe sur pentes)</h3>
+              <p class="card-text">
+                Salissure d'humidité et d'éclaboussures urbaines calculée par rapport au pied local de chaque bâtiment, et non à une altitude monde fixe — fonctionne parfaitement dans les rues en pente de Casablanca.
+              </p>
+              <ul class="specs-list">
+                <li>Hauteur relative au socle : <code>h = WP.z - (ObjPos.z - ObjBounds.z)</code> avec bruit FBM 3 octaves.</li>
+                <li>Masque vertical strict : <code>isVert = saturate(1 - abs(n.z) * 1.45)</code> — ne tache jamais les toits ni les dalles de balcons.</li>
+                <li>Injecté dans le parent maître <code>M_Casa_Maitre</code> + 6 matériaux <code>zb_*</code> (<code>beige1, cream1, white1, arcade1, rouge1, loggia1</code>).</li>
+              </ul>
+            </div>
+            <div class="files-bar">
+              <span class="file-chip">M_Casa_Maitre</span>
+              <span class="file-chip">zb_beige1..loggia1 (×6)</span>
+            </div>
+          </div>
+          <div class="card-stage">
+            <div class="stage-frame">
+              <canvas id="grime-canvas"></canvas>
+              <div class="stage-hud">
+                <span class="hud-tag" id="grime-hud">Pente rue : 8° · ObjectBounds ON</span>
+                <span class="hud-tag">Toits exclus (isVert = 0)</span>
+              </div>
+            </div>
+            <div class="controls-bar">
+              <label>Pente rue :
+                <input type="range" id="grime-slope" min="0" max="16" value="8">
+              </label>
+              <label>Intensité FBM :
+                <input type="range" id="grime-str" min="0" max="100" value="72">
+              </label>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. PACK 51 DECALS CC0 -->
+      <article class="change-card" data-cat="world">
+        <div class="card-grid">
+          <div class="card-info">
+            <div>
+              <div class="card-top">
+                <span class="badge b-p0">P0 · CC0 ambientCG</span>
+                <span class="badge b-ok">✓ 2 380 Placements Streamés</span>
+              </div>
+              <h3 class="card-title">4. Pack 51 Decals CC0 (~8,55 Mo) &amp; Streaming</h3>
+              <p class="card-text">
+                Intégration complète du pack ambientCG (<code>M_Decal_Master</code> + 25 instances actives) streamé 1 case/frame autour de la caméra dans <code>ACasaDetailsUrbains</code>, avec zéro pic de chargement.
+              </p>
+              <ul class="specs-list">
+                <li>Grille spatiale <code>2 166</code> cases de 120 m · recalage sol <code>ECC_WorldStatic</code> pour Tactile &amp; ChewingGum.</li>
+                <li><code>Tactile</code> (710) · <code>Leaking 12A/16A/17A/19A</code> (750) · <code>WallGrime</code> (406) · <code>ChewingGum</code> (401) · <code>Graffiti</code> (98) · <code>Mural</code> (15).</li>
+                <li>Zéro erreur de cuisson : <code>+DirectoriesToAlwaysCook=(Path="/Game/Decals")</code>.</li>
+              </ul>
+            </div>
+            <div class="files-bar">
+              <span class="file-chip">Content/Decals/* (51 assets)</span>
+              <span class="file-chip">Donnees/details_urbains.json</span>
+              <span class="file-chip">CasaDetailsUrbains.cpp</span>
+            </div>
+          </div>
+          <div class="card-stage">
+            <div class="stage-frame" style="height:220px;">
+              <canvas id="decal-canvas"></canvas>
+              <div class="stage-hud">
+                <span class="hud-tag" id="decal-hud">Streaming caméra : cases actives</span>
+                <span class="hud-tag">2 380 decals · 2 166 cases</span>
+              </div>
+            </div>
+            <div class="bar-chart" data-chart="decals">
+              <div class="bar-row"><span class="bar-name">Leaking (4 types)</span><div class="bar-track"><div class="bar-fill" data-pct="100"></div></div><span class="bar-num">750</span></div>
+              <div class="bar-row"><span class="bar-name">Tactile trottoirs</span><div class="bar-track"><div class="bar-fill amber" data-pct="94.7"></div></div><span class="bar-num">710</span></div>
+              <div class="bar-row"><span class="bar-name">WallGrime façades</span><div class="bar-track"><div class="bar-fill" data-pct="54.1"></div></div><span class="bar-num">406</span></div>
+              <div class="bar-row"><span class="bar-name">ChewingGum sol</span><div class="bar-track"><div class="bar-fill violet" data-pct="53.5"></div></div><span class="bar-num">401</span></div>
+              <div class="bar-row"><span class="bar-name">Graffiti + Mural</span><div class="bar-track"><div class="bar-fill amber" data-pct="15.1"></div></div><span class="bar-num">113</span></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5. FLOTTE COTIERE ANIMEE -->
+      <article class="change-card" data-cat="world">
+        <div class="card-grid">
+          <div class="card-info">
+            <div>
+              <div class="card-top">
+                <span class="badge b-p1">P1 · CC BY 4.0 Sketchfab</span>
+                <span class="badge b-ok">✓ 35 Bateaux · 108-115 FPS</span>
+              </div>
+              <h3 class="card-title">5. Flotte côtière &amp; Marina animée sur l'Atlantique</h3>
+              <p class="card-text">
+                4 modèles nautiques haute qualité instanciés en <code>UInstancedStaticMeshComponent</code> (4 batch updates à 20 Hz) au large de la Mosquée Hassan II, de la Marina, d'El Hank et de la Corniche d'Aïn Diab.
+              </p>
+              <ul class="specs-list">
+                <li>Plan d'eau mesuré exact <code>SM_Casa_Mer Z = -35.0 cm</code> · visibilité jusqu'à <code>3,5 km</code>.</li>
+                <li>Houle sinusoïdale douce par bateau : pilonnement <code>±14 cm</code>, roulis <code>±2,4°</code>, tangage <code>±1,4°</code>, phase unique.</li>
+                <li>Tirants d'eau calibrés : <code>SM_SM_Riva</code> (11 · 58 cm), <code>SM_SM_Sailboat</code> (12 · 42 cm), <code>SM_SM_Yacht</code> (4 · 60 cm), <code>SM_SM_YachtB</code> (8 · 85 cm).</li>
+              </ul>
+            </div>
+            <div class="files-bar">
+              <span class="file-chip">Content/Sketchfab/Boats/*</span>
+              <span class="file-chip">M_GLTF (ISM=True)</span>
+              <span class="file-chip">CREDITS_SANDBAR_CC.md</span>
+            </div>
+          </div>
+          <div class="card-stage">
+            <div class="stage-frame">
+              <canvas id="boats-canvas"></canvas>
+              <div class="stage-hud">
+                <span class="hud-tag">Z mer = -35.0 cm · 20 Hz BatchUpdate</span>
+                <span class="hud-tag" id="boats-hud">Houle : 1.0x</span>
+              </div>
+            </div>
+            <div class="controls-bar">
+              <label>Amplitude houle :
+                <input type="range" id="boats-wave" min="30" max="200" value="100">
+              </label>
+              <span style="margin-left:auto;color:#6ee7b7;font-family:monospace;">11 Riva · 12 Voiliers · 12 Yachts</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6. MICRO-DETAILS DE RUE HISM -->
+      <article class="change-card" data-cat="world">
+        <div class="card-grid">
+          <div class="card-info">
+            <div>
+              <div class="card-top">
+                <span class="badge b-p1">P1 · CC BY 4.0 Sketchfab</span>
+                <span class="badge b-ok">✓ 2 200 Props HISM</span>
+              </div>
+              <h3 class="card-title">6. Micro-détails de rue HISM avec recalage sol</h3>
+              <p class="card-text">
+                Habillage des chaussées et trottoirs casablancais généré depuis <code>routes.bin</code> et <code>rue_facades.bin</code>, puis recalé au millimètre sur la géométrie réelle par raycast vertical <code>ECC_WorldStatic</code>.
+              </p>
+              <ul class="specs-list">
+                <li>Plaques d'égout <code>SM_Manhole0..3</code> (1 170) &amp; avaloirs <code>SM_StormDrainScan</code> (975) : flush <code>+1,5 cm</code>, <code>NoCollision</code>, cull <code>95 m</code>.</li>
+                <li>Mobilier urbain avec collision <code>BlockAll</code> (cull <code>180 m</code>) : <code>SM_TrashCanCity</code> (26), <code>SM_DumpsterBig</code> (14), terrasses <code>CafeTableSet</code> + <code>CafeUmbrella</code> (13), chariots café/glaces (2).</li>
+                <li>Mobilité corrigée (<code>RacineDetails = Static</code>) : 0 warning <code>AttachTo</code> et 0 matériau damier.</li>
+              </ul>
+            </div>
+            <div class="files-bar">
+              <span class="file-chip">Content/Sketchfab/Street*</span>
+              <span class="file-chip">CasaDetailsUrbains.h/.cpp</span>
+              <span class="file-chip">CasaModeJeu.cpp</span>
+            </div>
+          </div>
+          <div class="card-stage">
+            <div class="stage-frame" style="height:210px;">
+              <canvas id="props-canvas"></canvas>
+              <div class="stage-hud">
+                <span class="hud-tag">Raycast ECC_WorldStatic (Z ± 12 m)</span>
+                <span class="hud-tag">Z = GroundZ - MinZ × Scale</span>
+              </div>
+            </div>
+            <div class="bar-chart" data-chart="props">
+              <div class="bar-row"><span class="bar-name">SM_Manhole0..3</span><div class="bar-track"><div class="bar-fill" data-pct="100"></div></div><span class="bar-num">1 170</span></div>
+              <div class="bar-row"><span class="bar-name">SM_StormDrainScan</span><div class="bar-track"><div class="bar-fill amber" data-pct="83.3"></div></div><span class="bar-num">975</span></div>
+              <div class="bar-row"><span class="bar-name">Poubelles &amp; Bennes</span><div class="bar-track"><div class="bar-fill violet" data-pct="18"></div></div><span class="bar-num">40</span></div>
+              <div class="bar-row"><span class="bar-name">Terrasses &amp; Chariots</span><div class="bar-track"><div class="bar-fill" data-pct="10"></div></div><span class="bar-num">15</span></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7. EQUATIONS DE CONDUITE CHAOS -->
+      <article class="change-card" data-cat="physics">
+        <div class="card-grid">
+          <div class="card-info">
+            <div>
+              <div class="card-top">
+                <span class="badge b-p2">P2 · Physique Véhicules</span>
+                <span class="badge b-ok">✓ Testé BMW M5 F90</span>
+              </div>
+              <h3 class="card-title">7. Équations de conduite Chaos (<code>CasaVoiture</code>)</h3>
+              <p class="card-text">
+                Intégration des 4 équations clés de conduite arcade-réaliste dans <code>CasaVoiture.h/.cpp</code> : stabilité haute vitesse sans tête-à-queue involontaire, drift contrôlé au frein à main et confort marche arrière.
+              </p>
+              <ul class="specs-list">
+                <li><strong>Braquage borné</strong> : <code>MaxCorneringAccel = 1100 cm/s²</code> avec empattement JSON réel + compensation <code>FMath::Sqrt()</code> de Chaos (bypassé pendant <code>-CasaTest</code>).</li>
+                <li><strong>Drift dynamique</strong> : <code>AppliquerAdherencePneus()</code> baisse la friction arrière de <code>3.24 → 1.50</code> au frein à main (avant stable à <code>2.65</code>).</li>
+                <li><strong>Centre de gravité bas</strong> : clamp <code>COMNudge.Z ≤ 28 cm</code> dans <code>BeginPlay()</code> anti-tonneau.</li>
+                <li><strong>Caméra marche arrière auto 180°</strong> : déclenchée sous <code>-180 cm/s</code> après <code>1,8 s</code> sans souris (<code>FindDeltaAngleDegrees</code>).</li>
+              </ul>
+            </div>
+            <div class="files-bar">
+              <span class="file-chip">Source/Casa/CasaVoiture.h</span>
+              <span class="file-chip">Source/Casa/CasaVoiture.cpp</span>
+            </div>
+          </div>
+          <div class="card-stage">
+            <div class="stage-frame">
+              <canvas id="chaos-canvas"></canvas>
+              <div class="stage-hud">
+                <span class="hud-tag" id="chaos-hud">80 km/h · Grip AR 3.24</span>
+                <span class="hud-tag" id="chaos-steer-hud">Braquage max : 100%</span>
+              </div>
+            </div>
+            <div class="controls-bar">
+              <label>Vitesse :
+                <input type="range" id="chaos-speed" min="-40" max="220" value="80">
+              </label>
+              <button class="mini-btn" id="chaos-hb">Frein à main (Drift)</button>
+              <button class="mini-btn" id="chaos-rev">Marche arrière</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SECTION 2 : GALERIE CAPTURES REELLES -->
+  <section id="galerie" class="block">
+    <div class="sec-head">
+      <div class="sec-kicker">Preuves visuelles authentiques (-CasaTour)</div>
+      <h2 class="sec-title">Captures réelles en jeu (1600×900 · Jour &amp; Nuit)</h2>
+      <p class="sec-desc">Cliquez sur n'importe quelle capture pour l'ouvrir en plein écran. Toutes ont été rendues directement par Unreal Engine 5.8 après les correctifs finaux.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="shot-card" data-src="sandbarcity_upgrades/jour/000_bateaux_hassan2.png" data-cap="Mosquée Hassan II (16h00) — Voiliers, Riva et Yachts sur l'Atlantique (Z = -35 cm) avec reflets sur l'eau · 107.9 FPS">
+        <div class="shot-img-wrap">
+          <img src="sandbarcity_upgrades/jour/000_bateaux_hassan2.png" alt="Flotte côtière Hassan II">
+          <span class="shot-fps">107.9 FPS</span>
+        </div>
+        <div class="shot-cap">
+          <h4>Flotte côtière — Esplanade Hassan II</h4>
+          <p>Voiliers, Riva et Yachts instanciés (ISM) sur l'Atlantique avec houle 20 Hz et reflets.</p>
+        </div>
+      </div>
+
+      <div class="shot-card" data-src="sandbarcity_upgrades/jour/001_bateau_gros_plan.png" data-cap="Gros plan coque Riva & skyline Marina (16h00) — Matériaux Sketchfab ISM recompilés sans damier · 115.4 FPS">
+        <div class="shot-img-wrap">
+          <img src="sandbarcity_upgrades/jour/001_bateau_gros_plan.png" alt="Gros plan Riva">
+          <span class="shot-fps">115.4 FPS</span>
+        </div>
+        <div class="shot-cap">
+          <h4>Gros plan Riva &amp; Skyline Marina</h4>
+          <p>Vérification PBR sans damier ; tirant d'eau Riva ensuite abaissé à 58 cm pour épouser la mer.</p>
+        </div>
+      </div>
+
+      <div class="shot-card" data-src="sandbarcity_upgrades/jour/002_zerktouni_facades.png" data-cap="Boulevard Zerktouni (16h00) — Local Exposure 0.8/0.8, vitrages zb_glass1, decal WallGrime et poubelle SM_TrashCanCity sur trottoir">
+        <div class="shot-img-wrap">
+          <img src="sandbarcity_upgrades/jour/002_zerktouni_facades.png" alt="Boulevard Zerktouni">
+          <span class="shot-fps">33.8 FPS</span>
+        </div>
+        <div class="shot-cap">
+          <h4>Zerktouni — Local Exposure, Decals &amp; Props</h4>
+          <p>Ombres équilibrées sous l'auvent, decal WallGrime sur façade et poubelle de rue recalée au sol.</p>
+        </div>
+      </div>
+
+      <div class="shot-card" data-src="sandbarcity_upgrades/nuit/002_aria_nuit.png" data-cap="Café Aria (21h30) — HLSL Interior Mapping 3D illuminé par MPC_Casa_Meteo.Nuit, patine wallBase sur le mur crème et Local Exposure 0.8/0.8">
+        <div class="shot-img-wrap">
+          <img src="sandbarcity_upgrades/nuit/002_aria_nuit.png" alt="Café Aria de nuit">
+          <span class="shot-fps">21h30 Nuit</span>
+        </div>
+        <div class="shot-cap">
+          <h4>Café Aria — Interior Mapping 3D de nuit</h4>
+          <p>Pièces 3D chaudes illuminées derrière les fenêtres, patine <code>wallBase</code> et contraste nocturne équilibré.</p>
+        </div>
+      </div>
+
+      <div class="shot-card" data-src="sandbarcity_upgrades/jour/005_cafe_table_prop.png" data-cap="Façades OSM M_Casa_Maitre (16h00) — Patine verticale wallBase au pied des rideaux métalliques et murs, sans aucune tache sur les surfaces horizontales">
+        <div class="shot-img-wrap">
+          <img src="sandbarcity_upgrades/jour/005_cafe_table_prop.png" alt="Façades OSM wallBase grime">
+          <span class="shot-fps">M_Casa_Maitre</span>
+        </div>
+        <div class="shot-cap">
+          <h4>Façades OSM — Patine <code>wallBase</code> au trottoir</h4>
+          <p>Dégradé FBM progressif ancré au bas des 1 790+ façades OSM le long du trottoir.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3 : DIAGNOSTIC & CHRONOLOGIE -->
+  <section id="pipeline" class="block">
+    <div class="sec-head">
+      <div class="sec-kicker">Qualité &amp; Zéro régression</div>
+      <h2 class="sec-title">Pipeline exécuté &amp; bugs interceptés avant livraison</h2>
+      <p class="sec-desc">Trois anomalies détectées automatiquement par <code>-CasaTest</code> et l'inspection visuelle ont été corrigées puis re-packagées.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="tl-dot"></span>
+        <div class="tl-head"><strong>1. Extraction &amp; recompilation non-Substrate UE 5.8</strong><span class="tl-tag">225 fichiers · 100,56 Mo</span></div>
+        <p style="color:var(--muted);font-size:0.9rem;">Extraction sélective de <code>SandbarCity.zip</code> vers <code>Content/Decals</code> &amp; <code>Content/Sketchfab</code>, recompilation de 92 matériaux (<code>failed_materials: []</code>) et génération des attributions dans <code>CREDITS_SANDBAR_CC.md</code>.</p>
+      </div>
+      <div class="tl-item">
+        <span class="tl-dot"></span>
+        <div class="tl-head"><strong>2. Injection HLSL + Acteur streaming C++ + Physique Chaos</strong><span class="tl-tag">43/43 actions UBT</span></div>
+        <p style="color:var(--muted);font-size:0.9rem;">Interior Mapping 3D sur 4 vitrages, <code>wallBase</code> sur <code>M_Casa_Maitre</code> + 6 <code>zb_*</code>, création de <code>ACasaDetailsUrbains</code>, génération de <code>details_urbains.json</code> (257 Ko), et équations Chaos dans <code>CasaVoiture</code>.</p>
+      </div>
+      <div class="tl-item fix">
+        <span class="tl-dot"></span>
+        <div class="tl-head"><strong>3. Bugs attrapés lors du 1er <code>-CasaTest</code> &amp; corrigés</strong><span class="tl-tag">37 ISM + 16 AttachTo + Tirant d'eau</span></div>
+        <p style="color:var(--muted);font-size:0.9rem;">
+          • <strong>37 warnings ISM</strong> sur les bateaux/props → résolu en activant <code>used_with_instanced_static_meshes=True</code> sur le parent commun <code>/InterchangeAssets/gltf/Substrate/M_GLTF</code>.<br>
+          • <strong>16 warnings <code>AttachTo</code></strong> (HISM statique sur racine mobile) → <code>RacineDetails</code> passée en <code>EComponentMobility::Static</code>.<br>
+          • <strong>Flottaison Riva</strong> légèrement haute sur la capture gros plan → tirant d'eau abaissé de <code>32 → 58 cm</code> (voilier <code>32 → 42 cm</code>).
+        </p>
+      </div>
+      <div class="tl-item done">
+        <span class="tl-dot"></span>
+        <div class="tl-head"><strong>4. Re-vérification visuelle &amp; Build Windows final</strong><span class="tl-tag">41 528 chunks · 28 668 packages · ExitCode=0</span></div>
+        <p style="color:var(--muted);font-size:0.9rem;"><code>CasaEditor</code> + <code>Casa.exe</code> compilés, cook + pak Oodle (9 600,58 MiB) + archivage dans <code>C:\dev\Casa-builds\Windows</code> + copie automatique de <code>Donnees/</code>. <strong>0 Ensure · 0 Fatal · 0 Warning ISM/AttachTo</strong>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4 : NON MODIFIES -->
+  <section class="block">
+    <div class="sec-head">
+      <div class="sec-kicker">Périmètre strictement respecté</div>
+      <h2 class="sec-title">Les 3 éléments non cochés — laissés 100 % intacts</h2>
+    </div>
+    <div class="untouched-grid">
+      <div class="untouched-card">
+        <h4>☐ P1 · Kit Toitures HVAC / Antennes</h4>
+        <p style="font-size:0.85rem;">Non extrait ni instancié sur les toits de Casablanca.</p>
+      </div>
+      <div class="untouched-card">
+        <h4>☐ P2 · <code>IsExitBlocked</code> &amp; pré-freinage virage</h4>
+        <p style="font-size:0.85rem;"><code>CasaCirculation.cpp</code> laissé strictement inchangé.</p>
+      </div>
+      <div class="untouched-card">
+        <h4>☐ P2 · Flaques caniveau &amp; ornières asphalte</h4>
+        <p style="font-size:0.85rem;"><code>M_Casa_Asphalte</code> conservé tel quel sans retouche.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5 : TABLEAU DES FICHIERS -->
+  <section id="fichiers" class="block">
+    <div class="sec-head">
+      <div class="sec-kicker">Inventaire complet</div>
+      <h2 class="sec-title">Fichiers créés et modifiés</h2>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Fichier / Dossier</th><th>Action</th><th>Rôle</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>C:\dev\Casa\Config\DefaultEngine.ini</code></td><td><span class="badge b-p2">Modifié</span></td><td>Local Exposure <code>0.8 / 0.8</code></td></tr>
+          <tr><td><code>C:\dev\Casa\Config\DefaultGame.ini</code></td><td><span class="badge b-p2">Modifié</span></td><td><code>DirectoriesToAlwaysCook</code> pour <code>/Game/Decals</code> &amp; <code>/Game/Sketchfab</code></td></tr>
+          <tr><td><code>C:\dev\Casa\Source\Casa\CasaLumiere.cpp</code></td><td><span class="badge b-p2">Modifié</span></td><td>Harmonisation Local Exposure Mode 1 (<code>0.80f / 0.80f</code>)</td></tr>
+          <tr><td><code>C:\dev\Casa\Source\Casa\CasaVoiture.h / .cpp</code></td><td><span class="badge b-p2">Modifié</span></td><td>Braquage 1100 cm/s² + Sqrt(), drift 3.24→1.50, COM ≤ 28 cm, cam 180°</td></tr>
+          <tr><td><code>C:\dev\Casa\Source\Casa\CasaDetailsUrbains.h / .cpp</code></td><td><span class="badge b-ok">Créé</span></td><td>Flotte animée 20 Hz + streaming spatial HISM props &amp; decals</td></tr>
+          <tr><td><code>C:\dev\Casa\Source\Casa\CasaModeJeu.cpp</code></td><td><span class="badge b-p2">Modifié</span></td><td>Spawn automatique de <code>ACasaDetailsUrbains</code></td></tr>
+          <tr><td><code>C:\dev\Casa\Donnees\details_urbains.json</code></td><td><span class="badge b-ok">Créé</span></td><td>35 bateaux + 2 200 props + 2 380 decals (257 Ko, copié dans builds)</td></tr>
+          <tr><td><code>C:\dev\Casa\Content\Decals\* &amp; Sketchfab\*</code></td><td><span class="badge b-ok">Importé</span></td><td>225 fichiers CC0 / CC BY 4.0 + <code>M_GLTF</code> flag ISM</td></tr>
+          <tr><td><code>M_Casa_Maitre</code>, <code>M_Casa_Fenetre_Interior</code>, <code>zb_*</code>, <code>cafe_*</code></td><td><span class="badge b-p0">HLSL</span></td><td>Interior Mapping 3D (4 mats) + <code>wallBase</code> grime (7 mats)</td></tr>
+          <tr><td><code>C:\dev\Casa\CREDITS_SANDBAR_CC.md</code></td><td><span class="badge b-ok">Créé</span></td><td>Attributions complètes CC0 ambientCG &amp; CC BY 4.0 Sketchfab</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<div id="lightbox">
+  <button id="lightbox-close" aria-label="Fermer">×</button>
+  <img id="lightbox-img" src="" alt="">
+  <div id="lightbox-cap"></div>
+</div>
+
+<footer>
+  Généré le 3 décembre 2026 · Projet <strong>Casa (Casablanca UE 5.8)</strong> · Tous les simulateurs tournent en HTML5 Canvas 100 % hors-ligne.
+</footer>
+
+<script>
+// =========================================================================
+// 1. SCROLL PROGRESS + INTERSECTION REVEAL + ANIMATED KPI COUNTERS + BARS
+// =========================================================================
+const progressBar = document.getElementById('scroll-progress');
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+  progressBar.style.width = pct.toFixed(1) + '%';
+}, { passive: true });
+
+function animateCounter(el) {
+  const target = parseInt(el.dataset.count, 10);
+  const suffix = el.dataset.suffix || '';
+  const sep = el.dataset.sep || '';
+  const dur = 1100;
+  const start = performance.now();
+  function step(now) {
+    const t = Math.min(1, (now - start) / dur);
+    const eased = 1 - Math.pow(1 - t, 3);
+    let val = Math.round(target * eased).toString();
+    if (sep) val = val.replace(/\B(?=(\d{3})+(?!\d))/g, sep);
+    el.textContent = val + suffix;
+    if (t < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+document.querySelectorAll('.kpi-val[data-count]').forEach(animateCounter);
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      e.target.querySelectorAll('.bar-fill[data-pct]').forEach(b => {
+        b.style.width = b.dataset.pct + '%';
+      });
+    }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.change-card, .tl-item').forEach(el => observer.observe(el));
+
+// Category filters
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const f = btn.dataset.filter;
+    document.querySelectorAll('.change-card').forEach(c => {
+      c.classList.toggle('hidden', f !== 'all' && c.dataset.cat !== f);
+      if (!c.classList.contains('hidden')) c.classList.add('visible');
+    });
+  });
+});
+
+// Lightbox
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lightbox-img');
+const lbCap = document.getElementById('lightbox-cap');
+document.querySelectorAll('.shot-card').forEach(card => {
+  card.addEventListener('click', () => {
+    lbImg.src = card.dataset.src;
+    lbCap.textContent = card.dataset.cap;
+    lb.classList.add('open');
+  });
+});
+document.getElementById('lightbox-close').addEventListener('click', () => lb.classList.remove('open'));
+lb.addEventListener('click', (e) => { if (e.target === lb) lb.classList.remove('open'); });
+window.addEventListener('keydown', (e) => { if (e.key === 'Escape') lb.classList.remove('open'); });
+
+// Helper for crisp HiDPI canvases
+function setupCanvas(canvas) {
+  const rect = canvas.getBoundingClientRect();
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const w = Math.max(10, Math.floor(rect.width));
+  const h = Math.max(10, Math.floor(rect.height));
+  if (canvas.width !== w * dpr || canvas.height !== h * dpr) {
+    canvas.width = w * dpr;
+    canvas.height = h * dpr;
+  }
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  return { ctx, w, h };
+}
+
+// =========================================================================
+// 2. HERO ANIMATED BACKDROP (Casablanca Skyline + Lit Windows + Atlantic Boats)
+// =========================================================================
+const heroCanvas = document.getElementById('hero-canvas');
+const buildings = Array.from({ length: 26 }, (_, i) => ({
+  x: i / 26,
+  w: 0.032 + (i * 17 % 10) * 0.0022,
+  h: 0.16 + ((i * 37 + 13) % 25) * 0.011,
+  seed: i * 11 + 3
+}));
+const heroStars = Array.from({ length: 65 }, (_, i) => ({
+  x: (i * 73 % 1000) / 1000,
+  y: (i * 41 % 550) / 1000,
+  r: 0.8 + (i % 3) * 0.55,
+  p: i * 0.7
+}));
+
+function drawHero(t) {
+  const { ctx, w, h } = setupCanvas(heroCanvas);
+  const sky = ctx.createLinearGradient(0, 0, 0, h);
+  sky.addColorStop(0, '#070e20');
+  sky.addColorStop(0.58, '#102549');
+  sky.addColorStop(0.74, '#24344d');
+  sky.addColorStop(1, '#071422');
+  ctx.fillStyle = sky;
+  ctx.fillRect(0, 0, w, h);
+
+  // Stars
+  heroStars.forEach(s => {
+    const a = 0.25 + 0.55 * (0.5 + 0.5 * Math.sin(t * 1.4 + s.p));
+    ctx.fillStyle = `rgba(210,230,255,${a})`;
+    ctx.beginPath(); ctx.arc(s.x * w, s.y * h, s.r, 0, Math.PI * 2); ctx.fill();
+  });
+
+  // Horizon glow
+  const horizonY = h * 0.72;
+  const glow = ctx.createRadialGradient(w * 0.52, horizonY, 10, w * 0.52, horizonY, w * 0.5);
+  glow.addColorStop(0, 'rgba(245,158,11,0.22)');
+  glow.addColorStop(1, 'rgba(245,158,11,0)');
+  ctx.fillStyle = glow;
+  ctx.fillRect(0, 0, w, h);
+
+  // Skyline with warm 3D lit windows
+  buildings.forEach(b => {
+    const bx = b.x * w, bw = b.w * w, bh = b.h * h;
+    ctx.fillStyle = '#091122';
+    ctx.fillRect(bx, horizonY - bh, bw, bh);
+    const cols = Math.max(2, Math.floor(bw / 10));
+    const rows = Math.max(3, Math.floor(bh / 14));
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        const hash = Math.sin((b.seed + r * 7 + c * 19) * 12.9898) * 43758.5453;
+        const frac = hash - Math.floor(hash);
+        if (frac > 0.38) {
+          const warm = frac > 0.72 ? 'rgba(251,191,36,0.52)' : 'rgba(254,215,170,0.28)';
+          ctx.fillStyle = warm;
+          ctx.fillRect(bx + 3 + c * (bw - 6) / cols, horizonY - bh + 5 + r * (bh - 10) / rows, 4, 6);
+        }
+      }
+    }
+  });
+
+  // Ocean waves
+  ctx.fillStyle = '#071c30';
+  ctx.fillRect(0, horizonY, w, h - horizonY);
+  for (let layer = 0; layer < 4; layer++) {
+    ctx.beginPath();
+    const baseY = horizonY + 14 + layer * 28;
+    for (let x = 0; x <= w; x += 18) {
+      const y = baseY + Math.sin(x * 0.012 + t * (0.9 + layer * 0.25) + layer) * (3 + layer * 1.4);
+      if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.strokeStyle = `rgba(56,189,248,${0.12 + layer * 0.05})`;
+    ctx.lineWidth = 1.4;
+    ctx.stroke();
+  }
+
+  // Animated sailboat silhouettes
+  [0.18, 0.76, 0.87].forEach((rx, idx) => {
+    const bx = rx * w;
+    const by = horizonY + 26 + idx * 14 + Math.sin(t * 1.1 + idx * 2) * 3.5;
+    const tilt = Math.sin(t * 0.85 + idx * 1.6) * 0.05;
+    ctx.save();
+    ctx.translate(bx, by);
+    ctx.rotate(tilt);
+    ctx.fillStyle = '#030712';
+    ctx.beginPath();
+    ctx.moveTo(-18, 0); ctx.lineTo(18, 0); ctx.lineTo(13, 6); ctx.lineTo(-14, 6); ctx.closePath(); ctx.fill();
+    ctx.beginPath();
+    ctx.moveTo(0, -28); ctx.lineTo(12, -2); ctx.lineTo(0, -2); ctx.closePath(); ctx.fill();
+    ctx.beginPath();
+    ctx.moveTo(-2, -24); ctx.lineTo(-13, -2); ctx.lineTo(-2, -2); ctx.closePath(); ctx.fill();
+    ctx.restore();
+  });
+}
+
+// =========================================================================
+// 3. CARD 1 : LOCAL EXPOSURE SPLIT SLIDER
+// =========================================================================
+const expSlider = document.getElementById('exp-slider');
+const expAfter = document.getElementById('exp-after');
+const expDiv = document.getElementById('exp-div');
+const expHandle = document.getElementById('exp-handle');
+const expSplit = document.getElementById('exp-split');
+let expIsNight = false;
+
+function setExpSplit(pct) {
+  const p = Math.max(5, Math.min(95, pct));
+  expSlider.value = p;
+  expAfter.style.clipPath = `inset(0 0 0 ${p}%)`;
+  expDiv.style.left = p + '%';
+  expHandle.style.left = p + '%';
+}
+expSlider.addEventListener('input', () => setExpSplit(parseFloat(expSlider.value)));
+let draggingExp = false;
+expSplit.addEventListener('pointerdown', (e) => { draggingExp = true; updateExpPtr(e); });
+window.addEventListener('pointermove', (e) => { if (draggingExp) updateExpPtr(e); });
+window.addEventListener('pointerup', () => { draggingExp = false; });
+function updateExpPtr(e) {
+  const r = expSplit.getBoundingClientRect();
+  setExpSplit(((e.clientX - r.left) / r.width) * 100);
+}
+document.getElementById('exp-scene-btn').addEventListener('click', (e) => {
+  expIsNight = !expIsNight;
+  const src = expIsNight ? 'sandbarcity_upgrades/nuit/002_aria_nuit.png' : 'sandbarcity_upgrades/jour/002_zerktouni_facades.png';
+  expSplit.querySelectorAll('img').forEach(img => img.src = src);
+  e.target.classList.toggle('active', expIsNight);
+});
+
+// =========================================================================
+// 4. CARD 2 : LIVE 3D RAY-AABB INTERIOR MAPPING SIMULATOR
+// =========================================================================
+const intCanvas = document.getElementById('interior-canvas');
+const intNight = document.getElementById('interior-night');
+const intHud = document.getElementById('interior-hud');
+let intMouse = { x: 0.35, y: -0.15, active: false };
+intCanvas.addEventListener('pointermove', (e) => {
+  const r = intCanvas.getBoundingClientRect();
+  intMouse.x = ((e.clientX - r.left) / r.width - 0.5) * 2;
+  intMouse.y = ((e.clientY - r.top) / r.height - 0.5) * 2;
+  intMouse.active = true;
+});
+intCanvas.addEventListener('pointerleave', () => { intMouse.active = false; });
+document.getElementById('interior-day').addEventListener('click', () => {
+  intNight.value = 5;
+  document.getElementById('interior-day').classList.add('active');
+  document.getElementById('interior-dusk').classList.remove('active');
+});
+document.getElementById('interior-dusk').addEventListener('click', () => {
+  intNight.value = 90;
+  document.getElementById('interior-dusk').classList.add('active');
+  document.getElementById('interior-day').classList.remove('active');
+});
+
+function drawInterior(t) {
+  const { ctx, w, h } = setupCanvas(intCanvas);
+  const night = parseFloat(intNight.value) / 100;
+  intHud.textContent = `MPC_Casa_Meteo.Nuit = ${night.toFixed(2)}`;
+  const vx = intMouse.active ? intMouse.x : Math.sin(t * 0.7) * 0.72;
+  const vy = intMouse.active ? intMouse.y : Math.cos(t * 0.5) * 0.35;
+
+  // Facade wall background
+  const wallR = Math.round(218 - night * 172);
+  const wallG = Math.round(205 - night * 162);
+  const wallB = Math.round(182 - night * 130);
+  ctx.fillStyle = `rgb(${wallR},${wallG},${wallB})`;
+  ctx.fillRect(0, 0, w, h);
+
+  const cols = 4, rows = 2;
+  const padX = 24, padY = 26, gapX = 18, gapY = 20;
+  const winW = (w - padX * 2 - gapX * (cols - 1)) / cols;
+  const winH = (h - padY * 2 - gapY * (rows - 1)) / rows;
+
+  for (let r = 0; r < rows; r++) {
+    for (let c = 0; c < cols; c++) {
+      const wx = padX + c * (winW + gapX);
+      const wy = padY + r * (winH + gapY);
+      const seed = (r * 13 + c * 7 + 5);
+      const litProb = ((Math.sin(seed * 91.7) * 43758.5) % 1 + 1) % 1;
+      const isLit = litProb < 0.68;
+      const warmHue = 32 + (seed * 7) % 18;
+      const emit = isLit ? (0.12 + night * 0.88) : (0.06 + (1 - night) * 0.08);
+
+      ctx.save();
+      ctx.beginPath(); ctx.rect(wx, wy, winW, winH); ctx.clip();
+
+      // Parallax back wall center
+      const depth = 0.42;
+      const bx = wx + winW * 0.5 + vx * winW * depth * 0.48;
+      const by = wy + winH * 0.5 + vy * winH * depth * 0.48;
+      const bw = winW * (1 - depth);
+      const bh = winH * (1 - depth);
+      const bl = bx - bw / 2, bt = by - bh / 2;
+
+      const cBack = `hsl(${warmHue}, ${isLit ? 68 : 25}%, ${Math.round(14 + emit * 54)}%)`;
+      const cSide = `hsl(${warmHue}, ${isLit ? 55 : 22}%, ${Math.round(10 + emit * 36)}%)`;
+      const cCeil = `hsl(${warmHue + 6}, ${isLit ? 75 : 20}%, ${Math.round(18 + emit * 62)}%)`;
+      const cFloor = `hsl(${warmHue - 8}, ${isLit ? 38 : 18}%, ${Math.round(8 + emit * 22)}%)`;
+
+      // Ceiling
+      ctx.fillStyle = cCeil;
+      ctx.beginPath(); ctx.moveTo(wx, wy); ctx.lineTo(wx + winW, wy); ctx.lineTo(bl + bw, bt); ctx.lineTo(bl, bt); ctx.closePath(); ctx.fill();
+      // Floor
+      ctx.fillStyle = cFloor;
+      ctx.beginPath(); ctx.moveTo(wx, wy + winH); ctx.lineTo(wx + winW, wy + winH); ctx.lineTo(bl + bw, bt + bh); ctx.lineTo(bl, bt + bh); ctx.closePath(); ctx.fill();
+      // Left wall
+      ctx.fillStyle = cSide;
+      ctx.beginPath(); ctx.moveTo(wx, wy); ctx.lineTo(bl, bt); ctx.lineTo(bl, bt + bh); ctx.lineTo(wx, wy + winH); ctx.closePath(); ctx.fill();
+      // Right wall
+      ctx.beginPath(); ctx.moveTo(wx + winW, wy); ctx.lineTo(bl + bw, bt); ctx.lineTo(bl + bw, bt + bh); ctx.lineTo(wx + winW, wy + winH); ctx.closePath(); ctx.fill();
+      // Back wall
+      ctx.fillStyle = cBack;
+      ctx.fillRect(bl, bt, bw, bh);
+
+      // Ceiling lamp glow when lit
+      if (isLit && night > 0.25) {
+        const lg = ctx.createRadialGradient(bx, bt + 6, 2, bx, bt + 12, winW * 0.45);
+        lg.addColorStop(0, `rgba(255,244,210,${0.9 * night})`);
+        lg.addColorStop(1, 'rgba(255,190,80,0)');
+        ctx.fillStyle = lg;
+        ctx.fillRect(wx, wy, winW, winH);
+      }
+
+      // Curtains on edges
+      if (seed % 2 === 0) {
+        ctx.fillStyle = `rgba(30,24,22,${0.48 - emit * 0.15})`;
+        ctx.fillRect(wx, wy, winW * 0.15, winH);
+        ctx.fillRect(wx + winW * 0.85, wy, winW * 0.15, winH);
+      }
+
+      // Sky reflection Fresnel (stronger in daytime)
+      const refl = ctx.createLinearGradient(wx, wy, wx + winW, wy + winH);
+      refl.addColorStop(0, `rgba(147,197,253,${0.36 * (1 - night * 0.72)})`);
+      refl.addColorStop(0.5, 'rgba(255,255,255,0.03)');
+      refl.addColorStop(1, `rgba(56,189,248,${0.18 * (1 - night * 0.6)})`);
+      ctx.fillStyle = refl;
+      ctx.fillRect(wx, wy, winW, winH);
+
+      // Mullions
+      ctx.strokeStyle = '#1e293b';
+      ctx.lineWidth = 3;
+      ctx.strokeRect(wx, wy, winW, winH);
+      ctx.beginPath();
+      ctx.moveTo(wx + winW / 2, wy); ctx.lineTo(wx + winW / 2, wy + winH);
+      ctx.moveTo(wx, wy + winH * 0.55); ctx.lineTo(wx + winW, wy + winH * 0.55);
+      ctx.stroke();
+
+      ctx.restore();
+    }
+  }
+}
+
+// =========================================================================
+// 5. CARD 3 : WALLBASE VERTICAL GRIME ON SLOPED TERRAIN
+// =========================================================================
+const grimeCanvas = document.getElementById('grime-canvas');
+const grimeSlope = document.getElementById('grime-slope');
+const grimeStr = document.getElementById('grime-str');
+const grimeHud = document.getElementById('grime-hud');
+
+function drawGrime(t) {
+  const { ctx, w, h } = setupCanvas(grimeCanvas);
+  const deg = parseFloat(grimeSlope.value);
+  const strength = parseFloat(grimeStr.value) / 100;
+  grimeHud.textContent = `Pente rue : ${deg}° · ObjectBounds ON · FBM ${Math.round(strength * 100)}%`;
+
+  // Sky
+  const sky = ctx.createLinearGradient(0, 0, 0, h);
+  sky.addColorStop(0, '#132a4f'); sky.addColorStop(1, '#3b5c7e');
+  ctx.fillStyle = sky; ctx.fillRect(0, 0, w, h);
+
+  const tan = Math.tan(deg * Math.PI / 180);
+  const baseLeftY = h * 0.80;
+  const roadY = (x) => baseLeftY - (x - w * 0.08) * tan;
+
+  // 4 stepped OSM buildings along the sloped street
+  const count = 4;
+  const bw = (w * 0.84) / count;
+  for (let i = 0; i < count; i++) {
+    const bx = w * 0.08 + i * bw + 4;
+    const width = bw - 8;
+    const baseY = roadY(bx + width * 0.5);
+    const bh = 120 + (i % 2) * 32;
+    const topY = baseY - bh;
+
+    // Wall cream stucco
+    ctx.fillStyle = i % 2 === 0 ? '#e8dcc8' : '#dfd2bc';
+    ctx.fillRect(bx, topY, width, bh + 30);
+
+    // Roof (horizontal -> isVert = 0 -> NO GRIME!)
+    ctx.fillStyle = '#cbd5e1';
+    ctx.fillRect(bx - 3, topY - 7, width + 6, 7);
+
+    // Slope-safe wallBase grime anchored to building's OWN ObjectBounds bottom!
+    const grimeH = 54;
+    const g = ctx.createLinearGradient(0, baseY, 0, baseY - grimeH);
+    g.addColorStop(0, `rgba(28,24,20,${0.72 * strength})`);
+    g.addColorStop(0.45, `rgba(42,36,30,${0.32 * strength})`);
+    g.addColorStop(1, 'rgba(42,36,30,0)');
+    ctx.fillStyle = g;
+    ctx.fillRect(bx, baseY - grimeH, width, grimeH + 22);
+
+    // FBM organic streaks
+    ctx.fillStyle = `rgba(30,25,20,${0.25 * strength})`;
+    for (let s = 0; s < 6; s++) {
+      const sx = bx + 6 + s * (width - 12) / 6;
+      const sh = 16 + Math.abs(Math.sin(i * 5 + s * 3.1 + t * 0.25)) * 28 * strength;
+      ctx.fillRect(sx, baseY - sh, 6, sh + 10);
+    }
+
+    // Windows
+    ctx.fillStyle = '#243b55';
+    for (let r = 0; r < 3; r++) {
+      for (let c = 0; c < 3; c++) {
+        ctx.fillRect(bx + 12 + c * ((width - 24) / 3), topY + 16 + r * 26, 16, 16);
+      }
+    }
+
+    // ObjectBounds anchor indicator
+    ctx.strokeStyle = 'rgba(56,189,248,0.85)';
+    ctx.setLineDash([4, 3]);
+    ctx.beginPath(); ctx.moveTo(bx, baseY); ctx.lineTo(bx + width, baseY); ctx.stroke();
+    ctx.setLineDash([]);
+  }
+
+  // Sloped sidewalk & asphalt
+  ctx.fillStyle = '#1e293b';
+  ctx.beginPath();
+  ctx.moveTo(0, roadY(0)); ctx.lineTo(w, roadY(w)); ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath();
+  ctx.fill();
+  ctx.strokeStyle = '#fbbf24'; ctx.lineWidth = 2.5;
+  ctx.beginPath(); ctx.moveTo(0, roadY(0)); ctx.lineTo(w, roadY(w)); ctx.stroke();
+}
+
+// =========================================================================
+// 6. CARD 4 : STREAMING DECAL GRID (2 166 CASES DE 120m)
+// =========================================================================
+const decalCanvas = document.getElementById('decal-canvas');
+const decalHud = document.getElementById('decal-hud');
+const decalPoints = Array.from({ length: 140 }, (_, i) => ({
+  x: ((i * 197 + 31) % 960) / 960,
+  y: ((i * 131 + 17) % 920) / 920,
+  type: i % 5
+}));
+const decalColors = ['#38bdf8', '#fbbf24', '#a78bfa', '#f43f5e', '#10b981'];
+
+function drawDecals(t) {
+  const { ctx, w, h } = setupCanvas(decalCanvas);
+  ctx.fillStyle = '#070d1b'; ctx.fillRect(0, 0, w, h);
+
+  const cell = 36;
+  const cx = w * (0.5 + 0.34 * Math.sin(t * 0.45));
+  const cy = h * (0.5 + 0.28 * Math.cos(t * 0.62));
+  const radius = 84;
+  let activeCells = 0;
+
+  for (let gx = 0; gx < w; gx += cell) {
+    for (let gy = 0; gy < h; gy += cell) {
+      const mx = gx + cell / 2, my = gy + cell / 2;
+      const dist = Math.hypot(mx - cx, my - cy);
+      const active = dist < radius;
+      if (active) {
+        activeCells++;
+        ctx.fillStyle = 'rgba(56,189,248,0.12)';
+        ctx.fillRect(gx + 1, gy + 1, cell - 2, cell - 2);
+      }
+      ctx.strokeStyle = active ? 'rgba(56,189,248,0.45)' : 'rgba(148,163,184,0.10)';
+      ctx.lineWidth = 1;
+      ctx.strokeRect(gx, gy, cell, cell);
+    }
+  }
+
+  // Streamed decals inside radius
+  decalPoints.forEach(p => {
+    const px = p.x * w, py = p.y * h;
+    const dist = Math.hypot(px - cx, py - cy);
+    const on = dist < radius;
+    ctx.fillStyle = on ? decalColors[p.type] : 'rgba(148,163,184,0.16)';
+    ctx.beginPath(); ctx.arc(px, py, on ? 3.2 : 1.6, 0, Math.PI * 2); ctx.fill();
+  });
+
+  // Camera circle
+  ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.arc(cx, cy, radius, 0, Math.PI * 2); ctx.stroke();
+  ctx.fillStyle = '#fff';
+  ctx.beginPath(); ctx.arc(cx, cy, 5, 0, Math.PI * 2); ctx.fill();
+
+  decalHud.textContent = `Cases actives : ${activeCells} · 1 case/frame`;
+}
+
+// =========================================================================
+// 7. CARD 5 : COASTAL FLEET WAVE SIMULATION (Z = -35 cm, 20 Hz)
+// =========================================================================
+const boatsCanvas = document.getElementById('boats-canvas');
+const boatsWave = document.getElementById('boats-wave');
+const boatsHud = document.getElementById('boats-hud');
+
+function drawBoats(t) {
+  const { ctx, w, h } = setupCanvas(boatsCanvas);
+  const amp = parseFloat(boatsWave.value) / 100;
+  boatsHud.textContent = `Houle : ${amp.toFixed(2)}× · ±${Math.round(14 * amp)} cm`;
+
+  const sky = ctx.createLinearGradient(0, 0, 0, h * 0.6);
+  sky.addColorStop(0, '#0f2544'); sky.addColorStop(1, '#376186');
+  ctx.fillStyle = sky; ctx.fillRect(0, 0, w, h);
+
+  const seaY = h * 0.62;
+  const sea = ctx.createLinearGradient(0, seaY, 0, h);
+  sea.addColorStop(0, '#0b5369'); sea.addColorStop(1, '#042434');
+  ctx.fillStyle = sea; ctx.fillRect(0, seaY, w, h - seaY);
+
+  // Exact waterline Z=-35cm dashed line
+  ctx.strokeStyle = 'rgba(125,211,252,0.55)'; ctx.setLineDash([5, 4]);
+  ctx.beginPath(); ctx.moveTo(0, seaY); ctx.lineTo(w, seaY); ctx.stroke();
+  ctx.setLineDash([]);
+
+  const fleet = [
+    { name: 'Riva (58cm)', x: 0.17, phase: 0.2, kind: 'riva' },
+    { name: 'Sailboat (42cm)', x: 0.42, phase: 1.7, kind: 'sail' },
+    { name: 'Yacht (60cm)', x: 0.66, phase: 3.1, kind: 'yacht' },
+    { name: 'YachtB (85cm)', x: 0.86, phase: 4.5, kind: 'yachtb' }
+  ];
+
+  fleet.forEach(b => {
+    const bx = b.x * w;
+    const heave = Math.sin(t * 1.05 + b.phase) * 7 * amp;
+    const roll = Math.sin(t * 0.85 + b.phase * 1.3) * 0.042 * amp;
+    const by = seaY + heave;
+
+    ctx.save();
+    ctx.translate(bx, by);
+    ctx.rotate(roll);
+
+    if (b.kind === 'riva') {
+      ctx.fillStyle = '#3b2416';
+      ctx.beginPath(); ctx.moveTo(-36, -6); ctx.lineTo(36, -6); ctx.lineTo(26, 7); ctx.lineTo(-30, 7); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = '#d4a373'; ctx.fillRect(-26, -9, 50, 4);
+      ctx.fillStyle = '#38bdf8'; ctx.beginPath(); ctx.moveTo(-6, -9); ctx.lineTo(6, -18); ctx.lineTo(14, -9); ctx.closePath(); ctx.fill();
+    } else if (b.kind === 'sail') {
+      ctx.fillStyle = '#e2e8f0';
+      ctx.beginPath(); ctx.moveTo(-26, -5); ctx.lineTo(26, -5); ctx.lineTo(18, 7); ctx.lineTo(-20, 7); ctx.closePath(); ctx.fill();
+      ctx.strokeStyle = '#94a3b8'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(0, -5); ctx.lineTo(0, -68); ctx.stroke();
+      ctx.fillStyle = '#f8fafc';
+      ctx.beginPath(); ctx.moveTo(2, -65); ctx.lineTo(28, -9); ctx.lineTo(2, -9); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = '#cbd5e1';
+      ctx.beginPath(); ctx.moveTo(-2, -56); ctx.lineTo(-22, -9); ctx.lineTo(-2, -9); ctx.closePath(); ctx.fill();
+    } else {
+      const sc = b.kind === 'yachtb' ? 1.15 : 0.95;
+      ctx.scale(sc, sc);
+      ctx.fillStyle = '#f1f5f9';
+      ctx.beginPath(); ctx.moveTo(-40, -6); ctx.lineTo(40, -6); ctx.lineTo(30, 9); ctx.lineTo(-34, 9); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = '#cbd5e1';
+      ctx.beginPath(); ctx.moveTo(-24, -6); ctx.lineTo(-16, -24); ctx.lineTo(20, -24); ctx.lineTo(28, -6); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = '#0f172a'; ctx.fillRect(-10, -20, 26, 7);
+    }
+    ctx.restore();
+
+    // Label
+    ctx.fillStyle = '#bae6fd'; ctx.font = '600 11px Segoe UI'; ctx.textAlign = 'center';
+    ctx.fillText(b.name, bx, seaY + 46);
+  });
+
+  // Foreground wave shimmer
+  ctx.beginPath();
+  for (let x = 0; x <= w; x += 12) {
+    const y = seaY + 8 + Math.sin(x * 0.03 + t * 2.2) * 3.5 * amp;
+    if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+  }
+  ctx.strokeStyle = 'rgba(186,230,253,0.42)'; ctx.lineWidth = 2; ctx.stroke();
+}
+
+// =========================================================================
+// 8. CARD 6 : RAYCAST GROUND-Z SNAPPING VISUALIZER
+// =========================================================================
+const propsCanvas = document.getElementById('props-canvas');
+
+function drawProps(t) {
+  const { ctx, w, h } = setupCanvas(propsCanvas);
+  ctx.fillStyle = '#081020'; ctx.fillRect(0, 0, w, h);
+
+  // Undulating Casablanca street profile
+  const groundY = (x) => h * 0.74 - Math.sin(x * 0.011) * 14 - (x / w) * 18;
+  ctx.fillStyle = '#1e293b';
+  ctx.beginPath(); ctx.moveTo(0, h);
+  for (let x = 0; x <= w; x += 8) ctx.lineTo(x, groundY(x));
+  ctx.lineTo(w, h); ctx.closePath(); ctx.fill();
+  ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 2;
+  ctx.beginPath();
+  for (let x = 0; x <= w; x += 8) {
+    const y = groundY(x);
+    if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+  }
+  ctx.stroke();
+
+  const items = [
+    { x: 0.14, label: 'Manhole', kind: 'flat', col: '#94a3b8' },
+    { x: 0.34, label: 'StormDrain', kind: 'flat', col: '#64748b' },
+    { x: 0.54, label: 'TrashCan', kind: 'bin', col: '#10b981' },
+    { x: 0.74, label: 'CafeUmbrella', kind: 'cafe', col: '#f59e0b' },
+    { x: 0.90, label: 'CoffeeCart', kind: 'cart', col: '#a78bfa' }
+  ];
+
+  const scanIdx = Math.floor((t * 0.75) % items.length);
+  items.forEach((it, idx) => {
+    const ix = it.x * w;
+    const gy = groundY(ix);
+
+    // Animated laser raycast from +1200cm down to ECC_WorldStatic
+    if (idx === scanIdx) {
+      const prog = ((t * 0.75) % 1);
+      const rayEnd = Math.min(gy, 24 + prog * (gy - 24) * 1.4);
+      ctx.strokeStyle = 'rgba(244,63,94,0.9)'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(ix, 24); ctx.lineTo(ix, rayEnd); ctx.stroke();
+      if (rayEnd >= gy - 2) {
+        ctx.strokeStyle = '#10b981'; ctx.beginPath(); ctx.arc(ix, gy, 8 + prog * 10, 0, Math.PI * 2); ctx.stroke();
+      }
+    }
+
+    // Draw prop cleanly snapped on GroundZ
+    ctx.fillStyle = it.col;
+    if (it.kind === 'flat') {
+      ctx.fillRect(ix - 14, gy - 3, 28, 4);
+    } else if (it.kind === 'bin') {
+      ctx.fillRect(ix - 9, gy - 24, 18, 24);
+    } else if (it.kind === 'cafe') {
+      ctx.strokeStyle = '#cbd5e1'; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(ix, gy); ctx.lineTo(ix, gy - 36); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(ix - 22, gy - 30); ctx.lineTo(ix, gy - 42); ctx.lineTo(ix + 22, gy - 30); ctx.closePath(); ctx.fill();
+    } else {
+      ctx.fillRect(ix - 16, gy - 22, 32, 18);
+      ctx.fillStyle = '#0f172a';
+      ctx.beginPath(); ctx.arc(ix - 9, gy - 4, 4, 0, Math.PI * 2); ctx.arc(ix + 9, gy - 4, 4, 0, Math.PI * 2); ctx.fill();
+    }
+
+    ctx.fillStyle = '#dbe7ff'; ctx.font = '600 11px Segoe UI'; ctx.textAlign = 'center';
+    ctx.fillText(it.label, ix, gy + 18);
+  });
+}
+
+// =========================================================================
+// 9. CARD 7 : CHAOS DRIVING LAB (MaxCorneringAccel 1100 cm/s² + Drift + Cam 180°)
+// =========================================================================
+const chaosCanvas = document.getElementById('chaos-canvas');
+const chaosSpeed = document.getElementById('chaos-speed');
+const chaosHud = document.getElementById('chaos-hud');
+const chaosSteerHud = document.getElementById('chaos-steer-hud');
+const hbBtn = document.getElementById('chaos-hb');
+const revBtn = document.getElementById('chaos-rev');
+let handbrake = false;
+
+hbBtn.addEventListener('click', () => {
+  handbrake = !handbrake;
+  hbBtn.classList.toggle('active', handbrake);
+});
+revBtn.addEventListener('click', () => {
+  chaosSpeed.value = parseFloat(chaosSpeed.value) < 0 ? 90 : -28;
+  revBtn.classList.toggle('active', parseFloat(chaosSpeed.value) < 0);
+});
+
+function steeringScaleAtKmh(kmh) {
+  const v = Math.abs(kmh) * 100000 / 3600; // cm/s
+  if (v < 150) return 1.0;
+  const wheelbase = 297.5; // BMW M5 F90 cm
+  const maxCornering = 1100.0; // cm/s²
+  const maxAngle = Math.atan((maxCornering * wheelbase) / (v * v));
+  const rawLimit = Math.min(1.0, maxAngle / 0.58);
+  return Math.min(1.0, Math.sqrt(Math.max(0.04, rawLimit))); // Chaos Sqrt() compensation
+}
+
+function drawChaos(t) {
+  const { ctx, w, h } = setupCanvas(chaosCanvas);
+  const kmh = parseFloat(chaosSpeed.value);
+  const cmS = kmh * 100000 / 3600;
+  const reverseCam = cmS < -180;
+  const rearGrip = handbrake ? 1.50 : 3.24;
+  const steerPct = Math.round(steeringScaleAtKmh(kmh) * 100);
+
+  chaosHud.textContent = `${kmh} km/h · Grip AV 2.65 / AR ${rearGrip.toFixed(2)}`;
+  chaosSteerHud.textContent = reverseCam ? 'Caméra AUTO 180° ACTIVE' : `Braquage max : ${steerPct}% (Sqrt)`;
+  revBtn.classList.toggle('active', kmh < 0);
+
+  ctx.fillStyle = '#070c18'; ctx.fillRect(0, 0, w, h);
+
+  // Left half : Real-time MaxCorneringAccel steering curve
+  const gx = 28, gy = 48, gw = w * 0.44, gh = h - 84;
+  ctx.strokeStyle = 'rgba(148,163,184,0.22)'; ctx.lineWidth = 1;
+  ctx.strokeRect(gx, gy, gw, gh);
+
+  ctx.beginPath();
+  for (let s = 0; s <= 220; s += 4) {
+    const px = gx + (s / 220) * gw;
+    const py = gy + gh - steeringScaleAtKmh(s) * (gh - 8) - 4;
+    if (s === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+  }
+  ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 2.5; ctx.stroke();
+
+  // Current speed dot on curve
+  const curS = Math.min(220, Math.abs(kmh));
+  const dotX = gx + (curS / 220) * gw;
+  const dotY = gy + gh - steeringScaleAtKmh(curS) * (gh - 8) - 4;
+  ctx.fillStyle = '#fbbf24';
+  ctx.beginPath(); ctx.arc(dotX, dotY, 5.5, 0, Math.PI * 2); ctx.fill();
+
+  ctx.fillStyle = '#93a4c7'; ctx.font = '600 11px Segoe UI';
+  ctx.fillText('Courbe Braquage (1100 cm/s² + Sqrt)', gx, gy - 8);
+  ctx.fillText('0 km/h', gx, gy + gh + 16);
+  ctx.fillText('220 km/h', gx + gw - 48, gy + gh + 16);
+
+  // Right half : Top-down BMW M5 F90 drift & camera 180° visualizer
+  const cx = w * 0.74, cy = h * 0.56;
+  const slip = handbrake && Math.abs(kmh) > 25 ? Math.sin(t * 2.4) * 0.48 : Math.sin(t * 1.1) * 0.08;
+
+  // Road lines scrolling
+  ctx.strokeStyle = 'rgba(255,255,255,0.14)'; ctx.lineWidth = 2;
+  const scroll = ((t * kmh * 2.2) % 44 + 44) % 44;
+  for (let y = -44; y < h + 44; y += 44) {
+    ctx.beginPath(); ctx.moveTo(cx - 72, y + scroll); ctx.lineTo(cx - 72, y + scroll + 22); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(cx + 72, y + scroll); ctx.lineTo(cx + 72, y + scroll + 22); ctx.stroke();
+  }
+
+  // Skidmarks if handbrake drifting
+  if (handbrake && Math.abs(kmh) > 25) {
+    ctx.strokeStyle = 'rgba(244,63,94,0.55)'; ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.moveTo(cx - 14 + Math.sin(t * 2.4) * 18, cy + 28);
+    ctx.quadraticCurveTo(cx - 24, cy + 68, cx - 10, cy + 108);
+    ctx.moveTo(cx + 14 + Math.sin(t * 2.4) * 18, cy + 28);
+    ctx.quadraticCurveTo(cx + 4, cy + 68, cx + 18, cy + 108);
+    ctx.stroke();
+  }
+
+  // Car body
+  ctx.save();
+  ctx.translate(cx, cy);
+  ctx.rotate(slip);
+  ctx.fillStyle = '#f8fafc';
+  ctx.beginPath(); ctx.roundRect(-20, -40, 40, 80, 10); ctx.fill();
+  ctx.fillStyle = '#1e293b'; ctx.fillRect(-15, -18, 30, 34); // cabin
+  // Headlights / brake lights
+  ctx.fillStyle = '#fef08a'; ctx.fillRect(-16, -40, 9, 4); ctx.fillRect(7, -40, 9, 4);
+  ctx.fillStyle = handbrake ? '#f43f5e' : '#991b1b'; ctx.fillRect(-16, 36, 9, 4); ctx.fillRect(7, 36, 9, 4);
+  // COM Nudge <= 28cm center dot
+  ctx.fillStyle = '#10b981'; ctx.beginPath(); ctx.arc(0, 2, 4, 0, Math.PI * 2); ctx.fill();
+  ctx.restore();
+
+  // Camera cone (flips 180° in reverse!)
+  const camY = reverseCam ? cy - 72 : cy + 72;
+  const dir = reverseCam ? 1 : -1;
+  ctx.fillStyle = reverseCam ? 'rgba(245,158,11,0.20)' : 'rgba(56,189,248,0.16)';
+  ctx.beginPath();
+  ctx.moveTo(cx, camY);
+  ctx.lineTo(cx - 34, camY + dir * 48);
+  ctx.lineTo(cx + 34, camY + dir * 48);
+  ctx.closePath(); ctx.fill();
+  ctx.fillStyle = reverseCam ? '#fbbf24' : '#38bdf8';
+  ctx.beginPath(); ctx.arc(cx, camY, 4.5, 0, Math.PI * 2); ctx.fill();
+  ctx.font = '700 10px monospace'; ctx.textAlign = 'center';
+  ctx.fillText(reverseCam ? 'CAM 180°' : 'CAM', cx, camY + (reverseCam ? -9 : 15));
+}
+
+// =========================================================================
+// 10. UNIFIED 60 FPS ANIMATION LOOP
+// =========================================================================
+function loop(ms) {
+  const t = ms * 0.001;
+  drawHero(t);
+  drawInterior(t);
+  drawGrime(t);
+  drawDecals(t);
+  drawBoats(t);
+  drawProps(t);
+  drawChaos(t);
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>

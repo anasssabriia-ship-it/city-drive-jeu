@@ -1,0 +1,34 @@
+{
+  "id": 34,
+  "palette": "Bleu_brume",
+  "architecture": "Toiture_tuilee",
+  "source_catalogue_model": 34,
+  "maison": {
+    "file": "maison_34.glb",
+    "dimensions_blender_m": [
+      12.622734020233153,
+      28.522465095520023,
+      8.344999134540558
+    ],
+    "source_translation_blender": [
+      21.626999490737916,
+      19.65076704025269,
+      0.44999998807907104
+    ],
+    "triangles": 7966
+  },
+  "portail": {
+    "file": "portail_34.glb",
+    "dimensions_blender_m": [
+      4.019998550415039,
+      0.21000003814697266,
+      2.040000021457672
+    ],
+    "source_translation_blender": [
+      19.199999809265137,
+      2.115000009536743,
+      0.18000000715255737
+    ],
+    "triangles": 360
+  }
+}

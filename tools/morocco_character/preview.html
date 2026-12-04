@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<title>Personnage marocain — aperçu 3D</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+  body{margin:0;background:#202527;color:#eee;font:15px system-ui}canvas{display:block}
+  aside{position:absolute;left:24px;top:24px;max-width:360px}h1{font-size:21px;margin:0 0 8px}
+  p{color:#bfc9cb;line-height:1.5}button{padding:10px 14px;margin:3px;border:1px solid #7b8c8c;border-radius:6px;background:#283536;color:white;cursor:pointer}
+  button[aria-pressed=true]{background:#a72029;border-color:#e07075}#status{font-size:13px}
+</style>
+<script type="importmap">{"imports":{"three":"../../vendor/three/three.module.js","three/addons/":"../../vendor/three/addons/"}}</script>
+<aside><h1>Maillot marocain n° 2</h1><p>Fais glisser pour tourner autour du personnage. Molette pour zoomer.</p>
+  <nav><button data-state="Idle" aria-pressed="true">Repos</button><button data-state="Walk">Marche</button><button data-state="Run">Course</button><button data-state="Jump">Saut</button><button data-state="Reference">Séquence du GIF</button></nav>
+  <p id="status">Chargement du modèle…</p>
+  <details><summary>Voir le GIF original</summary><img src="reference-motion.gif" width="220" alt="GIF original avec repères articulaires"></details>
+</aside>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { loadCharacterModel } from '../../src/characterModel.js';
+const scene=new THREE.Scene();scene.background=new THREE.Color('#303638');
+const camera=new THREE.PerspectiveCamera(35,innerWidth/innerHeight,.01,100);camera.position.set(0,1.05,4.6);
+const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,2));document.body.append(renderer.domElement);
+scene.add(new THREE.HemisphereLight(0xffffff,0x767678,2));
+const light=new THREE.DirectionalLight(0xffffff,2);light.position.set(2,4,4);scene.add(light);
+const grid=new THREE.GridHelper(8,40,0x708080,0x454f50);scene.add(grid);
+const controls=new OrbitControls(camera,renderer.domElement);controls.target.set(0,.95,0);controls.update();
+const clock=new THREE.Clock();let character,state='Idle',airTime=0;
+try{
+  character=await loadCharacterModel('../../assets/characters/morocco/morocco.glb',{height:1.8,embeddedLocomotion:true});scene.add(character.root);
+  document.querySelector('#status').textContent='Mains affinées · Appuis au sol · Marche, course, repos et saut retravaillés · Séquence du GIF disponible.';
+  window.previewReady=true;
+}catch(error){document.querySelector('#status').textContent=error.message;console.error(error);}
+function select(next){state=next;airTime=0;document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.state===state)));}
+document.querySelectorAll('button').forEach(button=>button.onclick=()=>select(button.dataset.state));
+window.setPreviewState=select;
+renderer.setAnimationLoop(()=>{
+  const dt=Math.min(clock.getDelta(),.05);
+  if(character){
+    const jumping=state==='Jump';airTime+=jumping?dt:0;
+    const airborne=jumping&&airTime<.64;
+    character.root.position.y=airborne?Math.max(0,8*airTime-12.5*airTime**2):0;
+    const speed=state==='Run'?7.5:state==='Walk'?3:0;
+    const travel=speed*dt;
+    character.root.position.z+=travel;camera.position.z+=travel;controls.target.z+=travel;
+    grid.position.z=Math.floor(character.root.position.z);controls.update();
+    if(state==='Reference') character.rig.applyReference(dt);
+    else character.rig.apply(dt,speed?0:1,{speed,onGround:!airborne,travelDistance:travel});
+    if(jumping&&airTime>1.25)select('Jump');
+  }
+  renderer.render(scene,camera);
+});
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);});
+</script>
+</html>

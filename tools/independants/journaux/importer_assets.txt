@@ -1,0 +1,2 @@
+   34 s  assigner : 1740 maillages ; matériaux absents : []
+   34 s  fini

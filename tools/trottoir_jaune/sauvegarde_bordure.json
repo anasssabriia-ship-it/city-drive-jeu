@@ -1,0 +1,28 @@
+{
+ "parent": "/Game/Casa/Materiaux/M_Casa_Maitre.M_Casa_Maitre",
+ "tex": {
+  "BaseColorTex": "/Game/Casa/Textures/MetaRoad/T_MR_Granit_C.T_MR_Granit_C",
+  "ORMTex": "/Game/Casa/Textures/T_assets_textures_sidewalk_curb_grey_orm.T_assets_textures_sidewalk_curb_grey_orm",
+  "MetalTex": "/Game/Casa/Textures/T_assets_textures_sidewalk_curb_grey_orm.T_assets_textures_sidewalk_curb_grey_orm",
+  "NormalTex": "/Game/Casa/Textures/MetaRoad/T_MR_Trottoir_N.T_MR_Trottoir_N"
+ },
+ "vec": {
+  "Tint": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "sca": {
+  "Roughness": 0.8500000238418579,
+  "Metalness": 0.0,
+  "Opacity": 1.0,
+  "NormalScale": 0.25,
+  "RepeatU": 1.0,
+  "RepeatV": 1.0,
+  "OffsetU": 0.0,
+  "OffsetV": 0.0,
+  "FlipV": 1.0
+ }
+}

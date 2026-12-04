@@ -1,0 +1,53 @@
+{
+  "checks": {
+    "porte_dans_l_arc": {
+      "passed": true,
+      "hit": [
+        11.0,
+        -0.059999942779541016,
+        1.2000000476837158
+      ],
+      "expected": "hit_structure"
+    },
+    "mur_plein": {
+      "passed": true,
+      "hit": [
+        27.0,
+        -0.20000004768371582,
+        1.600000023841858
+      ],
+      "expected": "hit_structure"
+    },
+    "textures_embarquees": {
+      "passed": true
+    },
+    "textures_2048_max": {
+      "passed": true
+    },
+    "sans_extension_obligatoire": {
+      "passed": true
+    },
+    "bounds_conserves": {
+      "passed": true
+    },
+    "geometrie_finie": {
+      "passed": true
+    }
+  },
+  "passed": true,
+  "sha256": "3ae4dc1b78206248c46ab3a9296dfccd9be91b19856e330d6e439bc7a76bf6bc",
+  "bytes": 3028032,
+  "embedded_images": 5,
+  "bounds_after_reimport": [
+    [
+      -0.9681973457336426,
+      -2.200000047683716,
+      -0.010511762462556362
+    ],
+    [
+      32.20000076293945,
+      3.7681970596313477,
+      4.809999942779541
+    ]
+  ]
+}

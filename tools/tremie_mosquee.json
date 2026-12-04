@@ -1,0 +1,90 @@
+{
+ "_doc": "Tr\u00e9mie El Mouahidine (des Almohades), first part, for tools/build_underpass.py: 2 x 2 lanes in the middle of boulevard Sidi Mohammed Ben Abdellah, down a ramp from the west, under the Hassan II Mosque roundabout (a round light well), under the mosque's esplanade, under the roundabout east of it (Bd Sour Jdid, a second well, as on the aerial views) and up a ramp to the north-east along the coastal boulevard. Game x, z.",
+ "name": "tremie_mosquee",
+ "path": [
+  [
+   -215.0,
+   -113.0
+  ],
+  [
+   -132.0,
+   -168.0
+  ],
+  [
+   -98.0,
+   -188.0
+  ],
+  [
+   -64.0,
+   -197.0
+  ],
+  [
+   -25.0,
+   -206.0
+  ],
+  [
+   60.0,
+   -232.0
+  ],
+  [
+   180.0,
+   -300.0
+  ],
+  [
+   260.0,
+   -365.0
+  ],
+  [
+   310.0,
+   -398.0
+  ],
+  [
+   340.0,
+   -412.0
+  ],
+  [
+   395.0,
+   -441.0
+  ],
+  [
+   450.0,
+   -470.0
+  ]
+ ],
+ "covered": [
+  [
+   134.0,
+   629.0
+  ]
+ ],
+ "depth": 6.5,
+ "ramps": [
+  110.0,
+  110.0
+ ],
+ "half": 8.2,
+ "lanes": [
+  -7.6,
+  7.6
+ ],
+ "dashes": [
+  -4.05,
+  4.05
+ ],
+ "divider": true,
+ "end_wall": false,
+ "oculi": [
+  {
+   "at": 174.0,
+   "radius": 8.8
+  },
+  {
+   "at": 604.0,
+   "radius": 8.0
+  }
+ ],
+ "yellow": true,
+ "arches": true,
+ "road_texture": "assets/textures/road/asphalt.jpg",
+ "traffic": false
+}

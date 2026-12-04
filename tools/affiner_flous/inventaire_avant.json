@@ -1,0 +1,2581 @@
+{
+ "assets/godot/Hi3D_Mod_le_3D_Bloc_Urbain_Moyen-Orientale_Photor_aliste_allparts_20261019_200555.glb": {
+  "aire_m2": 679,
+  "px_par_m": 25.9,
+  "detail": 0.033,
+  "nette": 10.8,
+  "Mo": 10.0,
+  "parties": [
+   [
+    "pbr_material",
+    679,
+    26,
+    0.033,
+    "2048x2048"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "AuxScene"
+ },
+ "assets/godot/mixte_med_light.glb": {
+  "aire_m2": 4929,
+  "px_par_m": 11.3,
+  "detail": 0.1,
+  "nette": 14.1,
+  "Mo": 11.1,
+  "parties": [
+   [
+    "rebuilt",
+    4925,
+    11,
+    0.1,
+    "2048x2048"
+   ],
+   [
+    "cafe_bouarfa_sign",
+    4,
+    238,
+    0.035,
+    "2048x105"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "AuxScene2"
+ },
+ "assets/godot/michwate_fes_3d_v2.glb": {
+  "aire_m2": 8472,
+  "px_par_m": 123.8,
+  "detail": 0.787,
+  "nette": 185.7,
+  "Mo": 1.9,
+  "parties": [
+   [
+    "Enduit creme",
+    1723,
+    120,
+    0.823,
+    "512x512"
+   ],
+   [
+    "Socle pierre grise",
+    1299,
+    128,
+    0.884,
+    "512x512"
+   ],
+   [
+    "Socle pierre grise",
+    708,
+    128,
+    0.884,
+    "512x512"
+   ],
+   [
+    "Toiture gravillonee",
+    703,
+    128,
+    0.843,
+    "512x512"
+   ],
+   [
+    "Toiture gravillonee",
+    462,
+    128,
+    0.843,
+    "512x512"
+   ],
+   [
+    "Enduit creme",
+    420,
+    108,
+    0.823,
+    "512x512"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "michwate_fes_3d_v2"
+ },
+ "assets/godot/azur_hotel_affine_v3.glb": {
+  "aire_m2": 2621,
+  "px_par_m": 16.4,
+  "detail": 0.042,
+  "nette": 8.7,
+  "Mo": 9.5,
+  "parties": [
+   [
+    "3DGenerator_material_186b5c46-3320-4481-a6bd-29f33b7a4c41",
+    2371,
+    12,
+    0.042,
+    "768x768"
+   ],
+   [
+    "upper_glass",
+    100,
+    34,
+    0.06,
+    "768x154"
+   ],
+   [
+    "V23 hotel_lettres",
+    47,
+    98,
+    0.025,
+    "1519x150"
+   ],
+   [
+    "smoke",
+    14,
+    114,
+    0.022,
+    "768x243"
+   ],
+   [
+    "V23 smoke_vitrine",
+    11,
+    122,
+    0.008,
+    "342x456"
+   ],
+   [
+    "V23 mobile_vitrine",
+    10,
+    83,
+    0.021,
+    "203x342"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "azur_hotel_affine_v3"
+ },
+ "assets/godot/oiseaux_light.glb": {
+  "aire_m2": 6030,
+  "px_par_m": 14.2,
+  "detail": 0.049,
+  "nette": 8.8,
+  "Mo": 10.3,
+  "parties": [
+   [
+    "rebuilt",
+    6030,
+    14,
+    0.049,
+    "2048x2048"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "AuxScene"
+ },
+ "assets/godot/elhank_light.glb": {
+  "aire_m2": 11638,
+  "px_par_m": 17.7,
+  "detail": 0.063,
+  "nette": 13.9,
+  "Mo": 12.2,
+  "parties": [
+   [
+    "rebuilt",
+    11638,
+    18,
+    0.063,
+    "4096x4096"
+   ]
+  ],
+  "copies": 34,
+  "nom_godot": "AuxScene2"
+ },
+ "assets/godot/hotel_bellevue_3d_v2.glb": {
+  "aire_m2": 9077,
+  "px_par_m": 163.3,
+  "detail": 0.005,
+  "nette": 11.2,
+  "Mo": 3.0,
+  "parties": [
+   [
+    "Mosaique bleue photo",
+    14,
+    186,
+    0.012,
+    "128x320"
+   ],
+   [
+    "Texte photo hotel",
+    8,
+    175,
+    0.002,
+    "1024x224"
+   ],
+   [
+    "Texte photo terrasse",
+    8,
+    175,
+    0.002,
+    "1024x224"
+   ],
+   [
+    "Texte photo restaurant",
+    8,
+    175,
+    0.002,
+    "1024x224"
+   ],
+   [
+    "Texte photo cafeteria",
+    8,
+    175,
+    0.002,
+    "1024x224"
+   ],
+   [
+    "fenetres_droite_bas vitre 0",
+    6,
+    143,
+    0.001,
+    "212x320"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "hotel_bellevue_3d_v2"
+ },
+ "assets/godot/residence_toits_rouges_3d_v2.glb": {
+  "aire_m2": 24446,
+  "px_par_m": 132.7,
+  "detail": 0.645,
+  "nette": 199.0,
+  "Mo": 7.3,
+  "parties": [
+   [
+    "Enduit ivoire photo",
+    2370,
+    128,
+    0.809,
+    "512x512"
+   ],
+   [
+    "Enduit ivoire photo",
+    1938,
+    127,
+    0.809,
+    "512x512"
+   ],
+   [
+    "Enduit ivoire photo",
+    1817,
+    128,
+    0.809,
+    "512x512"
+   ],
+   [
+    "Vitrage des logements",
+    1231,
+    158,
+    0.001,
+    "512x320"
+   ],
+   [
+    "Enduit ivoire photo",
+    635,
+    130,
+    0.809,
+    "512x512"
+   ],
+   [
+    "Enduit ivoire photo",
+    554,
+    130,
+    0.809,
+    "512x512"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "residence_toits_rouges_3d_v2"
+ },
+ "assets/godot/megarama.glb": {
+  "aire_m2": 14642,
+  "px_par_m": 223.5,
+  "detail": 0.035,
+  "nette": 96.8,
+  "Mo": 1.6,
+  "parties": [
+   [
+    "mg_white",
+    3871,
+    167,
+    0.034,
+    "854x410"
+   ],
+   [
+    "mg_paving",
+    1575,
+    625,
+    0.06,
+    "1848x1900"
+   ],
+   [
+    "mg_column_white",
+    1451,
+    128,
+    0.027,
+    "256x1024"
+   ],
+   [
+    "mg_band_white",
+    1151,
+    112,
+    0.017,
+    "1024x256"
+   ],
+   [
+    "mg_column_white",
+    617,
+    74,
+    0.027,
+    "256x1024"
+   ],
+   [
+    "mg_stone",
+    213,
+    152,
+    0.013,
+    "214x256"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "megarama"
+ },
+ "assets/godot/restaurant_le.glb": {
+  "aire_m2": 4279,
+  "px_par_m": 281.8,
+  "detail": 0.035,
+  "nette": 121.7,
+  "Mo": 4.0,
+  "parties": [
+   [
+    "rl_white",
+    1792,
+    205,
+    0.003,
+    "1024x2048"
+   ],
+   [
+    "rl_slabs",
+    1427,
+    256,
+    0.035,
+    "1024x1024"
+   ],
+   [
+    "rl_ochre",
+    554,
+    512,
+    0.113,
+    "1024x1024"
+   ],
+   [
+    "rl_beige",
+    180,
+    512,
+    0.108,
+    "1024x1024"
+   ],
+   [
+    "rl_curb",
+    34,
+    512,
+    0.055,
+    "1024x256"
+   ],
+   [
+    "rl_bank_front",
+    16,
+    197,
+    0.004,
+    "1024x604"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "restaurant_le2"
+ },
+ "assets/godot/bush.glb": {
+  "aire_m2": 5439,
+  "px_par_m": 496.0,
+  "detail": 0.064,
+  "nette": 396.6,
+  "Mo": 1.0,
+  "parties": [
+   [
+    "Leaves",
+    5439,
+    496,
+    0.064,
+    "1024x1024"
+   ]
+  ],
+  "copies": 9,
+  "nom_godot": "bush"
+ },
+ "assets/godot/mural_user1_C.glb": {
+  "aire_m2": 284,
+  "px_par_m": 46.5,
+  "detail": 0.078,
+  "nette": 45.6,
+  "Mo": 0.2,
+  "parties": [
+   [
+    "mural_user1_C",
+    284,
+    47,
+    0.078,
+    "600x1024"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "mural_user1_C2"
+ },
+ "assets/godot/villa_louvers_3d_v2.glb": {
+  "aire_m2": 5052,
+  "px_par_m": 166.4,
+  "detail": 0.782,
+  "nette": 249.6,
+  "Mo": 1.9,
+  "parties": [
+   [
+    "Enduit blanc fin",
+    1277,
+    165,
+    0.856,
+    "512x512"
+   ],
+   [
+    "Dallage terrasse",
+    911,
+    162,
+    0.855,
+    "512x512"
+   ],
+   [
+    "Dallage terrasse",
+    448,
+    162,
+    0.855,
+    "512x512"
+   ],
+   [
+    "Enduit blanc fin",
+    412,
+    162,
+    0.856,
+    "512x512"
+   ],
+   [
+    "Dallage terrasse",
+    399,
+    162,
+    0.855,
+    "512x512"
+   ],
+   [
+    "Bois brun fonce veine",
+    302,
+    163,
+    0.647,
+    "512x512"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "villa_louvers_3d_v2"
+ },
+ "assets/godot/west_la_complex_3d_v2.glb": {
+  "aire_m2": 19564,
+  "px_par_m": 160.8,
+  "detail": 0.595,
+  "nette": 241.2,
+  "Mo": 11.0,
+  "parties": [
+   [
+    "Beton pierre claire",
+    2448,
+    171,
+    0.809,
+    "512x512"
+   ],
+   [
+    "Aluminium argente",
+    1640,
+    61,
+    0.813,
+    "512x512"
+   ],
+   [
+    "Beton pierre claire",
+    1504,
+    171,
+    0.809,
+    "512x512"
+   ],
+   [
+    "Bois restaurant",
+    1249,
+    171,
+    0.808,
+    "512x512"
+   ],
+   [
+    "Vitrages showroom haut",
+    1026,
+    64,
+    0.017,
+    "2048x512"
+   ],
+   [
+    "Brique rouge brun",
+    969,
+    341,
+    0.392,
+    "1024x1024"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "west_la_complex_3d_v2"
+ },
+ "assets/godot/marocain_light.glb": {
+  "aire_m2": 2638,
+  "px_par_m": 29.9,
+  "detail": 0.065,
+  "nette": 24.1,
+  "Mo": 13.9,
+  "parties": [
+   [
+    "rebuilt",
+    2638,
+    30,
+    0.065,
+    "2048x2048"
+   ]
+  ],
+  "copies": 2,
+  "nom_godot": "AuxScene"
+ },
+ "assets/godot/mural_user3_A.glb": {
+  "aire_m2": 302,
+  "px_par_m": 54.8,
+  "detail": 0.051,
+  "nette": 35.2,
+  "Mo": 0.2,
+  "parties": [
+   [
+    "mural_user3_A",
+    302,
+    55,
+    0.051,
+    "887x1024"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "Mural_AuxScene8"
+ },
+ "assets/godot/mural_user2_A.glb": {
+  "aire_m2": 302,
+  "px_par_m": 54.8,
+  "detail": 0.082,
+  "nette": 56.3,
+  "Mo": 0.3,
+  "parties": [
+   [
+    "mural_user2_A",
+    302,
+    55,
+    0.082,
+    "887x1024"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "Mural_AuxScene9"
+ },
+ "assets/godot/mural_user1_A.glb": {
+  "aire_m2": 302,
+  "px_par_m": 54.8,
+  "detail": 0.066,
+  "nette": 44.9,
+  "Mo": 0.2,
+  "parties": [
+   [
+    "mural_user1_A",
+    302,
+    55,
+    0.066,
+    "887x1024"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "Mural_AuxScene10"
+ },
+ "assets/godot/mural_casa_A.glb": {
+  "aire_m2": 374,
+  "px_par_m": 49.3,
+  "detail": 0.012,
+  "nette": 7.3,
+  "Mo": 0.1,
+  "parties": [
+   [
+    "mural_casa_A",
+    374,
+    49,
+    0.012,
+    "887x1024"
+   ]
+  ],
+  "copies": 2,
+  "nom_godot": "Mural_AuxScene19"
+ },
+ "assets/godot/mural_flag_A.glb": {
+  "aire_m2": 383,
+  "px_par_m": 48.7,
+  "detail": 0.002,
+  "nette": 1.4,
+  "Mo": 0.0,
+  "parties": [
+   [
+    "mural_flag_A",
+    383,
+    49,
+    0.002,
+    "887x1024"
+   ]
+  ],
+  "copies": 2,
+  "nom_godot": "Mural_AuxScene24"
+ },
+ "assets/godot/mural_zellige_A.glb": {
+  "aire_m2": 328,
+  "px_par_m": 52.6,
+  "detail": 0.036,
+  "nette": 23.6,
+  "Mo": 0.2,
+  "parties": [
+   [
+    "mural_zellige_A",
+    328,
+    53,
+    0.036,
+    "887x1024"
+   ]
+  ],
+  "copies": 2,
+  "nom_godot": "Mural_AuxScene31"
+ },
+ "assets/godot/urbain_mixte_light.glb": {
+  "aire_m2": 4709,
+  "px_par_m": 16.9,
+  "detail": 0.05,
+  "nette": 10.5,
+  "Mo": 9.8,
+  "parties": [
+   [
+    "rebuilt",
+    4709,
+    17,
+    0.05,
+    "2048x2048"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "AuxScene"
+ },
+ "assets/godot/Hi3D_Mod_le_3D_d_immeuble_urbain_mixte_r_sidentiel-commercial_allparts_20261018_052424.glb": {
+  "aire_m2": 10104,
+  "px_par_m": 15.4,
+  "detail": 0.029,
+  "nette": 5.6,
+  "Mo": 11.0,
+  "parties": [
+   [
+    "pbr_material",
+    10104,
+    15,
+    0.029,
+    "2048x2048"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "AuxScene2"
+ },
+ "assets/godot/vetuste_light.glb": {
+  "aire_m2": 7493,
+  "px_par_m": 9.2,
+  "detail": 0.087,
+  "nette": 10.0,
+  "Mo": 11.1,
+  "parties": [
+   [
+    "rebuilt",
+    7493,
+    9,
+    0.087,
+    "2048x2048"
+   ]
+  ],
+  "copies": 5,
+  "nom_godot": "AuxScene3"
+ },
+ "assets/godot/angle_cafe_light.glb": {
+  "aire_m2": 6400,
+  "px_par_m": 6.9,
+  "detail": 0.083,
+  "nette": 7.2,
+  "Mo": 16.6,
+  "parties": [
+   [
+    "rebuilt",
+    6381,
+    7,
+    0.083,
+    "2048x2048"
+   ],
+   [
+    "cafe_aria_sign",
+    19,
+    78,
+    0.043,
+    "535x110"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "Hi3D_Modèle 3D de bâtiment d'angle avec café et appartements photoréaliste_allparts_20261018_202033"
+ },
+ "assets/godot/rangee_light.glb": {
+  "aire_m2": 5648,
+  "px_par_m": 12.0,
+  "detail": 0.07,
+  "nette": 10.5,
+  "Mo": 10.6,
+  "parties": [
+   [
+    "rebuilt",
+    5648,
+    12,
+    0.07,
+    "2048x2048"
+   ]
+  ],
+  "copies": 2,
+  "nom_godot": "AuxScene8"
+ },
+ "assets/godot/moderne_light.glb": {
+  "aire_m2": 9964,
+  "px_par_m": 6.2,
+  "detail": 0.137,
+  "nette": 9.2,
+  "Mo": 11.5,
+  "parties": [
+   [
+    "rebuilt",
+    9964,
+    6,
+    0.137,
+    "2048x2048"
+   ]
+  ],
+  "copies": 2,
+  "nom_godot": "AuxScene10"
+ },
+ "assets/godot/Hi3D_Mod_le_3D_de_B_timents_C_tiers_Abandonn_s_R_alistes_allparts_20261021_025044.glb": {
+  "aire_m2": 15040,
+  "px_par_m": 11.8,
+  "detail": 0.026,
+  "nette": 3.9,
+  "Mo": 11.1,
+  "parties": [
+   [
+    "pbr_material",
+    15040,
+    12,
+    0.026,
+    "2048x2048"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "AuxScene12"
+ },
+ "assets/godot/cabestan_strip.glb": {
+  "aire_m2": 133101,
+  "px_par_m": 733.2,
+  "detail": 0.051,
+  "nette": 465.4,
+  "Mo": 23.3,
+  "parties": [
+   [
+    "cab_leaves_ivy",
+    107747,
+    767,
+    0.001,
+    "1024x1024"
+   ],
+   [
+    "cab_lawn",
+    7842,
+    128,
+    0.727,
+    "512x512"
+   ],
+   [
+    "cab_leaves_bamboo",
+    6411,
+    908,
+    0.005,
+    "1024x1024"
+   ],
+   [
+    "cab_leaflet",
+    445,
+    607,
+    0.515,
+    "64x512"
+   ],
+   [
+    "cab_leaves_hedge",
+    284,
+    1521,
+    0.001,
+    "1024x1024"
+   ],
+   [
+    "cab_trunk",
+    245,
+    309,
+    0.025,
+    "128x640"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "cabestan_strip"
+ },
+ "assets/godot/immeuble_classique.glb": {
+  "aire_m2": 10311,
+  "px_par_m": 342.8,
+  "detail": 0.018,
+  "nette": 78.3,
+  "Mo": 1.5,
+  "parties": [
+   [
+    "ic_trim",
+    8419,
+    341,
+    0.018,
+    "1024x1024"
+   ],
+   [
+    "ic_wall",
+    1763,
+    349,
+    0.018,
+    "1024x1024"
+   ],
+   [
+    "ic_glass",
+    41,
+    294,
+    0.005,
+    "512x768"
+   ],
+   [
+    "ic_brick",
+    19,
+    226,
+    0.358,
+    "512x256"
+   ],
+   [
+    "ic_railing",
+    16,
+    477,
+    0.013,
+    "1024x384"
+   ],
+   [
+    "ic_fence",
+    16,
+    482,
+    0.014,
+    "1024x620"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "immeuble_classique"
+ },
+ "assets/godot/villa_haris.glb": {
+  "aire_m2": 1768,
+  "px_par_m": 365.5,
+  "detail": 0.013,
+  "nette": 58.8,
+  "Mo": 3.7,
+  "parties": [
+   [
+    "vh_trim",
+    629,
+    556,
+    0.004,
+    "608x736"
+   ],
+   [
+    "vh_stucco",
+    573,
+    191,
+    0.026,
+    "608x736"
+   ],
+   [
+    "vh_stone",
+    162,
+    290,
+    0.005,
+    "256x820"
+   ],
+   [
+    "vh_pale",
+    18,
+    86,
+    0.003,
+    "256x256"
+   ],
+   [
+    "vh_glass_dark",
+    14,
+    249,
+    0.005,
+    "1024x320"
+   ],
+   [
+    "vh_bronze",
+    12,
+    375,
+    0.01,
+    "1024x400"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "villa_haris"
+ },
+ "assets/godot/villa_blanche.glb": {
+  "aire_m2": 1729,
+  "px_par_m": 407.8,
+  "detail": 0.106,
+  "nette": 542.2,
+  "Mo": 4.0,
+  "parties": [
+   [
+    "vb_wall",
+    1503,
+    433,
+    0.118,
+    "768x768"
+   ],
+   [
+    "vb_garden",
+    46,
+    133,
+    0.014,
+    "1270x640"
+   ],
+   [
+    "vb_pillar",
+    40,
+    235,
+    0.004,
+    "410x308"
+   ],
+   [
+    "vb_stone",
+    27,
+    238,
+    0.004,
+    "410x308"
+   ],
+   [
+    "vb_front_plants",
+    22,
+    143,
+    0.022,
+    "1200x380"
+   ],
+   [
+    "vb_shade",
+    16,
+    421,
+    0.131,
+    "768x768"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "villa_blanche"
+ },
+ "assets/godot/mcdonalds_cities_skylines_ii.glb": {
+  "aire_m2": 2414,
+  "px_par_m": 10.6,
+  "detail": 0.023,
+  "nette": 3.1,
+  "Mo": 1.2,
+  "parties": [
+   [
+    "standardSurface1",
+    1291,
+    11,
+    0.023,
+    "1024x1024"
+   ],
+   [
+    "standardSurface1",
+    950,
+    11,
+    0.023,
+    "1024x1024"
+   ],
+   [
+    "standardSurface1",
+    33,
+    11,
+    0.023,
+    "1024x1024"
+   ],
+   [
+    "standardSurface1",
+    14,
+    10,
+    0.023,
+    "1024x1024"
+   ],
+   [
+    "standardSurface1",
+    9,
+    10,
+    0.023,
+    "1024x1024"
+   ],
+   [
+    "standardSurface1",
+    8,
+    10,
+    0.023,
+    "1024x1024"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "Sketchfab_Scene4"
+ },
+ "assets/godot/mcdo_terrace.glb": {
+  "aire_m2": 4437,
+  "px_par_m": 622.7,
+  "detail": 0.167,
+  "nette": 934.1,
+  "Mo": 1.1,
+  "parties": [
+   [
+    "mt_floor",
+    1175,
+    213,
+    0.017,
+    "256x256"
+   ],
+   [
+    "bc_wood",
+    361,
+    591,
+    0.524,
+    "512x512"
+   ],
+   [
+    "bc_plank",
+    16,
+    1282,
+    0.183,
+    "512x512"
+   ],
+   [
+    "bc_plank",
+    16,
+    1282,
+    0.183,
+    "512x512"
+   ],
+   [
+    "bc_plank",
+    16,
+    1282,
+    0.183,
+    "512x512"
+   ],
+   [
+    "bc_plank",
+    16,
+    1282,
+    0.183,
+    "512x512"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "mcdo_terrace"
+ },
+ "assets/godot/mosquee_quartier.glb": {
+  "aire_m2": 8365,
+  "px_par_m": 163.7,
+  "detail": 0.073,
+  "nette": 148.5,
+  "Mo": 5.9,
+  "parties": [
+   [
+    "mqq_white",
+    5018,
+    129,
+    0.088,
+    "256x512"
+   ],
+   [
+    "mqq_ochre",
+    559,
+    311,
+    0.016,
+    "128x512"
+   ],
+   [
+    "mqq_roof",
+    370,
+    287,
+    0.007,
+    "1024x256"
+   ],
+   [
+    "mqq_stone",
+    276,
+    226,
+    0.01,
+    "512x256"
+   ],
+   [
+    "mqq_lattice",
+    154,
+    274,
+    0.114,
+    "213x2048"
+   ],
+   [
+    "mqq_sebka",
+    143,
+    181,
+    0.048,
+    "256x512"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "mosquee_quartier2"
+ },
+ "assets/godot/palm_tree_tall.glb": {
+  "aire_m2": 552,
+  "px_par_m": 164.8,
+  "detail": 0.054,
+  "nette": 110.5,
+  "Mo": 1.6,
+  "parties": [
+   [
+    "lambert3SG",
+    197,
+    147,
+    0.042,
+    "512x512"
+   ],
+   [
+    "lambert3SG",
+    197,
+    147,
+    0.042,
+    "512x512"
+   ],
+   [
+    "lambert5SG",
+    28,
+    267,
+    0.174,
+    "512x1024"
+   ],
+   [
+    "lambert5SG",
+    28,
+    267,
+    0.174,
+    "512x1024"
+   ],
+   [
+    "initialShadingGroup",
+    27,
+    154,
+    0.022,
+    "512x512"
+   ],
+   [
+    "initialShadingGroup",
+    27,
+    154,
+    0.022,
+    "512x512"
+   ]
+  ],
+  "copies": 2,
+  "nom_godot": "palm_tree_tall"
+ },
+ "assets/godot/anfaplace.glb": {
+  "aire_m2": 7408,
+  "px_par_m": 422.5,
+  "detail": 0.073,
+  "nette": 385.3,
+  "Mo": 10.2,
+  "parties": [
+   [
+    "anf_leaves_hedge",
+    2463,
+    738,
+    0.001,
+    "512x512"
+   ],
+   [
+    "anf_stair",
+    1700,
+    146,
+    0.005,
+    "820x128"
+   ],
+   [
+    "anf_ochre",
+    653,
+    166,
+    0.113,
+    "544x893"
+   ],
+   [
+    "cab_leaflet_dark",
+    516,
+    668,
+    0.517,
+    "64x512"
+   ],
+   [
+    "anf_portal",
+    496,
+    72,
+    0.004,
+    "410x205"
+   ],
+   [
+    "anf_ochre_dark",
+    248,
+    166,
+    0.113,
+    "544x893"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "anfaplace"
+ },
+ "assets/godot/commissariat_3d_v2.glb": {
+  "aire_m2": 2117,
+  "px_par_m": 848.3,
+  "detail": 0.359,
+  "nette": 1272.4,
+  "Mo": 4.6,
+  "parties": [
+   [
+    "Asphalte du parvis",
+    377,
+    1024,
+    0.415,
+    "1024x1024"
+   ],
+   [
+    "V23 vitre_laterale",
+    20,
+    131,
+    0.028,
+    "760x226"
+   ],
+   [
+    "Pierre reference 04",
+    15,
+    140,
+    0.186,
+    "45x26"
+   ],
+   [
+    "Pierre reference 02",
+    14,
+    122,
+    0.133,
+    "44x22"
+   ],
+   [
+    "Pierre reference 03",
+    13,
+    168,
+    0.211,
+    "72x24"
+   ],
+   [
+    "Pierre reference 05",
+    10,
+    156,
+    0.197,
+    "72x22"
+   ]
+  ],
+  "copies": 3,
+  "nom_godot": "commissariat_3d_v2"
+ },
+ "assets/godot/opra_casablanca_v3.glb": {
+  "aire_m2": 1910,
+  "px_par_m": 75.8,
+  "detail": 0.117,
+  "nette": 111.0,
+  "Mo": 11.2,
+  "parties": [
+   [
+    "3DGenerator_material_52115c86-50cb-4b56-a557-e6d9223035ed",
+    1669,
+    9,
+    0.125,
+    "512x512"
+   ],
+   [
+    "Claude pierre de parement",
+    150,
+    809,
+    0.066,
+    "1024x1024"
+   ],
+   [
+    "V23 enseigne_opra",
+    42,
+    91,
+    0.019,
+    "652x268"
+   ],
+   [
+    "V23 enseigne_arabe",
+    14,
+    71,
+    0.051,
+    "260x140"
+   ],
+   [
+    "V23 fente_0",
+    2,
+    94,
+    0.009,
+    "82x236"
+   ],
+   [
+    "V23 fente_1",
+    2,
+    91,
+    0.015,
+    "68x236"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "opra_casablanca_v3"
+ },
+ "assets/godot/hotel_suisse_v3.glb": {
+  "aire_m2": 20254,
+  "px_par_m": 102.4,
+  "detail": 0.066,
+  "nette": 84.2,
+  "Mo": 5.6,
+  "parties": [
+   [
+    "Enduit ivoire photo",
+    5427,
+    84,
+    0.081,
+    "256x256"
+   ],
+   [
+    "lambert3SG",
+    2202,
+    152,
+    0.042,
+    "512x512"
+   ],
+   [
+    "Enduit ivoire photo",
+    474,
+    78,
+    0.081,
+    "256x256"
+   ],
+   [
+    "Vitrage bleu photo",
+    383,
+    61,
+    0.007,
+    "256x128"
+   ],
+   [
+    "Enduit ivoire photo",
+    103,
+    78,
+    0.081,
+    "256x256"
+   ],
+   [
+    "lambert2SG",
+    102,
+    201,
+    0.043,
+    "512x512"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "hotel_suisse_v3"
+ },
+ "assets/godot/anfa_place_3d_v2.glb": {
+  "aire_m2": 155315,
+  "px_par_m": 152.0,
+  "detail": 0.845,
+  "nette": 228.0,
+  "Mo": 26.2,
+  "parties": [
+   [
+    "Dallage calcaire",
+    41917,
+    154,
+    0.866,
+    "512x512"
+   ],
+   [
+    "Dallage calcaire",
+    28470,
+    154,
+    0.866,
+    "512x512"
+   ],
+   [
+    "Gravier toiture",
+    26935,
+    154,
+    0.876,
+    "512x512"
+   ],
+   [
+    "Dallage calcaire",
+    11438,
+    154,
+    0.866,
+    "512x512"
+   ],
+   [
+    "Pierre ocre sable",
+    11204,
+    143,
+    0.877,
+    "512x512"
+   ],
+   [
+    "Granit service",
+    6036,
+    148,
+    0.843,
+    "512x512"
+   ]
+  ],
+  "copies": 2,
+  "nom_godot": "anfa_place_3d_v2"
+ },
+ "assets/godot/showroom_byd_3d_v2.glb": {
+  "aire_m2": 4131,
+  "px_par_m": 161.7,
+  "detail": 0.672,
+  "nette": 242.5,
+  "Mo": 1.4,
+  "parties": [
+   [
+    "Aluminium composite anthracite",
+    768,
+    171,
+    0.82,
+    "512x512"
+   ],
+   [
+    "Dallage beige",
+    613,
+    171,
+    0.827,
+    "512x512"
+   ],
+   [
+    "Toit gravillonne",
+    480,
+    171,
+    0.824,
+    "512x512"
+   ],
+   [
+    "Aluminium composite anthracite",
+    299,
+    171,
+    0.82,
+    "512x512"
+   ],
+   [
+    "Vitrage photographique cote_bas",
+    156,
+    111,
+    0.001,
+    "1024x512"
+   ],
+   [
+    "Vitrage photographique cote_haut",
+    144,
+    115,
+    0.002,
+    "1024x512"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "showroom_byd_3d_v2"
+ },
+ "assets/godot/villa_tropicale_3d_v2.glb": {
+  "aire_m2": 9848,
+  "px_par_m": 194.2,
+  "detail": 0.698,
+  "nette": 291.3,
+  "Mo": 15.9,
+  "parties": [
+   [
+    "Dallage clair",
+    2265,
+    157,
+    0.879,
+    "512x512"
+   ],
+   [
+    "Enduit blanc casse",
+    1390,
+    153,
+    0.817,
+    "512x512"
+   ],
+   [
+    "Toit terrasse",
+    762,
+    157,
+    0.853,
+    "512x512"
+   ],
+   [
+    "Enduit blanc casse",
+    643,
+    153,
+    0.817,
+    "512x512"
+   ],
+   [
+    "Pierre grise horizontale",
+    520,
+    261,
+    0.006,
+    "1536x256"
+   ],
+   [
+    "Dallage clair",
+    502,
+    157,
+    0.879,
+    "512x512"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "villa_tropicale_3d_v2"
+ },
+ "assets/godot/commercial_orange_3d_v3_leger_v23.glb": {
+  "aire_m2": 1746,
+  "px_par_m": 82.6,
+  "detail": 0.021,
+  "nette": 21.4,
+  "Mo": 0.5,
+  "parties": [
+   [
+    "V23 orange_haut_1",
+    24,
+    96,
+    0.016,
+    "500x220"
+   ],
+   [
+    "V23 orange_haut_3",
+    15,
+    94,
+    0.02,
+    "332x204"
+   ],
+   [
+    "V23 orange_haut_5",
+    15,
+    58,
+    0.033,
+    "167x152"
+   ],
+   [
+    "V23 orange_rdc_0",
+    14,
+    82,
+    0.013,
+    "140x330"
+   ],
+   [
+    "V23 orange_haut_4",
+    14,
+    65,
+    0.037,
+    "187x164"
+   ],
+   [
+    "V23 orange_rdc_1",
+    10,
+    71,
+    0.012,
+    "94x272"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "commercial_orange_3d_v3_leger_v23"
+ },
+ "assets/godot/bab_atlas_3d_v3.glb": {
+  "aire_m2": 2742,
+  "px_par_m": 13.3,
+  "detail": 0.08,
+  "nette": 13.3,
+  "Mo": 8.6,
+  "parties": [
+   [
+    "3DGenerator_material_f5e3d5fe-c43f-41f4-af61-47ecad05ea0b",
+    2396,
+    7,
+    0.086,
+    "512x512"
+   ],
+   [
+    "V23 publicite",
+    275,
+    58,
+    0.039,
+    "880x530"
+   ],
+   [
+    "V23 enseigne_bab_atlas",
+    19,
+    65,
+    0.064,
+    "284x140"
+   ],
+   [
+    "V23 enseigne_restalis",
+    17,
+    83,
+    0.04,
+    "432x132"
+   ],
+   [
+    "V23 baie_haut_gauche",
+    14,
+    52,
+    0.049,
+    "207x186"
+   ],
+   [
+    "V23 baie_haut_droite",
+    9,
+    55,
+    0.044,
+    "165x156"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "bab_atlas_3d_v3"
+ },
+ "assets/godot/pershing_hi3d_affine.glb": {
+  "aire_m2": 5704,
+  "px_par_m": 9.4,
+  "detail": 0.037,
+  "nette": 4.4,
+  "Mo": 10.2,
+  "parties": [
+   [
+    "3DGenerator_material_12058943-77d9-4394-ac07-a2e8eaec5c65",
+    5414,
+    7,
+    0.037,
+    "768x768"
+   ],
+   [
+    "Photographie billboard",
+    98,
+    65,
+    0.039,
+    "768x544"
+   ],
+   [
+    "V23 vitrage_intermediaire",
+    39,
+    41,
+    0.099,
+    "806x82"
+   ],
+   [
+    "V23 vitrage_lounge",
+    35,
+    38,
+    0.013,
+    "810x64"
+   ],
+   [
+    "V23 vitrine_oliver",
+    21,
+    53,
+    0.036,
+    "378x156"
+   ],
+   [
+    "V23 pershing_lettres",
+    20,
+    54,
+    0.07,
+    "442x68"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "pershing_hi3d_affine"
+ },
+ "assets/godot/la_croisette_3d_v2.glb": {
+  "aire_m2": 7140,
+  "px_par_m": 264.9,
+  "detail": 0.302,
+  "nette": 397.4,
+  "Mo": 2.7,
+  "parties": [
+   [
+    "Parement pierre creme",
+    1836,
+    288,
+    0.205,
+    "1024x1024"
+   ],
+   [
+    "Toiture gravillonee",
+    1242,
+    303,
+    0.148,
+    "1024x1024"
+   ],
+   [
+    "Dallage pierre",
+    1110,
+    152,
+    0.845,
+    "512x512"
+   ],
+   [
+    "Toiture gravillonee",
+    809,
+    303,
+    0.148,
+    "1024x1024"
+   ],
+   [
+    "Granit gris",
+    263,
+    285,
+    0.367,
+    "1024x1024"
+   ],
+   [
+    "Parement pierre creme",
+    253,
+    291,
+    0.205,
+    "1024x1024"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "la_croisette_3d_v2"
+ },
+ "assets/godot/calypso_affine_3d_v3.glb": {
+  "aire_m2": 8941,
+  "px_par_m": 132.1,
+  "detail": 0.473,
+  "nette": 198.2,
+  "Mo": 1.8,
+  "parties": [
+   [
+    "Enduit photo ivoire",
+    1234,
+    288,
+    0.716,
+    "512x512"
+   ],
+   [
+    "Enduit photo ivoire",
+    1224,
+    62,
+    0.716,
+    "512x512"
+   ],
+   [
+    "Peinture basse Calypso",
+    725,
+    31,
+    0.02,
+    "2048x256"
+   ],
+   [
+    "Fresque Calypso avant complète",
+    310,
+    81,
+    0.04,
+    "2048x512"
+   ],
+   [
+    "Fresque roses latérale complète",
+    223,
+    101,
+    0.027,
+    "1536x768"
+   ],
+   [
+    "Peinture basse Calypso",
+    112,
+    70,
+    0.02,
+    "2048x256"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "calypso_affine_3d_v3"
+ },
+ "assets/godot/eurolux_v3.glb": {
+  "aire_m2": 9270,
+  "px_par_m": 124.2,
+  "detail": 0.064,
+  "nette": 99.2,
+  "Mo": 1.2,
+  "parties": [
+   [
+    "Enduit blanc",
+    1263,
+    128,
+    0.064,
+    "384x384"
+   ],
+   [
+    "Enduit blanc",
+    213,
+    101,
+    0.064,
+    "384x384"
+   ],
+   [
+    "Beton brut",
+    103,
+    126,
+    0.066,
+    "384x384"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "eurolux_v4"
+ },
+ "assets/godot/hotel_val_anfa_3d_v2.glb": {
+  "aire_m2": 55444,
+  "px_par_m": 172.6,
+  "detail": 0.773,
+  "nette": 258.9,
+  "Mo": 23.1,
+  "parties": [
+   [
+    "Pierre ivoire hotel",
+    15632,
+    171,
+    0.818,
+    "512x512"
+   ],
+   [
+    "Toit gravillonne",
+    9034,
+    171,
+    0.819,
+    "512x512"
+   ],
+   [
+    "Toit gravillonne",
+    8586,
+    171,
+    0.819,
+    "512x512"
+   ],
+   [
+    "Pierre ivoire hotel",
+    5963,
+    171,
+    0.818,
+    "512x512"
+   ],
+   [
+    "Dallage hotel",
+    2615,
+    171,
+    0.819,
+    "512x512"
+   ],
+   [
+    "Toit gravillonne",
+    2160,
+    171,
+    0.819,
+    "512x512"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "hotel_val_anfa_3d_v2"
+ },
+ "assets/godot/restaurant_gusto_3d_v2.glb": {
+  "aire_m2": 14385,
+  "px_par_m": 89.8,
+  "detail": 0.077,
+  "nette": 86.0,
+  "Mo": 2.3,
+  "parties": [
+   [
+    "Pierre claire photo",
+    4130,
+    92,
+    0.083,
+    "512x384"
+   ],
+   [
+    "Pierre claire photo",
+    1540,
+    103,
+    0.083,
+    "512x384"
+   ],
+   [
+    "Pierre claire photo",
+    961,
+    91,
+    0.083,
+    "512x384"
+   ],
+   [
+    "Vitrines interieur photo",
+    548,
+    51,
+    0.056,
+    "2048x410"
+   ],
+   [
+    "Vitrage etage centre",
+    527,
+    86,
+    0.001,
+    "384x512"
+   ],
+   [
+    "Pierre claire photo",
+    277,
+    97,
+    0.083,
+    "512x384"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "restaurant_gusto_3d_v2"
+ },
+ "assets/godot/complexe_terrasses_3d_v2.glb": {
+  "aire_m2": 30895,
+  "px_par_m": 131.1,
+  "detail": 0.463,
+  "nette": 196.6,
+  "Mo": 3.7,
+  "parties": [
+   [
+    "Dalles de toiture",
+    6309,
+    135,
+    0.817,
+    "512x512"
+   ],
+   [
+    "Dalles de toiture",
+    4989,
+    135,
+    0.817,
+    "512x512"
+   ],
+   [
+    "Pierre anthracite",
+    3944,
+    123,
+    0.246,
+    "512x512"
+   ],
+   [
+    "Pierre du parvis",
+    3736,
+    135,
+    0.22,
+    "512x512"
+   ],
+   [
+    "Pierre du parvis",
+    3228,
+    135,
+    0.22,
+    "512x512"
+   ],
+   [
+    "Nez de dalle anthracite",
+    1149,
+    127,
+    0.246,
+    "512x512"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "complexe_terrasses_3d_v2"
+ },
+ "assets/godot/aksal_mall_3d_v2.glb": {
+  "aire_m2": 156571,
+  "px_par_m": 210.6,
+  "detail": 0.551,
+  "nette": 315.9,
+  "Mo": 5.6,
+  "parties": [
+   [
+    "Parvis pierre",
+    38808,
+    213,
+    0.808,
+    "512x512"
+   ],
+   [
+    "Toiture gravier",
+    33437,
+    213,
+    0.175,
+    "512x512"
+   ],
+   [
+    "Parvis pierre",
+    33369,
+    213,
+    0.808,
+    "512x512"
+   ],
+   [
+    "Pierre creme",
+    15636,
+    232,
+    0.314,
+    "512x512"
+   ],
+   [
+    "Pierre creme",
+    2714,
+    112,
+    0.314,
+    "512x512"
+   ],
+   [
+    "Pierre creme",
+    2071,
+    232,
+    0.314,
+    "512x512"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "aksal_mall_3d_v2"
+ },
+ "assets/godot/dome_contemporain_v2_3d_v2.glb": {
+  "aire_m2": 69373,
+  "px_par_m": 243.6,
+  "detail": 0.259,
+  "nette": 365.4,
+  "Mo": 8.2,
+  "parties": [
+   [
+    "Dallage mineral",
+    25126,
+    270,
+    0.194,
+    "1024x1024"
+   ],
+   [
+    "Couverture zinc patine vert bleute",
+    10137,
+    220,
+    0.431,
+    "1024x1024"
+   ],
+   [
+    "Parement pierre ivoire",
+    3305,
+    115,
+    0.256,
+    "1024x1024"
+   ],
+   [
+    "Parement pierre ivoire",
+    1691,
+    267,
+    0.256,
+    "1024x1024"
+   ],
+   [
+    "Parement pierre ivoire",
+    1679,
+    270,
+    0.256,
+    "1024x1024"
+   ],
+   [
+    "Parement pierre ivoire",
+    634,
+    273,
+    0.256,
+    "1024x1024"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "dome_contemporain_v2_3d_v2"
+ },
+ "assets/godot/mediatheque_hassan_ii_3d_v2.glb": {
+  "aire_m2": 140896,
+  "px_par_m": 120.6,
+  "detail": 0.599,
+  "nette": 181.0,
+  "Mo": 17.2,
+  "parties": [
+   [
+    "Dallage etoile",
+    41955,
+    70,
+    0.572,
+    "1024x1024"
+   ],
+   [
+    "Enduit ivoire",
+    26604,
+    142,
+    0.873,
+    "512x512"
+   ],
+   [
+    "Parvis mosaique photographique",
+    12741,
+    55,
+    0.004,
+    "1024x1024"
+   ],
+   [
+    "Dallage etoile",
+    12047,
+    281,
+    0.572,
+    "1024x1024"
+   ],
+   [
+    "Toiture claire",
+    11644,
+    141,
+    0.843,
+    "512x512"
+   ],
+   [
+    "Verre sombre de la reference",
+    5747,
+    99,
+    0.003,
+    "384x768"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "mediatheque_hassan_ii_3d_v2"
+ },
+ "assets/godot/club_corniche_2.glb": {
+  "aire_m2": 5244,
+  "px_par_m": 275.9,
+  "detail": 0.544,
+  "nette": 413.9,
+  "Mo": 4.7,
+  "parties": [
+   [
+    "bat_enduit_blanc",
+    2513,
+    181,
+    0.618,
+    "512x512"
+   ],
+   [
+    "tb_concrete",
+    1710,
+    341,
+    0.516,
+    "1024x1024"
+   ],
+   [
+    "tb_timber",
+    202,
+    577,
+    0.242,
+    "1024x512"
+   ],
+   [
+    "tb_thatch",
+    75,
+    660,
+    0.15,
+    "1024x1024"
+   ],
+   [
+    "cr_pierre",
+    33,
+    362,
+    0.095,
+    "2048x64"
+   ],
+   [
+    "tb_thatch_under",
+    27,
+    643,
+    0.15,
+    "1024x1024"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "tahiti_beach2"
+ },
+ "assets/godot/club_corniche_3.glb": {
+  "aire_m2": 5202,
+  "px_par_m": 276.6,
+  "detail": 0.524,
+  "nette": 414.9,
+  "Mo": 4.4,
+  "parties": [
+   [
+    "bat_enduit_noir",
+    2478,
+    181,
+    0.582,
+    "512x512"
+   ],
+   [
+    "tb_concrete",
+    1710,
+    341,
+    0.516,
+    "1024x1024"
+   ],
+   [
+    "tb_timber",
+    202,
+    577,
+    0.242,
+    "1024x512"
+   ],
+   [
+    "tb_thatch",
+    75,
+    660,
+    0.15,
+    "1024x1024"
+   ],
+   [
+    "cr_pierre",
+    30,
+    362,
+    0.095,
+    "2048x64"
+   ],
+   [
+    "tb_thatch_under",
+    27,
+    643,
+    0.15,
+    "1024x1024"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "tahiti_beach3"
+ },
+ "assets/godot/club_corniche_4.glb": {
+  "aire_m2": 5227,
+  "px_par_m": 276.2,
+  "detail": 0.543,
+  "nette": 414.3,
+  "Mo": 4.6,
+  "parties": [
+   [
+    "bat_enduit_blanc",
+    2498,
+    181,
+    0.618,
+    "512x512"
+   ],
+   [
+    "tb_concrete",
+    1710,
+    341,
+    0.516,
+    "1024x1024"
+   ],
+   [
+    "tb_timber",
+    202,
+    577,
+    0.242,
+    "1024x512"
+   ],
+   [
+    "tb_thatch",
+    75,
+    660,
+    0.15,
+    "1024x1024"
+   ],
+   [
+    "cr_pierre",
+    31,
+    362,
+    0.095,
+    "2048x64"
+   ],
+   [
+    "tb_thatch_under",
+    27,
+    643,
+    0.15,
+    "1024x1024"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "tahiti_beach4"
+ },
+ "assets/godot/club_corniche_5.glb": {
+  "aire_m2": 5247,
+  "px_par_m": 275.9,
+  "detail": 0.524,
+  "nette": 413.8,
+  "Mo": 4.4,
+  "parties": [
+   [
+    "bat_enduit_noir",
+    2515,
+    181,
+    0.582,
+    "512x512"
+   ],
+   [
+    "tb_concrete",
+    1710,
+    341,
+    0.516,
+    "1024x1024"
+   ],
+   [
+    "tb_timber",
+    202,
+    577,
+    0.242,
+    "1024x512"
+   ],
+   [
+    "tb_thatch",
+    75,
+    660,
+    0.15,
+    "1024x1024"
+   ],
+   [
+    "cr_pierre",
+    33,
+    362,
+    0.095,
+    "2048x64"
+   ],
+   [
+    "tb_thatch_under",
+    27,
+    643,
+    0.15,
+    "1024x1024"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "tahiti_beach5"
+ },
+ "assets/godot/tahiti_beach.glb": {
+  "aire_m2": 1365,
+  "px_par_m": 420.2,
+  "detail": 0.428,
+  "nette": 630.3,
+  "Mo": 4.3,
+  "parties": [
+   [
+    "tb_concrete",
+    950,
+    341,
+    0.516,
+    "1024x1024"
+   ],
+   [
+    "tb_timber",
+    211,
+    584,
+    0.242,
+    "1024x512"
+   ],
+   [
+    "tb_thatch",
+    75,
+    660,
+    0.15,
+    "1024x1024"
+   ],
+   [
+    "tb_thatch_under",
+    27,
+    643,
+    0.15,
+    "1024x1024"
+   ],
+   [
+    "tb_straw",
+    15,
+    968,
+    0.15,
+    "1024x1024"
+   ],
+   [
+    "tb_bamboo",
+    10,
+    554,
+    0.007,
+    "512x1024"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "tahiti_beach6"
+ },
+ "assets/godot/enseigne_club.glb": {
+  "aire_m2": 51,
+  "px_par_m": 307.9,
+  "detail": 0.066,
+  "nette": 252.6,
+  "Mo": 0.4,
+  "parties": [
+   [
+    "ens_socle_beton",
+    12,
+    109,
+    0.095,
+    "2048x64"
+   ],
+   [
+    "ens_tableau",
+    4,
+    504,
+    0.037,
+    "1200x900"
+   ],
+   [
+    "ens_ovale",
+    2,
+    480,
+    0.037,
+    "1200x480"
+   ],
+   [
+    "ens_drapeau_allemagne",
+    1,
+    636,
+    0.002,
+    "400x600"
+   ],
+   [
+    "ens_drapeau_espagne",
+    1,
+    636,
+    0.004,
+    "400x600"
+   ],
+   [
+    "ens_drapeau_france",
+    1,
+    636,
+    0.003,
+    "400x600"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "enseigne_club"
+ },
+ "assets/godot/kosakura_v3.glb": {
+  "aire_m2": 4090,
+  "px_par_m": 169.4,
+  "detail": 0.473,
+  "nette": 254.1,
+  "Mo": 3.3,
+  "parties": [
+   [
+    "Enduit ivoire propre",
+    962,
+    171,
+    0.815,
+    "512x512"
+   ],
+   [
+    "Etancheite toiture",
+    916,
+    171,
+    0.262,
+    "512x512"
+   ],
+   [
+    "Etancheite toiture",
+    467,
+    171,
+    0.262,
+    "512x512"
+   ],
+   [
+    "Enduit gauche patine",
+    129,
+    132,
+    0.014,
+    "1536x768"
+   ],
+   [
+    "Peinture grise laterale",
+    66,
+    171,
+    0.808,
+    "512x512"
+   ],
+   [
+    "Soubassement anthracite",
+    49,
+    171,
+    0.804,
+    "512x512"
+   ]
+  ],
+  "copies": 1,
+  "nom_godot": "kosakura_v3"
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "sha256": "831c794d57c7758ae94e7844c1721be764d768e71fec98f4108a93e8809e1ab1",
+  "note": "Rendus texturés et planche de géométrie des GLB réimportés inspectés. Deux niveaux pour Orange ; panneaux/lettres localisés sur les sources Hi3D, vitrages et cadres en relief. Les défauts résiduels des maillages Hi3D et les faces invisibles restent des limites documentées.",
+  "views": [
+    "facade",
+    "avant",
+    "hauteur",
+    "arriere",
+    "geometrie"
+  ]
+}

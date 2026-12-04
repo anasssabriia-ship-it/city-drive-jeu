@@ -1,0 +1,48 @@
+{
+ "_doc": "2026-11-09, l'utilisateur (zone verte) : \u00ab prolonge la terrasse du McDo avec les bancs et parasols comme la terrasse d\u00e9j\u00e0 faite \u00bb : la pelouse \u00e0 l'ouest de la terrasse, entre la haie de la route c\u00f4ti\u00e8re et le McDo (tools/build_mcdo_terrace.py MCDO_SITE)",
+ "matrix": [
+  17.17617233115411,
+  0,
+  -19.518377649038765,
+  0,
+  0,
+  37.375,
+  0,
+  0,
+  28.25011296329865,
+  0,
+  24.860099407702812,
+  0,
+  -4150.298,
+  -0.182,
+  962.634,
+  1
+ ],
+ "terrace": [
+  [
+   -4147.5,
+   928.0
+  ],
+  [
+   -4163.0,
+   929.0
+  ],
+  [
+   -4166.5,
+   935.5
+  ],
+  [
+   -4165.5,
+   941.5
+  ],
+  [
+   -4150.0,
+   941.5
+  ]
+ ],
+ "origin": [
+  -4156.51,
+  957.16
+ ],
+ "mur_proche": true
+}

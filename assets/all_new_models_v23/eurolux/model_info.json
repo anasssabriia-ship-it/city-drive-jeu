@@ -1,0 +1,46 @@
+{
+  "key": "eurolux",
+  "method": "revision_locale_reference",
+  "source": "assets/all_new_models/eurolux/eurolux_3d_v3.glb",
+  "source_sha256": "50fdf77e662962186d643dc29cb22488a2ac06776988b74afb77cdd179c482ee",
+  "glb": "eurolux_3d_v3.glb",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261026/batiments_v3/references/eurolux.jpeg",
+  "patches": [
+    {
+      "name": "vitrine_avant",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "vitrine_laterale",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    }
+  ],
+  "bevelled_groups": [
+    "Huisseries"
+  ],
+  "ground_translation": 0,
+  "preserved_source_groups": [
+    "Parvis",
+    "Planchers",
+    "Vitrages",
+    "Huisseries",
+    "Murs",
+    "Structure",
+    "Supports_brise_soleil",
+    "Lames_brise_soleil",
+    "Lames_basses",
+    "Portes",
+    "Enseignes",
+    "Toiture",
+    "Garde_corps_vitres",
+    "Local_toiture",
+    "Pergola_toiture",
+    "Jardinieres"
+  ],
+  "note": "Deux vitrines photographiques dédiées au rez-de-chaussée ; lames du brise-soleil et profondeur des baies conservées.",
+  "limits": "Les volumes cachés restent estimés. Les vitrages photographiques sont opaques ; les cadres, ouvertures et volumes conservent leur relief réel. Fidélité non garantie pixel pour pixel."
+}

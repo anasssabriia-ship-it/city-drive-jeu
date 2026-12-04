@@ -1,0 +1,23 @@
+{
+  "asset": "assets/godot/mosquee_ocean_v3.glb",
+  "bytes": 7099776,
+  "sha256": "a457c22bb02f21d5ba253a5e9a9d6a3857d66d175040ea23259ddb07d6a85ed7",
+  "triangles": 102436,
+  "images_embedded": 10,
+  "bounds_blender": {
+    "min": [
+      -188.8031463623047,
+      -38.310001373291016,
+      -24.24657440185547
+    ],
+    "max": [
+      188.5291748046875,
+      119.30999755859375,
+      210.0
+    ]
+  },
+  "map_integrated": false,
+  "reference": "reference.png",
+  "pipeline": "tools/mosquee_ocean_v3",
+  "limits": "Profondeurs et faces masquées estimées ; sculpture fine photographique sur vrais volumes ; océan réservé au rendu."
+}

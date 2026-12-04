@@ -1,0 +1,139 @@
+{
+ "_doc": "Tr\u00e9mie El Mouahidine (des Almohades), second part, for tools/build_underpass.py: down at the entrance on the coastal boulevard east of the medina (point A of the user's map), 1.8 km under the boulevards to the exit near avenue des FAR (point B), along the city's roads (tools/... roads.json). Game x, z.",
+ "name": "tremie_almohades",
+ "path": [
+  [
+   840,
+   -388
+  ],
+  [
+   948,
+   -331
+  ],
+  [
+   972,
+   -313
+  ],
+  [
+   1011,
+   -306
+  ],
+  [
+   1046,
+   -266
+  ],
+  [
+   1120,
+   -200
+  ],
+  [
+   1194,
+   -131
+  ],
+  [
+   1218,
+   -109
+  ],
+  [
+   1254,
+   -61
+  ],
+  [
+   1300,
+   40
+  ],
+  [
+   1398,
+   249
+  ],
+  [
+   1412,
+   274
+  ],
+  [
+   1494,
+   380
+  ],
+  [
+   1536,
+   406
+  ],
+  [
+   1620,
+   430
+  ],
+  [
+   1711,
+   457
+  ],
+  [
+   1801,
+   531
+  ],
+  [
+   1830,
+   568
+  ],
+  [
+   1885,
+   632
+  ],
+  [
+   1960,
+   700
+  ],
+  [
+   2045,
+   770
+  ],
+  [
+   2092,
+   793
+  ],
+  [
+   2152,
+   810
+  ],
+  [
+   2229,
+   823
+  ],
+  [
+   2302,
+   848
+  ],
+  [
+   2313,
+   850
+  ],
+  [
+   2407,
+   867
+  ]
+ ],
+ "covered": [
+  [
+   110.0,
+   2009.9
+  ]
+ ],
+ "depth": 6.5,
+ "ramps": [
+  110.0,
+  100.0
+ ],
+ "half": 8.2,
+ "lanes": [
+  -7.6,
+  7.6
+ ],
+ "dashes": [
+  -4.05,
+  4.05
+ ],
+ "divider": true,
+ "yellow": true,
+ "arches": true,
+ "road_texture": "assets/textures/road/asphalt.jpg",
+ "traffic": false
+}

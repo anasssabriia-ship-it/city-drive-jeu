@@ -1,0 +1,8 @@
+{
+ "_doc": "tools/touche_claude/anfa_place_enterre/prep.py: the sunk block and the corniche let down by it, no sea drawn there (src/ocean.js addDry)",
+ "image": "dry.png",
+ "minX": -3150.0,
+ "minZ": 381.0,
+ "sizeX": 452.5,
+ "sizeZ": 436.0
+}

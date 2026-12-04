@@ -1,0 +1,44 @@
+[
+ {
+  "nom": "zone24",
+  "json": "comparaisons/zone24_20261125/zone24.json",
+  "assets": "assets/zone24",
+  "comparaisons": "comparaisons/zone24_20261125"
+ },
+ {
+  "nom": "zone29",
+  "json": "comparaisons/zone29_20261125/zone29.json",
+  "assets": "assets/zone29",
+  "comparaisons": "comparaisons/zone29_20261125"
+ },
+ {
+  "nom": "bourgogne",
+  "json": "comparaisons/bourgogne_20261126/bourgogne.json",
+  "assets": "assets/bourgogne_retouches",
+  "comparaisons": "comparaisons/bourgogne_20261126"
+ },
+ {
+  "nom": "bourgogne2",
+  "json": "comparaisons/bourgogne2_20261126/bourgogne2.json",
+  "assets": "assets/bourgogne2",
+  "comparaisons": "comparaisons/bourgogne2_20261126"
+ },
+ {
+  "nom": "bourgogne3",
+  "json": "comparaisons/bourgogne3_20261127/bourgogne3.json",
+  "assets": "assets/bourgogne3",
+  "comparaisons": "comparaisons/bourgogne3_20261127"
+ },
+ {
+  "nom": "bourgogne4",
+  "json": "comparaisons/bourgogne4_20261127/bourgogne4.json",
+  "assets": "assets/bourgogne4",
+  "comparaisons": "comparaisons/bourgogne4_20261127"
+ },
+ {
+  "nom": "zerktouni_roudani",
+  "assets": "assets/zerktouni_roudani",
+  "json": "comparaisons/zerktouni_roudani_20261204/zerktouni_roudani.json",
+  "comparaisons": "comparaisons/zerktouni_roudani_20261204"
+ }
+]

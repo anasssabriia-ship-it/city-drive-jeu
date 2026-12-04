@@ -1,0 +1,93 @@
+{
+  "model": "mediatheque_hassan_ii",
+  "dimensions_metres": [
+    116,
+    122,
+    28.2
+  ],
+  "views": {
+    "direction": [
+      -1,
+      -1.4,
+      0.85
+    ],
+    "detail": [
+      10,
+      2,
+      13
+    ],
+    "detail_width": 33
+  },
+  "description": "Mediatheque Hassan II V2: inferred courtyard-wing plan from aerial reference, tall ornamented library tower, actual horseshoe arches and open garden galleries, inset glazing, limestone/ochre mouldings, gridded roof panels, planted courts, patterned plaza and perimeter fixtures. Scale, concealed rooms and fine decoration approximate.",
+  "vertices": 153060,
+  "triangles": 235950,
+  "geometry_groups": [
+    "Ecoincons",
+    "Vitrages_arques",
+    "Menuiseries",
+    "Moulures_arcs",
+    "Colonnes",
+    "Chapiteaux",
+    "Murs",
+    "Corniches",
+    "Toitures",
+    "Acroteres",
+    "Couronnement_tour",
+    "Sculptures_tour",
+    "Balcon_tour",
+    "Fentes_tour",
+    "Inscriptions",
+    "Zelliges",
+    "Cadres_verrieres",
+    "Verrieres_toiture",
+    "Pilastres",
+    "Chaperons",
+    "Jardins_hauts",
+    "Socle",
+    "Sols_galeries",
+    "Parvis",
+    "Pelouses",
+    "Bordures_jardin",
+    "Chemins",
+    "Bassins",
+    "Arbres",
+    "Palmiers",
+    "Cloture",
+    "Lampadaires",
+    "Mobilier",
+    "Equipements_toiture"
+  ],
+  "ray_checks": [
+    {
+      "name": "porte_tour_percee",
+      "origin": [
+        10,
+        -1,
+        4
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": false
+    },
+    {
+      "name": "mur_tour_solide",
+      "origin": [
+        1,
+        -1,
+        12
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

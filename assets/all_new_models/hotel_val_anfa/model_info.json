@@ -1,0 +1,91 @@
+{
+  "model": "hotel_val_anfa",
+  "dimensions_metres": [
+    43,
+    30,
+    21.7
+  ],
+  "views": {
+    "direction": [
+      -1,
+      -1.8,
+      0.65
+    ],
+    "detail": [
+      20,
+      0,
+      8
+    ],
+    "detail_width": 23
+  },
+  "description": "Hotel Club Val d Anfa V2: three-storey room facades over a glazed ground level, true arched side and rear openings, geometric ornamental screens, sun-break fins, dimensional vertical name letters and source-textured rooftop boards. Scale, hidden details and room layout inferred from multi-view sheet.",
+  "vertices": 127394,
+  "triangles": 194982,
+  "geometry_groups": [
+    "Vitrages",
+    "Huisseries",
+    "Brise_soleil",
+    "Murs",
+    "Alleges",
+    "Vitrages_arques",
+    "Huisseries_arquees",
+    "Ecoincons",
+    "Appuis_arques",
+    "Claustras_3D",
+    "Cadres_claustras",
+    "Fonds_claustras",
+    "Bannieres",
+    "Lettres_verticales",
+    "Joints",
+    "Corniches",
+    "Entree",
+    "Hall",
+    "Poignees",
+    "Escalier",
+    "Toiture",
+    "Planchers",
+    "Acroteres",
+    "Equipements_toiture",
+    "Locaux_toiture",
+    "Enseignes_toit",
+    "Faces_enseignes",
+    "Charpentes_enseignes",
+    "Jardinieres",
+    "Vegetation",
+    "Socle",
+    "Bordures"
+  ],
+  "ray_checks": [
+    {
+      "name": "baie_frontale_percee",
+      "origin": [
+        2.6,
+        -1,
+        5
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": false
+    },
+    {
+      "name": "trumeau_frontal_solide",
+      "origin": [
+        0.5,
+        -1,
+        5
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

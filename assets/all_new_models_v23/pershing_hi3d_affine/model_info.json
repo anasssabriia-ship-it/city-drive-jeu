@@ -1,0 +1,163 @@
+{
+  "key": "pershing_hi3d_affine",
+  "method": "revision_locale_reference",
+  "source": "assets/all_new_models/pershing_hi3d_affine/pershing_hi3d_affine.glb",
+  "source_sha256": "3ddd8654727db8c4f1c689d7e6ad916e6da52481840f427ed2bf1282fc8d6e5b",
+  "glb": "pershing_hi3d_affine.glb",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261026/pershing_vues_reference/vue_face.png",
+  "patches": [
+    {
+      "name": "vitrage_lounge",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 1576,
+      "corners": [
+        [
+          5.9040446281433105,
+          -13.793411254882812,
+          12.29659652709961
+        ],
+        [
+          5.9040446281433105,
+          1.9765625,
+          11.75271987915039
+        ],
+        [
+          5.9040446281433105,
+          1.9765701293945312,
+          10.102682113647461
+        ],
+        [
+          5.9040446281433105,
+          -13.793418884277344,
+          10.46817398071289
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 0
+    },
+    {
+      "name": "vitrage_intermediaire",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 2614,
+      "corners": [
+        [
+          6.3867106437683105,
+          -13.913566589355469,
+          8.968696594238281
+        ],
+        [
+          6.3867106437683105,
+          1.856414794921875,
+          8.603204727172852
+        ],
+        [
+          6.386725902557373,
+          1.8564071655273438,
+          6.730186462402344
+        ],
+        [
+          6.3867106437683105,
+          -13.91357421875,
+          6.961893081665039
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 0
+    },
+    {
+      "name": "vitrine_oliver",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 107,
+      "corners": [
+        [
+          6.560035228729248,
+          -4.384002685546875,
+          4.083194732666016
+        ],
+        [
+          6.560035228729248,
+          1.8269424438476562,
+          4.209566116333008
+        ],
+        [
+          6.5600199699401855,
+          1.8269424438476562,
+          1.444631576538086
+        ],
+        [
+          6.5600199699401855,
+          -4.384010314941406,
+          1.4966468811035156
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 0
+    },
+    {
+      "name": "pershing_lettres",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 1112,
+      "corners": [
+        [
+          7.854987621307373,
+          -9.091194152832031,
+          14.373723983764648
+        ],
+        [
+          7.8550028800964355,
+          -2.0068359375,
+          14.232170104980469
+        ],
+        [
+          7.8550028800964355,
+          -2.0068359375,
+          13.161874771118164
+        ],
+        [
+          7.8550028800964355,
+          -9.091201782226562,
+          13.303426742553711
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 14
+    }
+  ],
+  "bevelled_groups": [],
+  "ground_translation": 0,
+  "preserved_source_groups": [
+    "3DGenerator_node_12058943-77d9-4394-ac07-a2e8eaec5c65",
+    "Enseigne nette billboard",
+    "Cadre billboard",
+    "Cadre billboard.001",
+    "Cadre billboard.002",
+    "Cadre billboard.003",
+    "Enseigne nette pershing",
+    "Cadre pershing",
+    "Cadre pershing.001",
+    "Cadre pershing.002",
+    "Cadre pershing.003",
+    "Enseigne nette exchange",
+    "Enseigne nette ellys",
+    "Enseigne nette oliver",
+    "Enseigne nette croisette"
+  ],
+  "note": "Vitrages supérieurs et vitrine Oliver recalés ; enseigne LE PERSHING convertie en lettres blanches en relief sur son panneau existant.",
+  "limits": "Les volumes cachés restent estimés. Les vitrages photographiques sont opaques ; les cadres, ouvertures et volumes conservent leur relief réel. Fidélité non garantie pixel pour pixel."
+}

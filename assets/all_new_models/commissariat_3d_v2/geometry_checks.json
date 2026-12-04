@@ -1,0 +1,9 @@
+{
+  "front_window_passes_through_wall": true,
+  "side_window_passes_through_wall": true,
+  "door_opening_passes_through_wall": true,
+  "porch_is_recessed": true,
+  "solid_wall_beside_door": true,
+  "four_cameras_exported": true,
+  "no_full_facade_images": true
+}

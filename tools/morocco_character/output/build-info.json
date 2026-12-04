@@ -1,0 +1,13 @@
+{
+  "vertices": 3448,
+  "triangles": 6680,
+  "bones": 21,
+  "bytes": 2729036,
+  "animations": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Jump"
+  ],
+  "note": "Approximation sculptée et texturée depuis la référence ; mouvements créés, sans capture de mouvement."
+}

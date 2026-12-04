@@ -1,0 +1,72 @@
+{
+  "key": "escalier_cloture_paysager",
+  "description": "Escalier paysager : neuf marches en béton, jardinière avec haie, agaves, clôture beige inclinée, arbre, massifs fleuris et banc.",
+  "dimensions_metres": [
+    18.5,
+    6.0,
+    4.0
+  ],
+  "bounds_blender": [
+    [
+      -4.917993545532227,
+      -5.5,
+      -0.03999999910593033
+    ],
+    [
+      15.5,
+      6.150000095367432,
+      5.868443489074707
+    ]
+  ],
+  "triangles": 17804,
+  "vertices": 33870,
+  "mesh_objects": 25,
+  "materials": 14,
+  "bytes": 1360124,
+  "features": {
+    "steps": 9,
+    "rise_m": 0.16,
+    "tread_m": 0.35,
+    "stair_width_m": 6.0,
+    "planter_m": 8.5,
+    "leaning_fence": true,
+    "agaves": 10,
+    "tree": true,
+    "bench": true
+  },
+  "ray_checks": [
+    {
+      "name": "marche_pleine",
+      "origin": [
+        2,
+        -1,
+        0.1
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 1.2,
+      "expect": "hit_structure",
+      "only_group": "Marches"
+    },
+    {
+      "name": "jardiniere",
+      "origin": [
+        9,
+        -2,
+        0.7
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 2.5,
+      "expect": "hit_structure",
+      "only_group": "Jardiniere"
+    }
+  ],
+  "limits": "Dimensions approximate from reference; hidden connections and construction details interpreted. No full habitable interiors. Not automatically placed in the city."
+}

@@ -1,0 +1,42 @@
+{
+ "_doc": "tools/build_cabestan.py, placed on rue Ras El Hank (west side) by the user: the map buildings and trees under it gone",
+ "replace": [
+  [
+   [
+    -2037.54,
+    -423.56
+   ],
+   [
+    -2032.86,
+    -443.62
+   ],
+   [
+    -2039.28,
+    -445.12
+   ],
+   [
+    -2043.97,
+    -425.06
+   ]
+  ]
+ ],
+ "noTrees": true,
+ "matrix": [
+  0.22723,
+  0.0,
+  -0.97384,
+  0.0,
+  0.0,
+  1.0,
+  0.0,
+  0.0,
+  0.97384,
+  0.0,
+  0.22723,
+  0.0,
+  -2036.01261,
+  0.0,
+  -428.3353,
+  1.0
+ ]
+}

@@ -1,0 +1,7 @@
+SM_zone24_modules_v7_bbc_clair importé <Struct 'Box' (0x00000255ADC3B440) {min: {x: -0.000010, y: -906.000000, z: 0.000000}, max: {x: 820.000000, y: 75.960167, z: 1234.332886}, is_valid: True}>
+SM_zone24_modules_v7_bbc_ocre importé <Struct 'Box' (0x00000255E3736900) {min: {x: -0.000010, y: -906.000000, z: 0.000000}, max: {x: 820.000000, y: 75.960167, z: 1234.332886}, is_valid: True}>
+SM_ilot_le_back_ilot_le_back_avant importé <Struct 'Box' (0x00000255D9294A00) {min: {x: -10.999935, y: -1264.800049, z: 0.000000}, max: {x: 4262.545410, y: 11.000000, z: 3095.000000}, is_valid: True}>
+repère reposé SM_zone24_modules_v7_bbc_clair 64 
+repère reposé SM_zone24_modules_v7_bbc_ocre 54 
+repère reposé SM_ilot_le_back_ilot_le_back_avant 1 
+sauvé

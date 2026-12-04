@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "glb_imported": true,
+    "finite_vertices": true,
+    "textures_embedded": true,
+    "site_width": true,
+    "site_depth": true,
+    "above_grade": true,
+    "bedroom_reveals": true,
+    "self_contained": true,
+    "52_real_window_openings": true,
+    "52_recessed_glazing_panels": true,
+    "arch_open": true
+  },
+  "bytes": 17925984,
+  "sha256": "25adc62a5e3488212de8e96f09b933328bfa01fd0f684aa64102b5418a74dd1b",
+  "bounds_min": [
+    -32.00600051879883,
+    -10.09000015258789,
+    0.0
+  ],
+  "bounds_max": [
+    30.184492111206055,
+    28.0,
+    18.19999885559082
+  ]
+}

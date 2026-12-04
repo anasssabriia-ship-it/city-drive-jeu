@@ -1,0 +1,22 @@
+{
+  "reference": "Planche architecturale de l’hôtel Nassa.png",
+  "dimensions_estimated": true,
+  "main_block_m": [
+    39,
+    11.5,
+    15.6
+  ],
+  "site_m": [
+    60,
+    38
+  ],
+  "main_front_bedroom_rows": 4,
+  "main_front_pattern": "paired recessed windows, wedge fins, staggered blank panels (V3)",
+  "not_surveyed": [
+    "absolute dimensions",
+    "rear layout",
+    "interior rooms",
+    "plant species and fine ornament"
+  ],
+  "placement": "standalone asset; not placed in game"
+}

@@ -1,0 +1,34 @@
+{
+  "id": 22,
+  "palette": "Pierre",
+  "architecture": "Aile_en_L",
+  "source_catalogue_model": 22,
+  "maison": {
+    "file": "maison_22.glb",
+    "dimensions_blender_m": [
+      16.407039398193362,
+      23.33507966423035,
+      7.760000050067902
+    ],
+    "source_translation_blender": [
+      17.39303939819336,
+      19.041659794807433,
+      0.44999998807907104
+    ],
+    "triangles": 4078
+  },
+  "portail": {
+    "file": "portail_22.glb",
+    "dimensions_blender_m": [
+      4.019998550415039,
+      0.21000003814697266,
+      2.040000021457672
+    ],
+    "source_translation_blender": [
+      19.199999809265137,
+      2.115000009536743,
+      0.18000000715255737
+    ],
+    "triangles": 360
+  }
+}

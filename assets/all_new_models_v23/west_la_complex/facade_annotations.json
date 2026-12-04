@@ -1,0 +1,271 @@
+{
+  "key": "west_la_complex",
+  "image_size": [
+    1672,
+    941
+  ],
+  "direction": [
+    0.7,
+    -1.8,
+    0.65
+  ],
+  "patches": [
+    {
+      "name": "restaurant_vitrine_0",
+      "group": "R_Vitrages",
+      "axis": 0,
+      "fixed": 3.38,
+      "bounds": [
+        0.54,
+        3.61,
+        1.49,
+        4.61
+      ],
+      "quad": [
+        [
+          181.0,
+          339.0
+        ],
+        [
+          262.83333333333337,
+          342.3333333333333
+        ],
+        [
+          262.83333333333337,
+          385.5
+        ],
+        [
+          181.0,
+          382.0
+        ]
+      ],
+      "texture": "textures/restaurant_vitrine_0.jpg",
+      "texture_size": [
+        163,
+        86
+      ]
+    },
+    {
+      "name": "restaurant_vitrine_1",
+      "group": "R_Vitrages",
+      "axis": 0,
+      "fixed": 3.38,
+      "bounds": [
+        4.04,
+        7.109999999999999,
+        1.49,
+        4.61
+      ],
+      "quad": [
+        [
+          262.83333333333337,
+          342.3333333333333
+        ],
+        [
+          344.6666666666667,
+          345.6666666666667
+        ],
+        [
+          344.6666666666667,
+          389.0
+        ],
+        [
+          262.83333333333337,
+          385.5
+        ]
+      ],
+      "texture": "textures/restaurant_vitrine_1.jpg",
+      "texture_size": [
+        163,
+        86
+      ]
+    },
+    {
+      "name": "restaurant_vitrine_2",
+      "group": "R_Vitrages",
+      "axis": 0,
+      "fixed": 3.38,
+      "bounds": [
+        7.54,
+        10.61,
+        1.49,
+        4.61
+      ],
+      "quad": [
+        [
+          344.6666666666667,
+          345.6666666666667
+        ],
+        [
+          426.5,
+          349.0
+        ],
+        [
+          426.5,
+          392.5
+        ],
+        [
+          344.6666666666667,
+          389.0
+        ]
+      ],
+      "texture": "textures/restaurant_vitrine_2.jpg",
+      "texture_size": [
+        163,
+        87
+      ]
+    },
+    {
+      "name": "restaurant_vitrine_3",
+      "group": "R_Vitrages",
+      "axis": 0,
+      "fixed": 3.38,
+      "bounds": [
+        11.04,
+        14.11,
+        1.49,
+        4.61
+      ],
+      "quad": [
+        [
+          426.5,
+          349.0
+        ],
+        [
+          508.33333333333337,
+          352.3333333333333
+        ],
+        [
+          508.33333333333337,
+          396.0
+        ],
+        [
+          426.5,
+          392.5
+        ]
+      ],
+      "texture": "textures/restaurant_vitrine_3.jpg",
+      "texture_size": [
+        163,
+        87
+      ]
+    },
+    {
+      "name": "restaurant_vitrine_4",
+      "group": "R_Vitrages",
+      "axis": 0,
+      "fixed": 3.38,
+      "bounds": [
+        14.54,
+        17.61,
+        1.49,
+        4.61
+      ],
+      "quad": [
+        [
+          508.33333333333337,
+          352.3333333333333
+        ],
+        [
+          590.1666666666666,
+          355.6666666666667
+        ],
+        [
+          590.1666666666666,
+          399.5
+        ],
+        [
+          508.33333333333337,
+          396.0
+        ]
+      ],
+      "texture": "textures/restaurant_vitrine_4.jpg",
+      "texture_size": [
+        163,
+        87
+      ]
+    },
+    {
+      "name": "restaurant_vitrine_5",
+      "group": "R_Vitrages",
+      "axis": 0,
+      "fixed": 3.38,
+      "bounds": [
+        18.04,
+        21.11,
+        1.49,
+        4.61
+      ],
+      "quad": [
+        [
+          590.1666666666666,
+          355.6666666666667
+        ],
+        [
+          672.0,
+          359.0
+        ],
+        [
+          672.0,
+          403.0
+        ],
+        [
+          590.1666666666666,
+          399.5
+        ]
+      ],
+      "texture": "textures/restaurant_vitrine_5.jpg",
+      "texture_size": [
+        163,
+        88
+      ]
+    },
+    {
+      "name": "showroom_vitrine",
+      "group": "S_Vitrages_courbes",
+      "axis": 0,
+      "fixed": null,
+      "bounds": [
+        31,
+        58,
+        0.25,
+        4.25
+      ],
+      "quad": [
+        [
+          963,
+          386
+        ],
+        [
+          1545,
+          376
+        ],
+        [
+          1545,
+          458
+        ],
+        [
+          963,
+          481
+        ]
+      ],
+      "normal_limit": 0.35,
+      "secondary_bounds": [
+        -1,
+        10.4
+      ],
+      "texture": "textures/showroom_vitrine.jpg",
+      "texture_size": [
+        1164,
+        190
+      ]
+    }
+  ],
+  "note": "Vitrines du restaurant individualisées, bande vitrée Auto Nejma recalée ; deux bâtiments et leurs fichiers séparés conservés.",
+  "geometry_fixes": [],
+  "source": "assets/all_new_models/west_la_complex/west_la_complex_3d_v2.glb",
+  "source_sha256": "4b6a06fdbe88830667ca93371f70ee95477ea1d6c29de805dc2d38915f5d794f",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/west_la_complex/reference.png",
+  "reference_sha256": "282fb3b520d4834f45c36d7ef116909727278c2ae1db8bb187570476317136ac",
+  "glb": "west_la_complex_3d_v2.glb"
+}

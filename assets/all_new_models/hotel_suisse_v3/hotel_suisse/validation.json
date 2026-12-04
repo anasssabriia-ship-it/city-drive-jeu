@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "loggia_ouverte_sur_1m": true,
+    "fond_loggia_en_retrait": true,
+    "textures_embarquees": true,
+    "geometrie_non_vide": true,
+    "moins_de_10_mo": true,
+    "textures_presentes": true,
+    "volumes_architecturaux_presents": true
+  },
+  "nodes": 25,
+  "embedded_images": 11,
+  "bytes": 5124324,
+  "sha256": "c6cd739035f3c935f3cda833dbfaabb3315e38fccdb5bf5f57177c94c13705e3"
+}

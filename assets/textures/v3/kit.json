@@ -1,0 +1,106 @@
+{
+ "ground": [
+  {
+   "file": "g_cafe.jpg",
+   "size": [
+    17.53,
+    4.2
+   ]
+  },
+  {
+   "file": "g_rideaux.jpg",
+   "size": [
+    12.04,
+    4.2
+   ]
+  },
+  {
+   "file": "g_vitrines.jpg",
+   "size": [
+    10.27,
+    4.2
+   ]
+  },
+  {
+   "file": "g_volets_bleus.jpg",
+   "size": [
+    16.95,
+    4.2
+   ]
+  },
+  {
+   "file": "g_rose.jpg",
+   "size": [
+    30.09,
+    4.2
+   ]
+  },
+  {
+   "file": "g_portes.jpg",
+   "size": [
+    7.66,
+    4.2
+   ]
+  },
+  {
+   "file": "g_grilles.jpg",
+   "size": [
+    9.42,
+    4.2
+   ]
+  }
+ ],
+ "upper": [
+  {
+   "file": "maroc_arcs.jpg",
+   "size": [
+    9.24,
+    6.4
+   ]
+  },
+  {
+   "file": "maroc_arcs_g.jpg",
+   "size": [
+    5.59,
+    6.4
+   ]
+  },
+  {
+   "file": "cafe_beige.jpg",
+   "size": [
+    14.42,
+    6.4
+   ]
+  },
+  {
+   "file": "mixte_rose.jpg",
+   "size": [
+    17.59,
+    6.4
+   ]
+  },
+  {
+   "file": "mixte_arcs.jpg",
+   "size": [
+    20.69,
+    6.4
+   ]
+  },
+  {
+   "file": "coursives.jpg",
+   "size": [
+    18.41,
+    6.4
+   ]
+  }
+ ],
+ "tower": [
+  {
+   "file": "t_moderne.jpg",
+   "size": [
+    27.52,
+    6.4
+   ]
+  }
+ ]
+}

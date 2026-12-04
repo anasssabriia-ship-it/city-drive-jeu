@@ -1,0 +1,34 @@
+{
+  "id": 15,
+  "palette": "Sauge",
+  "architecture": "Loggia_arcades",
+  "source_catalogue_model": 15,
+  "maison": {
+    "file": "maison_15.glb",
+    "dimensions_blender_m": [
+      11.808279092788695,
+      24.166399459838868,
+      7.98000031709671
+    ],
+    "source_translation_blender": [
+      20.93849950695038,
+      17.558399909973147,
+      0.44999998807907104
+    ],
+    "triangles": 3954
+  },
+  "portail": {
+    "file": "portail_15.glb",
+    "dimensions_blender_m": [
+      4.019998550415039,
+      0.21000003814697266,
+      2.040000021457672
+    ],
+    "source_translation_blender": [
+      19.199999809265137,
+      2.115000009536743,
+      0.18000000715255737
+    ],
+    "triangles": 48
+  }
+}

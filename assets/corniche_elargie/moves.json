@@ -1,0 +1,82 @@
+{
+ "_doc": "tools/corniche_elargie: Godot-placed buildings pushed back 7 m from the widened corniche road (main.js ROUTE_MOVES)",
+ "moves": [
+  {
+   "url": "assets/godot/eurolux_v3.glb",
+   "at": [
+    -4160.516,
+    1110.745
+   ],
+   "by": [
+    5.654,
+    4.128
+   ]
+  },
+  {
+   "url": "assets/godot/opra_casablanca_v3.glb",
+   "at": [
+    -3449.516,
+    862.738
+   ],
+   "by": [
+    -3.598,
+    6.005
+   ]
+  },
+  {
+   "url": "assets/godot/pershing_hi3d_affine.glb",
+   "at": [
+    -4144.631,
+    1031.77
+   ],
+   "by": [
+    5.696,
+    4.068
+   ]
+  },
+  {
+   "url": "assets/godot/calypso_affine_3d_v3.glb",
+   "at": [
+    -4151.844,
+    1194.058
+   ],
+   "by": [
+    6.258,
+    -3.134
+   ]
+  },
+  {
+   "url": "assets/godot/eurolux_v3.glb",
+   "at": [
+    -4136.453,
+    1251.058
+   ],
+   "by": [
+    6.864,
+    -1.37
+   ]
+  },
+  {
+   "url": "assets/godot/azur_hotel_affine_v3.glb",
+   "at": [
+    -4075.381,
+    972.64
+   ],
+   "by": [
+    1.73,
+    3.043
+   ]
+  },
+  {
+   "url": "assets/godot/bab_atlas_3d_v3.glb",
+   "at": [
+    -4014.392,
+    956.217
+   ],
+   "by": [
+    0.314,
+    3.486
+   ]
+  }
+ ]
+}

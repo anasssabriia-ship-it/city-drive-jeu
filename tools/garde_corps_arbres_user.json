@@ -1,0 +1,83 @@
+{
+"_doc": "the tree-lined railings (assets/models9/garde_corps_arbres.glb, 60 m, centered, origin at the railing walk-side foot) the user placed in Godot (main.tscn, 2026-10-25): ends a, b (game x, z), street side",
+"pieces": [
+{
+"name": "garde_corps_arbres2",
+"parent": ".",
+"c": [
+-3126.9,
+907.31
+],
+"a": [
+-3148.49,
+928.15
+],
+"b": [
+-3105.31,
+886.48
+],
+"street": [
+0.694,
+0.72
+],
+"y": 0.0,
+"scale": [
+1.0,
+1.0,
+1.0
+]
+},
+{
+"name": "garde_corps_arbres3",
+"parent": ".",
+"c": [
+-3175.47,
+941.76
+],
+"a": [
+-3202.08,
+955.63
+],
+"b": [
+-3148.87,
+927.9
+],
+"street": [
+0.462,
+0.887
+],
+"y": 0.0,
+"scale": [
+1.0,
+1.0,
+1.0
+]
+},
+{
+"name": "garde_corps_arbres4",
+"parent": ".",
+"c": [
+-3182.76,
+945.56
+],
+"a": [
+-3209.37,
+959.43
+],
+"b": [
+-3156.16,
+931.7
+],
+"street": [
+0.462,
+0.887
+],
+"y": 0.0,
+"scale": [
+1.0,
+1.0,
+1.0
+]
+}
+]
+}

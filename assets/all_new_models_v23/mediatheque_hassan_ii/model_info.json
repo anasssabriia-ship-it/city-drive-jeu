@@ -1,0 +1,74 @@
+{
+  "key": "mediatheque_hassan_ii",
+  "method": "revision_locale_reference",
+  "source": "assets/all_new_models/mediatheque_hassan_ii/mediatheque_hassan_ii_3d_v2.glb",
+  "source_sha256": "8de7b381251e5810da40509d8a3e3a1331d448184e95ff85cca762a9324f2d2d",
+  "glb": "mediatheque_hassan_ii_3d_v2.glb",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/mediatheque_hassan_ii/reference.png",
+  "patches": [
+    {
+      "name": "porte_tour_0",
+      "faces": 58,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages_arques"
+    },
+    {
+      "name": "porte_tour_1",
+      "faces": 54,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages_arques"
+    },
+    {
+      "name": "porte_tour_2",
+      "faces": 58,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages_arques"
+    },
+    {
+      "name": "baie_tour_haute",
+      "faces": 58,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages_arques"
+    }
+  ],
+  "bevelled_groups": [],
+  "ground_translation": 0,
+  "preserved_source_groups": [
+    "Ecoincons",
+    "Vitrages_arques",
+    "Menuiseries",
+    "Moulures_arcs",
+    "Colonnes",
+    "Chapiteaux",
+    "Murs",
+    "Corniches",
+    "Toitures",
+    "Acroteres",
+    "Couronnement_tour",
+    "Sculptures_tour",
+    "Balcon_tour",
+    "Fentes_tour",
+    "Inscriptions",
+    "Zelliges",
+    "Cadres_verrieres",
+    "Verrieres_toiture",
+    "Pilastres",
+    "Chaperons",
+    "Jardins_hauts",
+    "Socle",
+    "Sols_galeries",
+    "Parvis",
+    "Pelouses",
+    "Bordures_jardin",
+    "Chemins",
+    "Bassins",
+    "Arbres",
+    "Palmiers",
+    "Cloture",
+    "Lampadaires",
+    "Mobilier",
+    "Equipements_toiture"
+  ],
+  "note": "Portes cintrées et grande baie de la tour différenciées par quatre extractions locales, sans recouvrir les sculptures ni combler les arcs.",
+  "limits": "Les volumes cachés restent estimés. Les vitrages photographiques sont opaques ; les cadres, ouvertures et volumes conservent leur relief réel. Fidélité non garantie pixel pour pixel."
+}

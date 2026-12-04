@@ -1,0 +1,101 @@
+==== FONCTIONS ====
+-- VehicleImperfection : 4 appels de fonction, 1 If
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_1
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_2
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_3
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_12
+   => 4 appels a fonction NULLE
+   If MaterialExpressionIf_0 noms_entrees=['A', 'B', 'A > B', 'A == B', 'A < B'] types=[15, 15, 15, 15, 15]
+      get_inputs_for_material_expression indisponible : get_inputs_for_material_expression() required argument 'material_expression' (pos 2) not found
+-- VehicleEmissive : 14 appels de fonction, 0 If
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_0
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_1
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_2
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_3
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_4
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_5
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_6
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_9
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_8
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_11
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_12
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_7
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_10
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_13
+   => 14 appels a fonction NULLE
+-- DynamicVehicleDamage : 22 appels de fonction, 1 If
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_2
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_4
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_8
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_18
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_19
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_20
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_21
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_23
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_27
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_28
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_7
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_10
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_1
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_3
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_9
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_13
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_11
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_12
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_0
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_5
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_6
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_14
+   => 22 appels a fonction NULLE
+   If MaterialExpressionIf_0 noms_entrees=['A', 'B', 'A > B', 'A == B', 'A < B'] types=[15, 15, 15, 1024, 15]
+      get_inputs_for_material_expression indisponible : get_inputs_for_material_expression() required argument 'material_expression' (pos 2) not found
+==== BASES ====
+-- M_Veh_CarPaint : 22 appels de fonction, 1 If
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_8
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_10
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_11
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_14
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_15
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_16
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_17
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_18
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_19
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_20
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_21
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_22
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_23
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_24
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_25
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_1
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_2
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_3
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_5
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_6
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_7
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_12
+   => 22 appels a fonction NULLE
+   If MaterialExpressionIf_0 noms_entrees=['A', 'B', 'A > B', 'A == B', 'A < B'] types=[15, 15, 65536, 1024, 65536]
+      get_inputs_for_material_expression indisponible : get_inputs_for_material_expression() required argument 'material_expression' (pos 2) not found
+-- M_Veh_Opaque : 10 appels de fonction, 0 If
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_7
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_6
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_0
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_4
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_5
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_1
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_2
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_3
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_8
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_9
+   => 10 appels a fonction NULLE
+-- M_Veh_FullTexture : 9 appels de fonction, 0 If
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_0
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_1
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_8
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_7
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_2
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_11
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_12
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_9
+   APPEL NUL sur MaterialExpressionMaterialFunctionCall_3
+   => 9 appels a fonction NULLE

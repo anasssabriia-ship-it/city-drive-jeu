@@ -1,0 +1,295 @@
+{
+  "key": "bab_atlas",
+  "image_size": [
+    900,
+    900
+  ],
+  "direction": [
+    4,
+    -1.8,
+    0.65
+  ],
+  "patches": [],
+  "note": "Panneau publicitaire, enseignes et trois baies supérieures recalés sur leurs plans réels ; verres aplanis localement et cadres ajoutés. Socle ramené à Z=0.",
+  "geometry_fixes": [
+    "ground_origin"
+  ],
+  "preview_camera": "measurement_camera.json",
+  "hi_panels": [
+    {
+      "name": "publicite",
+      "target_quad": [
+        [
+          400,
+          98
+        ],
+        [
+          818,
+          78
+        ],
+        [
+          841,
+          316
+        ],
+        [
+          413,
+          334
+        ]
+      ],
+      "quad": [
+        [
+          249,
+          33
+        ],
+        [
+          686,
+          85
+        ],
+        [
+          706,
+          299
+        ],
+        [
+          277,
+          297
+        ]
+      ],
+      "kind": "sign",
+      "texture": "textures/publicite.jpg",
+      "texture_size": [
+        880,
+        530
+      ]
+    },
+    {
+      "name": "baie_haut_gauche",
+      "target_quad": [
+        [
+          464,
+          485
+        ],
+        [
+          583,
+          480
+        ],
+        [
+          583,
+          564
+        ],
+        [
+          464,
+          574
+        ]
+      ],
+      "quad": [
+        [
+          349,
+          482
+        ],
+        [
+          451,
+          474
+        ],
+        [
+          451,
+          555
+        ],
+        [
+          349,
+          575
+        ]
+      ],
+      "kind": "glass",
+      "texture": "textures/baie_haut_gauche.jpg",
+      "texture_size": [
+        207,
+        186
+      ]
+    },
+    {
+      "name": "porte_haut",
+      "target_quad": [
+        [
+          642,
+          483
+        ],
+        [
+          693,
+          482
+        ],
+        [
+          693,
+          558
+        ],
+        [
+          642,
+          565
+        ]
+      ],
+      "quad": [
+        [
+          518,
+          471
+        ],
+        [
+          567,
+          468
+        ],
+        [
+          567,
+          546
+        ],
+        [
+          518,
+          554
+        ]
+      ],
+      "kind": "glass",
+      "texture": "textures/porte_haut.jpg",
+      "texture_size": [
+        99,
+        166
+      ]
+    },
+    {
+      "name": "baie_haut_droite",
+      "target_quad": [
+        [
+          735,
+          480
+        ],
+        [
+          817,
+          477
+        ],
+        [
+          817,
+          553
+        ],
+        [
+          735,
+          558
+        ]
+      ],
+      "quad": [
+        [
+          631,
+          462
+        ],
+        [
+          713,
+          455
+        ],
+        [
+          713,
+          528
+        ],
+        [
+          631,
+          540
+        ]
+      ],
+      "kind": "glass",
+      "texture": "textures/baie_haut_droite.jpg",
+      "texture_size": [
+        165,
+        156
+      ]
+    },
+    {
+      "name": "enseigne_restalis",
+      "target_quad": [
+        [
+          389,
+          613
+        ],
+        [
+          544,
+          604
+        ],
+        [
+          544,
+          640
+        ],
+        [
+          389,
+          652
+        ]
+      ],
+      "quad": [
+        [
+          224,
+          648
+        ],
+        [
+          437,
+          620
+        ],
+        [
+          437,
+          676
+        ],
+        [
+          224,
+          714
+        ]
+      ],
+      "kind": "sign",
+      "texture": "textures/enseigne_restalis.jpg",
+      "texture_size": [
+        432,
+        132
+      ]
+    },
+    {
+      "name": "enseigne_bab_atlas",
+      "target_quad": [
+        [
+          699,
+          592
+        ],
+        [
+          837,
+          586
+        ],
+        [
+          837,
+          630
+        ],
+        [
+          699,
+          643
+        ]
+      ],
+      "quad": [
+        [
+          617,
+          601
+        ],
+        [
+          753,
+          575
+        ],
+        [
+          753,
+          629
+        ],
+        [
+          617,
+          671
+        ]
+      ],
+      "kind": "sign",
+      "texture": "textures/enseigne_bab_atlas.jpg",
+      "texture_size": [
+        284,
+        140
+      ]
+    }
+  ],
+  "source": "assets/all_new_models/bab_atlas/bab_atlas_3d_v3.glb",
+  "source_sha256": "180401fda3a4b540873dcbd39936ff48d04b6782a453b06ed8aa8546a298e0cf",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261026/batiments_v3/references/restaurant_bab_atlas.png",
+  "reference_sha256": "f3b80eb70da0e08c3814dc0b41959c024dbc0fcea57ab1018f3011ee51751e30",
+  "glb": "bab_atlas_3d_v3.glb"
+}

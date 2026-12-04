@@ -1,0 +1,10 @@
+{
+  "source": "Planche architecturale d’un bâtiment moderne courbé.png",
+  "title": "Immeuble contemporain à façade courbe",
+  "width": 30,
+  "depth": 15,
+  "height": 19.25,
+  "storeys": 5,
+  "dimensions_status": "Hotel and curved building: approximate dimensions printed on the reference. GO DEEP: estimated from door/storey proportions.",
+  "coordinate_frame": "Blender Z up; front -Y; x centered; ground Z=0; GLB Y up/front +Z"
+}

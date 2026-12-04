@@ -1,0 +1,75 @@
+{
+  "key": "entree_gazelle_babylone",
+  "description": "Entrée de La Gazelle de Babylone : pavillon à auvent évasé en lattes de bois, barreaux noirs, lettrage cursif, haies, enseigne en travertin, palmiers nains, parasols et arche.",
+  "dimensions_metres": [
+    24.5,
+    14.0,
+    4.8
+  ],
+  "bounds_blender": [
+    [
+      -10.5,
+      -7.0,
+      -0.03999999910593033
+    ],
+    [
+      15.5,
+      10.199999809265137,
+      4.650000095367432
+    ]
+  ],
+  "triangles": 75194,
+  "vertices": 119328,
+  "mesh_objects": 28,
+  "materials": 17,
+  "bytes": 4739820,
+  "features": {
+    "pavilion_m": [
+      5,
+      4
+    ],
+    "canopy": "flared, vertical wood slats",
+    "bars": true,
+    "script_lettering": true,
+    "hedges_m": 1.8,
+    "sign": "travertine, tilted",
+    "parasols": 6,
+    "lattice_arch": true,
+    "fan_palms": 7
+  },
+  "ray_checks": [
+    {
+      "name": "passage_ouvert",
+      "origin": [
+        0,
+        -2,
+        1.5
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 8,
+      "expect": "clear_structure",
+      "only_group": "Barreaux"
+    },
+    {
+      "name": "barreaux_lateraux",
+      "origin": [
+        -1.9,
+        -2,
+        1.5
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 3,
+      "expect": "hit_structure",
+      "only_group": "Barreaux"
+    }
+  ],
+  "limits": "Dimensions approximate from reference; hidden connections and construction details interpreted. No full habitable interiors. Not automatically placed in the city."
+}

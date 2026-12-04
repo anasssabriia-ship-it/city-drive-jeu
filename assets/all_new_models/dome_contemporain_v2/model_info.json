@@ -1,0 +1,161 @@
+{
+  "model": "dome_contemporain_v2",
+  "dimensions_metres": {
+    "width": 61,
+    "depth": 128,
+    "height": 18.2
+  },
+  "views": {
+    "direction": [
+      -1.5,
+      -1,
+      0.8
+    ],
+    "detail": [
+      21,
+      -48,
+      5
+    ],
+    "detail_width": 31,
+    "extra": [
+      [
+        "plan",
+        [
+          0,
+          0,
+          1
+        ],
+        null,
+        [
+          1800,
+          900
+        ],
+        false
+      ],
+      [
+        "face",
+        [
+          0,
+          -1,
+          0.015
+        ],
+        null,
+        [
+          1500,
+          850
+        ],
+        false
+      ],
+      [
+        "cote",
+        [
+          -1,
+          0,
+          0.015
+        ],
+        null,
+        [
+          1800,
+          700
+        ],
+        false
+      ]
+    ]
+  },
+  "description": "Halle contemporaine V2 : couverture en berceau elliptique percee de 96 oculus, nervures en relief, tympans mineraux, facades vitrees en retrait, marquises, portiques, jardinieres et palmiers. Dimensions et interiors estimes depuis la planche fournie.",
+  "vertices": 132760,
+  "triangles": 118624,
+  "geometry_groups": [
+    "Toiture_percee",
+    "Cerclages_oculus",
+    "Vitrages_oculus",
+    "Nervures_toiture",
+    "Rives",
+    "Tympans",
+    "Encadrements_pignons",
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Portes",
+    "Poignees",
+    "Marquises_vitrees",
+    "Ossature_marquises",
+    "Consoles",
+    "Colonnes",
+    "Socles",
+    "Portiques",
+    "Gouttieres",
+    "Descentes_eau",
+    "Interieur",
+    "Parvis",
+    "Poteaux_interieurs",
+    "Troncs_palmiers",
+    "Palmes",
+    "Jardinieres",
+    "Terre",
+    "Haies"
+  ],
+  "ray_checks": [
+    {
+      "name": "vitrine_facade_percee",
+      "origin": [
+        -18,
+        -60,
+        2.5
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 5,
+      "hit": false
+    },
+    {
+      "name": "pierre_angle_presente",
+      "origin": [
+        -21,
+        -60,
+        2.5
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 5,
+      "hit": true
+    },
+    {
+      "name": "vitrine_laterale_percee",
+      "origin": [
+        -26,
+        -52,
+        2.5
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "length": 5,
+      "hit": false
+    },
+    {
+      "name": "soubassement_present",
+      "origin": [
+        -18,
+        -60,
+        0.1
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 5,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

@@ -1,0 +1,6 @@
+{
+  "src": "assets/traffic/aventador.glb",
+  "out": "assets/traffic/aventador_lite.glb",
+  "name": "aventador",
+  "lods": true
+}

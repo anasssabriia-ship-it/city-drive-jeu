@@ -1,0 +1,6 @@
+{
+  "src": "assets/cars/ferrari_ff.glb",
+  "out": "assets/cars/ferrari_ff_lite.glb",
+  "name": "ferrari_ff",
+  "lods": true
+}

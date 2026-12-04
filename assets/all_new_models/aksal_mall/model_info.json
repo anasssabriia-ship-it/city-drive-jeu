@@ -1,0 +1,97 @@
+{
+  "model": "aksal_mall",
+  "dimensions_metres": [
+    190,
+    232,
+    52
+  ],
+  "views": {
+    "direction": [
+      1,
+      -1.8,
+      0.65
+    ],
+    "detail": [
+      72,
+      0,
+      20
+    ],
+    "detail_width": 105
+  },
+  "description": "Aksal Mall V2 from multi-view reference: curved red central facade, ribbed elliptical skylights, panelled metallic ellipsoid, detached tapered tower with golden lantern, large service shell and detailed HVAC roof. Approximate architectural reconstruction; scale and roof/service layout inferred.",
+  "vertices": 69418,
+  "triangles": 99912,
+  "geometry_groups": [
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Ossature_atriums",
+    "Pilastres",
+    "Joints_facade",
+    "Volumes_arriere",
+    "Planchers",
+    "Toiture",
+    "Acroteres",
+    "Facade_rouge",
+    "Facade_courbe",
+    "Corniches_courbes",
+    "Vitrages_entrees",
+    "Etoiles_marocaines",
+    "Auvents",
+    "Cages_techniques",
+    "Nervures_cage",
+    "Verrieres_bombees",
+    "Ossature_verrieres",
+    "Coque_sphere",
+    "Panneaux_sphere",
+    "Oculus",
+    "Socle_sphere",
+    "Rambarde_sphere",
+    "Acces_sphere",
+    "Tour_structure",
+    "Vitrages_tour",
+    "Joints_tour",
+    "Tour_sommet",
+    "Enseignes",
+    "Centrales_air",
+    "Ventilateurs",
+    "Gaines",
+    "Volumes_toiture",
+    "Coursives_toiture",
+    "Socle",
+    "Socle_tour"
+  ],
+  "ray_checks": [
+    {
+      "name": "atrium_perce",
+      "origin": [
+        12,
+        10,
+        10
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 4,
+      "hit": false
+    },
+    {
+      "name": "mur_solide",
+      "origin": [
+        135,
+        10,
+        10
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 4,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

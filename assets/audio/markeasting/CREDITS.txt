@@ -1,0 +1,4 @@
+Boucles moteur tirées de markeasting/engine-audio (licence MIT, voir LICENSE_engine-audio.txt)
+https://github.com/markeasting/engine-audio - démo https://markeasting.github.io/engine/
+Origine première des enregistrements non indiquée par l'auteur (noms de fichiers type banque FMOD de jeu de course).
+Ferrari 458 -> ferrari_ff, lamborghini_gallardo, aventador ; procar -> camaro_1970. Script : tools/sons_moteur/markeasting.py

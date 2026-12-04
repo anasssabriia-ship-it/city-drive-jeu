@@ -1,0 +1,6 @@
+[('/Game/Casa/Materiaux/M_Casa_Maitre.M_Casa_Maitre', 219), ('/Game/Casa/Materiaux/M_Casa_Brins.M_Casa_Brins', 4), ('/Game/Casa/Materiaux/M_Casa_Asphalte.M_Casa_Asphalte', 1), ('/Game/Building/Material/Window/M_Window.M_Window', 1)]
+/Game/Casa/Materiaux/M_Casa_Maitre.M_Casa_Maitre 219 vecteurs ['Tint', 'Emissive']
+/Game/Casa/Materiaux/M_Casa_Brins.M_Casa_Brins 4 vecteurs ['Teinte']
+/Game/Casa/Materiaux/M_Casa_Asphalte.M_Casa_Asphalte 1 vecteurs ['Tint', 'CouleurPlaque']
+/Game/Building/Material/Window/M_Window.M_Window 1 vecteurs ['Zvector', 'Tint', 'GlassTint']
+M_8i8j9i -> /Game/Casa/Materiaux/M_Casa_Maitre.M_Casa_Maitre

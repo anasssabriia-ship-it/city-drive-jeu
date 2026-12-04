@@ -1,0 +1,3323 @@
+{
+ "assets/aindiab_mcdo/site.glb": {
+  "aire_m2": 5077,
+  "px_par_m": 356.6,
+  "detail": 0.35,
+  "nette": 535.0,
+  "Mo": 2.5,
+  "parties": [
+   [
+    "am_gazon",
+    2023,
+    171,
+    0.727,
+    "512x512"
+   ],
+   [
+    "am_trottoir",
+    979,
+    740,
+    0.06,
+    "1848x1900"
+   ],
+   [
+    "am_paves",
+    921,
+    427,
+    0.132,
+    "1024x1024"
+   ],
+   [
+    "am_damier",
+    595,
+    213,
+    0.017,
+    "256x256"
+   ],
+   [
+    "cad_beton",
+    387,
+    427,
+    0.17,
+    "1024x1024"
+   ],
+   [
+    "cad_ocre",
+    72,
+    341,
+    0.206,
+    "1024x1024"
+   ]
+  ]
+ },
+ "assets/aindiab_mcdo/terrasse.glb": {
+  "aire_m2": 3021,
+  "px_par_m": 431.9,
+  "detail": 0.108,
+  "nette": 584.8,
+  "Mo": 0.7,
+  "parties": [
+   [
+    "mt_floor",
+    1409,
+    213,
+    0.017,
+    "256x256"
+   ],
+   [
+    "bc_wood",
+    213,
+    595,
+    0.524,
+    "512x512"
+   ],
+   [
+    "bc_plank",
+    16,
+    1282,
+    0.183,
+    "512x512"
+   ],
+   [
+    "bc_plank",
+    16,
+    1282,
+    0.183,
+    "512x512"
+   ],
+   [
+    "bc_plank",
+    16,
+    1282,
+    0.183,
+    "512x512"
+   ],
+   [
+    "bc_plank",
+    16,
+    1282,
+    0.183,
+    "512x512"
+   ]
+  ]
+ },
+ "assets/aindiab_mcdo/terrasse_gauche.glb": {
+  "aire_m2": 815,
+  "px_par_m": 1271.9,
+  "detail": 0.23,
+  "nette": 1907.8,
+  "Mo": 0.2,
+  "parties": [
+   [
+    "bc_plank",
+    16,
+    1282,
+    0.183,
+    "512x512"
+   ],
+   [
+    "bc_plank",
+    16,
+    1282,
+    0.183,
+    "512x512"
+   ],
+   [
+    "bc_plank",
+    16,
+    1282,
+    0.183,
+    "512x512"
+   ],
+   [
+    "bc_plank",
+    16,
+    1282,
+    0.183,
+    "512x512"
+   ],
+   [
+    "bc_plank",
+    16,
+    1282,
+    0.183,
+    "512x512"
+   ],
+   [
+    "bc_plank",
+    16,
+    1282,
+    0.183,
+    "512x512"
+   ]
+  ]
+ },
+ "assets/anfa_place_enterre/facade_jardin.glb": {
+  "aire_m2": 13371,
+  "px_par_m": 375.5,
+  "detail": 0.23,
+  "nette": 563.3,
+  "Mo": 4.9,
+  "parties": [
+   [
+    "apf_bronze_bardage",
+    8730,
+    341,
+    0.156,
+    "512x512"
+   ],
+   [
+    "apf_pelouse",
+    1434,
+    171,
+    0.727,
+    "512x512"
+   ],
+   [
+    "apf_pierre",
+    972,
+    419,
+    0.371,
+    "512x512"
+   ],
+   [
+    "apf_haie",
+    917,
+    503,
+    0.172,
+    "512x512"
+   ],
+   [
+    "apf_trottoir",
+    656,
+    625,
+    0.06,
+    "1848x1900"
+   ],
+   [
+    "apf_graminees",
+    394,
+    1073,
+    0.005,
+    "1024x1024"
+   ]
+  ]
+ },
+ "assets/anfa_place_enterre/fosse.glb": {
+  "aire_m2": 118793,
+  "px_par_m": 575.6,
+  "detail": 0.112,
+  "nette": 808.9,
+  "Mo": 3.6,
+  "parties": [
+   [
+    "apf_pave",
+    85923,
+    615,
+    0.06,
+    "1848x1900"
+   ],
+   [
+    "apf_grass",
+    7271,
+    124,
+    0.727,
+    "512x512"
+   ],
+   [
+    "apf_asphalt",
+    652,
+    360,
+    0.18,
+    "2048x1024"
+   ]
+  ]
+ },
+ "assets/anfa_place_enterre/mur_vegetal.glb": {
+  "aire_m2": 3499,
+  "px_par_m": 93.9,
+  "detail": 0.056,
+  "nette": 66.2,
+  "Mo": 0.3,
+  "parties": [
+   [
+    "apf_cwall",
+    2169,
+    91,
+    0.043,
+    "928x348"
+   ],
+   [
+    "apf_vegetal",
+    966,
+    100,
+    0.1,
+    "2216x416"
+   ],
+   [
+    "apf_coping",
+    364,
+    96,
+    0.022,
+    "1024x32"
+   ]
+  ]
+ },
+ "assets/annexe_casaanfa.glb": {
+  "aire_m2": 5691,
+  "px_par_m": 57.1,
+  "detail": 0.039,
+  "nette": 28.1,
+  "Mo": 0.5,
+  "parties": [
+   [
+    "casa_earth",
+    2720,
+    43,
+    0.026,
+    "256x256"
+   ],
+   [
+    "casa_cream",
+    1073,
+    57,
+    0.04,
+    "256x256"
+   ],
+   [
+    "casa_bars",
+    370,
+    139,
+    0.0,
+    "256x256"
+   ],
+   [
+    "casa_pier",
+    341,
+    64,
+    0.032,
+    "256x256"
+   ],
+   [
+    "casa_tiles",
+    166,
+    93,
+    0.167,
+    "256x96"
+   ],
+   [
+    "casa_wing",
+    163,
+    40,
+    0.014,
+    "200x304"
+   ]
+  ]
+ },
+ "assets/annexe_melliber.glb": {
+  "aire_m2": 3590,
+  "px_par_m": 61.5,
+  "detail": 0.154,
+  "nette": 92.2,
+  "Mo": 0.8,
+  "parties": [
+   [
+    "annexe_cream",
+    2351,
+    64,
+    0.156,
+    "256x256"
+   ],
+   [
+    "annexe_roof",
+    542,
+    43,
+    0.162,
+    "256x256"
+   ],
+   [
+    "annexe_pavers",
+    474,
+    64,
+    0.117,
+    "256x256"
+   ],
+   [
+    "annexe_white",
+    77,
+    64,
+    0.074,
+    "256x256"
+   ],
+   [
+    "annexe_shade",
+    60,
+    48,
+    0.182,
+    "256x256"
+   ],
+   [
+    "annexe_lawn",
+    29,
+    128,
+    0.727,
+    "512x512"
+   ]
+  ]
+ },
+ "assets/azur_quartier/azur_quartier.glb": {
+  "aire_m2": 10598,
+  "px_par_m": 195.6,
+  "detail": 0.512,
+  "nette": 293.5,
+  "Mo": 1.3,
+  "parties": [
+   [
+    "az_enduit_blanc",
+    4107,
+    171,
+    0.618,
+    "512x512"
+   ],
+   [
+    "az_enduit_rouge",
+    1472,
+    171,
+    0.589,
+    "512x512"
+   ],
+   [
+    "az_pierre_patinee",
+    1202,
+    329,
+    0.019,
+    "1536x768"
+   ],
+   [
+    "az_enduit_beige",
+    769,
+    171,
+    0.603,
+    "512x512"
+   ],
+   [
+    "az_enduit_blanc_use",
+    491,
+    171,
+    0.578,
+    "512x512"
+   ],
+   [
+    "az_trottoir_rose",
+    184,
+    256,
+    0.19,
+    "512x512"
+   ]
+  ]
+ },
+ "assets/cabestan.glb": {
+  "aire_m2": 9331,
+  "px_par_m": 839.5,
+  "detail": 0.022,
+  "nette": 234.8,
+  "Mo": 9.3,
+  "parties": [
+   [
+    "cab_leaves_ivy",
+    6637,
+    784,
+    0.001,
+    "1024x1024"
+   ],
+   [
+    "cab_leaves_bamboo",
+    1272,
+    909,
+    0.005,
+    "1024x1024"
+   ],
+   [
+    "cab_leaves_hedge",
+    609,
+    1551,
+    0.001,
+    "1024x1024"
+   ],
+   [
+    "cab_leaflet",
+    247,
+    564,
+    0.515,
+    "64x512"
+   ],
+   [
+    "cab_leaflet_dark",
+    91,
+    590,
+    0.517,
+    "64x512"
+   ],
+   [
+    "cab_corten",
+    54,
+    314,
+    0.012,
+    "820x308"
+   ]
+  ]
+ },
+ "assets/cabestan_strip.glb": {
+  "aire_m2": 133101,
+  "px_par_m": 733.2,
+  "detail": 0.051,
+  "nette": 465.4,
+  "Mo": 23.3,
+  "parties": [
+   [
+    "cab_leaves_ivy",
+    107747,
+    767,
+    0.001,
+    "1024x1024"
+   ],
+   [
+    "cab_lawn",
+    7842,
+    128,
+    0.727,
+    "512x512"
+   ],
+   [
+    "cab_leaves_bamboo",
+    6411,
+    908,
+    0.005,
+    "1024x1024"
+   ],
+   [
+    "cab_leaflet",
+    445,
+    607,
+    0.515,
+    "64x512"
+   ],
+   [
+    "cab_leaves_hedge",
+    284,
+    1521,
+    0.001,
+    "1024x1024"
+   ],
+   [
+    "cab_trunk",
+    245,
+    309,
+    0.025,
+    "128x640"
+   ]
+  ]
+ },
+ "assets/cafe_corniche/comblement.glb": {
+  "aire_m2": 366,
+  "px_par_m": 432.7,
+  "detail": 0.042,
+  "nette": 226.8,
+  "Mo": 0.2,
+  "parties": [
+   [
+    "comblement_white",
+    236,
+    483,
+    0.003,
+    "1024x2048"
+   ],
+   [
+    "comblement_ochre",
+    129,
+    341,
+    0.113,
+    "1024x1024"
+   ]
+  ]
+ },
+ "assets/cafe_vagues/cafe.glb": {
+  "aire_m2": 955,
+  "px_par_m": 230.3,
+  "detail": 0.426,
+  "nette": 345.5,
+  "Mo": 0.8,
+  "parties": [
+   [
+    "cv_enduit_blanc",
+    329,
+    205,
+    0.624,
+    "512x512"
+   ],
+   [
+    "cv_terrasse_terre_cuite",
+    78,
+    320,
+    0.096,
+    "512x512"
+   ],
+   [
+    "cv_salle_derriere_vitres",
+    46,
+    121,
+    0.034,
+    "1024x352"
+   ],
+   [
+    "cv_parement_pierre",
+    38,
+    427,
+    0.062,
+    "512x512"
+   ],
+   [
+    "cv_enseigne",
+    14,
+    153,
+    0.04,
+    "1536x208"
+   ],
+   [
+    "cv_union_town",
+    3,
+    183,
+    0.025,
+    "768x128"
+   ]
+  ]
+ },
+ "assets/cafe_vagues/mur_vegetal.glb": {
+  "aire_m2": 2220,
+  "px_par_m": 93.6,
+  "detail": 0.056,
+  "nette": 65.9,
+  "Mo": 0.3,
+  "parties": [
+   [
+    "cv_mur_vegetal_enduit",
+    1379,
+    90,
+    0.043,
+    "928x348"
+   ],
+   [
+    "cv_mur_vegetal_vegetal",
+    609,
+    100,
+    0.1,
+    "2216x416"
+   ],
+   [
+    "cv_mur_vegetal_chaperon",
+    231,
+    96,
+    0.022,
+    "1024x32"
+   ]
+  ]
+ },
+ "assets/cafe_vagues/tio_paco.glb": {
+  "aire_m2": 3113,
+  "px_par_m": 233.2,
+  "detail": 0.606,
+  "nette": 349.9,
+  "Mo": 0.8,
+  "parties": [
+   [
+    "tp_enduit_bleu_pale",
+    1042,
+    205,
+    0.638,
+    "512x512"
+   ],
+   [
+    "tp_soubassement_beige",
+    217,
+    341,
+    0.605,
+    "512x512"
+   ],
+   [
+    "tp_bloc_gris_fonce",
+    110,
+    256,
+    0.64,
+    "512x512"
+   ],
+   [
+    "tp_baie_trois_vitres",
+    52,
+    302,
+    0.006,
+    "1024x560"
+   ],
+   [
+    "tp_lettres_rouges",
+    5,
+    307,
+    0.011,
+    "1600x300"
+   ],
+   [
+    "tp_porte_roulante_bois",
+    5,
+    186,
+    0.048,
+    "256x704"
+   ]
+  ]
+ },
+ "assets/cascade_amenagement/mur_vegetal.glb": {
+  "aire_m2": 2691,
+  "px_par_m": 94.0,
+  "detail": 0.056,
+  "nette": 66.4,
+  "Mo": 0.3,
+  "parties": [
+   [
+    "ca_wall",
+    1666,
+    91,
+    0.043,
+    "928x348"
+   ],
+   [
+    "ca_vegetal",
+    745,
+    100,
+    0.1,
+    "2216x416"
+   ],
+   [
+    "ca_coping",
+    280,
+    97,
+    0.022,
+    "1024x32"
+   ]
+  ]
+ },
+ "assets/cemetery.glb": {
+  "aire_m2": 88630,
+  "px_par_m": 89.4,
+  "detail": 0.01,
+  "nette": 11.3,
+  "Mo": 5.3,
+  "parties": [
+   [
+    "cm_ground",
+    47361,
+    64,
+    0.003,
+    "512x512"
+   ],
+   [
+    "cm_tomb",
+    17936,
+    127,
+    0.01,
+    "256x256"
+   ],
+   [
+    "cm_tomb_grey",
+    13285,
+    127,
+    0.011,
+    "256x256"
+   ],
+   [
+    "cm_wall",
+    8642,
+    90,
+    0.045,
+    "928x348"
+   ],
+   [
+    "cm_coping",
+    1406,
+    95,
+    0.022,
+    "1024x32"
+   ]
+  ]
+ },
+ "assets/centre_rein.glb": {
+  "aire_m2": 4689,
+  "px_par_m": 40.8,
+  "detail": 0.034,
+  "nette": 17.1,
+  "Mo": 0.2,
+  "parties": [
+   [
+    "rein_side",
+    1133,
+    44,
+    0.014,
+    "720x1000"
+   ],
+   [
+    "rein_roof",
+    1061,
+    43,
+    0.037,
+    "256x256"
+   ],
+   [
+    "rein_plain",
+    838,
+    18,
+    0.048,
+    "256x256"
+   ],
+   [
+    "rein_bay",
+    584,
+    53,
+    0.034,
+    "380x660"
+   ],
+   [
+    "rein_white",
+    560,
+    47,
+    0.052,
+    "256x256"
+   ],
+   [
+    "rein_front",
+    344,
+    43,
+    0.026,
+    "640x1000"
+   ]
+  ]
+ },
+ "assets/cfmht.glb": {
+  "aire_m2": 19977,
+  "px_par_m": 289.5,
+  "detail": 0.041,
+  "nette": 148.3,
+  "Mo": 0.7,
+  "parties": [
+   [
+    "cfmht_white",
+    10380,
+    64,
+    0.028,
+    "256x256"
+   ],
+   [
+    "cfmht_yard",
+    7985,
+    625,
+    0.06,
+    "1848x1900"
+   ],
+   [
+    "cfmht_blue",
+    896,
+    64,
+    0.032,
+    "256x256"
+   ],
+   [
+    "cfmht_rail",
+    392,
+    120,
+    0.0,
+    "256x128"
+   ],
+   [
+    "cfmht_window",
+    105,
+    92,
+    0.072,
+    "128x128"
+   ],
+   [
+    "cfmht_recess",
+    58,
+    34,
+    0.032,
+    "256x256"
+   ]
+  ]
+ },
+ "assets/city.glb": {
+  "aire_m2": 194022,
+  "px_par_m": 18.3,
+  "detail": 0.062,
+  "nette": 14.2,
+  "Mo": 14.4,
+  "parties": [
+   [
+    "RoadsGround",
+    121951,
+    14,
+    0.047,
+    "1024x1024"
+   ],
+   [
+    "Clinic",
+    3791,
+    29,
+    0.039,
+    "1024x1024"
+   ],
+   [
+    "FillerBuildings1",
+    1930,
+    22,
+    0.08,
+    "1024x1024"
+   ],
+   [
+    "FillerBuildings1",
+    1930,
+    22,
+    0.08,
+    "1024x1024"
+   ],
+   [
+    "FillerBuildings1",
+    1930,
+    22,
+    0.08,
+    "1024x1024"
+   ],
+   [
+    "LMProjects",
+    1645,
+    22,
+    0.111,
+    "1024x1024"
+   ]
+  ]
+ },
+ "assets/college_idrissi.glb": {
+  "aire_m2": 27755,
+  "px_par_m": 118.8,
+  "detail": 0.149,
+  "nette": 178.3,
+  "Mo": 2.4,
+  "parties": [
+   [
+    "idrissi_white",
+    9189,
+    128,
+    0.046,
+    "512x512"
+   ],
+   [
+    "idrissi_pavers",
+    6707,
+    128,
+    0.35,
+    "512x512"
+   ],
+   [
+    "idrissi_facade",
+    6207,
+    100,
+    0.078,
+    "300x330"
+   ],
+   [
+    "idrissi_wall",
+    2235,
+    141,
+    0.002,
+    "920x320"
+   ],
+   [
+    "idrissi_roof",
+    2166,
+    85,
+    0.046,
+    "512x512"
+   ],
+   [
+    "idrissi_lawn",
+    1030,
+    128,
+    0.727,
+    "512x512"
+   ]
+  ]
+ },
+ "assets/corner_building.glb": {
+  "aire_m2": 6839,
+  "px_par_m": 20.3,
+  "detail": 0.013,
+  "nette": 3.2,
+  "Mo": 9.5,
+  "parties": [
+   [
+    "pbr_material",
+    6839,
+    20,
+    0.013,
+    "2048x2048"
+   ]
+  ]
+ },
+ "assets/corniche_ain_diab.glb": {
+  "aire_m2": 57191,
+  "px_par_m": 206.4,
+  "detail": 0.099,
+  "nette": 254.3,
+  "Mo": 10.7,
+  "parties": [
+   [
+    "cad_sable",
+    29481,
+    128,
+    0.016,
+    "512x512"
+   ],
+   [
+    "cad_beton",
+    9861,
+    256,
+    0.17,
+    "1024x1024"
+   ],
+   [
+    "cad_mur_mer",
+    2328,
+    341,
+    0.17,
+    "1024x1024"
+   ],
+   [
+    "cad_roseau",
+    2005,
+    383,
+    0.016,
+    "768x768"
+   ],
+   [
+    "cad_ocre",
+    1585,
+    320,
+    0.206,
+    "1024x1024"
+   ],
+   [
+    "cad_gazon",
+    1455,
+    171,
+    0.727,
+    "512x512"
+   ]
+  ]
+ },
+ "assets/corniche_ain_diab_sud.glb": {
+  "aire_m2": 57605,
+  "px_par_m": 192.5,
+  "detail": 0.086,
+  "nette": 206.5,
+  "Mo": 9.3,
+  "parties": [
+   [
+    "cad_sable",
+    33462,
+    128,
+    0.016,
+    "512x512"
+   ],
+   [
+    "cad_beton",
+    8818,
+    256,
+    0.17,
+    "1024x1024"
+   ],
+   [
+    "cad_roseau",
+    1909,
+    380,
+    0.016,
+    "768x768"
+   ],
+   [
+    "cad_mur_mer",
+    1380,
+    326,
+    0.17,
+    "1024x1024"
+   ],
+   [
+    "cad_ocre",
+    1375,
+    320,
+    0.206,
+    "1024x1024"
+   ],
+   [
+    "cad_gazon",
+    1229,
+    171,
+    0.727,
+    "512x512"
+   ]
+  ]
+ },
+ "assets/corniche_mcdo.glb": {
+  "aire_m2": 5199,
+  "px_par_m": 205.4,
+  "detail": 0.209,
+  "nette": 308.0,
+  "Mo": 1.3,
+  "parties": [
+   [
+    "garden_grass",
+    906,
+    128,
+    0.727,
+    "512x512"
+   ],
+   [
+    "gc_white_wall",
+    41,
+    180,
+    0.103,
+    "256x512"
+   ],
+   [
+    "gc_white_wall",
+    41,
+    180,
+    0.103,
+    "256x512"
+   ],
+   [
+    "gc_white_wall",
+    41,
+    180,
+    0.103,
+    "256x512"
+   ],
+   [
+    "gc_white_wall",
+    41,
+    179,
+    0.103,
+    "256x512"
+   ],
+   [
+    "gc_white_wall",
+    41,
+    179,
+    0.103,
+    "256x512"
+   ]
+  ]
+ },
+ "assets/corniche_row.glb": {
+  "aire_m2": 76549,
+  "px_par_m": 80.8,
+  "detail": 0.027,
+  "nette": 27.1,
+  "Mo": 5.7,
+  "parties": [
+   [
+    "cr_r_f2f2efsg",
+    18012,
+    85,
+    0.004,
+    "512x512"
+   ],
+   [
+    "cr_white",
+    6783,
+    85,
+    0.065,
+    "512x512"
+   ],
+   [
+    "cr_roof",
+    5188,
+    43,
+    0.085,
+    "256x256"
+   ],
+   [
+    "cr_r_efe5ccs",
+    4965,
+    85,
+    0.002,
+    "512x512"
+   ],
+   [
+    "cr_r_ede2c6s",
+    4807,
+    85,
+    0.003,
+    "512x512"
+   ],
+   [
+    "cr_r_ededeasg",
+    4609,
+    85,
+    0.006,
+    "512x512"
+   ]
+  ]
+ },
+ "assets/corniche_sw.glb": {
+  "aire_m2": 7995,
+  "px_par_m": 379.0,
+  "detail": 0.072,
+  "nette": 342.2,
+  "Mo": 5.1,
+  "parties": [
+   [
+    "cas_leaves_green",
+    827,
+    759,
+    0.004,
+    "512x512"
+   ],
+   [
+    "cas_leaves_mixed",
+    760,
+    816,
+    0.004,
+    "512x512"
+   ],
+   [
+    "cas_leaves_shrub",
+    237,
+    831,
+    0.004,
+    "512x512"
+   ],
+   [
+    "com_fascia",
+    179,
+    187,
+    0.03,
+    "1024x244"
+   ],
+   [
+    "com_screen",
+    159,
+    143,
+    0.209,
+    "2048x210"
+   ],
+   [
+    "com_clad",
+    144,
+    124,
+    0.105,
+    "820x196"
+   ]
+  ]
+ },
+ "assets/custom_buildings/hotel_nassa_v3/jardin.glb": {
+  "aire_m2": 5876,
+  "px_par_m": 1138.8,
+  "detail": 0.087,
+  "nette": 1238.2,
+  "Mo": 5.8,
+  "parties": [
+   [
+    "pin_rameau",
+    520,
+    528,
+    0.137,
+    "1024x512"
+   ],
+   [
+    "pin_rameau",
+    421,
+    587,
+    0.137,
+    "1024x512"
+   ],
+   [
+    "pin_rameau",
+    361,
+    634,
+    0.137,
+    "1024x512"
+   ],
+   [
+    "3DGenerator_material_0648af11-1459-4bfe-8d73-8ba058258cb8",
+    120,
+    54,
+    0.023,
+    "2048x2048"
+   ],
+   [
+    "3DGenerator_material_0648af11-1459-4bfe-8d73-8ba058258cb8",
+    86,
+    64,
+    0.023,
+    "2048x2048"
+   ],
+   [
+    "3DGenerator_material_0648af11-1459-4bfe-8d73-8ba058258cb8",
+    86,
+    64,
+    0.023,
+    "2048x2048"
+   ]
+  ]
+ },
+ "assets/dunes_corniche.glb": {
+  "aire_m2": 41663,
+  "px_par_m": 380.3,
+  "detail": 0.112,
+  "nette": 530.3,
+  "Mo": 4.7,
+  "parties": [
+   [
+    "sand_beach",
+    24901,
+    433,
+    0.124,
+    "2048x512"
+   ],
+   [
+    "sand_dunes",
+    14201,
+    309,
+    0.076,
+    "1536x512"
+   ],
+   [
+    "oyat",
+    2331,
+    261,
+    0.2,
+    "256x256"
+   ],
+   [
+    "edge_0",
+    120,
+    337,
+    0.009,
+    "1024x1024"
+   ],
+   [
+    "edge_1",
+    78,
+    335,
+    0.009,
+    "1024x1024"
+   ],
+   [
+    "edge_2",
+    32,
+    346,
+    0.009,
+    "1024x1024"
+   ]
+  ]
+ },
+ "assets/elhank_courts.glb": {
+  "aire_m2": 1414,
+  "px_par_m": 287.0,
+  "detail": 0.277,
+  "nette": 430.5,
+  "Mo": 12.5,
+  "parties": [
+   [
+    "Concrete",
+    355,
+    267,
+    0.433,
+    "1024x1024"
+   ],
+   [
+    "BCourt_Markngs",
+    269,
+    0,
+    0.024,
+    "1024x1024"
+   ],
+   [
+    "Concrete",
+    170,
+    267,
+    0.433,
+    "1024x1024"
+   ],
+   [
+    "BCourt_Markngs",
+    129,
+    0,
+    0.024,
+    "1024x1024"
+   ],
+   [
+    "M_Fence",
+    80,
+    398,
+    0.343,
+    "1024x1024"
+   ],
+   [
+    "M_Fence",
+    79,
+    398,
+    0.343,
+    "1024x1024"
+   ]
+  ]
+ },
+ "assets/elhank_station.glb": {
+  "aire_m2": 9396,
+  "px_par_m": 107.5,
+  "detail": 0.095,
+  "nette": 128.1,
+  "Mo": 0.7,
+  "parties": [
+   [
+    "st_hedge",
+    7258,
+    85,
+    0.105,
+    "256x256"
+   ],
+   [
+    "st_bars",
+    1248,
+    249,
+    0.056,
+    "256x512"
+   ],
+   [
+    "st_kerb",
+    825,
+    85,
+    0.066,
+    "256x256"
+   ],
+   [
+    "st_pier",
+    43,
+    128,
+    0.215,
+    "256x256"
+   ],
+   [
+    "st_tiles",
+    13,
+    202,
+    0.209,
+    "256x256"
+   ],
+   [
+    "st_board",
+    8,
+    125,
+    0.047,
+    "512x256"
+   ]
+  ]
+ },
+ "assets/esplanade_hassan2_frises.glb": {
+  "aire_m2": 9917,
+  "px_par_m": 135.9,
+  "detail": 0.054,
+  "nette": 90.9,
+  "Mo": 2.9,
+  "parties": [
+   [
+    "frise",
+    9465,
+    138,
+    0.053,
+    "2048x2048"
+   ],
+   [
+    "rosace",
+    452,
+    85,
+    0.075,
+    "2048x2048"
+   ]
+  ]
+ },
+ "assets/garde_corps_arbres_rue.glb": {
+  "aire_m2": 5252,
+  "px_par_m": 271.1,
+  "detail": 0.26,
+  "nette": 406.6,
+  "Mo": 2.9,
+  "parties": [
+   [
+    "gca_mur",
+    1723,
+    110,
+    0.622,
+    "512x512"
+   ],
+   [
+    "gca_terre",
+    1390,
+    424,
+    0.097,
+    "2048x2048"
+   ],
+   [
+    "gc_post",
+    456,
+    185,
+    0.104,
+    "256x512"
+   ],
+   [
+    "gca_pied",
+    451,
+    186,
+    0.095,
+    "2048x64"
+   ],
+   [
+    "gc_concrete",
+    40,
+    363,
+    0.044,
+    "1024x512"
+   ],
+   [
+    "gc_concrete",
+    40,
+    363,
+    0.044,
+    "1024x512"
+   ]
+  ]
+ },
+ "assets/go_slow/go_slow.glb": {
+  "aire_m2": 14188,
+  "px_par_m": 506.3,
+  "detail": 0.064,
+  "nette": 406.7,
+  "Mo": 2.0,
+  "parties": [
+   [
+    "Beton brut",
+    5453,
+    512,
+    0.061,
+    "1024x1024"
+   ],
+   [
+    "Beton brut",
+    1969,
+    512,
+    0.061,
+    "1024x1024"
+   ],
+   [
+    "Beton brut",
+    1867,
+    512,
+    0.061,
+    "1024x1024"
+   ],
+   [
+    "Beton brut",
+    1013,
+    512,
+    0.061,
+    "1024x1024"
+   ],
+   [
+    "Beton brut",
+    502,
+    512,
+    0.061,
+    "1024x1024"
+   ],
+   [
+    "Enduit blanc chaud",
+    214,
+    512,
+    0.255,
+    "1024x1024"
+   ]
+  ]
+ },
+ "assets/go_slow/mur_vegetal.glb": {
+  "aire_m2": 1081,
+  "px_par_m": 93.7,
+  "detail": 0.056,
+  "nette": 65.9,
+  "Mo": 0.3,
+  "parties": [
+   [
+    "gs_mur_vegetal_enduit",
+    673,
+    90,
+    0.043,
+    "928x348"
+   ],
+   [
+    "gs_mur_vegetal_vegetal",
+    295,
+    100,
+    0.1,
+    "2216x416"
+   ],
+   [
+    "gs_mur_vegetal_chaperon",
+    113,
+    96,
+    0.022,
+    "1024x32"
+   ]
+  ]
+ },
+ "assets/hank_courts.glb": {
+  "aire_m2": 171568,
+  "px_par_m": 141.1,
+  "detail": 0.222,
+  "nette": 211.6,
+  "Mo": 5.9,
+  "parties": [
+   [
+    "hank_concrete",
+    96893,
+    179,
+    0.053,
+    "1792x1792"
+   ],
+   [
+    "hank_lawn.001",
+    31985,
+    128,
+    0.727,
+    "512x512"
+   ],
+   [
+    "hank_soil",
+    15350,
+    74,
+    0.097,
+    "2048x2048"
+   ],
+   [
+    "hank_parking",
+    7650,
+    64,
+    0.054,
+    "160x1024"
+   ],
+   [
+    "hank_club",
+    6195,
+    16,
+    0.861,
+    "64x64"
+   ],
+   [
+    "hank_net",
+    3438,
+    64,
+    0.0,
+    "64x64"
+   ]
+  ]
+ },
+ "assets/hank_garden.glb": {
+  "aire_m2": 33570,
+  "px_par_m": 174.2,
+  "detail": 0.187,
+  "nette": 261.2,
+  "Mo": 2.1,
+  "parties": [
+   [
+    "hg_pave",
+    21624,
+    171,
+    0.051,
+    "1024x1024"
+   ],
+   [
+    "hg_lawn",
+    5799,
+    128,
+    0.727,
+    "512x512"
+   ],
+   [
+    "hg_seawall",
+    1256,
+    341,
+    0.047,
+    "1024x1024"
+   ],
+   [
+    "hg_parking",
+    1143,
+    64,
+    0.054,
+    "160x1024"
+   ],
+   [
+    "hg_rubber",
+    1124,
+    8,
+    0.635,
+    "260x387"
+   ],
+   [
+    "hg_hedge",
+    606,
+    256,
+    0.053,
+    "410x410"
+   ]
+  ]
+ },
+ "assets/hank_pitches.glb": {
+  "aire_m2": 31246,
+  "px_par_m": 83.9,
+  "detail": 0.28,
+  "nette": 125.9,
+  "Mo": 30.8,
+  "parties": [
+   [
+    "pitch_net",
+    7981,
+    256,
+    0.249,
+    "256x256"
+   ],
+   [
+    "turf_anfa_big",
+    7140,
+    20,
+    0.272,
+    "2048x1326"
+   ],
+   [
+    "turf_hank_tora",
+    5880,
+    20,
+    0.3,
+    "1960x1200"
+   ],
+   [
+    "turf_acaf",
+    1584,
+    20,
+    0.278,
+    "880x720"
+   ],
+   [
+    "turf_atlantique_0",
+    1254,
+    20,
+    0.239,
+    "1140x440"
+   ],
+   [
+    "turf_atlantique_1",
+    1254,
+    20,
+    0.238,
+    "1140x440"
+   ]
+  ]
+ },
+ "assets/hank_point.glb": {
+  "aire_m2": 258230,
+  "px_par_m": 248.4,
+  "detail": 0.17,
+  "nette": 372.6,
+  "Mo": 12.3,
+  "parties": [
+   [
+    "hp_sand",
+    138555,
+    256,
+    0.17,
+    "2048x2048"
+   ],
+   [
+    "hp_earth",
+    87736,
+    256,
+    0.179,
+    "2048x2048"
+   ],
+   [
+    "Scene_-_Root",
+    8668,
+    236,
+    0.171,
+    "1024x1024"
+   ],
+   [
+    "hp_track",
+    5480,
+    256,
+    0.021,
+    "1024x1024"
+   ],
+   [
+    "hp_sem_wall",
+    2531,
+    205,
+    0.241,
+    "512x512"
+   ],
+   [
+    "hp_track",
+    1382,
+    256,
+    0.021,
+    "1024x1024"
+   ]
+  ]
+ },
+ "assets/hospital_moulay_youssef.glb": {
+  "aire_m2": 83663,
+  "px_par_m": 124.2,
+  "detail": 0.16,
+  "nette": 186.3,
+  "Mo": 4.9,
+  "parties": [
+   [
+    "hosp_cream",
+    33899,
+    128,
+    0.032,
+    "512x512"
+   ],
+   [
+    "hosp_pavers",
+    16433,
+    128,
+    0.579,
+    "512x512"
+   ],
+   [
+    "hosp_ochre",
+    15733,
+    128,
+    0.036,
+    "512x512"
+   ],
+   [
+    "hosp_roof",
+    7926,
+    85,
+    0.015,
+    "512x512"
+   ],
+   [
+    "hosp_lawn",
+    2641,
+    128,
+    0.727,
+    "512x512"
+   ],
+   [
+    "hosp_asphalt",
+    2495,
+    85,
+    0.035,
+    "512x512"
+   ]
+  ]
+ },
+ "assets/hotel_cloture/cloture.glb": {
+  "aire_m2": 5317,
+  "px_par_m": 818.4,
+  "detail": 0.139,
+  "nette": 1227.6,
+  "Mo": 1.7,
+  "parties": [
+   [
+    "cl_beton",
+    814,
+    743,
+    0.258,
+    "1024x1024"
+   ],
+   [
+    "cl_grillage_losanges",
+    82,
+    1067,
+    0.003,
+    "256x256"
+   ],
+   [
+    "Ixora_leaf_01d",
+    37,
+    812,
+    0.063,
+    "256x512"
+   ],
+   [
+    "Ixora_leaf_01d",
+    37,
+    810,
+    0.063,
+    "256x512"
+   ],
+   [
+    "Ixora_leaf_01d",
+    36,
+    826,
+    0.063,
+    "256x512"
+   ],
+   [
+    "Ixora_leaf_01d",
+    36,
+    820,
+    0.063,
+    "256x512"
+   ]
+  ]
+ },
+ "assets/hotel_cloture/hotel.glb": {
+  "aire_m2": 27433,
+  "px_par_m": 365.1,
+  "detail": 0.208,
+  "nette": 547.6,
+  "Mo": 6.7,
+  "parties": [
+   [
+    "Enduit blanc chaud",
+    10192,
+    377,
+    0.255,
+    "1024x1024"
+   ],
+   [
+    "Pierre beige",
+    2448,
+    419,
+    0.214,
+    "1024x1024"
+   ],
+   [
+    "Pierre beige",
+    2327,
+    379,
+    0.214,
+    "1024x1024"
+   ],
+   [
+    "Pierre beige",
+    1822,
+    377,
+    0.214,
+    "1024x1024"
+   ],
+   [
+    "Etancheite toiture",
+    1523,
+    377,
+    0.039,
+    "1024x1024"
+   ],
+   [
+    "Pierre beige",
+    1236,
+    386,
+    0.214,
+    "1024x1024"
+   ]
+  ]
+ },
+ "assets/hotel_cloture/immeuble.glb": {
+  "aire_m2": 15590,
+  "px_par_m": 434.7,
+  "detail": 0.203,
+  "nette": 652.0,
+  "Mo": 6.5,
+  "parties": [
+   [
+    "Enduit blanc chaud",
+    4770,
+    370,
+    0.255,
+    "1024x1024"
+   ],
+   [
+    "Beton brut",
+    1142,
+    512,
+    0.061,
+    "1024x1024"
+   ],
+   [
+    "Enduit blanc chaud",
+    983,
+    512,
+    0.255,
+    "1024x1024"
+   ],
+   [
+    "Enduit blanc chaud",
+    926,
+    512,
+    0.255,
+    "1024x1024"
+   ],
+   [
+    "Etancheite toiture",
+    727,
+    511,
+    0.039,
+    "1024x1024"
+   ],
+   [
+    "Enduit blanc chaud",
+    715,
+    512,
+    0.255,
+    "1024x1024"
+   ]
+  ]
+ },
+ "assets/hotel_cloture/mur.glb": {
+  "aire_m2": 4813,
+  "px_par_m": 916.8,
+  "detail": 0.107,
+  "nette": 1223.3,
+  "Mo": 2.5,
+  "parties": [
+   [
+    "mm_enduit_chaux_vieilli",
+    800,
+    341,
+    0.062,
+    "2048x1024"
+   ],
+   [
+    "mm_pierre_ocre",
+    38,
+    501,
+    0.08,
+    "512x256"
+   ],
+   [
+    "Ixora_leaf_01d",
+    30,
+    904,
+    0.063,
+    "256x512"
+   ],
+   [
+    "mm_bois_porte_blanchi",
+    27,
+    266,
+    0.019,
+    "512x512"
+   ],
+   [
+    "Ixora_leaf_01d",
+    27,
+    954,
+    0.063,
+    "256x512"
+   ],
+   [
+    "Ixora_leaf_01d",
+    27,
+    948,
+    0.063,
+    "256x512"
+   ]
+  ]
+ },
+ "assets/hotel_melliber.glb": {
+  "aire_m2": 13090,
+  "px_par_m": 12.1,
+  "detail": 0.072,
+  "nette": 10.9,
+  "Mo": 10.9,
+  "parties": [
+   [
+    "pbr_material",
+    13090,
+    12,
+    0.072,
+    "2048x2048"
+   ]
+  ]
+ },
+ "assets/ibno_hazm.glb": {
+  "aire_m2": 17393,
+  "px_par_m": 83.2,
+  "detail": 0.058,
+  "nette": 60.4,
+  "Mo": 1.5,
+  "parties": [
+   [
+    "hazm_white",
+    8237,
+    64,
+    0.058,
+    "256x256"
+   ],
+   [
+    "hazm_facade",
+    4853,
+    100,
+    0.074,
+    "300x330"
+   ],
+   [
+    "hazm_roof",
+    2152,
+    43,
+    0.034,
+    "256x256"
+   ],
+   [
+    "hazm_wall",
+    2119,
+    160,
+    0.049,
+    "640x480"
+   ],
+   [
+    "hazm_door",
+    17,
+    109,
+    0.106,
+    "260x400"
+   ],
+   [
+    "hazm_mural",
+    5,
+    25,
+    0.094,
+    "71x45"
+   ]
+  ]
+ },
+ "assets/immeuble_angle_courbe.glb": {
+  "aire_m2": 6965,
+  "px_par_m": 145.5,
+  "detail": 0.016,
+  "nette": 29.0,
+  "Mo": 2.7,
+  "parties": [
+   [
+    "ia_wall",
+    3103,
+    164,
+    0.008,
+    "512x320"
+   ],
+   [
+    "ia_band",
+    852,
+    109,
+    0.047,
+    "1024x160"
+   ],
+   [
+    "ia_wall_fin",
+    613,
+    139,
+    0.008,
+    "512x320"
+   ],
+   [
+    "ia_glass_penthouse",
+    113,
+    78,
+    0.021,
+    "1024x200"
+   ],
+   [
+    "ia_shop_bmci_glass",
+    77,
+    101,
+    0.056,
+    "1536x512"
+   ],
+   [
+    "ia_shop_pizza_glass",
+    70,
+    97,
+    0.013,
+    "1280x512"
+   ]
+  ]
+ },
+ "assets/immeuble_regraga.glb": {
+  "aire_m2": 3923,
+  "px_par_m": 25.4,
+  "detail": 0.013,
+  "nette": 4.0,
+  "Mo": 66.5,
+  "parties": [
+   [
+    "pbr_material",
+    3923,
+    25,
+    0.013,
+    "2048x2048"
+   ]
+  ]
+ },
+ "assets/lycee_chaouki.glb": {
+  "aire_m2": 25364,
+  "px_par_m": 101.7,
+  "detail": 0.114,
+  "nette": 144.5,
+  "Mo": 51.9,
+  "parties": [
+   [
+    "lycee_render",
+    8954,
+    128,
+    0.045,
+    "512x512"
+   ],
+   [
+    "lycee_asphalt",
+    5417,
+    85,
+    0.224,
+    "512x512"
+   ],
+   [
+    "lycee_plinth",
+    3412,
+    128,
+    0.101,
+    "512x512"
+   ],
+   [
+    "lycee_sports",
+    2535,
+    16,
+    0.199,
+    "624x1040"
+   ],
+   [
+    "lycee_wall",
+    2155,
+    128,
+    0.019,
+    "512x512"
+   ],
+   [
+    "lycee_roof",
+    1433,
+    43,
+    0.146,
+    "256x256"
+   ]
+  ]
+ },
+ "assets/maison_blanche/maison.glb": {
+  "aire_m2": 3706,
+  "px_par_m": 176.1,
+  "detail": 0.414,
+  "nette": 264.2,
+  "Mo": 0.4,
+  "parties": [
+   [
+    "mb_enduit_blanc",
+    1737,
+    170,
+    0.618,
+    "512x512"
+   ],
+   [
+    "mb_dallage",
+    1178,
+    181,
+    0.095,
+    "2048x64"
+   ],
+   [
+    "mb_beton_beige",
+    269,
+    171,
+    0.603,
+    "512x512"
+   ],
+   [
+    "mb_muret_pierre",
+    92,
+    241,
+    0.095,
+    "2048x64"
+   ]
+  ]
+ },
+ "assets/maison_blanche/mur_vegetal.glb": {
+  "aire_m2": 802,
+  "px_par_m": 94.8,
+  "detail": 0.057,
+  "nette": 67.3,
+  "Mo": 0.3,
+  "parties": [
+   [
+    "mv_wall",
+    493,
+    92,
+    0.043,
+    "928x348"
+   ],
+   [
+    "mv_vegetal",
+    226,
+    100,
+    0.1,
+    "2216x416"
+   ],
+   [
+    "mv_coping",
+    83,
+    98,
+    0.022,
+    "1024x32"
+   ]
+  ]
+ },
+ "assets/marina_corner.glb": {
+  "aire_m2": 15028,
+  "px_par_m": 81.3,
+  "detail": 0.088,
+  "nette": 89.9,
+  "Mo": 1.7,
+  "parties": [
+   [
+    "mc_white",
+    8365,
+    85,
+    0.047,
+    "512x512"
+   ],
+   [
+    "mc_grey",
+    1579,
+    128,
+    0.231,
+    "512x512"
+   ],
+   [
+    "mc_roof",
+    1536,
+    43,
+    0.057,
+    "256x256"
+   ],
+   [
+    "mc_bluegrey",
+    750,
+    51,
+    0.108,
+    "256x256"
+   ],
+   [
+    "mc_slab",
+    746,
+    64,
+    0.08,
+    "256x256"
+   ],
+   [
+    "mc_shop",
+    537,
+    63,
+    0.05,
+    "256x192"
+   ]
+  ]
+ },
+ "assets/mosquee_hassan2.glb": {
+  "aire_m2": 331578,
+  "px_par_m": 105.1,
+  "detail": 0.046,
+  "nette": 60.0,
+  "Mo": 7.1,
+  "parties": [
+   [
+    "mq_stone",
+    72905,
+    120,
+    0.017,
+    "512x256"
+   ],
+   [
+    "mq_roof",
+    36608,
+    139,
+    0.159,
+    "512x256"
+   ],
+   [
+    "mq_stone",
+    33335,
+    120,
+    0.017,
+    "512x256"
+   ],
+   [
+    "mq_stone",
+    32981,
+    121,
+    0.017,
+    "512x256"
+   ],
+   [
+    "mq_stone",
+    20672,
+    120,
+    0.017,
+    "512x256"
+   ],
+   [
+    "mq_front",
+    18251,
+    7,
+    0.082,
+    "2090x406"
+   ]
+  ]
+ },
+ "assets/mur_soutenement_loop.glb": {
+  "aire_m2": 26050,
+  "px_par_m": 165.7,
+  "detail": 0.285,
+  "nette": 248.5,
+  "Mo": 3.8,
+  "parties": [
+   [
+    "mur_terrace",
+    9303,
+    121,
+    0.727,
+    "512x512"
+   ],
+   [
+    "mur_plants_right",
+    3550,
+    59,
+    0.044,
+    "472x501"
+   ],
+   [
+    "mur_plants_mid",
+    3011,
+    104,
+    0.03,
+    "960x431"
+   ],
+   [
+    "mur_plants_left",
+    2837,
+    109,
+    0.021,
+    "1060x589"
+   ],
+   [
+    "mur_trottoir",
+    2593,
+    611,
+    0.06,
+    "1848x1900"
+   ],
+   [
+    "mur_panel_a",
+    2384,
+    155,
+    0.031,
+    "1600x1040"
+   ]
+  ]
+ },
+ "assets/observatoire.glb": {
+  "aire_m2": 11116,
+  "px_par_m": 82.6,
+  "detail": 0.058,
+  "nette": 59.7,
+  "Mo": 1.3,
+  "parties": [
+   [
+    "hazm_white",
+    4748,
+    64,
+    0.058,
+    "256x256"
+   ],
+   [
+    "hazm_facade",
+    3352,
+    100,
+    0.074,
+    "300x330"
+   ],
+   [
+    "hazm_roof",
+    1731,
+    43,
+    0.034,
+    "256x256"
+   ],
+   [
+    "hazm_wall",
+    1261,
+    160,
+    0.049,
+    "640x480"
+   ],
+   [
+    "hazm_door",
+    17,
+    109,
+    0.108,
+    "260x400"
+   ],
+   [
+    "hazm_board",
+    4,
+    272,
+    0.033,
+    "1024x300"
+   ]
+  ]
+ },
+ "assets/opera_val_anfa/mur_jardin.glb": {
+  "aire_m2": 13366,
+  "px_par_m": 159.0,
+  "detail": 0.318,
+  "nette": 238.5,
+  "Mo": 2.4,
+  "parties": [
+   [
+    "ova_mur_blanc",
+    4534,
+    171,
+    0.622,
+    "512x512"
+   ],
+   [
+    "ova_plants_mid",
+    3705,
+    105,
+    0.03,
+    "960x431"
+   ],
+   [
+    "ova_plants_left",
+    3210,
+    112,
+    0.021,
+    "1060x589"
+   ],
+   [
+    "ova_chaperon",
+    939,
+    471,
+    0.622,
+    "512x512"
+   ],
+   [
+    "ova_pelouse",
+    832,
+    171,
+    0.727,
+    "512x512"
+   ],
+   [
+    "ova_chaperon",
+    63,
+    79,
+    0.622,
+    "512x512"
+   ]
+  ]
+ },
+ "assets/parking_megarama/parking.glb": {
+  "aire_m2": 28631,
+  "px_par_m": 476.8,
+  "detail": 0.224,
+  "nette": 715.2,
+  "Mo": 5.0,
+  "parties": [
+   [
+    "pk_asphalte",
+    22050,
+    483,
+    0.178,
+    "4096x2048"
+   ],
+   [
+    "pk_pelouse",
+    2038,
+    171,
+    0.727,
+    "512x512"
+   ],
+   [
+    "pk_trottoir",
+    1799,
+    352,
+    0.147,
+    "1024x1024"
+   ],
+   [
+    "pk_bordure",
+    417,
+    724,
+    0.117,
+    "1024x512"
+   ],
+   [
+    "pk_mur_enduit_megarama",
+    306,
+    171,
+    0.791,
+    "512x512"
+   ],
+   [
+    "pk_mur_blanc",
+    218,
+    472,
+    0.622,
+    "512x512"
+   ]
+  ]
+ },
+ "assets/parking_megarama/voitures.glb": {
+  "aire_m2": 959,
+  "px_par_m": 102.1,
+  "detail": 0.022,
+  "nette": 28.7,
+  "Mo": 6.1,
+  "parties": [
+   [
+    "blinn24SG",
+    86,
+    77,
+    0.013,
+    "512x512"
+   ],
+   [
+    "Material.001",
+    70,
+    57,
+    0.069,
+    "256x256"
+   ],
+   [
+    "blinn33SG",
+    55,
+    96,
+    0.02,
+    "512x512"
+   ],
+   [
+    "blinn35SG",
+    36,
+    96,
+    0.015,
+    "512x512"
+   ],
+   [
+    "blinn8SG",
+    36,
+    86,
+    0.017,
+    "512x512"
+   ],
+   [
+    "blinn32SG",
+    36,
+    96,
+    0.021,
+    "512x512"
+   ]
+  ]
+ },
+ "assets/pitches.glb": {
+  "aire_m2": 20050,
+  "px_par_m": 76.6,
+  "detail": 0.285,
+  "nette": 114.9,
+  "Mo": 14.3,
+  "parties": [
+   [
+    "turf_big",
+    7012,
+    19,
+    0.293,
+    "2048x1288"
+   ],
+   [
+    "pitch_net",
+    4574,
+    256,
+    0.249,
+    "256x256"
+   ],
+   [
+    "turf_south",
+    4104,
+    20,
+    0.303,
+    "1796x914"
+   ],
+   [
+    "turf_medium",
+    2480,
+    20,
+    0.255,
+    "1198x828"
+   ],
+   [
+    "turf_small",
+    797,
+    20,
+    0.317,
+    "752x424"
+   ],
+   [
+    "MetalPaint_RAL5010",
+    97,
+    0,
+    0.974,
+    "128x128"
+   ]
+  ]
+ },
+ "assets/plants/urban_tree.glb": {
+  "aire_m2": 2141468,
+  "px_par_m": 16.2,
+  "detail": 0.17,
+  "nette": 24.3,
+  "Mo": 22.8,
+  "parties": [
+   [
+    "Fast-treetop",
+    832000,
+    7,
+    0.17,
+    "2048x2048"
+   ],
+   [
+    "Fast-treetop",
+    496613,
+    25,
+    0.17,
+    "2048x2048"
+   ],
+   [
+    "Fast-treetop",
+    246378,
+    7,
+    0.17,
+    "2048x2048"
+   ],
+   [
+    "Fast-trunk",
+    180204,
+    17,
+    0.171,
+    "2048x2048"
+   ],
+   [
+    "Fast-treetop",
+    155948,
+    38,
+    0.17,
+    "2048x2048"
+   ],
+   [
+    "Fast-treetop",
+    119028,
+    32,
+    0.17,
+    "2048x2048"
+   ]
+  ]
+ },
+ "assets/prefecture.glb": {
+  "aire_m2": 32996,
+  "px_par_m": 129.4,
+  "detail": 0.15,
+  "nette": 194.1,
+  "Mo": 4.0,
+  "parties": [
+   [
+    "pref_render",
+    25906,
+    128,
+    0.157,
+    "512x512"
+   ],
+   [
+    "pref_hedge",
+    1623,
+    128,
+    0.198,
+    "512x512"
+   ],
+   [
+    "pref_window",
+    1329,
+    184,
+    0.027,
+    "256x256"
+   ],
+   [
+    "pref_wall",
+    1151,
+    128,
+    0.138,
+    "512x512"
+   ],
+   [
+    "pref_white",
+    763,
+    128,
+    0.191,
+    "512x512"
+   ],
+   [
+    "pref_curtain",
+    742,
+    79,
+    0.065,
+    "512x1024"
+   ]
+  ]
+ },
+ "assets/prefecture_anfa.glb": {
+  "aire_m2": 5270,
+  "px_par_m": 19.2,
+  "detail": 0.054,
+  "nette": 13.0,
+  "Mo": 11.1,
+  "parties": [
+   [
+    "pbr_material",
+    5270,
+    19,
+    0.054,
+    "2048x2048"
+   ]
+  ]
+ },
+ "assets/promenade.glb": {
+  "aire_m2": 215863,
+  "px_par_m": 262.1,
+  "detail": 0.399,
+  "nette": 393.1,
+  "Mo": 3.2,
+  "parties": [
+   [
+    "prom_pave",
+    137033,
+    340,
+    0.234,
+    "1024x1024"
+   ],
+   [
+    "prom_lawn",
+    72884,
+    128,
+    0.727,
+    "512x512"
+   ],
+   [
+    "prom_bike",
+    4330,
+    43,
+    0.074,
+    "128x256"
+   ],
+   [
+    "prom_bench",
+    237,
+    255,
+    0.622,
+    "512x512"
+   ]
+  ]
+ },
+ "assets/roundabout_building.glb": {
+  "aire_m2": 10915,
+  "px_par_m": 126.7,
+  "detail": 0.214,
+  "nette": 190.1,
+  "Mo": 1.1,
+  "parties": [
+   [
+    "rb_plaster",
+    9449,
+    128,
+    0.23,
+    "512x512"
+   ],
+   [
+    "rb_glass",
+    1185,
+    81,
+    0.094,
+    "512x1024"
+   ],
+   [
+    "rb_stone",
+    157,
+    171,
+    0.119,
+    "512x512"
+   ],
+   [
+    "rb_moucharabieh",
+    123,
+    410,
+    0.252,
+    "512x512"
+   ]
+  ]
+ },
+ "assets/stations/signs.glb": {
+  "aire_m2": 214131,
+  "px_par_m": 127.0,
+  "detail": 0.168,
+  "nette": 190.5,
+  "Mo": 1.3,
+  "parties": [
+   [
+    "station_name",
+    326,
+    104,
+    0.168,
+    "1024x15552"
+   ],
+   [
+    "station_name",
+    165,
+    155,
+    0.168,
+    "1024x15552"
+   ],
+   [
+    "station_name",
+    154,
+    134,
+    0.168,
+    "1024x15552"
+   ],
+   [
+    "station_name",
+    126,
+    148,
+    0.168,
+    "1024x15552"
+   ],
+   [
+    "station_name",
+    123,
+    80,
+    0.168,
+    "1024x15552"
+   ],
+   [
+    "station_name",
+    116,
+    116,
+    0.168,
+    "1024x15552"
+   ]
+  ]
+ },
+ "assets/talus_mound.glb": {
+  "aire_m2": 8331,
+  "px_par_m": 342.1,
+  "detail": 0.079,
+  "nette": 336.6,
+  "Mo": 2.6,
+  "parties": [
+   [
+    "talus_sol",
+    3591,
+    510,
+    0.097,
+    "2048x2048"
+   ],
+   [
+    "talus_face",
+    1778,
+    75,
+    0.093,
+    "2048x330"
+   ],
+   [
+    "talus_trottoir",
+    1135,
+    611,
+    0.06,
+    "1848x1900"
+   ],
+   [
+    "talus_top",
+    977,
+    69,
+    0.042,
+    "2000x110"
+   ],
+   [
+    "talus_haie",
+    799,
+    122,
+    0.034,
+    "400x200"
+   ],
+   [
+    "talus_bordure",
+    49,
+    531,
+    0.095,
+    "2048x64"
+   ]
+  ]
+ },
+ "assets/tremie_almohades.glb": {
+  "aire_m2": 95044,
+  "px_par_m": 157.5,
+  "detail": 0.13,
+  "nette": 236.3,
+  "Mo": 5.5,
+  "parties": [
+   [
+    "underpass_road_lit",
+    31063,
+    126,
+    0.11,
+    "2048x1024"
+   ],
+   [
+    "underpass_tunnel_wall",
+    20824,
+    102,
+    0.161,
+    "512x512"
+   ],
+   [
+    "underpass_wall",
+    6126,
+    524,
+    0.138,
+    "512x512"
+   ],
+   [
+    "underpass_road",
+    3436,
+    126,
+    0.109,
+    "2048x1024"
+   ]
+  ]
+ },
+ "assets/tremie_mosquee.glb": {
+  "aire_m2": 31834,
+  "px_par_m": 173.3,
+  "detail": 0.128,
+  "nette": 260.0,
+  "Mo": 3.3,
+  "parties": [
+   [
+    "underpass_road_lit",
+    8105,
+    126,
+    0.11,
+    "2048x1024"
+   ],
+   [
+    "underpass_tunnel_wall",
+    5426,
+    102,
+    0.161,
+    "512x512"
+   ],
+   [
+    "underpass_wall",
+    4484,
+    392,
+    0.138,
+    "512x512"
+   ],
+   [
+    "underpass_road",
+    4372,
+    126,
+    0.109,
+    "2048x1024"
+   ]
+  ]
+ },
+ "assets/trois_batiments.glb": {
+  "aire_m2": 11042,
+  "px_par_m": 83.7,
+  "detail": 0.039,
+  "nette": 41.1,
+  "Mo": 1.6,
+  "parties": [
+   [
+    "tb_white",
+    8195,
+    85,
+    0.018,
+    "512x512"
+   ],
+   [
+    "tb_red",
+    1136,
+    64,
+    0.144,
+    "256x256"
+   ],
+   [
+    "tb_roof",
+    415,
+    43,
+    0.024,
+    "256x256"
+   ],
+   [
+    "tb_pavers",
+    320,
+    128,
+    0.205,
+    "512x512"
+   ],
+   [
+    "tb_curtain",
+    263,
+    63,
+    0.046,
+    "512x512"
+   ],
+   [
+    "tb_window",
+    206,
+    124,
+    0.054,
+    "128x160"
+   ]
+  ]
+ },
+ "assets/twin_center.glb": {
+  "aire_m2": 100483,
+  "px_par_m": 179.2,
+  "detail": 0.097,
+  "nette": 217.1,
+  "Mo": 0.9,
+  "parties": [
+   [
+    "twin_concrete",
+    50888,
+    256,
+    0.093,
+    "1024x1024"
+   ],
+   [
+    "twin_glass",
+    22693,
+    67,
+    0.006,
+    "512x1024"
+   ],
+   [
+    "twin_frame",
+    20582,
+    128,
+    0.172,
+    "512x512"
+   ],
+   [
+    "twin_steps",
+    6278,
+    128,
+    0.209,
+    "512x512"
+   ]
+  ]
+ },
+ "assets/underpass.glb": {
+  "aire_m2": 15272,
+  "px_par_m": 114.6,
+  "detail": 0.278,
+  "nette": 171.8,
+  "Mo": 2.1,
+  "parties": [
+   [
+    "underpass_asphalt",
+    5837,
+    128,
+    0.436,
+    "512x512"
+   ],
+   [
+    "underpass_wall",
+    5720,
+    103,
+    0.138,
+    "512x512"
+   ],
+   [
+    "underpass_tunnel_wall",
+    970,
+    102,
+    0.155,
+    "512x512"
+   ]
+  ]
+ },
+ "assets/villa_corniche/maison_opera.glb": {
+  "aire_m2": 728,
+  "px_par_m": 170.3,
+  "detail": 0.575,
+  "nette": 255.5,
+  "Mo": 0.2,
+  "parties": [
+   [
+    "az_enduit_blanc_use",
+    518,
+    171,
+    0.578,
+    "512x512"
+   ],
+   [
+    "az_porte_bois",
+    3,
+    121,
+    0.062,
+    "256x512"
+   ]
+  ]
+ },
+ "assets/villa_corniche/villa.glb": {
+  "aire_m2": 2348,
+  "px_par_m": 163.1,
+  "detail": 0.5,
+  "nette": 244.7,
+  "Mo": 0.5,
+  "parties": [
+   [
+    "vi_enduit_beige_use",
+    1163,
+    171,
+    0.571,
+    "512x512"
+   ],
+   [
+    "vi_enduit_blanc_use",
+    585,
+    171,
+    0.578,
+    "512x512"
+   ],
+   [
+    "vi_pierre_grise",
+    307,
+    121,
+    0.096,
+    "512x256"
+   ],
+   [
+    "vi_portail_brun",
+    10,
+    148,
+    0.072,
+    "512x384"
+   ]
+  ]
+ },
+ "assets/villa_corniche/villa_kosakura.glb": {
+  "aire_m2": 1492,
+  "px_par_m": 170.3,
+  "detail": 0.573,
+  "nette": 255.5,
+  "Mo": 0.4,
+  "parties": [
+   [
+    "az_enduit_blanc_use",
+    972,
+    171,
+    0.578,
+    "512x512"
+   ],
+   [
+    "vi_enduit_blanc_use",
+    238,
+    171,
+    0.578,
+    "512x512"
+   ],
+   [
+    "vk_portail_brun",
+    8,
+    148,
+    0.072,
+    "512x384"
+   ],
+   [
+    "az_porte_bois",
+    3,
+    121,
+    0.062,
+    "256x512"
+   ]
+  ]
+ },
+ "assets/zone_mosquee/mur_lot.glb": {
+  "aire_m2": 12447,
+  "px_par_m": 99.7,
+  "detail": 0.041,
+  "nette": 51.5,
+  "Mo": 4.4,
+  "parties": [
+   [
+    "zm_wall",
+    10496,
+    99,
+    0.045,
+    "928x348"
+   ],
+   [
+    "zm_coping",
+    1764,
+    96,
+    0.022,
+    "1024x32"
+   ],
+   [
+    "zm_tag_wydad",
+    68,
+    165,
+    0.011,
+    "1024x604"
+   ],
+   [
+    "zm_tag_8mai",
+    44,
+    256,
+    0.011,
+    "1024x940"
+   ]
+  ]
+ }
+}

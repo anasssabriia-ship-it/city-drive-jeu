@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "baie_facade_percee": true,
+    "trumeau_solide": true,
+    "textures_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "toutes_baies_mesurees_percees": true
+  },
+  "bytes": 2200208,
+  "sha256": "b3c11306325143e0a7be319c59898d81931927fff6b9ab7a77eceeef20845b82",
+  "images": 18,
+  "measured_opening_ray_count": 12
+}

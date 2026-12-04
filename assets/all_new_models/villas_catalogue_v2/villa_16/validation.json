@@ -1,0 +1,11 @@
+{
+  "bytes": 16743368,
+  "sha256": "a3a5f6c0580d2cc24e19ac968eca7fa60e677d01edbfeb857fad9105954472ff",
+  "embedded_images": 4,
+  "standard_glb": true,
+  "reimport_checks": {
+    "baie_rdc": true,
+    "geometrie_sur_parcelle": true
+  },
+  "mesh_objects": 36
+}

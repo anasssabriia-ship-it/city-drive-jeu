@@ -1,0 +1,10 @@
+   50 s  contrôle BAT_tile_-1_-1_0000 : collision <CollisionTraceFlag.CTF_USE_COMPLEX_AS_SIMPLE: 3> ; matériaux ['M_19m8s41', 'M_116ixum', 'M_1x3hzk8', 'M_hzkoht']
+   76 s     tile_-1_-2 150 posés (sauvé)
+   80 s     tile_-1_-2 300 posés (sauvé)
+   84 s     tile_-1_-2 450 posés (sauvé)
+   89 s     tile_-1_-2 600 posés (sauvé)
+   93 s     tile_-1_-2 750 posés (sauvé)
+  100 s     tile_-1_-2 900 posés (sauvé)
+  106 s     tile_-1_-2 1050 posés (sauvé)
+  109 s  tile_-1_-2 : 750 anciens remplacés, 1128 posés, 0 supprimés à la main (sautés), 38 vidés par une zone, 0 sans maillage
+  121 s  sauvé

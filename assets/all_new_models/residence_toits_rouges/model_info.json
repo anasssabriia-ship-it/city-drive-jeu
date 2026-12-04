@@ -1,0 +1,85 @@
+{
+  "model": "residence_toits_rouges",
+  "dimensions_metres": [
+    44,
+    24,
+    10.4
+  ],
+  "views": {
+    "direction": [
+      -1,
+      -1.8,
+      0.75
+    ],
+    "detail": [
+      20,
+      -0.2,
+      4
+    ],
+    "detail_width": 19
+  },
+  "description": "Residence V2 reconstructed from a multi-view contact sheet: glazed halls, recessed portal, tiled hip roofs with curved tile geometry, upper apartments, terraces, fences and equipment. Dimensions and unseen details estimated; source views are not fully geometrically consistent.",
+  "vertices": 71182,
+  "triangles": 67172,
+  "geometry_groups": [
+    "Planchers",
+    "Vitrages",
+    "Huisseries",
+    "Murs",
+    "Toitures_terrasses",
+    "Corniches",
+    "Acroteres",
+    "Garde_corps",
+    "Garde_corps_vitres",
+    "Porche",
+    "Fond_porche",
+    "Poignees",
+    "Lames_porche",
+    "Escalier",
+    "Pavillons_etage",
+    "Toits_pavillons",
+    "Auvents",
+    "Supports_toitures",
+    "Tuiles_3D",
+    "Faitieres",
+    "Climatisation",
+    "Pergolas",
+    "Cloture",
+    "Piliers",
+    "Lanternes",
+    "Ferronnerie"
+  ],
+  "ray_checks": [
+    {
+      "name": "grande_baie_percee",
+      "origin": [
+        1,
+        -1,
+        2
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": false
+    },
+    {
+      "name": "trumeau_solide",
+      "origin": [
+        0.1,
+        -1,
+        2
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

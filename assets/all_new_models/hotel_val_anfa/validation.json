@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "baie_frontale_percee": true,
+    "trumeau_frontal_solide": true,
+    "arc_perce": true,
+    "coin_arc_rempli": true,
+    "textures_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "claustras_en_geometrie": true,
+    "arches_en_geometrie": true,
+    "enseignes_toit_presentes": true
+  },
+  "bytes": 11652436,
+  "sha256": "5344e4ba3b45f5b452a41f67eccba84368f699a0f36f999cdd25df270d320e0e",
+  "images": 11,
+  "sous_10_mo": false
+}

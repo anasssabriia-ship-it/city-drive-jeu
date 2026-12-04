@@ -1,0 +1,143 @@
+V01 stuc_blanc MaterialExpressionMaterialFunctionCall
+V01 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V01/r_stuc_n.r_stuc_n
+V01 stuc_blanc CONST 0.000
+V01 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V01/r_stuc_orm.r_stuc_orm
+V01 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V01/stuc_Ivoire.stuc_Ivoire
+V01 enduit_sable MaterialExpressionMaterialFunctionCall
+V01 enduit_sable CONST 1.300
+V01 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V01/r_sable_n.r_sable_n
+V01 enduit_sable CONST 0.000
+V01 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V01/r_sable_orm.r_sable_orm
+V01 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V01/mur_Ivoire.mur_Ivoire
+V02 stuc_blanc MaterialExpressionMaterialFunctionCall
+V02 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V02/r_stuc_n.r_stuc_n
+V02 stuc_blanc CONST 0.000
+V02 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V02/r_stuc_orm.r_stuc_orm
+V02 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V02/stuc_Sauge.stuc_Sauge
+V02 enduit_sable MaterialExpressionMaterialFunctionCall
+V02 enduit_sable CONST 1.300
+V02 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V02/r_sable_n.r_sable_n
+V02 enduit_sable CONST 0.000
+V02 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V02/r_sable_orm.r_sable_orm
+V02 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V02/mur_Sauge.mur_Sauge
+V03 stuc_blanc MaterialExpressionMaterialFunctionCall
+V03 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V03/r_stuc_n.r_stuc_n
+V03 stuc_blanc CONST 0.000
+V03 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V03/r_stuc_orm.r_stuc_orm
+V03 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V03/stuc_Blanc_casse.stuc_Blanc_casse
+V03 enduit_sable MaterialExpressionMaterialFunctionCall
+V03 enduit_sable CONST 1.300
+V03 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V03/r_sable_n.r_sable_n
+V03 enduit_sable CONST 0.000
+V03 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V03/r_sable_orm.r_sable_orm
+V03 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V03/mur_Blanc_casse.mur_Blanc_casse
+V04 stuc_blanc MaterialExpressionMaterialFunctionCall
+V04 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V04/r_stuc_n.r_stuc_n
+V04 stuc_blanc CONST 0.000
+V04 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V04/r_stuc_orm.r_stuc_orm
+V04 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V04/stuc_Gris_bleute.stuc_Gris_bleute
+V04 enduit_sable MaterialExpressionMaterialFunctionCall
+V04 enduit_sable CONST 1.300
+V04 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V04/r_sable_n.r_sable_n
+V04 enduit_sable CONST 0.000
+V04 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V04/r_sable_orm.r_sable_orm
+V04 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V04/mur_Gris_bleute.mur_Gris_bleute
+V05 stuc_blanc MaterialExpressionMaterialFunctionCall
+V05 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V05/r_stuc_n.r_stuc_n
+V05 stuc_blanc CONST 0.000
+V05 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V05/r_stuc_orm.r_stuc_orm
+V05 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V05/stuc_Bleu_brume.stuc_Bleu_brume
+V05 enduit_sable MaterialExpressionMaterialFunctionCall
+V05 enduit_sable CONST 1.300
+V05 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V05/r_sable_n.r_sable_n
+V05 enduit_sable CONST 0.000
+V05 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V05/r_sable_orm.r_sable_orm
+V05 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V05/mur_Bleu_brume.mur_Bleu_brume
+V06 stuc_blanc MaterialExpressionMaterialFunctionCall
+V06 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V06/r_stuc_n.r_stuc_n
+V06 stuc_blanc CONST 0.000
+V06 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V06/r_stuc_orm.r_stuc_orm
+V06 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V06/stuc_Pierre.stuc_Pierre
+V06 enduit_sable MaterialExpressionMaterialFunctionCall
+V06 enduit_sable CONST 1.300
+V06 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V06/r_sable_n.r_sable_n
+V06 enduit_sable CONST 0.000
+V06 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V06/r_sable_orm.r_sable_orm
+V06 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V06/mur_Pierre.mur_Pierre
+V07 stuc_blanc MaterialExpressionMaterialFunctionCall
+V07 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V07/r_stuc_n.r_stuc_n
+V07 stuc_blanc CONST 0.000
+V07 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V07/r_stuc_orm.r_stuc_orm
+V07 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V07/stuc_Ocre_clair.stuc_Ocre_clair
+V07 enduit_sable MaterialExpressionMaterialFunctionCall
+V07 enduit_sable CONST 1.300
+V07 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V07/r_sable_n.r_sable_n
+V07 enduit_sable CONST 0.000
+V07 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V07/r_sable_orm.r_sable_orm
+V07 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V07/mur_Ocre_clair.mur_Ocre_clair
+V08 stuc_blanc MaterialExpressionMaterialFunctionCall
+V08 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V08/r_stuc_n.r_stuc_n
+V08 stuc_blanc CONST 0.000
+V08 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V08/r_stuc_orm.r_stuc_orm
+V08 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V08/stuc_Sable.stuc_Sable
+V08 enduit_sable MaterialExpressionMaterialFunctionCall
+V08 enduit_sable CONST 1.300
+V08 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V08/r_sable_n.r_sable_n
+V08 enduit_sable CONST 0.000
+V08 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V08/r_sable_orm.r_sable_orm
+V08 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V08/mur_Sable.mur_Sable
+V09 stuc_blanc MaterialExpressionMaterialFunctionCall
+V09 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V09/r_stuc_n.r_stuc_n
+V09 stuc_blanc CONST 0.000
+V09 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V09/r_stuc_orm.r_stuc_orm
+V09 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V09/stuc_Rose_poudre.stuc_Rose_poudre
+V09 enduit_sable MaterialExpressionMaterialFunctionCall
+V09 enduit_sable CONST 1.300
+V09 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V09/r_sable_n.r_sable_n
+V09 enduit_sable CONST 0.000
+V09 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V09/r_sable_orm.r_sable_orm
+V09 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V09/mur_Rose_poudre.mur_Rose_poudre
+V10 stuc_blanc MaterialExpressionMaterialFunctionCall
+V10 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V10/r_stuc_n.r_stuc_n
+V10 stuc_blanc CONST 0.000
+V10 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V10/r_stuc_orm.r_stuc_orm
+V10 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V10/stuc_Terracotta.stuc_Terracotta
+V10 enduit_sable MaterialExpressionMaterialFunctionCall
+V10 enduit_sable CONST 1.300
+V10 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V10/r_sable_n.r_sable_n
+V10 enduit_sable CONST 0.000
+V10 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V10/r_sable_orm.r_sable_orm
+V10 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V10/mur_Terracotta.mur_Terracotta
+V31 stuc_blanc MaterialExpressionMaterialFunctionCall
+V31 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V31/r_stuc_n.r_stuc_n
+V31 stuc_blanc CONST 0.000
+V31 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V31/r_stuc_orm.r_stuc_orm
+V31 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V31/stuc_Sauge.stuc_Sauge
+V31 enduit_sable MaterialExpressionMaterialFunctionCall
+V31 enduit_sable CONST 1.300
+V31 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V31/r_sable_n.r_sable_n
+V31 enduit_sable CONST 0.000
+V31 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V31/r_sable_orm.r_sable_orm
+V31 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V31/mur_Sauge.mur_Sauge
+V32 stuc_blanc MaterialExpressionMaterialFunctionCall
+V32 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V32/r_stuc_n.r_stuc_n
+V32 stuc_blanc CONST 0.000
+V32 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V32/r_stuc_orm.r_stuc_orm
+V32 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V32/stuc_Blanc_casse.stuc_Blanc_casse
+V32 enduit_sable MaterialExpressionMaterialFunctionCall
+V32 enduit_sable CONST 1.300
+V32 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V32/r_sable_n.r_sable_n
+V32 enduit_sable CONST 0.000
+V32 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V32/r_sable_orm.r_sable_orm
+V32 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V32/mur_Blanc_casse.mur_Blanc_casse
+V33 stuc_blanc MaterialExpressionMaterialFunctionCall
+V33 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V33/r_stuc_n.r_stuc_n
+V33 stuc_blanc CONST 0.000
+V33 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V33/r_stuc_orm.r_stuc_orm
+V33 stuc_blanc TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V33/stuc_Gris_bleute.stuc_Gris_bleute
+V33 enduit_sable MaterialExpressionMaterialFunctionCall
+V33 enduit_sable CONST 1.300
+V33 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V33/r_sable_n.r_sable_n
+V33 enduit_sable CONST 0.000
+V33 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V33/r_sable_orm.r_sable_orm
+V33 enduit_sable TEX /Game/Casa/VillasCotieresCatalogue50/Imports/V33/mur_Gris_bleute.mur_Gris_bleute

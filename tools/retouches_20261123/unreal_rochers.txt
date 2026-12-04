@@ -1,0 +1,1 @@
+SM_Rocher_Nordic ok, 1 emplacements, bornes <Struct 'Box' (0x000002EE34C674C0) {min: {x: -310.905212, y: -246.321609, z: 0.000000}, max: {x: 310.905212, y: 246.321609, z: 282.629272}, is_valid: True}>

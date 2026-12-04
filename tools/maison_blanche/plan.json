@@ -1,0 +1,36 @@
+{
+ "K": [
+  -4227.675,
+  1040.68
+ ],
+ "d": [
+  0.12766,
+  0.99182
+ ],
+ "n": [
+  -0.99182,
+  0.12766
+ ],
+ "u_corniche": 185.2,
+ "z_sable": -3.34,
+ "promenade_z": 0.16,
+ "bornes": [
+  [
+   -4215.58,
+   1095.663
+  ],
+  [
+   -4207.262,
+   1098.127
+  ],
+  [
+   -4209.496,
+   1114.712
+  ],
+  [
+   -4219.118,
+   1114.52
+  ]
+ ],
+ "_doc_bornes": "les 4 bornes de l'utilisateur ; les deux côté mer poussées contre le garde-corps (sa demande, 2026-11-09)"
+}

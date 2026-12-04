@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "grande_baie_percee": true,
+    "trumeau_solide": true,
+    "textures_embarquees": true,
+    "geometrie_non_vide": true
+  },
+  "nodes": 26,
+  "embedded_images": 5,
+  "bytes": 3904768,
+  "sha256": "383e35e06384392287567388be1ab2f01a78f6de35a58c2d3fca7a098bb8c9a3"
+}

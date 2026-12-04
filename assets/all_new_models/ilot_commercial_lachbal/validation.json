@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "vitrine_cafe_percee": true,
+    "pilier_rouge_solide": true,
+    "textures_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "enseignes_en_geometrie": true,
+    "stores_en_geometrie": true,
+    "balcons_vitres": true,
+    "panneaux_menus": true
+  },
+  "bytes": 2342416,
+  "sha256": "daca82dd7fadba8c69ec55d4482d4a81457b358e0a89a2458c5f682aea763bfd",
+  "images": 15
+}

@@ -1,0 +1,4 @@
+texture T_Bordure_JN_C
+texture T_Bordure_RB_C
+texture T_Bordure_N
+M_Casa_Bordure refait (normales)

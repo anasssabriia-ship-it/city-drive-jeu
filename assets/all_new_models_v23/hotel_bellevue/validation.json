@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "baie_avant_percee": true,
+    "pilier_avant_mesure": true,
+    "mur_avant_solide": true,
+    "textures_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "toutes_baies_mesurees_percees": true
+  },
+  "bytes": 2778708,
+  "sha256": "3b764bf6708e4fa9443c3892aa9b8df636e7df29d1b62f6f1d798f892c974651",
+  "images": 44,
+  "measured_opening_ray_count": 36
+}

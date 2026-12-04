@@ -1,0 +1,548 @@
+{
+  "assets/aindiab_mcdo/terrasse.glb": {
+    "url": "assets/building_lods/aindiab_mcdo__terrasse.glb",
+    "before": 29681,
+    "after": 9936,
+    "sourceSha256": "ad27b929f47be1c383197d6cb7052014db3687cd1921ec2c7b4d36e23e206df2"
+  },
+  "assets/bellevue_extension/extension.glb": {
+    "url": "assets/building_lods/bellevue_extension__extension.glb",
+    "before": 32330,
+    "after": 8172,
+    "sourceSha256": "a173ddfe2eb0f8a769754fdefd3d8f73744597dea7df310cdf3d5d915e2b1336"
+  },
+  "assets/cabestan.glb": {
+    "url": "assets/building_lods/cabestan.glb",
+    "before": 56388,
+    "after": 14286,
+    "sourceSha256": "c7b5cd69670413660d61521ad5b665a9ba1c015b6a2ab1409f0c7cfa28529745"
+  },
+  "assets/cabestan_strip.glb": {
+    "url": "assets/building_lods/cabestan_strip.glb",
+    "before": 237432,
+    "after": 59423,
+    "sourceSha256": "75394bb07ecd8edbb43ce66ef0327d22cc06f7a46845e04f7d69b69ea54fb2d4"
+  },
+  "assets/cafes.glb": {
+    "url": "assets/building_lods/cafes.glb",
+    "before": 239350,
+    "after": 61117,
+    "sourceSha256": "3ca285dbf68e95ee6d112bf7b258037f2409c4265e82ad086d7fa25ecc986aff"
+  },
+  "assets/cemetery.glb": {
+    "url": "assets/building_lods/cemetery.glb",
+    "before": 76358,
+    "after": 18825,
+    "sourceSha256": "ff9118cb89d3dd37053cf2cf982df6c9f95338d0ed3d3062e3881b32bae1363b"
+  },
+  "assets/centre_buildings.glb": {
+    "url": "assets/building_lods/centre_buildings.glb",
+    "before": 514794,
+    "after": 128828,
+    "sourceSha256": "204c7e11ebee5381c42b3e4a57b7885cdd48515c9486006ee36d32d561f9c6db"
+  },
+  "assets/corner_building.glb": {
+    "url": "assets/building_lods/corner_building.glb",
+    "before": 300000,
+    "after": 74999,
+    "sourceSha256": "529313100390590881260a43869269f14b429aede8e4f4e12cc5d2edd8162cd2"
+  },
+  "assets/corniche_ain_diab.glb": {
+    "url": "assets/building_lods/corniche_ain_diab.glb",
+    "before": 120699,
+    "after": 30379,
+    "sourceSha256": "5d369243c70497ab8f1e1df71c9891d39aaa7f77cb7f005d87d084a2b3a23ea7"
+  },
+  "assets/corniche_ain_diab_sud.glb": {
+    "url": "assets/building_lods/corniche_ain_diab_sud.glb",
+    "before": 100093,
+    "after": 25256,
+    "sourceSha256": "ab0cb5830e4caf1c52518bf83471388d4233865a373bf88731db6fb1a0b9ddd6"
+  },
+  "assets/corniche_row.glb": {
+    "url": "assets/building_lods/corniche_row.glb",
+    "before": 26416,
+    "after": 7382,
+    "sourceSha256": "f7a447cd3228b0d34388ca7ee9abeafcc65f29dc6b954a9786a1b1cc7ba8f80c"
+  },
+  "assets/corniche_sw.glb": {
+    "url": "assets/building_lods/corniche_sw.glb",
+    "before": 24281,
+    "after": 11430,
+    "sourceSha256": "f90aa7327303bd81f9d2bf85fa8124aa593dc81f8c0042791fe8bb2c6f58cb74"
+  },
+  "assets/elhank_courts.glb": {
+    "url": "assets/building_lods/elhank_courts.glb",
+    "before": 25877,
+    "after": 6479,
+    "sourceSha256": "cbacb3e86bbc9ff68888dd1a54fb9e749df3acc42e93ee2e5949aa579d6c07a8"
+  },
+  "assets/godot/Hi3D_Mod_le_3D_Bloc_Urbain_Moyen-Orientale_Photor_aliste_allparts_20261019_200555.glb": {
+    "url": "assets/building_lods/godot__Hi3D_Mod_le_3D_Bloc_Urbain_Moyen-Orientale_Photor_aliste_allparts_20261019_200555.glb",
+    "before": 98225,
+    "after": 24555,
+    "sourceSha256": "8cbddb730a717216a3cc312fee50ee07534e8e1d212508a147c55914f2c5b12c"
+  },
+  "assets/godot/Hi3D_Mod_le_3D_d_immeuble_urbain_mixte_r_sidentiel-commercial_allparts_20261018_052424.glb": {
+    "url": "assets/building_lods/godot__Hi3D_Mod_le_3D_d_immeuble_urbain_mixte_r_sidentiel-commercial_allparts_20261018_052424.glb",
+    "before": 299997,
+    "after": 74999,
+    "sourceSha256": "ae6d7e93961b534b416935cc167911854cd17556aaacb38094667fb82018231a"
+  },
+  "assets/godot/Hi3D_Mod_le_3D_de_B_timents_C_tiers_Abandonn_s_R_alistes_allparts_20261021_025044.glb": {
+    "url": "assets/building_lods/godot__Hi3D_Mod_le_3D_de_B_timents_C_tiers_Abandonn_s_R_alistes_allparts_20261021_025044.glb",
+    "before": 296824,
+    "after": 74204,
+    "sourceSha256": "12adbf47fcbec70d208eef5608d3bbc87fb7a978046672c1643bc51f19ffe4c2"
+  },
+  "assets/godot/aksal_mall_3d_v2.glb": {
+    "url": "assets/building_lods/godot__aksal_mall_3d_v2.glb",
+    "before": 85692,
+    "after": 21680,
+    "sourceSha256": "2ed25f114d0f5de7999ec8c9f8798a8e5e5d2fbebf2882bd8fb9c1383d8635dd"
+  },
+  "assets/godot/anfa_place_3d_v2.glb": {
+    "url": "assets/building_lods/godot__anfa_place_3d_v2.glb",
+    "before": 359696,
+    "after": 90382,
+    "sourceSha256": "142129bf7fa2a6d48f82fa316ffb9bf82469d74437dc5c620972f3629e8a77f9"
+  },
+  "assets/godot/anfaplace.glb": {
+    "url": "assets/building_lods/godot__anfaplace.glb",
+    "before": 120291,
+    "after": 30309,
+    "sourceSha256": "6409f54201cd592d843a2893fedc993e0c9abdc11931a9a4149eb231c539af0d"
+  },
+  "assets/godot/angle_cafe_light.glb": {
+    "url": "assets/building_lods/godot__angle_cafe_light.glb",
+    "before": 239978,
+    "after": 59997,
+    "sourceSha256": "a941e6f3dca3ca7ff06e9d3394c92a6799bfbf46bf0e04123837ed2ec9586c67"
+  },
+  "assets/godot/azur_hotel_affine_v3.glb": {
+    "url": "assets/building_lods/godot__azur_hotel_affine_v3.glb",
+    "before": 248275,
+    "after": 63103,
+    "sourceSha256": "a9cc0074edd450f3ccb0200d829bb37df326828d610abd28b73f8a4a9150ab8a"
+  },
+  "assets/godot/bab_atlas_3d_v3.glb": {
+    "url": "assets/building_lods/godot__bab_atlas_3d_v3.glb",
+    "before": 201665,
+    "after": 51574,
+    "sourceSha256": "d081e48f0901ee9a4a9a31fe5cbfe1c26212194f1fca3eeea9bb4601c6acbb2e"
+  },
+  "assets/godot/cabestan_strip.glb": {
+    "url": "assets/building_lods/godot__cabestan_strip.glb",
+    "before": 237432,
+    "after": 59423,
+    "sourceSha256": "75394bb07ecd8edbb43ce66ef0327d22cc06f7a46845e04f7d69b69ea54fb2d4"
+  },
+  "assets/godot/commissariat_3d_v2.glb": {
+    "url": "assets/building_lods/godot__commissariat_3d_v2.glb",
+    "before": 58096,
+    "after": 14677,
+    "sourceSha256": "b68d0476c2efbaa5c20faaae3a6f0f532587ec00464263086bdd9034bb5b0029"
+  },
+  "assets/godot/complexe_terrasses_3d_v2.glb": {
+    "url": "assets/building_lods/godot__complexe_terrasses_3d_v2.glb",
+    "before": 51904,
+    "after": 13318,
+    "sourceSha256": "a74273673bb05cd8abf444f831e4c99b34e5015c7471a625b22004bbf938122b"
+  },
+  "assets/godot/dome_contemporain_v2_3d_v2.glb": {
+    "url": "assets/building_lods/godot__dome_contemporain_v2_3d_v2.glb",
+    "before": 146080,
+    "after": 41166,
+    "sourceSha256": "6f9ff607a44c8b198736ea9afbc66473c77e635e03249fa51190ccd97878fc7f"
+  },
+  "assets/godot/elhank_light.glb": {
+    "url": "assets/building_lods/godot__elhank_light.glb",
+    "before": 239915,
+    "after": 59978,
+    "sourceSha256": "7929916cc4b179ed36879e59b79f6ce79f6665f9f2ce49a290b4026c561a6770"
+  },
+  "assets/godot/hotel_bellevue_3d_v2.glb": {
+    "url": "assets/building_lods/godot__hotel_bellevue_3d_v2.glb",
+    "before": 43716,
+    "after": 11464,
+    "sourceSha256": "49322ec6038f4de61cbcdc89c0374744282373aabd7a5d994dbf55b754e4ef7b"
+  },
+  "assets/godot/hotel_suisse_v3.glb": {
+    "url": "assets/building_lods/godot__hotel_suisse_v3.glb",
+    "before": 59044,
+    "after": 15117,
+    "sourceSha256": "ffdf598533079cf83b61cef6e4cfaf132d3290d2f011409736d3c841dc143a9a"
+  },
+  "assets/godot/hotel_val_anfa_3d_v2.glb": {
+    "url": "assets/building_lods/godot__hotel_val_anfa_3d_v2.glb",
+    "before": 488458,
+    "after": 126240,
+    "sourceSha256": "92e94d7394847646e353e6fb8f3de6b1b2710c342872c275b8df05f4a6155912"
+  },
+  "assets/godot/la_croisette_3d_v2.glb": {
+    "url": "assets/building_lods/godot__la_croisette_3d_v2.glb",
+    "before": 42980,
+    "after": 11299,
+    "sourceSha256": "2371d476b23dd6541e43975da3e2803ff3d72b0ba0e0eb160f5411af883d740e"
+  },
+  "assets/godot/marocain_light.glb": {
+    "url": "assets/building_lods/godot__marocain_light.glb",
+    "before": 239996,
+    "after": 59999,
+    "sourceSha256": "8bdd2b77dee42200069199759d4d2562c6d1d42fdb1f132647a5bcbb897adc2c"
+  },
+  "assets/godot/mcdo_terrace.glb": {
+    "url": "assets/building_lods/godot__mcdo_terrace.glb",
+    "before": 63733,
+    "after": 21703,
+    "sourceSha256": "2616eedc57f27e6b693fd7491bb4bdde3fc7469d1de498ba9f441e828bae7e1b"
+  },
+  "assets/godot/mediatheque_hassan_ii_3d_v2.glb": {
+    "url": "assets/building_lods/godot__mediatheque_hassan_ii_3d_v2.glb",
+    "before": 265350,
+    "after": 66820,
+    "sourceSha256": "5997e1076184cd0d367ae50e4938c0d4d42c4a6b4100b171c1b35263e97d6d81"
+  },
+  "assets/godot/michwate_fes_3d_v2.glb": {
+    "url": "assets/building_lods/godot__michwate_fes_3d_v2.glb",
+    "before": 26000,
+    "after": 6842,
+    "sourceSha256": "174c211538595f79647a279f230fa2d80367e61d4ae8fb56ed39d033d295bb89"
+  },
+  "assets/godot/mixte_med_light.glb": {
+    "url": "assets/building_lods/godot__mixte_med_light.glb",
+    "before": 239987,
+    "after": 59998,
+    "sourceSha256": "bda36c84b90dc89e7d72cdea2e8a8e6f02bd9071a2abd5b509cd01739207d917"
+  },
+  "assets/godot/moderne_light.glb": {
+    "url": "assets/building_lods/godot__moderne_light.glb",
+    "before": 239989,
+    "after": 59997,
+    "sourceSha256": "98b1b72487ff9d321e51872cd66f3e7efbd3d305963458b37f595dac06f26a0b"
+  },
+  "assets/godot/mosquee_quartier.glb": {
+    "url": "assets/building_lods/godot__mosquee_quartier.glb",
+    "before": 38963,
+    "after": 10322,
+    "sourceSha256": "dee8da04edc4de35aab7652c5d9256b8ff0b4b0405614581087a91786964672a"
+  },
+  "assets/godot/oiseaux_light.glb": {
+    "url": "assets/building_lods/godot__oiseaux_light.glb",
+    "before": 239977,
+    "after": 59994,
+    "sourceSha256": "f9c496288b4c64f7a6605995a8fc53b18cdfdf196337cd436fd319f02623273e"
+  },
+  "assets/godot/opra_casablanca_v3.glb": {
+    "url": "assets/building_lods/godot__opra_casablanca_v3.glb",
+    "before": 256263,
+    "after": 65601,
+    "sourceSha256": "4b49d9e0e806a091ac84aaf268911327779f1edb392144484de0001fd5f95665"
+  },
+  "assets/godot/pershing_hi3d_affine.glb": {
+    "url": "assets/building_lods/godot__pershing_hi3d_affine.glb",
+    "before": 245863,
+    "after": 63105,
+    "sourceSha256": "418f32557ad0553f1b3cc5bb5235eca6f7d52bb0e447f21ac67c6cc4589090dc"
+  },
+  "assets/godot/rangee_light.glb": {
+    "url": "assets/building_lods/godot__rangee_light.glb",
+    "before": 239966,
+    "after": 59991,
+    "sourceSha256": "991eda5e691aada193e070742ceb19499044e6d4c134976374321fb3048c8264"
+  },
+  "assets/godot/residence_toits_rouges_3d_v2.glb": {
+    "url": "assets/building_lods/godot__residence_toits_rouges_3d_v2.glb",
+    "before": 117024,
+    "after": 29796,
+    "sourceSha256": "bae042ac18ac719cda2bf2c0d0655050dd9c1028473241b25899e3e2a7b2eab5"
+  },
+  "assets/godot/restaurant_gusto_3d_v2.glb": {
+    "url": "assets/building_lods/godot__restaurant_gusto_3d_v2.glb",
+    "before": 31510,
+    "after": 8416,
+    "sourceSha256": "15477a081276d23fb8c6efb59f39d3f55c0b31872af03e200c0fd3236e4345be"
+  },
+  "assets/godot/restaurant_le.glb": {
+    "url": "assets/building_lods/godot__restaurant_le.glb",
+    "before": 29350,
+    "after": 7582,
+    "sourceSha256": "90bb441873e4fd6be1d1d36556bcabed1914d4243e66c7d07ba21cfe2a234e4a"
+  },
+  "assets/godot/showroom_byd_3d_v2.glb": {
+    "url": "assets/building_lods/godot__showroom_byd_3d_v2.glb",
+    "before": 21400,
+    "after": 5803,
+    "sourceSha256": "53770327e9ea53fa41110b0a7d732309967bc2541fbc555f7e3255fb2bc3a039"
+  },
+  "assets/godot/urbain_mixte_light.glb": {
+    "url": "assets/building_lods/godot__urbain_mixte_light.glb",
+    "before": 239996,
+    "after": 59998,
+    "sourceSha256": "9ba460af57b49a5f08b9a4307a47fde1f4de4892187b8ba923ae8f3397dc9cd7"
+  },
+  "assets/godot/vetuste_light.glb": {
+    "url": "assets/building_lods/godot__vetuste_light.glb",
+    "before": 239969,
+    "after": 59992,
+    "sourceSha256": "43b3d3a6b73cffb71a4d264a0ad2162c28a14fc9c0d439f0972cebabb31f4386"
+  },
+  "assets/godot/villa_haris.glb": {
+    "url": "assets/building_lods/godot__villa_haris.glb",
+    "before": 36763,
+    "after": 9346,
+    "sourceSha256": "73bb79c92ae2210876e41b94b2a2954b09fa4e92df1f11dfd56d28f38d3070dc"
+  },
+  "assets/godot/villa_louvers_3d_v2.glb": {
+    "url": "assets/building_lods/godot__villa_louvers_3d_v2.glb",
+    "before": 27368,
+    "after": 7246,
+    "sourceSha256": "3f5e5a7a041490d1ab58f25ab3a8b9343eac29a650bca8ef1163efca96296a54"
+  },
+  "assets/godot/villa_tropicale_3d_v2.glb": {
+    "url": "assets/building_lods/godot__villa_tropicale_3d_v2.glb",
+    "before": 230151,
+    "after": 58130,
+    "sourceSha256": "956261774c8674c069de77678d4da9538e5fd094cbc71a4ce5d622f70c49ed9c"
+  },
+  "assets/godot/west.glb": {
+    "url": "assets/building_lods/godot__west.glb",
+    "before": 239948,
+    "after": 59987,
+    "sourceSha256": "8e95cc1cf2a16940a073cb70fd29d5d4e5fbb6bae2e69e59a42dcaeefd60c385"
+  },
+  "assets/godot/west_la_complex_3d_v2.glb": {
+    "url": "assets/building_lods/godot__west_la_complex_3d_v2.glb",
+    "before": 139308,
+    "after": 35653,
+    "sourceSha256": "b9e610974d621957a7855b722a6101697d746f6abe9713b9c9728986dee02f93"
+  },
+  "assets/hank_courts.glb": {
+    "url": "assets/building_lods/hank_courts.glb",
+    "before": 20124,
+    "after": 5405,
+    "sourceSha256": "e46666a43a589aad0a8080f6bc6a7370f52cd48ffc02cf4f29bb501515ee17b9"
+  },
+  "assets/hank_point.glb": {
+    "url": "assets/building_lods/hank_point.glb",
+    "before": 262362,
+    "after": 65629,
+    "sourceSha256": "f363fdf389727a7a1264c262bb6498f2c40d9b3a8088e096521ffa5c9b00f80b"
+  },
+  "assets/hospital_moulay_youssef.glb": {
+    "url": "assets/building_lods/hospital_moulay_youssef.glb",
+    "before": 80463,
+    "after": 20287,
+    "sourceSha256": "fb1cc8519bdaebcd19acfebb17011130a8bdefbafe9f9ea4cacdca3eeee9b10a"
+  },
+  "assets/hotel_melliber.glb": {
+    "url": "assets/building_lods/hotel_melliber.glb",
+    "before": 299998,
+    "after": 74998,
+    "sourceSha256": "e684c642133280f24e0cbf1f341c7f0577a2a0bb517ccdac224cc1bacb004d92"
+  },
+  "assets/immeuble_regraga.glb": {
+    "url": "assets/building_lods/immeuble_regraga.glb",
+    "before": 1990972,
+    "after": 497584,
+    "sourceSha256": "41e2228b4a33bf5b4990b67053972241185d4c9cce89075a6468836fefb68671"
+  },
+  "assets/lycee_chaouki.glb": {
+    "url": "assets/building_lods/lycee_chaouki.glb",
+    "before": 447698,
+    "after": 112142,
+    "sourceSha256": "7554ccbb16a75dc1cbe6893cfb3e91e903558111cd580cfa375240ca4e2d3d1d"
+  },
+  "assets/mosquee_hassan2.glb": {
+    "url": "assets/building_lods/mosquee_hassan2.glb",
+    "before": 101648,
+    "after": 25998,
+    "sourceSha256": "b5515b1d57691c0e5b074f968ec73c0e3286c5d40a81abdfa9b2a061fcf5f208"
+  },
+  "assets/prefecture.glb": {
+    "url": "assets/building_lods/prefecture.glb",
+    "before": 38428,
+    "after": 9784,
+    "sourceSha256": "1d7e74f39bb59404abd62ac765d2bd714c78ad64f41c64efcfb3b19d1afad6ce"
+  },
+  "assets/prefecture_anfa.glb": {
+    "url": "assets/building_lods/prefecture_anfa.glb",
+    "before": 299991,
+    "after": 74996,
+    "sourceSha256": "e9a4ad409947631c2d6d463c3b63b02fd14b35469bba5d10e1d1e5a7b29285ca"
+  },
+  "assets/rond_point_megarama.glb": {
+    "url": "assets/building_lods/rond_point_megarama.glb",
+    "before": 23420,
+    "after": 5913,
+    "sourceSha256": "676d2cf5abd40d4b7bf89f9e377aaa187b7bfd2c9ffccbc3883cdb8dd2e16229"
+  },
+  "assets/zerktouni_buildings.glb": {
+    "url": "assets/building_lods/zerktouni_buildings.glb",
+    "before": 350020,
+    "after": 87654,
+    "sourceSha256": "07051e7fc4f8772385d1f0f20b11cedf756442ee63f10b8578233d187a103673"
+  },
+  "assets/zerktouni_buildings_parts/zerktouni_buildings_0.glb": {
+    "url": "assets/building_lods/zerktouni_buildings_0.glb",
+    "before": 31996,
+    "after": 8176,
+    "sourceSha256": "a9c11b7c36a48b2ccd6f15ec0e8a420b436c0bec69114afe4391298f9429104c"
+  },
+  "assets/zerktouni_buildings_parts/zerktouni_buildings_1.glb": {
+    "url": "assets/building_lods/zerktouni_buildings_1.glb",
+    "before": 90740,
+    "after": 22679,
+    "sourceSha256": "fbdb3dd4894075691e9bf958decbaee17ff68378892197b118681ee7f4bb9d6c"
+  },
+  "assets/zerktouni_buildings_parts/zerktouni_buildings_2.glb": {
+    "url": "assets/building_lods/zerktouni_buildings_2.glb",
+    "before": 52000,
+    "after": 12998,
+    "sourceSha256": "4296314e16b98ad8743038e2fb25b749d3e402e0b96ef03d0d8e7c7474fedba4"
+  },
+  "assets/zerktouni_buildings_parts/zerktouni_buildings_3.glb": {
+    "url": "assets/building_lods/zerktouni_buildings_3.glb",
+    "before": 36978,
+    "after": 9240,
+    "sourceSha256": "93972817e0f019e5906a7176b98ad7b401523a7c2a17d88c9e42c3d9afc65bb8"
+  },
+  "assets/zerktouni_buildings_parts/zerktouni_buildings_4.glb": {
+    "url": "assets/building_lods/zerktouni_buildings_4.glb",
+    "before": 11672,
+    "after": 2915,
+    "sourceSha256": "6cd7be198c0eb05119d51ba68760263ba74fe429f408d4acd345f3bf170889bc"
+  },
+  "assets/zerktouni_buildings_parts/zerktouni_buildings_5.glb": {
+    "url": "assets/building_lods/zerktouni_buildings_5.glb",
+    "before": 37298,
+    "after": 9323,
+    "sourceSha256": "2693935682f7b978b283a1daa1294ce8f8a8f8dbec54839ee02b9457bddc3baf"
+  },
+  "assets/zerktouni_buildings_parts/zerktouni_buildings_6.glb": {
+    "url": "assets/building_lods/zerktouni_buildings_6.glb",
+    "before": 37178,
+    "after": 9292,
+    "sourceSha256": "57de7c5c86a9a34553ce564d39d5a9855f73ad4ac91bd6850272f7951ca88186"
+  },
+  "assets/zerktouni_buildings_parts/zerktouni_buildings_7.glb": {
+    "url": "assets/building_lods/zerktouni_buildings_7.glb",
+    "before": 20340,
+    "after": 5082,
+    "sourceSha256": "e67c922a88a3734c4ad85dcf7311288977d46c2086cc5517a8b3fb8aeab665d7"
+  },
+  "assets/zerktouni_buildings_parts/zerktouni_buildings_8.glb": {
+    "url": "assets/building_lods/zerktouni_buildings_8.glb",
+    "before": 31818,
+    "after": 7949,
+    "sourceSha256": "1abc046aa9ebcf3b7655c436c897379b81bb7300761eee1ec43e2f454bc958f4"
+  },
+  "assets/cafes_parts/cafes_0.glb": {
+    "url": "assets/building_lods/cafes_0.glb",
+    "before": 14968,
+    "after": 3904,
+    "sourceSha256": "2b403817e404a1bc88e736dbe3c676f16690471bcd8d429198ada77b80782c73"
+  },
+  "assets/cafes_parts/cafes_1.glb": {
+    "url": "assets/building_lods/cafes_1.glb",
+    "before": 77674,
+    "after": 19705,
+    "sourceSha256": "77f9e7e2b43db7a2bc764f47676517d058556173efab1326fc9b3026f116e61c"
+  },
+  "assets/cafes_parts/cafes_2.glb": {
+    "url": "assets/building_lods/cafes_2.glb",
+    "before": 20846,
+    "after": 5363,
+    "sourceSha256": "3114507fdc5f8b8eeb523b76dbc831103efa403e82b0cc137265212673e9baa2"
+  },
+  "assets/cafes_parts/cafes_3.glb": {
+    "url": "assets/building_lods/cafes_3.glb",
+    "before": 65564,
+    "after": 16478,
+    "sourceSha256": "b419f79711c7c9a695a4bf9bed01868483a22669ab8a28634df1ff8ae2e80d02"
+  },
+  "assets/cafes_parts/cafes_4.glb": {
+    "url": "assets/building_lods/cafes_4.glb",
+    "before": 14034,
+    "after": 3618,
+    "sourceSha256": "2a9a1fc263730db9b92dfaecb9fb4f84dbb38dc9871e1b49c962d0c234347639"
+  },
+  "assets/cafes_parts/cafes_5.glb": {
+    "url": "assets/building_lods/cafes_5.glb",
+    "before": 21950,
+    "after": 5576,
+    "sourceSha256": "06e002bafd37355728871fac318e9e5ad261a80f4305c1c36d1904ba6e69fdc5"
+  },
+  "assets/cafes_parts/cafes_6.glb": {
+    "url": "assets/building_lods/cafes_6.glb",
+    "before": 428,
+    "after": 320,
+    "sourceSha256": "d55f06537409cbb3bc5d2b8dfcb97b5ad0072ab4a4f5cef62113ced90198eebe"
+  },
+  "assets/cafes_parts/cafes_7.glb": {
+    "url": "assets/building_lods/cafes_7.glb",
+    "before": 11232,
+    "after": 2907,
+    "sourceSha256": "3b962f481087fa77cfb399d2cae75db0fd44413f127317fc1db7fd8629376d14"
+  },
+  "assets/cafes_parts/cafes_8.glb": {
+    "url": "assets/building_lods/cafes_8.glb",
+    "before": 12654,
+    "after": 3246,
+    "sourceSha256": "fe604bca19d8a5fabf8019a81935c2817fdf19be29f96a159f86f2521296923e"
+  },
+  "assets/centre_buildings_parts/centre_buildings_0.glb": {
+    "url": "assets/building_lods/centre_buildings_0.glb",
+    "before": 21382,
+    "after": 5342,
+    "sourceSha256": "1829d5367ffee8ff460d5450ea2e08f5828b66f3c9ceaa0d150726f0c957b40f"
+  },
+  "assets/centre_buildings_parts/centre_buildings_1.glb": {
+    "url": "assets/building_lods/centre_buildings_1.glb",
+    "before": 88110,
+    "after": 22105,
+    "sourceSha256": "b5c14b7d01d52f8bbd016e3a2dfc089e98641f0bbc36cfb77bcd829e9da359d3"
+  },
+  "assets/centre_buildings_parts/centre_buildings_2.glb": {
+    "url": "assets/building_lods/centre_buildings_2.glb",
+    "before": 13209,
+    "after": 3299,
+    "sourceSha256": "a850aa5da312d70116151fa38c8ea2d429fee13041e79b938d10b74c5ac51acc"
+  },
+  "assets/centre_buildings_parts/centre_buildings_3.glb": {
+    "url": "assets/building_lods/centre_buildings_3.glb",
+    "before": 50237,
+    "after": 12549,
+    "sourceSha256": "66cea0c40170f2ea346c8c68e7b5a121104b4d7f8aabe699182c4d81d8282bb2"
+  },
+  "assets/centre_buildings_parts/centre_buildings_4.glb": {
+    "url": "assets/building_lods/centre_buildings_4.glb",
+    "before": 110639,
+    "after": 27725,
+    "sourceSha256": "ee336d75e8d7a8a458bab30ba8fd96cb0b0daf36d9180c7e4e3508151f91d1da"
+  },
+  "assets/centre_buildings_parts/centre_buildings_5.glb": {
+    "url": "assets/building_lods/centre_buildings_5.glb",
+    "before": 95562,
+    "after": 23874,
+    "sourceSha256": "ed5974ecb9bc387725ef0ca9cae69397fd9559525c2c9d32d67cdbf36718aee3"
+  },
+  "assets/centre_buildings_parts/centre_buildings_6.glb": {
+    "url": "assets/building_lods/centre_buildings_6.glb",
+    "before": 8821,
+    "after": 2199,
+    "sourceSha256": "1a6c6af1e415dbf5a94d57c2f59df4d6e09bf8a0ba0fd59434ed1ed796deb875"
+  },
+  "assets/centre_buildings_parts/centre_buildings_7.glb": {
+    "url": "assets/building_lods/centre_buildings_7.glb",
+    "before": 67300,
+    "after": 16868,
+    "sourceSha256": "378ae4b81f11792902465ffcb4e53ba8349723b392ab880e5af170c644b7d99f"
+  },
+  "assets/centre_buildings_parts/centre_buildings_8.glb": {
+    "url": "assets/building_lods/centre_buildings_8.glb",
+    "before": 59534,
+    "after": 14867,
+    "sourceSha256": "8270082fdfe6bfd1ecc4e8533beabb5a9047246aa6c1cb655bd409751626c25c"
+  }
+}

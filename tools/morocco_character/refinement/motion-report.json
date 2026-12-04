@@ -1,0 +1,46 @@
+{
+  "appearance": {
+    "editedVertices": 4212,
+    "waistVertices": 1748,
+    "uvAndTextureBytesUnchanged": true,
+    "jeansRadialTaper": [
+      0.79,
+      0.97
+    ],
+    "waistFit": 0.04
+  },
+  "Walk": {
+    "source": "mr_man_walking.glb",
+    "duration": 0.8,
+    "sourcePeriod": 1.0333333015441895,
+    "phaseOffset": 0.196333327293396,
+    "stride": 1.50671847061775,
+    "tracks": 22,
+    "ratio": 0.4671920666634089,
+    "sourceSoleRange": [
+      -0.0018990467986238486,
+      0.008951067880706274
+    ],
+    "initialTargetSoleRange": [
+      -0.06535560143675694,
+      -0.0010428450074932462
+    ]
+  },
+  "Run": {
+    "source": "neymar_runing.glb",
+    "duration": 0.6439999999999929,
+    "sourcePeriod": 0.6439999999999929,
+    "phaseOffset": 0.450799999999995,
+    "stride": 1.7160325743822693,
+    "tracks": 22,
+    "ratio": 885.3175149324491,
+    "sourceSoleRange": [
+      -0.00002359326261498857,
+      0.00010614369970744267
+    ],
+    "initialTargetSoleRange": [
+      0.8552733483640438,
+      0.9672257132805658
+    ]
+  }
+}

@@ -1,0 +1,186 @@
+[
+ {
+  "etiquette": "BP_Arbre",
+  "bp": "BP_Arbre",
+  "x": -5206.89,
+  "z": 2188.6,
+  "h": 0.03,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF01403_2134882191"
+ },
+ {
+  "etiquette": "BP_Arbre19",
+  "bp": "BP_Arbre",
+  "x": -6080.06,
+  "z": 2427.82,
+  "h": -0.02,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1530486386"
+ },
+ {
+  "etiquette": "BP_Arbre12",
+  "bp": "BP_Arbre",
+  "x": -6339.87,
+  "z": 3170.77,
+  "h": -0.02,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1396744378"
+ },
+ {
+  "etiquette": "BP_Arbre13",
+  "bp": "BP_Arbre",
+  "x": -6547.19,
+  "z": 2987.0,
+  "h": -0.02,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1416146379"
+ },
+ {
+  "etiquette": "BP_Arbre17",
+  "bp": "BP_Arbre",
+  "x": -6165.72,
+  "z": 2442.22,
+  "h": 0.04,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1494112384"
+ },
+ {
+  "etiquette": "BP_Arbre14",
+  "bp": "BP_Arbre",
+  "x": -6559.14,
+  "z": 2907.34,
+  "h": -0.02,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1425530380"
+ },
+ {
+  "etiquette": "BP_Arbre9",
+  "bp": "BP_Arbre",
+  "x": -6183.75,
+  "z": 2875.55,
+  "h": -0.02,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1296131375"
+ },
+ {
+  "etiquette": "BP_Arbre11",
+  "bp": "BP_Arbre",
+  "x": -6219.87,
+  "z": 3105.67,
+  "h": -3.83,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1328009377"
+ },
+ {
+  "etiquette": "BP_Arbre22",
+  "bp": "BP_Arbre",
+  "x": -5374.3,
+  "z": 2299.59,
+  "h": -0.02,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1583134389"
+ },
+ {
+  "etiquette": "BP_Arbre15",
+  "bp": "BP_Arbre",
+  "x": -6420.43,
+  "z": 2596.33,
+  "h": 0.03,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1448533381"
+ },
+ {
+  "etiquette": "BP_Arbre6",
+  "bp": "BP_Arbre",
+  "x": -5486.92,
+  "z": 2816.92,
+  "h": -0.02,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1211813372"
+ },
+ {
+  "etiquette": "BP_Arbre21",
+  "bp": "BP_Arbre",
+  "x": -5644.88,
+  "z": 2414.24,
+  "h": -0.02,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1563403388"
+ },
+ {
+  "etiquette": "BP_Arbre3",
+  "bp": "BP_Arbre",
+  "x": -4906.61,
+  "z": 2396.83,
+  "h": -0.02,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1105785369"
+ },
+ {
+  "etiquette": "BP_Arbre5",
+  "bp": "BP_Arbre",
+  "x": -5276.66,
+  "z": 2945.58,
+  "h": -0.02,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1192373371"
+ },
+ {
+  "etiquette": "BP_Arbre2",
+  "bp": "BP_Arbre",
+  "x": -5163.41,
+  "z": 2233.98,
+  "h": 0.2,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1079249368"
+ },
+ {
+  "etiquette": "BP_Arbre4",
+  "bp": "BP_Arbre",
+  "x": -4968.93,
+  "z": 2663.72,
+  "h": 0.2,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1141999370"
+ },
+ {
+  "etiquette": "BP_Buisson_Fleuri",
+  "bp": "BP_Buisson_Fleuri",
+  "x": -6466.59,
+  "z": 2541.35,
+  "h": -0.02,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Buisson_Fleuri_C_UAID_00D86139ACADF11403_1461885382"
+ },
+ {
+  "etiquette": "BP_Arbre18",
+  "bp": "BP_Arbre",
+  "x": -6132.31,
+  "z": 2432.75,
+  "h": -0.02,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1509436385"
+ },
+ {
+  "etiquette": "BP_Arbre16",
+  "bp": "BP_Arbre",
+  "x": -6279.12,
+  "z": 2506.89,
+  "h": 0.21,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1476855383"
+ },
+ {
+  "etiquette": "BP_Arbre10",
+  "bp": "BP_Arbre",
+  "x": -6283.9,
+  "z": 3013.48,
+  "h": -0.02,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1321205376"
+ },
+ {
+  "etiquette": "BP_Arbre7",
+  "bp": "BP_Arbre",
+  "x": -5790.04,
+  "z": 2757.45,
+  "h": -0.02,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1233264373"
+ },
+ {
+  "etiquette": "BP_Arbre20",
+  "bp": "BP_Arbre",
+  "x": -5880.94,
+  "z": 2451.4,
+  "h": -0.02,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1552180387"
+ },
+ {
+  "etiquette": "BP_Arbre8",
+  "bp": "BP_Arbre",
+  "x": -6090.64,
+  "z": 2851.86,
+  "h": -1.04,
+  "chemin": "/Game/Maps/Casa.Casa:PersistentLevel.BP_Arbre_C_UAID_00D86139ACADF11403_1263650374"
+ }
+]

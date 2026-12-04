@@ -1,0 +1,97 @@
+{
+  "model": "villa_tropicale",
+  "dimensions_metres": [
+    36.4,
+    25.8,
+    17.8
+  ],
+  "views": {
+    "direction": [
+      0.7,
+      -1.8,
+      0.18
+    ],
+    "detail": [
+      22,
+      1,
+      3
+    ],
+    "detail_width": 26
+  },
+  "description": "Tropical villa V2: horizontally stone-clad house with actual recessed panoramic glazing, white rear wings, boundary wall, dark gate and detailed geometric planting: ringed trunks, curved rachises, folded palm leaflets, fan palms, broad Strelitzia leaves, agaves and hedges. Hidden architecture and planting layout inferred from multi-view collage.",
+  "vertices": 251685,
+  "triangles": 257434,
+  "geometry_groups": [
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Auvent_baie",
+    "Planchers",
+    "Toitures",
+    "Soubassements",
+    "Joints_pierre",
+    "Acroteres",
+    "Ventilations",
+    "Cloture",
+    "Murets_massifs",
+    "Portail",
+    "Poignees",
+    "Escalier",
+    "Luminaires",
+    "Socle",
+    "Massifs",
+    "Passage_portail",
+    "Gazon",
+    "Bordures",
+    "Troncs_Palmiers_hauts",
+    "Rachis_Palmiers_hauts",
+    "Feuillage_Palmiers_hauts",
+    "Troncs_Palmiers_jardin",
+    "Rachis_Palmiers_jardin",
+    "Feuillage_Palmiers_jardin",
+    "Palmiers_eventail",
+    "Bananiers",
+    "Agaves",
+    "Haies",
+    "Couvre_sol",
+    "Arbustes",
+    "Troncs_Fougeres",
+    "Rachis_Fougeres",
+    "Feuillage_Fougeres",
+    "Sous_bois",
+    "Lampadaire"
+  ],
+  "ray_checks": [
+    {
+      "name": "baie_panorama_percee",
+      "origin": [
+        18,
+        4,
+        3
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": false
+    },
+    {
+      "name": "mur_pierre_solide",
+      "origin": [
+        11.7,
+        4,
+        3
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

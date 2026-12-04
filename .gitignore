@@ -1,0 +1,38 @@
+# dépendances et outils retéléchargeables
+node_modules/
+vendor/
+dist/
+tools/pylib/
+blender-5.0.0-linux-x64/
+blender-*.tar.xz
+# copies compressées regénérées par tools/ktx2_build.py et tools/ain_diab_review/update_compressed.py
+*.k.glb
+# caches et journaux
+__pycache__/
+*.pyc
+*.log
+.godot/
+# jamais : identifiants
+.aws/
+.env
+# export vers Unreal (regénéré par tools/unreal/export_ville.mjs)
+export_unreal*
+# (2026-11-21) sorties de travail des agents (copies du jeu, exe/dll de sauvegarde, sources Fab : des dizaines de Go)
+resultats_codex/
+resultats_opencode/
+backup_lod_*/
+$log-backup*
+# sauvegardes avant réimport / avant modification (regénérables ou archivées sur D:)
+tools/clotures_villas/sauvegarde/
+tools/villas_reference/sauvegarde_*/
+# vidéos téléchargées pour les études (lourdes, hors LFS, droits des auteurs)
+*.mp4
+# données régénérées par tools/clotures_villas/plan.py (184 Mo, au-delà de la limite GitHub)
+tools/clotures_villas/clotures_instances.json
+# (2026-12-04) dépôt allégé city-drive-jeu : images de contrôle, vieux rendus et anciens modèles restent sur le disque,
+# archivés dans D:\archives_casa_20261204\depot_city-drive (histoire complète de l'ancien dépôt city-drive)
+comparaisons/
+render-backups/
+assets/old/
+old/
+.git_ancien/

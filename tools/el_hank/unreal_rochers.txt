@@ -1,0 +1,4 @@
+SM_Rocher_Bloc emplacements ['material0', 'material2', 'material1', 'material3']
+SM_Rocher_Bloc ok, 4 emplacements, bornes <Struct 'Box' (0x000002135ACCD000) {min: {x: -161.908661, y: -76.138947, z: 0.000000}, max: {x: 162.253983, y: 80.321815, z: 117.221519}, is_valid: True}>
+SM_Rocher_Dalle emplacements ['material0']
+SM_Rocher_Dalle ok, 1 emplacements, bornes <Struct 'Box' (0x000002135ACCB680) {min: {x: -280.970093, y: -220.366501, z: 0.000000}, max: {x: 280.970093, y: 220.366501, z: 39.344646}, is_valid: True}>

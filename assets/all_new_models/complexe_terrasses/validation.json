@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "baie_facade_percee": true,
+    "pilier_solide": true,
+    "textures_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "lames_inclinees": true,
+    "pavillon_bois": true,
+    "mobilier_present": true
+  },
+  "bytes": 5757156,
+  "sha256": "fd18fc48c23be0ebb962cf957047348e9042a2ea69c13f3f35e32bf6383ef9ca",
+  "images": 8
+}

@@ -1,0 +1,89 @@
+{
+  "model": "hotel_bellevue",
+  "dimensions_metres": [
+    18,
+    20,
+    13.25
+  ],
+  "views": {
+    "direction": [
+      1,
+      -1.7,
+      0.29
+    ],
+    "detail": [
+      15,
+      -0.5,
+      3
+    ],
+    "detail_width": 12
+  },
+  "description": "Hotel Bellevue V2: real openings, inset photo-textured windows, canopy entrance, rounded restaurant awning, blue dimensional signs, flags and stone entrance fence. Hidden elevations and scale estimated.",
+  "vertices": 24006,
+  "triangles": 38622,
+  "geometry_groups": [
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Appuis",
+    "Zellige",
+    "Planchers",
+    "Toitures",
+    "Acroteres",
+    "Cages_techniques",
+    "Cheminees",
+    "Enseignes",
+    "Caissons_enseignes",
+    "Textes_enseignes",
+    "Poignees",
+    "Entree",
+    "Escalier",
+    "Grilles",
+    "Restaurant",
+    "Store_restaurant",
+    "Ventilation",
+    "Parvis",
+    "Cloture",
+    "Cloture_bleue",
+    "Piliers",
+    "Luminaires",
+    "Piliers_entree",
+    "Panneaux_entree",
+    "Drapeaux",
+    "Jardinieres",
+    "Vegetation"
+  ],
+  "ray_checks": [
+    {
+      "name": "baie_avant_percee",
+      "origin": [
+        9,
+        -1,
+        8.3
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.5,
+      "hit": false
+    },
+    {
+      "name": "mur_avant_solide",
+      "origin": [
+        3,
+        -1,
+        8.3
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

@@ -1,0 +1,8 @@
+{
+  "triangles": 819560,
+  "textures": 30,
+  "geometries": 81,
+  "loaded": true,
+  "sha256_glb": "aa9de74c8f6eb5a0514e56b75293d9b225b99913c8b28ea77cd18cd4c3a7f5b6",
+  "renderer": "Three.js GLTFLoader, aper\u00e7u isol\u00e9, pas la sc\u00e8ne du jeu compl\u00e8te"
+}

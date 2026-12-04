@@ -1,0 +1,54 @@
+(node:21) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/videtics/Documents/videtics/gitlab/game/src/player.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /home/videtics/Documents/videtics/gitlab/game/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: original walking/running speeds return, including the original speed while aiming
+ok 1 - original walking/running speeds return, including the original speed while aiming
+  ---
+  duration_ms: 9.849396
+  ...
+# Subtest: the original jump regains its height and lands without a second jump in mid-air
+ok 2 - the original jump regains its height and lands without a second jump in mid-air
+  ---
+  duration_ms: 1.115997
+  ...
+# Subtest: restored car uses its original command response and four substeps per display frame
+ok 3 - restored car uses its original command response and four substeps per display frame
+  ---
+  duration_ms: 10.38501
+  ...
+# Subtest: entry waits for the doorway gesture before activating driving
+ok 4 - entry waits for the doorway gesture before activating driving
+  ---
+  duration_ms: 13.770856
+  ...
+# Subtest: entry rejects airborne/far players and moving cars; theft occurs when the door opens
+ok 5 - entry rejects airborne/far players and moving cars; theft occurs when the door opens
+  ---
+  duration_ms: 4.508338
+  ...
+# Subtest: cancelling before a traffic door opens restores that vehicle without a theft
+ok 6 - cancelling before a traffic door opens restores that vehicle without a theft
+  ---
+  duration_ms: 2.252179
+  ...
+# Subtest: exit restores the old speed threshold and immediately uses the unobstructed side
+ok 7 - exit restores the old speed threshold and immediately uses the unobstructed side
+  ---
+  duration_ms: 5.488982
+  ...
+# Subtest: respawn uses the restored car API and still resets placement and the audio state
+ok 8 - respawn uses the restored car API and still resets placement and the audio state
+  ---
+  duration_ms: 3.512888
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 63.190903

@@ -1,0 +1,81 @@
+{
+  "model": "restaurant_gusto",
+  "dimensions_metres": [
+    46,
+    15.5,
+    11.0
+  ],
+  "views": {
+    "direction": [
+      -0.8,
+      -2,
+      0.48
+    ],
+    "detail": [
+      14,
+      -1,
+      4
+    ],
+    "detail_width": 23
+  },
+  "description": "Restaurant Gusto V2: limestone volumes, inclined real glazing, inset storefronts, source-traced raised lettering, stone terrace, stairs, railings, rooftop pergolas and furniture. Rear, scale and hidden details estimated from a single view.",
+  "vertices": 20524,
+  "triangles": 32478,
+  "geometry_groups": [
+    "Vitrages",
+    "Huisseries",
+    "Tableaux_inclines",
+    "Murs",
+    "Planchers",
+    "Toitures",
+    "Avancees",
+    "Sous_faces",
+    "Garde_corps",
+    "Joints_pierre",
+    "Eclairage",
+    "Panneaux",
+    "Enseignes_3D",
+    "Terrasses",
+    "Soubassements",
+    "Escalier",
+    "Lames_bois",
+    "Menu",
+    "Pergolas",
+    "Mobilier",
+    "Jardinieres",
+    "Vegetation"
+  ],
+  "ray_checks": [
+    {
+      "name": "baie_etage_percee",
+      "origin": [
+        1,
+        -1,
+        6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": false
+    },
+    {
+      "name": "mur_solide",
+      "origin": [
+        0.1,
+        -1,
+        6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

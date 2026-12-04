@@ -1,0 +1,14 @@
+"""Après combler.py + amenager.py + recaler_portails.py + adapter_claude.py + import Unreal des jardins :
+écrit villas_cotieres_implantation.json (cellules hors zones de Codex + nouvelles cellules) et fusionne les instances
+avec fusionner_claude.py de Codex (garde mes modifications hors zones). Copie dans C:\\dev\\Casa\\Donnees.
+    python tools/villas_zones_vides/installer.py"""
+from pathlib import Path
+import json, shutil, subprocess, sys
+R = Path(r'C:\dev\game\resultats_codex\villas_zones_rouges_20261119'); D = Path(r'C:\dev\Casa\Donnees')
+assert json.loads((R / 'integration_complement.json').read_text())['passed'], 'import Unreal des jardins incomplet'
+doc = json.loads((R / 'base_villas_nettoyee.json').read_text()); add = json.loads((R / 'nouvelles_cellules.json').read_text())
+doc['cells'] = [c for c in doc['cells'] if not c['key'].startswith('ZonesRouges_')] + add
+for c in add: assert Path(r'C:\dev\Casa\Content' + c['garden_mesh'].removeprefix('/Game').replace('/', '\\') + '.uasset').exists(), c['garden_mesh']
+t = json.dumps(doc, separators=(',', ':')); (R / 'villas_cotieres_implantation.json').write_text(t); (D / 'villas_cotieres_implantation.json').write_text(t)
+print('maisons', sum(len(c['houses']) for c in doc['cells']), 'dont zones', sum(len(c['houses']) for c in add), flush=True)
+subprocess.run([sys.executable, str(R / 'fusionner_claude.py')], check=True, cwd=R)

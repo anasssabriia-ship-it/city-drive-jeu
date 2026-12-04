@@ -1,0 +1,189 @@
+{
+  "format": "casa-annotations-v2",
+  "map": "v_d1a5b2c21142fb",
+  "placements": [
+    {
+      "corner": [
+        -510.84198057329166,
+        468.4301589132659
+      ],
+      "side1_m": 16.629,
+      "side2_m": 12.957,
+      "height_m": 29.0,
+      "local_corner_index": 15,
+      "local_corner_angle_deg": 92.41,
+      "target_corner_angle_deg": 89.99,
+      "footprint_transform_xz": [
+        [
+          -0.194587,
+          0.213052
+        ],
+        [
+          -0.326985,
+          -0.232121
+        ]
+      ],
+      "zone": "bourgogne3",
+      "replaced_url": "assets/bourgogne3/codex_rangee_12.glb",
+      "new_url": "assets/bourgogne3/agentic_0003.glb",
+      "record_index": 21,
+      "record": {
+        "url": "assets/bourgogne3/agentic_0003.glb",
+        "matrice": [
+          -0.19458654,
+          0.0,
+          -0.32698541,
+          0.0,
+          0.0,
+          1.98630132,
+          0.0,
+          0.0,
+          0.21305193,
+          0.0,
+          -0.23212114,
+          0.0,
+          -499.14744279,
+          0.2,
+          470.67277926,
+          1.0
+        ],
+        "bornes": [
+          [
+            -512.294,
+            0.2,
+            461.286
+          ],
+          [
+            -493.723,
+            29.2,
+            487.829
+          ]
+        ],
+        "zone": "bourgogne3"
+      },
+      "footprint_area_m2": 144.57
+    },
+    {
+      "corner": [
+        -507.7482270821164,
+        427.4253991363188
+      ],
+      "side1_m": 19.499,
+      "side2_m": 17.363,
+      "height_m": 29.9,
+      "local_corner_index": 15,
+      "local_corner_angle_deg": 92.41,
+      "target_corner_angle_deg": 94.37,
+      "footprint_transform_xz": [
+        [
+          -0.296306,
+          -0.303822
+        ],
+        [
+          0.292304,
+          -0.307485
+        ]
+      ],
+      "zone": "bourgogne4",
+      "replaced_url": "assets/bourgogne4/beige_court_c1.glb",
+      "new_url": "assets/bourgogne4/agentic_0003.glb",
+      "record_index": 90,
+      "record": {
+        "url": "assets/bourgogne4/agentic_0003.glb",
+        "matrice": [
+          -0.29630629,
+          0.0,
+          0.29230441,
+          0.0,
+          0.0,
+          2.04794515,
+          0.0,
+          0.0,
+          -0.30382218,
+          0.0,
+          -0.30748453,
+          0.0,
+          -508.47366686,
+          0.2,
+          410.22854316,
+          1.0
+        ],
+        "bornes": [
+          [
+            -517.068,
+            0.2,
+            402.091
+          ],
+          [
+            -489.552,
+            30.1,
+            429.524
+          ]
+        ],
+        "zone": "bourgogne4"
+      },
+      "footprint_area_m2": 226.51
+    },
+    {
+      "corner": [
+        -483.4331182570946,
+        647.7502373659008
+      ],
+      "side1_m": 17.316,
+      "side2_m": 25.222,
+      "height_m": 29.0,
+      "local_corner_index": 4,
+      "local_corner_angle_deg": 91.56,
+      "target_corner_angle_deg": 105.23,
+      "footprint_transform_xz": [
+        [
+          -0.475359,
+          0.548013
+        ],
+        [
+          -0.266009,
+          -0.412102
+        ]
+      ],
+      "zone": "bourgogne2",
+      "replaced_url": "assets/zerktouni/barre_creme.glb",
+      "new_url": "assets/bourgogne2/agentic_0002_textured.glb",
+      "record_index": 13,
+      "record": {
+        "url": "assets/bourgogne2/agentic_0002_textured.glb",
+        "matrice": [
+          -0.47535862,
+          0.0,
+          -0.26600921,
+          0.0,
+          0.0,
+          1.11796451,
+          0.0,
+          0.0,
+          0.54801329,
+          0.0,
+          -0.41210174,
+          0.0,
+          -463.0557548,
+          0.2,
+          647.27974266,
+          1.0
+        ],
+        "bornes": [
+          [
+            -491.16,
+            0.2,
+            640.427
+          ],
+          [
+            -450.61,
+            29.2,
+            666.479
+          ]
+        ],
+        "zone": "bourgogne2"
+      },
+      "footprint_area_m2": 350.25
+    }
+  ]
+}

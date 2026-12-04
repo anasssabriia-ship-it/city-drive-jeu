@@ -1,0 +1,49 @@
+{
+  "checks": {
+    "entre_lisses": {
+      "passed": true,
+      "hit": null,
+      "expected": "clear_structure"
+    },
+    "socle": {
+      "passed": true,
+      "hit": [
+        6.0,
+        -0.2749999761581421,
+        0.20000000298023224
+      ],
+      "expected": "hit_structure"
+    },
+    "textures_embarquees": {
+      "passed": true
+    },
+    "textures_2048_max": {
+      "passed": true
+    },
+    "sans_extension_obligatoire": {
+      "passed": true
+    },
+    "bounds_conserves": {
+      "passed": true
+    },
+    "geometrie_finie": {
+      "passed": true
+    }
+  },
+  "passed": true,
+  "sha256": "dc0e9ba2827dfa44da232a259266394cd750b8209ea2287e92aabbd4b05f4caa",
+  "bytes": 2596768,
+  "embedded_images": 2,
+  "bounds_after_reimport": [
+    [
+      -0.40287700295448303,
+      -1.528898000717163,
+      0.0
+    ],
+    [
+      13.020000457763672,
+      3.864234447479248,
+      3.791400909423828
+    ]
+  ]
+}

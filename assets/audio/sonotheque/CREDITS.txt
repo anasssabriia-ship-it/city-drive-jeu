@@ -1,0 +1,13 @@
+Sons de voitures téléchargés le 2026-11-11 (demande de l'utilisateur) depuis LaSonotheque.org / BigSoundBank.com
+(même auteur, mêmes numéros ; le site lasonotheque.org bloque les téléchargements automatiques, les MP3 viennent de
+https://bigsoundbank.com/UPLOAD/mp3/<numéro>.mp3).
+
+Licence : CC0 (domaine public), « Gratuit et Libre de droits » : usage commercial ou non, sans autorisation.
+Crédit non obligatoire mais apprécié : « Sons additionnels : Joseph SARDIN - LaSonotheque.org » (+ lien BigSoundBank.com).
+
+Fichiers : <numéro>_<catégorie>_<description>.mp3 ; la page d'origine est https://lasonotheque.org/ (chercher le numéro)
+- sport_ : Aston Martin (0600), AC Cobra 427 (0534), Ducati (0884)
+- normale_ : Citroën Saxo 1.1 (0189, 0187), Peugeot 107 (1286, 0966), moteur seul (0291), habitacles (0505, 3099)
+- diesel_ : Kia Carnival 2.9 (0967), Iveco Daily (1146, 1147) -> taxis
+- passage_ / passages_ : voitures qui passent (2996, 2987, 0556)
+- pneus_, klaxon_, portiere_, fermeture_, clignotant_ (boucle), frein_a_main_, ceinture_, police_sirene_, ambiance_

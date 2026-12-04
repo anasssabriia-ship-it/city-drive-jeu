@@ -1,0 +1,78 @@
+{
+  "method": "V3 silhouette first, facade V2.3; new building, no previous model",
+  "reference": "/home/videtics/Téléchargements/5915467f-6ee1-420d-ae64-405dff9f1067.png",
+  "reference_size": [
+    1448,
+    1086
+  ],
+  "dimensions_estimated_metres": {
+    "width": 16.4,
+    "front_depth": 7.0,
+    "bay_pitch": 6.3,
+    "bay_count": 9,
+    "length": 63.7,
+    "wall_height": 5.6,
+    "roof_valley": 7.05,
+    "roof_peak": 9.65,
+    "front_roof_height": 9.4,
+    "chimney_height": 12.4
+  },
+  "plan": {
+    "shape": "rectangle with projecting front window surround",
+    "corner_radii": 0,
+    "status": "visible shape, estimated dimensions"
+  },
+  "volumes": [
+    {
+      "name": "avant_corps",
+      "front_height": 9.4,
+      "rear_height": 7.05,
+      "status": "visible tapered side profile; estimated depth"
+    },
+    {
+      "name": "halle",
+      "roof": "nine transverse double pitches, repeated along length",
+      "valley": 7.05,
+      "peak": 9.65,
+      "status": "visible in primary view and side elevation"
+    },
+    {
+      "name": "cheminee",
+      "position": [
+        8.3,
+        1.1
+      ],
+      "section": [
+        0.65,
+        0.75
+      ],
+      "height": 12.4,
+      "status": "visible; position and depth estimated"
+    }
+  ],
+  "overhangs": {
+    "roof": 0.3,
+    "sawtooth_edge_band": 0.16,
+    "front_surround": 0.45,
+    "status": "visible; depths estimated"
+  },
+  "depths": {
+    "front_glass_recess": 0.77,
+    "side_door_recess": 0.18,
+    "pilaster_projection": 0.16,
+    "status": "visible; depths estimated"
+  },
+  "signature": [
+    "nine folded roof bays",
+    "deep connected front window surround",
+    "seven visible window panes grouped 2+2+2+1",
+    "slender chimney",
+    "dark continuous side band",
+    "gray plinth",
+    "single double metal side door"
+  ],
+  "ambiguities": [
+    "The last alternate rear view suggests a short-end gable inconsistent with the repeated transverse roof folds in the main/aerial/side views. The consistent repeated-fold scheme is retained.",
+    "Small gray roof-edge objects are ambiguous; modelled as simplified caps/fastenings, without asserting that these are specific equipment."
+  ]
+}

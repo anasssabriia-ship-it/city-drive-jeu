@@ -1,0 +1,196 @@
+{
+  "key": "calypso_v3",
+  "image_size": [
+    2048,
+    1143
+  ],
+  "direction": [
+    1.2,
+    -1.5,
+    0.7
+  ],
+  "patches": [
+    {
+      "name": "boutique_etage_0",
+      "group": "Vitrages",
+      "axis": 1,
+      "fixed": 31.62,
+      "bounds": [
+        18.64,
+        21.06,
+        4.09,
+        6.11
+      ],
+      "quad": [
+        [
+          1634,
+          531
+        ],
+        [
+          1682,
+          540
+        ],
+        [
+          1682,
+          573
+        ],
+        [
+          1634,
+          563
+        ]
+      ],
+      "texture": "textures/boutique_etage_0.jpg",
+      "texture_size": [
+        98,
+        66
+      ]
+    },
+    {
+      "name": "boutique_etage_1",
+      "group": "Vitrages",
+      "axis": 1,
+      "fixed": 31.62,
+      "bounds": [
+        21.84,
+        24.26,
+        4.09,
+        6.11
+      ],
+      "quad": [
+        [
+          1701,
+          547
+        ],
+        [
+          1743,
+          556
+        ],
+        [
+          1743,
+          586
+        ],
+        [
+          1701,
+          577
+        ]
+      ],
+      "texture": "textures/boutique_etage_1.jpg",
+      "texture_size": [
+        85,
+        64
+      ]
+    },
+    {
+      "name": "boutique_etage_2",
+      "group": "Vitrages",
+      "axis": 1,
+      "fixed": 31.62,
+      "bounds": [
+        25.04,
+        27.46,
+        4.09,
+        6.11
+      ],
+      "quad": [
+        [
+          1785,
+          427
+        ],
+        [
+          1808,
+          427
+        ],
+        [
+          1808,
+          465
+        ],
+        [
+          1785,
+          466
+        ]
+      ],
+      "texture": "textures/boutique_etage_2.jpg",
+      "texture_size": [
+        64,
+        78
+      ]
+    },
+    {
+      "name": "boutique_etage_3",
+      "group": "Vitrages",
+      "axis": 1,
+      "fixed": 31.62,
+      "bounds": [
+        28.24,
+        30.66,
+        4.09,
+        6.11
+      ],
+      "quad": [
+        [
+          1825,
+          439
+        ],
+        [
+          1843,
+          442
+        ],
+        [
+          1843,
+          478
+        ],
+        [
+          1825,
+          475
+        ]
+      ],
+      "texture": "textures/boutique_etage_3.jpg",
+      "texture_size": [
+        64,
+        72
+      ]
+    },
+    {
+      "name": "boutique_etage_4",
+      "group": "Vitrages",
+      "axis": 1,
+      "fixed": 31.62,
+      "bounds": [
+        31.44,
+        33.86,
+        4.09,
+        6.11
+      ],
+      "quad": [
+        [
+          1862,
+          450
+        ],
+        [
+          1875,
+          452
+        ],
+        [
+          1875,
+          485
+        ],
+        [
+          1862,
+          483
+        ]
+      ],
+      "texture": "textures/boutique_etage_4.jpg",
+      "texture_size": [
+        64,
+        66
+      ]
+    }
+  ],
+  "note": "Vitrages du restaurant et des boutiques différenciés ; fresques et ouvertures des marquises conservées. Aucune rue, voiture ni palmier ajouté.",
+  "geometry_fixes": [],
+  "source": "assets/all_new_models/calypso_v3/calypso_affine_3d_v3.glb",
+  "source_sha256": "0b9a907008699307ede2a934fd889d4029ee3595031c14f7c9ba6ced80ebeebd",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/calypso_v3/reference.jpeg",
+  "reference_sha256": "9059a8e87fe0397bc98bfe258b76807d034c10393f7656f7e513d8e0fe748815",
+  "glb": "calypso_affine_3d_v3.glb"
+}

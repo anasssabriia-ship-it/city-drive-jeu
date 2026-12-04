@@ -1,0 +1,54 @@
+{
+ "source": "Eroded sand edge on R\u00fcgen beach (RealityScan) by hhdev, Sketchfab, CC BY 4.0",
+ "faces_source": 1000008,
+ "aligned_deg": 104.0,
+ "size": [
+  5.12,
+  3.583
+ ],
+ "edge_height": 0.34,
+ "tiles": {
+  "dry": {
+   "metres": [
+    4.928,
+    1.652
+   ],
+   "mean_rgb": [
+    0.685,
+    0.656,
+    0.609
+   ]
+  },
+  "wet": {
+   "metres": [
+    4.928,
+    1.132
+   ],
+   "mean_rgb": [
+    0.617,
+    0.592,
+    0.549
+   ]
+  }
+ },
+ "pieces": [
+  {
+   "name": "edge_0",
+   "faces": 2368,
+   "length": 1.4,
+   "upper": 0.34
+  },
+  {
+   "name": "edge_1",
+   "faces": 2378,
+   "length": 1.4,
+   "upper": 0.34
+  },
+  {
+   "name": "edge_2",
+   "faces": 2363,
+   "length": 1.4,
+   "upper": 0.34
+  }
+ ]
+}

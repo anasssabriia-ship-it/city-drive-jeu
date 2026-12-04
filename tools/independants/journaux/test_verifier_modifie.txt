@@ -1,0 +1,5 @@
+TEST modifie : RÉUSSI
+OK     A BAT_tile_-1_-1_0023 supprimé : pas reposé
+OK     B BAT_tile_-1_-1_0037 reposé à sa nouvelle place
+OK     R assets/zerktouni/angle_cafe.glb@-502.4,0.2,729.0 (repère réimporté) à sa nouvelle place
+OK     ajout du catalogue intact

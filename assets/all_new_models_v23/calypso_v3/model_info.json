@@ -1,0 +1,70 @@
+{
+  "key": "calypso_v3",
+  "method": "revision_locale_reference",
+  "source": "assets/all_new_models/calypso_v3/calypso_affine_3d_v3.glb",
+  "source_sha256": "0b9a907008699307ede2a934fd889d4029ee3595031c14f7c9ba6ced80ebeebd",
+  "glb": "calypso_affine_3d_v3.glb",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/calypso_v3/reference.jpeg",
+  "patches": [
+    {
+      "name": "boutique_etage_0",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "boutique_etage_1",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "boutique_etage_2",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "boutique_etage_3",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "boutique_etage_4",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    }
+  ],
+  "bevelled_groups": [
+    "Huisseries"
+  ],
+  "ground_translation": 0,
+  "preserved_source_groups": [
+    "Planchers",
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Toiture_club",
+    "Marquises",
+    "Nervures_marquises",
+    "Bandeaux_bleus",
+    "Lanterneaux",
+    "Poteaux_marquises",
+    "Pare_vent",
+    "Commerces",
+    "Garde_corps",
+    "Pergola",
+    "Fresques_3D",
+    "Stores_commerces",
+    "Détails_commerces",
+    "Terrasses_rouges",
+    "Balcon_restaurant",
+    "Poignées",
+    "Acrotères",
+    "Totem_Calypso"
+  ],
+  "note": "Vitrages du restaurant et des boutiques différenciés ; fresques et ouvertures des marquises conservées. Aucune rue, voiture ni palmier ajouté.",
+  "limits": "Les volumes cachés restent estimés. Les vitrages photographiques sont opaques ; les cadres, ouvertures et volumes conservent leur relief réel. Fidélité non garantie pixel pour pixel."
+}

@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "vitrine_percee": true,
+    "pilier_solide": true,
+    "textures_embarquees": true,
+    "moins_de_10_mo": true,
+    "sans_extension_obligatoire": true,
+    "enseignes_en_geometrie": true,
+    "pergola_en_geometrie": true,
+    "extractions_en_geometrie": true
+  },
+  "bytes": 1748500,
+  "sha256": "57b38810a69a01cff9e3255d950ab3d68117447f38c21c19c9ca34808236724d",
+  "images": 8
+}

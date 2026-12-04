@@ -1,0 +1,121 @@
+{
+  "model": "anfa_place",
+  "dimensions_metres": [
+    165,
+    103,
+    17
+  ],
+  "views": {
+    "direction": [
+      1,
+      -1.6,
+      0.7
+    ],
+    "detail": [
+      144,
+      48,
+      6
+    ],
+    "detail_width": 65
+  },
+  "description": "Anfa Place Mall V2: multi-view architectural reconstruction, long recessed glazed elevations and projecting stone fins, blind herringbone cladding made of physical raised strips, monumental east entrance, raised roof letters, source-derived logo and tenant pylon, true roof openings under bowed skylights, detailed rooftop plant/ducts/grilles/fans, landscaped public forecourt with geometric palms, cycads and blue-white flowers. Dimensions, plant locations and hidden details estimated; opaque photographic glazing, no complete shopping interior.",
+  "vertices": 549311,
+  "triangles": 523924,
+  "geometry_groups": [
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Ailettes",
+    "Bandeaux",
+    "Porche",
+    "Gaines_service",
+    "Planchers",
+    "Toiture",
+    "Acroteres",
+    "Chevrons_X",
+    "Chevrons_Y",
+    "Joints_pierre",
+    "Verrieres",
+    "Ossature_verrieres",
+    "Locaux_toiture",
+    "Persiennes",
+    "HVAC",
+    "Grilles_HVAC",
+    "Ventilateurs",
+    "Conduits",
+    "Lanterneaux",
+    "Socle",
+    "Parvis",
+    "Bordures",
+    "Massifs",
+    "Murets_blancs",
+    "Escaliers",
+    "Rampe",
+    "Rampe_garde_corps",
+    "Enseignes",
+    "Logo",
+    "Totem",
+    "Lampadaires",
+    "Bornes",
+    "Bancs",
+    "Joints_sol",
+    "Troncs_Palmiers_jardin",
+    "Rachis_Palmiers_jardin",
+    "Feuillage_Palmiers_jardin",
+    "Palmiers_eventail",
+    "Agaves",
+    "Arbustes",
+    "Fleurs",
+    "Topiaires",
+    "Petits_equipements",
+    "Reseaux_toiture"
+  ],
+  "ray_checks": [
+    {
+      "name": "baie_longue_percee",
+      "origin": [
+        32.490966796875,
+        -2,
+        3
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 3,
+      "hit": false
+    },
+    {
+      "name": "mur_aveugle_solide",
+      "origin": [
+        10,
+        -2,
+        3
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 3,
+      "hit": true
+    },
+    {
+      "name": "entree_percee",
+      "origin": [
+        146,
+        57,
+        4
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "length": 4,
+      "hit": false
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

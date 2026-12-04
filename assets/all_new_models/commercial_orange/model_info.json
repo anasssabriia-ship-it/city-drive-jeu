@@ -1,0 +1,45 @@
+{
+  "key": "commercial_orange",
+  "source_glb": "/home/videtics/Images/3DGenerator-hi3d-image-2026-10-26-1-png.glb",
+  "reference_image": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261026/commercial_orange_v3/reference/commercial_orange.png",
+  "glb": "commercial_orange_3d_v3.glb",
+  "high_detail_glb": "commercial_orange_3d_v3_high_draco.glb",
+  "high_detail_bytes": 7035856,
+  "bytes": 8500928,
+  "source_triangles": 1944138,
+  "triangles_after": 240000,
+  "dimensions_estimated_metres": [
+    32.5,
+    10.8,
+    12.7
+  ],
+  "textures": [
+    {
+      "name": "Color_699051e1-feb8-4c3b-b6c9-ce7e6bc87d56.jpg",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "NormalGL_699051e1-feb8-4c3b-b6c9-ce7e6bc87d56.png",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "name": "ORM_699051e1-feb8-4c3b-b6c9-ce7e6bc87d56.jpg",
+      "size": [
+        1024,
+        1024
+      ]
+    }
+  ],
+  "validation": {
+    "godot_compatible_uncompressed": true,
+    "under_10mb": true,
+    "textures_embedded": true,
+    "geometry_nonempty": true
+  }
+}

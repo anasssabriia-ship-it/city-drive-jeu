@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>City Drive</title>
+  <link rel="preload" as="image" href="assets/ui/loading-casastreets.png" fetchpriority="high" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/three.module.js",
+        "three/addons/": "./vendor/three/addons/",
+        "three-mesh-bvh": "./vendor/three-mesh-bvh/index.module.js",
+        "playcanvas": "./vendor/playcanvas/playcanvas.mjs",
+        "@viggle/splat-engine": "./vendor/viggle-splat-engine/index.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="loading-screen" role="status" aria-live="polite" aria-label="Chargement du jeu">
+    <img src="assets/ui/loading-casastreets.png" alt="" fetchpriority="high" />
+    <div class="loading-caption">Chargement…</div>
+  </div>
+  <div id="hud">
+    <div id="controls">
+      <strong>Contrôles</strong> <span class="dim">(H : masquer)</span><br />
+      Z/W Q/A S D ou flèches : se déplacer / conduire<br />
+      Maj : courir · Espace : sauter / frein à main<br />
+      E : monter, descendre, voler une voiture<br />
+      W/Z : clignotant gauche · C : clignotant droit · X : warnings · B : klaxon<br />
+      Clic droit : viser · Clic gauche : frapper / tirer · R : recharger<br />
+      1 2 3 ou molette : arme · E / Échap : annuler l’entrée ou la sortie<br />
+      Balises colorées : missions · M : carte de la ville<br />
+      Retour arrière : revenir au départ · N : couper le son · P : police on/off · G : graphismes · K : rendu GTA IV / classique · L : couleurs retouchées · J : image (netteté / FSR) · O : résolution · F1 : images/s · F10 : limite d'images/s · F3 : journal de performance<br />
+      Souris (clic pour verrouiller) : caméra
+    </div>
+    <div id="hint"></div>
+    <div id="speed"></div>
+    <div id="credits">Ville : Casablanca, données © contributeurs OpenStreetMap · Mosquée : « Hassan II Mosque » par abdlilah ben · Mer : « Animated Ocean Scene Tutorial Example 1 » par 3DHaupt (CC BY 4.0) · Textures des bâtiments : « city » par golukumar · Rues, trottoirs et pelouses : « Road » par mamont nikita · Arbres : « Fast Urban Tree » par gelmi.com.br · Palmiers : « Palm Tree tall » par pizzaguyty · Immeubles marocains « Stylized Tier I » par Mrigua Mohamed · Voiture : « 2008 Mercedes-Benz CLS 55 » par ActsOfDoge · Circulation : « Lamborghini Aventador LP 700-4 » par amogusstrikesback2, « Low Poly cars pack » par matisosanimation, « low-poly Cars » par MaX3Dd, « Zhiguli Soviet Cars » par spacelynxcanfly, « Жигули сан андреас » par Feddy-ruskiy (CC BY 4.0) · Immeubles près du rond-point de la mosquée : « Procedural Hong Kong building » par uday · Terrains de foot : « football stade » par mohamed ouartassi · Stations-service : « Gas station » par Elbolillo · Tramway : « Tramway de Paris » par miguterj2106, aux couleurs de Casablanca · Trottoirs : « HQ free long sidewalk 3 » par SPLEEN VISION · Terrains de basket d'El Hank : « Street Basketball Court » par Arsen Ismailov · Trottoirs gris : « Sidewalk Curb FREE 3D Scan Project A3 » par LordSamueliSolo · Herbe : « Grass Patches - Squares » par brandon_grey · Terre : « Soil Ground 01 » par joeshu · Béton fissuré : « Cracked Concrete Old 3D Scan » par grafi · Voiture du joueur : « BMW M8 Gran coupe concept (low-poly) » par LagzDesign · McDonald's : « McDonald's (Cities Skylines II) » par dleach742 (CC BY 4.0) · Clôture : « Old concrete fence - LowPoly » par HeviArts · Buissons : « Bush » par 7thFlare (CC BY 4.0) · Intérieurs des fenêtres : photos de « Building + Interior Effect » par Daniele Cocchi (CC BY 4.0) · Matériaux : ambientCG (CC0) · Personnage : « Cyberpunk character » par 4d_Bob, marche et course : « Walk, Run and Idle » par C. Anastasiadis (bagatir) · Voitures bâchées : « covered car » par Arrangemonk · Pointe d'El Hank : « Ground vegetation » par thuberchs, « Concarneau beach rock formation » par ABOOOH, « Phare de Ouistreham LOWPOLY » par Vlasov Daniil · Chaume des paillotes : « Hut » par elliot · Intérieurs des boutiques : « [FREE] Simple Storefront Interior Pack » par 99.Miles · Palmiers dattiers et buissons fleuris : « Realistic HD Date palm (16/78) », « Realistic HD Chinese jungle geranium (7/10) » par PlantCatalog · Sable des dunes : « Eroded sand edge on Rügen beach » par hhdev — Sketchfab, licence CC BY 4.0 · Immeubles réels : Microsoft Global ML Building Footprints (ODbL) · Arbres : carte de canopée Meta / WRI (CC BY 4.0) · Arrêts Casabus : OpenStreetMap · Police, missions et armes d'après « OVERDRIVE CITY » par appleweiping (MIT) · Circulation, infractions, barrages, dégâts et météo d'après REDRIVER2 (OpenDriver2, MIT) · Sons moteurs : Elite_Pulse, Erwin Lindsen, Super Cars for you (CC BY 3.0), Edvvc et Frank Schwichtenberg (CC BY-SA 3.0) · Textures des piétons : GTA Vice City, Rockstar Games (données locales)</div>
+  </div>
+  <div id="options" class="hidden">
+    <strong>Résolution</strong>
+    <div id="resolutions"></div>
+    <div class="dim">↑ ↓ et Entrée, ou clic · Échap / O : fermer · F11 : plein écran</div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "model": "hotel_nassa_v3",
+  "dimensions_metres": [
+    97.5,
+    38,
+    18.2
+  ],
+  "views": [
+    "perspective",
+    "facade",
+    "aerial",
+    "rear",
+    "entrance"
+  ],
+  "description": "Hôtel Nassa V3 : façade du grand bloc comme la planche (bandeaux épais, fenêtres par paires enfoncées, ailerons en coin, panneaux en quinconce), ailes à bandeaux bleus, arche, ferronneries, balustres, toiture ; végétation du jeu dans jardin.glb.",
+  "vertices": 140814,
+  "triangles": 222532,
+  "geometry_groups": [
+    "Sol",
+    "Joints",
+    "Architecture",
+    "Facade principale",
+    "Bandeaux",
+    "Trumeaux facade",
+    "Joues de fenetres",
+    "Huisseries",
+    "Vitrages",
+    "Rideaux",
+    "Rez de chaussee",
+    "Facades secondaires",
+    "Toitures",
+    "Aile secondaire",
+    "Bandeaux bleus",
+    "Escalier arriere",
+    "Entree",
+    "Enseigne",
+    "Enseignes",
+    "Ferronnerie",
+    "Cloture",
+    "Balustrades",
+    "Lampadaires",
+    "Mats",
+    "Massifs",
+    "Equipements"
+  ],
+  "ray_checks": [],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

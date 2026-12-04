@@ -1,0 +1,213 @@
+{
+ "palmier_canaries": [
+  {
+   "x": 1.6,
+   "y": 3.2,
+   "z": 0.45,
+   "tronc": 3.9,
+   "palmes": 2.5,
+   "kind": "palm_canary_petit_free"
+  },
+  {
+   "x": 4.0,
+   "y": 4.6,
+   "z": 0.45,
+   "tronc": 7.1,
+   "palmes": 2.9,
+   "kind": "palm_canary_grand_free"
+  },
+  {
+   "x": 7.0,
+   "y": 3.0,
+   "z": 0.45,
+   "tronc": 4.3,
+   "palmes": 2.6,
+   "kind": "palm_canary_moyen_free"
+  },
+  {
+   "x": 9.4,
+   "y": 6.0,
+   "z": 0.45,
+   "tronc": 8.3,
+   "palmes": 3.0,
+   "kind": "palm_canary_grand_free"
+  },
+  {
+   "x": 11.0,
+   "y": 2.6,
+   "z": 0.45,
+   "tronc": 5.1,
+   "palmes": 2.5,
+   "kind": "palm_canary_moyen_free"
+  },
+  {
+   "x": 12.6,
+   "y": 7.8,
+   "z": 0.45,
+   "tronc": 7.3,
+   "palmes": 2.8,
+   "kind": "palm_canary_grand_free"
+  },
+  {
+   "x": 14.0,
+   "y": 2.8,
+   "z": 0.45,
+   "tronc": 3.7,
+   "palmes": 2.3,
+   "kind": "palm_canary_petit_free"
+  },
+  {
+   "x": 14.9,
+   "y": 5.4,
+   "z": 0.45,
+   "tronc": 8.0,
+   "palmes": 3.0,
+   "kind": "palm_canary_grand_free"
+  },
+  {
+   "x": 6.2,
+   "y": 8.5,
+   "z": 0.45,
+   "tronc": 5.9,
+   "palmes": 2.7,
+   "kind": "palm_canary_moyen_free"
+  },
+  {
+   "x": 2.6,
+   "y": 7.5,
+   "z": 0.45,
+   "tronc": 5.3,
+   "palmes": 2.7,
+   "kind": "palm_canary_moyen_free"
+  },
+  {
+   "x": 26.7,
+   "y": 26.6,
+   "z": 0.45,
+   "tronc": 3.0,
+   "palmes": 2.4,
+   "kind": "palm_canary_petit_free"
+  },
+  {
+   "x": 25.5,
+   "y": 31.5,
+   "z": 0.45,
+   "tronc": 3.8,
+   "palmes": 2.6,
+   "kind": "palm_canary_petit_free"
+  },
+  {
+   "x": 20.5,
+   "y": 32.5,
+   "z": 0.45,
+   "tronc": 3.4,
+   "palmes": 2.5,
+   "kind": "palm_canary_petit_free"
+  },
+  {
+   "x": 15.5,
+   "y": 32.2,
+   "z": 0.45,
+   "tronc": 4.0,
+   "palmes": 2.6,
+   "kind": "palm_canary_petit_free"
+  },
+  {
+   "x": 2.6,
+   "y": 13.0,
+   "z": 0.45,
+   "tronc": 3.4,
+   "palmes": 2.6,
+   "kind": "palm_canary_petit_free"
+  },
+  {
+   "x": 3.0,
+   "y": 20.0,
+   "z": 0.45,
+   "tronc": 3.6,
+   "palmes": 2.6,
+   "kind": "palm_canary_petit_free"
+  },
+  {
+   "x": 2.8,
+   "y": 27.0,
+   "z": 0.45,
+   "tronc": 3.8,
+   "palmes": 2.7,
+   "kind": "palm_canary_petit_free"
+  },
+  {
+   "x": 8.0,
+   "y": 31.5,
+   "z": 0.45,
+   "tronc": 3.6,
+   "palmes": 2.6,
+   "kind": "palm_canary_petit_free"
+  },
+  {
+   "x": 8.5,
+   "y": 13.5,
+   "z": 0.45,
+   "tronc": 2.8,
+   "palmes": 2.3,
+   "kind": "palm_canary_petit_free"
+  },
+  {
+   "x": 5.0,
+   "y": 2.1,
+   "z": 0.45,
+   "tronc": 0.7,
+   "palmes": 1.8,
+   "kind": "palm_canary_jeune_free"
+  },
+  {
+   "x": 10.3,
+   "y": 2.0,
+   "z": 0.45,
+   "tronc": 0.9,
+   "palmes": 1.9,
+   "kind": "palm_canary_jeune_free"
+  },
+  {
+   "x": 16.0,
+   "y": 2.2,
+   "z": 0.45,
+   "tronc": 0.6,
+   "palmes": 1.7,
+   "kind": "palm_canary_jeune_free"
+  },
+  {
+   "x": 24.2,
+   "y": 2.4,
+   "z": 0.45,
+   "tronc": 0.8,
+   "palmes": 1.9,
+   "kind": "palm_canary_jeune_free"
+  },
+  {
+   "x": 26.6,
+   "y": 6.5,
+   "z": 0.45,
+   "tronc": 0.7,
+   "palmes": 1.8,
+   "kind": "palm_canary_jeune_free"
+  },
+  {
+   "x": 26.6,
+   "y": 13.5,
+   "z": 0.45,
+   "tronc": 0.9,
+   "palmes": 1.9,
+   "kind": "palm_canary_jeune_free"
+  }
+ ],
+ "pin_norfolk": [
+  {
+   "x": 22.9,
+   "y": -1.7,
+   "z": 0.31,
+   "h": 19.0,
+   "kind": "pine_norfolk_free"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "_doc": "tools/merge_sea_drops.py: assets/corniche_ain_diab.sea.json, assets/corniche_ain_diab_sud.sea.json as one; the image's pixel (i, j) at x = minX + (i + 0.5) * sizeX / width, z = minZ + (j + 0.5) * sizeZ / height",
+ "image": "corniche_ain_diab_mer_sea.png",
+ "minX": -4567.33,
+ "minZ": 465.72,
+ "sizeX": 1464.0,
+ "sizeZ": 1286.0,
+ "maxDrop": 3.6
+}

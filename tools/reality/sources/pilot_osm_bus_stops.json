@@ -1,0 +1,1030 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-10-16T01:25:18Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 429317114,
+  "lat": 33.6030877,
+  "lon": -7.6470041,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "OFPPT El Hank",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "M'dina Bus",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1220;1215"
+  }
+},
+{
+  "type": "node",
+  "id": 3843049043,
+  "lat": 33.5943971,
+  "lon": -7.6195426,
+  "tags": {
+    "alt_name": "T.PL.MARÉCHAL",
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "image": "http://storage7.openstreetcam.org/files/photo/2018/4/26/lth/1170975_13f77_1042.jpg",
+    "name": "Place Maréchal(Terminus)",
+    "name:es": "Plaza Maréchal",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "M'dina Bus",
+    "pole": "yes",
+    "public_transport": "platform",
+    "shelter": "no",
+    "survey:date": "2018-04-26"
+  }
+},
+{
+  "type": "node",
+  "id": 3843069879,
+  "lat": 33.5996839,
+  "lon": -7.6322454,
+  "tags": {
+    "alt_name": "RENAULT MY YSF",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Renault Moulay Youssef",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1223"
+  }
+},
+{
+  "type": "node",
+  "id": 4205738939,
+  "lat": 33.5953186,
+  "lon": -7.6261935,
+  "tags": {
+    "alt_name": "T.COMU S.BELYOUT",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Commune Sidi Belyout",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "181"
+  }
+},
+{
+  "type": "node",
+  "id": 4987077824,
+  "lat": 33.6007968,
+  "lon": -7.6361552,
+  "tags": {
+    "alt_name": "RÉS.BOUÂARFA",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Résidence Bouaarfa",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1110;1126"
+  }
+},
+{
+  "type": "node",
+  "id": 4987087174,
+  "lat": 33.5999795,
+  "lon": -7.6391382,
+  "tags": {
+    "alt_name": "M.JEUN.ZERK",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Maison des Jeunes Zerktouni",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1135"
+  }
+},
+{
+  "type": "node",
+  "id": 4987087175,
+  "lat": 33.6000226,
+  "lon": -7.6388219,
+  "tags": {
+    "alt_name": "M.JEUN.ZERK",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Maison des Jeunes Zerktouni",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1134"
+  }
+},
+{
+  "type": "node",
+  "id": 4987087177,
+  "lat": 33.6025995,
+  "lon": -7.6360071,
+  "tags": {
+    "alt_name": "CAFÉ LE LAC",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Parc le Lac",
+    "name:es": "Parque El Lago",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1237;1245"
+  }
+},
+{
+  "type": "node",
+  "id": 5005981354,
+  "lat": 33.5963450,
+  "lon": -7.6221501,
+  "tags": {
+    "alt_name": "T.PLA CONCORDE",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Place Concorde",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "2214;2215"
+  }
+},
+{
+  "type": "node",
+  "id": 5022636124,
+  "lat": 33.5936027,
+  "lon": -7.6226229,
+  "tags": {
+    "alt_name": "H.MOUAHIDIN",
+    "highway": "bus_stop",
+    "name": "Hôtel Mouahidin",
+    "network": "Casablanca Bus",
+    "operator": "Alsa",
+    "public_transport": "stop_position",
+    "ref": "134"
+  }
+},
+{
+  "type": "node",
+  "id": 5026248286,
+  "lat": 33.5951692,
+  "lon": -7.6261724,
+  "tags": {
+    "alt_name": "T.COMU S.BELYOUT",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Commune Sidi Belyout",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "178"
+  }
+},
+{
+  "type": "node",
+  "id": 5041514238,
+  "lat": 33.5989143,
+  "lon": -7.6316835,
+  "tags": {
+    "alt_name": "JAR.BORDEAUX",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Jardin Bordeaux",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1108"
+  }
+},
+{
+  "type": "node",
+  "id": 5071930367,
+  "lat": 33.5956679,
+  "lon": -7.6321806,
+  "tags": {
+    "alt_name": "LYCÉE LYAUTEY",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Lycée Lyautey",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1273"
+  }
+},
+{
+  "type": "node",
+  "id": 5071930368,
+  "lat": 33.5954893,
+  "lon": -7.6321282,
+  "tags": {
+    "alt_name": "LYCÉE LYAUTEY",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Lycée Lyautey",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1272"
+  }
+},
+{
+  "type": "node",
+  "id": 5071944277,
+  "lat": 33.5977926,
+  "lon": -7.6294748,
+  "tags": {
+    "alt_name": "PH.BORDEAUX",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Pharmacie Bordeaux",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1127;1104"
+  }
+},
+{
+  "type": "node",
+  "id": 5071967697,
+  "lat": 33.5924241,
+  "lon": -7.6371663,
+  "tags": {
+    "alt_name": "RÉS.SHEMSI",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Résidence Shemsi",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1137"
+  }
+},
+{
+  "type": "node",
+  "id": 5071967698,
+  "lat": 33.5926311,
+  "lon": -7.6369667,
+  "tags": {
+    "alt_name": "RÉS.SHEMSI",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Résidence Shemsi",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1214"
+  }
+},
+{
+  "type": "node",
+  "id": 5076008585,
+  "lat": 33.5995225,
+  "lon": -7.6425706,
+  "tags": {
+    "alt_name": "SOUK BOURGOGNE",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Souk Bourgogne",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1112"
+  }
+},
+{
+  "type": "node",
+  "id": 5076039070,
+  "lat": 33.5982867,
+  "lon": -7.6385077,
+  "tags": {
+    "alt_name": "REST.NID D'HIRO",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Restaurant Nid d'Hirondelles",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1133"
+  }
+},
+{
+  "type": "node",
+  "id": 5079414939,
+  "lat": 33.5993075,
+  "lon": -7.6425011,
+  "tags": {
+    "alt_name": "SOUK BOURGOGNE",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Souk Bourgogne",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1124"
+  }
+},
+{
+  "type": "node",
+  "id": 5079875650,
+  "lat": 33.5945807,
+  "lon": -7.6237966,
+  "tags": {
+    "alt_name": "T.O.LMAKHAZIN",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Oued Al Makhazine",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 5317283257,
+  "lat": 33.5946206,
+  "lon": -7.6194393,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Place Maréchal(Terminus)",
+    "name:es": "Plaza Maréchal",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 5318393686,
+  "lat": 33.6003409,
+  "lon": -7.6396787,
+  "tags": {
+    "alt_name": "LAÂOUINA LHARRA",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Laâouina Lharra",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1111"
+  }
+},
+{
+  "type": "node",
+  "id": 5318393687,
+  "lat": 33.5939923,
+  "lon": -7.6376840,
+  "tags": {
+    "alt_name": "MOSQ.BADR",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Mosquée Badr",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1132;1136"
+  }
+},
+{
+  "type": "node",
+  "id": 5319153968,
+  "lat": 33.5951853,
+  "lon": -7.6240767,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Oued Al Makhazine",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6840098137,
+  "lat": 33.6022584,
+  "lon": -7.6331636,
+  "tags": {
+    "alt_name": "T.HÔPITAL SOFI",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Moulay Youssef(Hôpital Sofi)",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1107"
+  }
+},
+{
+  "type": "node",
+  "id": 6840210438,
+  "lat": 33.6023382,
+  "lon": -7.6328871,
+  "tags": {
+    "alt_name": "T.HÔPITAL SOFI",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Moulay Youssef(Hôpital Sofi)",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1106"
+  }
+},
+{
+  "type": "node",
+  "id": 10162043729,
+  "lat": 33.6043500,
+  "lon": -7.6458999,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Promenade maritime",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10162043731,
+  "lat": 33.6041669,
+  "lon": -7.6459764,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Promenade maritime",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10162043732,
+  "lat": 33.6046513,
+  "lon": -7.6371259,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Derb Loubila",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 10162043733,
+  "lat": 33.6044728,
+  "lon": -7.6368033,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Derb Loubila",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 10162043734,
+  "lat": 33.6059185,
+  "lon": -7.6207842,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Marina",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10162043735,
+  "lat": 33.6057912,
+  "lon": -7.6209684,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Marina",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10162043738,
+  "lat": 33.6024457,
+  "lon": -7.6184799,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Mosquée Ould el-Hamra",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10162043739,
+  "lat": 33.6024765,
+  "lon": -7.6182718,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Mosquée Ould el-Hamra",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10164169864,
+  "lat": 33.5979729,
+  "lon": -7.6445432,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Résidence Loubna II",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 10164169865,
+  "lat": 33.5957324,
+  "lon": -7.6256910,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cinéma Verdun",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 10164169866,
+  "lat": 33.5961623,
+  "lon": -7.6221057,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Place Concorde",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 10174676911,
+  "lat": 33.6047849,
+  "lon": -7.6307464,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Mosquée Hassan II - Médiathèque",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 10174676912,
+  "lat": 33.6050302,
+  "lon": -7.6309611,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Mosquée Hassan II - Médiathèque",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 10174676913,
+  "lat": 33.6061093,
+  "lon": -7.6280512,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Derb Tazi",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 10174676914,
+  "lat": 33.6051590,
+  "lon": -7.6209445,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sour Jdid",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 10222392803,
+  "lat": 33.5934265,
+  "lon": -7.6306270,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rue Washington",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 10222392804,
+  "lat": 33.5935358,
+  "lon": -7.6308473,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rue Washington",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10222392805,
+  "lat": 33.5920989,
+  "lon": -7.6339211,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "112 Bd d'Anfa",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 10222392806,
+  "lat": 33.5920500,
+  "lon": -7.6335655,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "112 Bd d'Anfa",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 11891941036,
+  "lat": 33.6058322,
+  "lon": -7.6293806,
+  "tags": {
+    "highway": "bus_stop"
+  }
+},
+{
+  "type": "node",
+  "id": 11891946058,
+  "lat": 33.6053343,
+  "lon": -7.6294428,
+  "tags": {
+    "highway": "bus_stop",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12180986674,
+  "lat": 33.6001879,
+  "lon": -7.6396434,
+  "tags": {
+    "alt_name": "LAÂOUINA LHARRA",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Laâouina Lharra",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1111"
+  }
+},
+{
+  "type": "node",
+  "id": 12180986678,
+  "lat": 33.5979353,
+  "lon": -7.6445017,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Résidence Loubna II",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 12180986684,
+  "lat": 33.6007423,
+  "lon": -7.6361476,
+  "tags": {
+    "alt_name": "RÉS.BOUÂARFA",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Résidence Bouaarfa",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1110;1126"
+  }
+},
+{
+  "type": "node",
+  "id": 12180986685,
+  "lat": 33.5978527,
+  "lon": -7.6293069,
+  "tags": {
+    "alt_name": "PH.BORDEAUX",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Pharmacie Bordeaux",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1127;1104"
+  }
+},
+{
+  "type": "node",
+  "id": 12180986686,
+  "lat": 33.5990702,
+  "lon": -7.6316833,
+  "tags": {
+    "alt_name": "JAR.BORDEAUX",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Jardin Bordeaux",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1108"
+  }
+},
+{
+  "type": "node",
+  "id": 12180986690,
+  "lat": 33.5958553,
+  "lon": -7.6255608,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cinéma Verdun",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 12197236170,
+  "lat": 33.6050660,
+  "lon": -7.6209124,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sour Jdid",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 12197236173,
+  "lat": 33.6060288,
+  "lon": -7.6279612,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Derb Tazi",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 12197236175,
+  "lat": 33.6025346,
+  "lon": -7.6359381,
+  "tags": {
+    "alt_name": "CAFÉ LE LAC",
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Parc le Lac",
+    "name:es": "Parque El Lago",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1237;1245",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12200265405,
+  "lat": 33.5952842,
+  "lon": -7.6192437,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Place Maréchal",
+    "name:es": "Plaza Maréchal",
+    "public_transport": "platform",
+    "public_transport:version": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 12200432634,
+  "lat": 33.6030293,
+  "lon": -7.6469794,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "OFPPT El Hank",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "M'dina Bus",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1220;1215"
+  }
+},
+{
+  "type": "node",
+  "id": 12202342541,
+  "lat": 33.5939289,
+  "lon": -7.6379274,
+  "tags": {
+    "alt_name": "MOSQ.BADR",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Mosquée Badr",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "ref": "1132;1136"
+  }
+},
+{
+  "type": "node",
+  "id": 12207826693,
+  "lat": 33.5949671,
+  "lon": -7.6240751,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Oued Al Makhazine",
+    "network": "Casabus",
+    "network:wikidata": "Q114771384",
+    "operator": "Alsa Al Baida",
+    "public_transport": "platform",
+    "public_transport:version": "2",
+    "shelter": "no"
+  }
+}
+
+  ]
+}

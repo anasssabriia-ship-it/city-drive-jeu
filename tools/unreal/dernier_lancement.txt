@@ -1,0 +1,1 @@
+﻿-windowed -ResX=1600 -ResY=900 -dpcvars=r.Shadow.Virtual.Enable=0,sg.ShadowQuality=2,sg.GlobalIlluminationQuality=1,sg.ReflectionQuality=2,r.DistanceFieldShadowing=0,r.CustomDepth=3 -CasaLogCam

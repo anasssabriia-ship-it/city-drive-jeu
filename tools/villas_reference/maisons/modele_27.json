@@ -1,0 +1,34 @@
+{
+  "id": 27,
+  "palette": "Ivoire",
+  "architecture": "Patio_vegetal",
+  "source_catalogue_model": 27,
+  "maison": {
+    "file": "maison_27.glb",
+    "dimensions_blender_m": [
+      23.050979169845583,
+      24.9575596408844,
+      7.100000202655792
+    ],
+    "source_translation_blender": [
+      17.445869393348694,
+      20.365619780540467,
+      0.44999998807907104
+    ],
+    "triangles": 9106
+  },
+  "portail": {
+    "file": "portail_27.glb",
+    "dimensions_blender_m": [
+      4.019998550415039,
+      0.21000003814697266,
+      2.040000021457672
+    ],
+    "source_translation_blender": [
+      19.199999809265137,
+      2.115000009536743,
+      0.18000000715255737
+    ],
+    "triangles": 48
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "model": "calypso_affine",
+  "dimensions_metres": [
+    32,
+    35.4,
+    12.7
+  ],
+  "views": [
+    "reference",
+    "three_quarter",
+    "clay"
+  ],
+  "description": "Existing Calypso V2 architectural geometry refined with rectified local mural textures, satin canopy materials, complete vertical sign, painted lower walls, restaurant signs and red awnings; no street, cars or palms.",
+  "vertices": 25942,
+  "triangles": 18172,
+  "geometry_groups": [
+    "Planchers",
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Toiture_club",
+    "Marquises",
+    "Nervures_marquises",
+    "Bandeaux_bleus",
+    "Lanterneaux",
+    "Poteaux_marquises",
+    "Pare_vent",
+    "Commerces",
+    "Garde_corps",
+    "Pergola",
+    "Fresques_3D",
+    "Stores_commerces",
+    "Détails_commerces",
+    "Terrasses_rouges",
+    "Balcon_restaurant",
+    "Poignées",
+    "Acrotères",
+    "Totem_Calypso"
+  ],
+  "ray_checks": [],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image.",
+  "pipeline_version": "3.0",
+  "glb_filename": "calypso_affine_3d_v3.glb",
+  "source_glb": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261025/buildings_3d_v2/complexe_calypso/complexe_calypso_3d_v2.glb",
+  "limitations": "Single-image reference, hidden parts and occluded restaurant details estimated. Original main dimensions preserved; no claim of exact geometric equivalence."
+}

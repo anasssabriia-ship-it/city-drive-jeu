@@ -1,0 +1,91 @@
+{
+  "model": "michwate_fes",
+  "dimensions_metres": [
+    21.2,
+    15.2,
+    11.0
+  ],
+  "views": {
+    "direction": [
+      1,
+      -1.8,
+      0.5
+    ],
+    "detail": [
+      8,
+      0,
+      2.5
+    ],
+    "detail_width": 15
+  },
+  "description": "Michwate Fes V2: recessed storefronts, timber fascia and pergola, French and Arabic source-traced dimensional lettering, stepped cream upper volumes with real shutter recesses, rooftop lookout, ventilation stacks, HVAC, service cage and planter terrace. Scale and hidden details estimated from multi-view reference.",
+  "vertices": 15024,
+  "triangles": 22976,
+  "geometry_groups": [
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Portes_service",
+    "Poignees",
+    "Planchers",
+    "Piliers_bois",
+    "Fascias",
+    "Joints_bois",
+    "Enseignes_3D",
+    "Porte_entree",
+    "Escalier",
+    "Volets_roulants",
+    "Encadrements",
+    "Toitures",
+    "Acroteres",
+    "Raccord_toiture",
+    "Loggia_laterale",
+    "Local_toit",
+    "Technique_toit",
+    "Climatisation",
+    "Cheminees",
+    "Tubes_extraction",
+    "Pergola",
+    "Cage_bois",
+    "Mobilier",
+    "Jardinieres",
+    "Vegetation",
+    "Luminaires",
+    "Tuyaux",
+    "Service",
+    "Socle"
+  ],
+  "ray_checks": [
+    {
+      "name": "vitrine_percee",
+      "origin": [
+        5,
+        -1,
+        2
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": false
+    },
+    {
+      "name": "pilier_solide",
+      "origin": [
+        0.1,
+        -1,
+        2
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

@@ -1,0 +1,34 @@
+{
+  "id": 41,
+  "palette": "Rose_poudre",
+  "architecture": "Facade_arrondie",
+  "source_catalogue_model": 41,
+  "maison": {
+    "file": "maison_41.glb",
+    "dimensions_blender_m": [
+      11.801398715972901,
+      27.827719490051273,
+      6.660000145435333
+    ],
+    "source_translation_blender": [
+      20.57849970817566,
+      21.06573983001709,
+      0.44999998807907104
+    ],
+    "triangles": 5870
+  },
+  "portail": {
+    "file": "portail_41.glb",
+    "dimensions_blender_m": [
+      4.019998550415039,
+      0.21000003814697266,
+      2.040000021457672
+    ],
+    "source_translation_blender": [
+      19.199999809265137,
+      2.115000009536743,
+      0.18000000715255737
+    ],
+    "triangles": 344
+  }
+}

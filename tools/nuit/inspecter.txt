@@ -1,0 +1,172 @@
+===== /Game/Casa/Materiaux/M_Casa_Asphalte Material
+  blend_mode <BlendMode.BLEND_OPAQUE: 0>
+  shading_model <MaterialShadingModel.MSM_DEFAULT_LIT: 1>
+  material_domain <MaterialDomain.MD_SURFACE: 0>
+  two_sided False
+ entree MP_BASE_COLOR MaterialExpressionCustom MaterialExpressionCustom_8
+   entrees [Name("TC"), Name("TT"), Name("FX"), Name("SD"), Name("FP"), Name("P")]
+
+float3 base = TC * TT * FX.x * SD.x;
+float3 col = lerp(base, FP, FX.z);
+float wet = lerp(1.0, 0.56 - FX.w * 0.16, P);
+return col * wet;
+
+   <- 0 MaterialExpressionTextureSampleParameter2D BaseColorTex
+   <- 1 MaterialExpressionVectorParameter Tint
+   <- 2 MaterialExpressionCustom 
+   <- 3 MaterialExpressionCustom 
+   <- 4 MaterialExpressionVectorParameter CouleurPlaque
+   <- 5 MaterialExpressionCollectionParameter Pluie
+ entree MP_ROUGHNESS MaterialExpressionCustom MaterialExpressionCustom_9
+   entrees [Name("ORM"), Name("RG"), Name("FX"), Name("SD"), Name("P")]
+
+float r_sec = saturate(ORM.y * RG * FX.y * lerp(0.88, 1.12, SD.y));
+float r_wet = lerp(0.24, 0.055, FX.w);
+return lerp(r_sec, r_wet, P);
+
+   <- 0 MaterialExpressionTextureSampleParameter2D ORMTex
+   <- 1 MaterialExpressionScalarParameter Roughness
+   <- 2 MaterialExpressionCustom 
+   <- 3 MaterialExpressionCustom 
+   <- 4 MaterialExpressionCollectionParameter Pluie
+ entree MP_SPECULAR None 
+ entree MP_NORMAL MaterialExpressionCustom MaterialExpressionCustom_11
+   entrees [Name("NB"), Name("NS"), Name("NGR"), Name("NCR"), Name("SD"), Name("FX"), Name("P"), Name("WP"), Name("TM")]
+
+// 1. Combiner normale de base + grain mineral fin + sillons de fissures
+float3 n = normalize(float3(
+    NB.xy * NS * 0.55 + NGR.xy * 0.72 + NCR.xy * (0.45 + SD.z * 0.95),
+    max(0.15, NB.z)
+));
+// 2. Flaques lisses + ondulations animees de gouttes de pluie (Sleeping Dogs V7 conserve!)
+float mask = saturate(FX.w * P);
+if (mask > 0.01) {
+    float2 g = WP.xy / 100.0;
+    float2 rn = float2(0.0, 0.0);
+    for (int oct = 0; oct < 2; oct++) {
+        float sc = oct == 0 ? 1.55 : 2.95;
+        float2 uv2 = g * sc + (oct == 0 ? float2(0.0, 0.0) : float2(7.3, 11.1));
+        float2 cell = floor(uv2);
+        float2 loc = frac(uv2) - 0.5;
+        float h1 = frac(sin(dot(cell, float2(127.1, 311.7))) * 43758.5453);
+        float h2 = frac(sin(dot(cell, float2(269.5, 183.3))) * 43758.5453);
+        float h3 = frac(sin(dot(cell, float2(419.2, 371.9))) * 43758.5453);
+        float2 ofs = (float2(h1, h2) - 0.5) * 0.42;
+        float2 d = loc - ofs;
+        float dist = length(d) + 0.0001;
+        float ph = frac(TM * (1.25 + h3 * 0.55) + h1 * 6.283);
+        float rad = ph * 0.46;
+        float env = (1.0 - ph) * exp(-abs(dist - rad) * 26.0) * smoothstep(0.46, 0.04, dist);
+        float wave = cos((dist - rad) * 58.0) * env;
+        rn += (d / dist) * wave * (oct == 0 ? 0.24 : 0.14);
+    }
+    float3 flat_n = normalize(float3(rn.x, rn.y, 1.0));
+    n = normalize(lerp(n, flat_n, mask * 0.92));
+}
+return n;
+
+   <- 0 MaterialExpressionTextureSampleParameter2D NormalTex
+   <- 1 MaterialExpressionScalarParameter NormalScale
+   <- 2 MaterialExpressionTextureSample 
+   <- 3 MaterialExpressionTextureSample 
+   <- 4 MaterialExpressionCustom 
+   <- 5 MaterialExpressionCustom 
+   <- 6 MaterialExpressionCollectionParameter Pluie
+   <- 7 MaterialExpressionWorldPosition 
+   <- 8 MaterialExpressionTime 
+ entree MP_EMISSIVE_COLOR None 
+ entree MP_METALLIC MaterialExpressionScalarParameter MaterialExpressionScalarParameter_9
+===== /Game/Casa/Lumiere/M_Casa_Rendu Material
+  blend_mode <BlendMode.BLEND_OPAQUE: 0>
+  shading_model <MaterialShadingModel.MSM_DEFAULT_LIT: 1>
+  material_domain <MaterialDomain.MD_POST_PROCESS: 4>
+  two_sided False
+ entree MP_BASE_COLOR None 
+ entree MP_ROUGHNESS None 
+ entree MP_SPECULAR None 
+ entree MP_NORMAL None 
+ entree MP_EMISSIVE_COLOR MaterialExpressionCustom MaterialExpressionCustom_0
+   entrees [Name("Scene"), Name("Halo"), Name("Profondeur"), Name("ExpoBrume"), Name("Brume"), Name("Etalonnage"), Name("Chaud"), Name("Froid"), Name("Releve"), Name("Seuils"), Name("Grain"), Name("MelangeLut"), Name("TailleLut"), Name("Temps"), Name("Lut"), Name("Oeil")]
+
+// couleur de la scène (Unreal la donne pré-exposée ici : on revient aux valeurs de lumière, en unités du jeu)
+float3 c = (Scene + Halo) / View.PreExposure;
+// brume linéaire du jeu (THREE.Fog : smoothstep sur la profondeur vue), pas sur le ciel
+float dm = Profondeur / 100.0;
+float brume = Profondeur < Seuils.z ? smoothstep(ExpoBrume.y, ExpoBrume.z, dm) : 0.0;
+c = lerp(c, Brume, brume);
+c = min(c, 64.0);
+// adaptation de l'œil du rendu GTA IV (gta4Look.js) : x (0,09 / luminance moyenne adaptée)^0,35, entre 0,8 et 1,5 ;
+// la luminance moyenne vient de l'œil d'Unreal (exposition = Oeil.y / luminance)
+if (Oeil.x > 0.0) c *= clamp(pow(0.09 * View.PreExposure / Oeil.y, Oeil.x), 0.8, 1.5);
+// ACES de three.js (ajustement de Hill), exposition / 0,6
+c *= ExpoBrume.x / 0.6;
+float3 v = float3(dot(float3(0.59719, 0.35458, 0.04823), c), dot(float3(0.07600, 0.90834, 0.01566), c), dot(float3(0.02840, 0.13383, 0.83777), c));
+float3 a = v * (v + 0.0245786) - 0.000090537;
+float3 b = v * (0.983729 * v + 0.4329510) + 0.238081;
+v = a / b;
+c = saturate(float3(dot(float3(1.60475, -0.53108, -0.07367), v), dot(float3(-0.10208, 1.10813, -0.00605), v), dot(float3(-0.00327, -0.07276, 1.07602), v)));
+// sRGB
+c = c <= 0.0031308 ? c * 12.92 : pow(c, 1.0 / 2.4) * 1.055 - 0.055;
+// étalonnage du jeu
+c = c * (1.0 - Releve) + Releve;
+float l = dot(c, float3(0.2126, 0.7152, 0.0722));
+c *= lerp(lerp(Froid, Chaud, smoothstep(0.15, 0.6, l)), float3(1, 1, 1), smoothstep(Seuils.x, Seuils.y, l));
+c = (c - 0.5) * Etalonnage.x + 0.5;
+l = dot(c, float3(0.2126, 0.7152, 0.0722));
+c = lerp(float3(l, l, l), c, Etalonnage.y);
+float2 uv = GetViewportUV(Parameters) - 0.5;
+c *= 1.0 - Etalonnage.z * smoothstep(0.25, 0.85, dot(uv, uv) * 2.2);
+float2 px = Parameters.SvPosition.xy + frac(Temps * 7.13) * 91.7;
+float g = frac(sin(dot(px, float2(12.9898, 78.233))) * 43758.5453) - 0.5;
+c += g * Grain * (1.0 - abs(l * 2.0 - 1.0) * 0.6);
+c = saturate(c);
+// contrôle : exposition d'Unreal en gris dans le coin (log2 de -10 à 10)
+if (Oeil.z > 0.0 && Parameters.SvPosition.x < 40.0 && Parameters.SvPosition.y < 40.0) return saturate((log2(View.PreExposure) + 10.0) / 20.0).xxx;
+// table de couleurs (touche L) : 33 tranches de bleu côte à côte
+if (MelangeLut > 0.0) {
+  float n = TailleLut;
+  float3 w = c * ((n - 1.0) / n) + 0.5 / n;
+  float bz = c.z * (n - 1.0);
+  float b0 = min(floor(bz), n - 2.0);
+  float t = saturate(bz - b0);
+  float3 s0 = Texture2DSampleLevel(Lut, LutSampler, float2((b0 + w.x) / n, w.y), 0).rgb;
+  float3 s1 = Texture2DSampleLevel(Lut, LutSampler, float2((b0 + 1.0 + w.x) / n, w.y), 0).rgb;
+  c = lerp(c, lerp(s0, s1, t), MelangeLut);
+}
+return c;
+
+   <- 0 MaterialExpressionSceneTexture 
+   <- 1 MaterialExpressionSceneTexture 
+   <- 2 MaterialExpressionComponentMask 
+   <- 3 MaterialExpressionVectorParameter ExpoBrume
+   <- 4 MaterialExpressionVectorParameter Brume
+   <- 5 MaterialExpressionVectorParameter Etalonnage
+   <- 6 MaterialExpressionVectorParameter Chaud
+   <- 7 MaterialExpressionVectorParameter Froid
+   <- 8 MaterialExpressionVectorParameter Releve
+   <- 9 MaterialExpressionVectorParameter Seuils
+   <- 10 MaterialExpressionScalarParameter Grain
+   <- 11 MaterialExpressionScalarParameter MelangeLut
+   <- 12 MaterialExpressionScalarParameter TailleLut
+   <- 13 MaterialExpressionTime 
+   <- 14 MaterialExpressionTextureObjectParameter Lut
+   <- 15 MaterialExpressionVectorParameter Oeil
+ entree MP_METALLIC None 
+MPC Pluie 0.0
+MPC Nuit 0.0
+maitre MP_BASE_COLOR MaterialExpressionMultiply
+maitre MP_ROUGHNESS MaterialExpressionMultiply
+maitre MP_EMISSIVE_COLOR MaterialExpressionMultiply
+maitre s RepeatU
+maitre s RepeatV
+maitre s OffsetU
+maitre s OffsetV
+maitre s FlipV
+maitre s UseVertexColor
+maitre s Roughness
+maitre s Metalness
+maitre s NormalScale
+maitre s EmissiveIntensity
+maitre s Opacity
+SM /Game/Casa/Reperes/SM_bordures_mr_bordures_0_0.SM_bordures_mr_bordures_0_0 [(Name("M_MR_Caniveau"), '/Game/Casa/Materiaux/M_MR_Caniveau.M_MR_Caniveau')]
+SM /Game/Casa/Reperes/SM_bordures_mr_bordures_1_1.SM_bordures_mr_bordures_1_1 [(Name("M_MR_Caniveau"), '/Game/Casa/Materiaux/M_MR_Caniveau.M_MR_Caniveau')]

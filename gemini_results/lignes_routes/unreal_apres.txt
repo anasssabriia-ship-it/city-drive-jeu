@@ -1,0 +1,4 @@
+OK: SM_marquages_gemini_marquages_quartiers_modifies
+OK: SM_marquages_arrondis_m__1_0
+OK: SM_marquages_arrondis_m_0_0
+OK: sans_collision.py

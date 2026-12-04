@@ -1,0 +1,89 @@
+{
+  "model": "la_croisette",
+  "dimensions_metres": [
+    25.3,
+    16.9,
+    9.1
+  ],
+  "views": {
+    "direction": [
+      -1,
+      -1.8,
+      0.42
+    ],
+    "detail": [
+      12,
+      0,
+      3.0
+    ],
+    "detail_width": 17
+  },
+  "description": "La Croisette V2: stepped limestone volumes, inset framed glazing, grey granite pilasters and plinth, gold source-traced title, dimensional nautical anchor, metal roof railings with stone piers, entrance stairs and rooftop plant. Scale and hidden construction details inferred from the contact sheet.",
+  "vertices": 27368,
+  "triangles": 41324,
+  "geometry_groups": [
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Traverses",
+    "Pilastres",
+    "Soubassements",
+    "Frises",
+    "Couvertines",
+    "Planchers",
+    "Toitures",
+    "Baie_doree",
+    "Joints_pierre",
+    "Enseignes_3D",
+    "Support_ancre",
+    "Ancre_3D",
+    "Boulons",
+    "Porte_entree",
+    "Poignees",
+    "Escalier",
+    "Poteaux_garde_corps",
+    "Garde_corps",
+    "Palier",
+    "Local_toit",
+    "Equipements_toiture",
+    "Equipements_facade",
+    "Tuyaux",
+    "Luminaires",
+    "Jardinieres",
+    "Vegetation",
+    "Socle"
+  ],
+  "ray_checks": [
+    {
+      "name": "baie_facade_percee",
+      "origin": [
+        2,
+        -1,
+        2.5
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": false
+    },
+    {
+      "name": "trumeau_solide",
+      "origin": [
+        8,
+        -1,
+        2.5
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

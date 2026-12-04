@@ -1,0 +1,22 @@
+[
+  "assets/corniche_elargie/mur_3.k.glb",
+  "assets/corniche_elargie/mur_2.glb",
+  "assets/corniche_elargie/route_2.glb",
+  "assets/corniche_elargie/route_3.glb",
+  "assets/corniche_elargie/route_1.k.glb",
+  "assets/corniche_elargie/route_1.glb",
+  "assets/corniche_elargie/mur_0.k.glb",
+  "assets/corniche_elargie/mur_1.k.glb",
+  "assets/corniche_elargie/route_2.k.glb",
+  "assets/corniche_elargie/mur_3.glb",
+  "assets/corniche_elargie/mur_2.k.glb",
+  "assets/corniche_elargie/mur_1.glb",
+  "assets/corniche_elargie/mur_0.glb",
+  "assets/corniche_elargie/zone.json",
+  "assets/corniche_elargie/route_0.k.glb",
+  "assets/corniche_elargie/route_0.glb",
+  "assets/corniche_elargie/route_3.k.glb",
+  "tools/corniche_elargie/build_route.py",
+  "tools/corniche_elargie/build_mur.py",
+  "assets/ktx2_sources.json"
+]

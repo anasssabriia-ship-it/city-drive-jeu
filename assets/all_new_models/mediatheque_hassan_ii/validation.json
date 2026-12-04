@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "porte_tour_percee": true,
+    "mur_tour_solide": true,
+    "haut_arc_ouvert": true,
+    "ecoincon_plein": true,
+    "textures_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "arcades_en_geometrie": true,
+    "galeries_ouvertes": true,
+    "jardins_presents": true,
+    "parvis_texture": true
+  },
+  "bytes": 13986376,
+  "sha256": "8de7b381251e5810da40509d8a3e3a1331d448184e95ff85cca762a9324f2d2d",
+  "images": 10
+}

@@ -1,0 +1,4 @@
+MPC_Casa_Meteo charge (Pluie + Nuit conserves)
+MAT /Game/Casa/Materiaux/M_Casa_Asphalte (+RainRipples) -> True
+MI M_102865n -> True
+ASPHALTE_RIPPLES_OK

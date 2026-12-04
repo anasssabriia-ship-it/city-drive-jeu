@@ -1,0 +1,180 @@
+== /Game/Casa/Personnage/Morocco/morocco/SkeletalMeshes/morocco
+ slot 0 model /Game/Casa/Personnage/Morocco/morocco/Materials/model.model MaterialInstanceConstant
+   parent /InterchangeAssets/gltf/MaterialInstances/MI_Default_Opaque_DS.MI_Default_Opaque_DS
+   t NormalTexture /Game/Casa/Personnage/Morocco/morocco/Textures/texture_normal.texture_normal
+   t BaseColorTexture /Game/Casa/Personnage/Morocco/morocco/Textures/texture_diffuse.texture_diffuse
+   t MetallicRoughnessTexture /Game/Casa/Personnage/Morocco/morocco/Textures/texture_metallic-texture_roughness.texture_metallic-texture_roughness
+Traceback (most recent call last):
+  File "C:/dev/game/tools/personnage/inspecter.py", line 23, in <module>
+    for p in mi.get_editor_property('static_parameters').get_editor_property('static_switch_parameters') if hasattr(mi.get_editor_property('static_parameters'),'static_switch_parameters') else []: L('   sw', p.parameter_info.name, p.value)
+                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Exception: MaterialInstanceConstant: Failed to find property 'static_parameters' for attribute 'static_parameters' on 'MaterialInstanceConstant'
+
+== /Game/Casa/Personnage/MoroccoTissu/morocco_tissu
+ slot 0 model /Game/Casa/Personnage/Morocco/morocco/Materials/model.model MaterialInstanceConstant
+   parent /InterchangeAssets/gltf/MaterialInstances/MI_Default_Opaque_DS.MI_Default_Opaque_DS
+   t NormalTexture /Game/Casa/Personnage/Morocco/morocco/Textures/texture_normal.texture_normal
+   t BaseColorTexture /Game/Casa/Personnage/Morocco/morocco/Textures/texture_diffuse.texture_diffuse
+   t MetallicRoughnessTexture /Game/Casa/Personnage/Morocco/morocco/Textures/texture_metallic-texture_roughness.texture_metallic-texture_roughness
+Traceback (most recent call last):
+  File "C:/dev/game/tools/personnage/inspecter.py", line 23, in <module>
+    for p in mi.get_editor_property('static_parameters').get_editor_property('static_switch_parameters') if hasattr(mi.get_editor_property('static_parameters'),'static_switch_parameters') else []: L('   sw', p.parameter_info.name, p.value)
+                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Exception: MaterialInstanceConstant: Failed to find property 'static_parameters' for attribute 'static_parameters' on 'MaterialInstanceConstant'
+
+M_Default <Object '/InterchangeAssets/gltf/M_Default.M_Default' (0x00000217862F5400) Class 'Material'> shading <MaterialShadingModel.MSM_DEFAULT_LIT: 1> blend <BlendMode.BLEND_OPAQUE: 0>
+ scalars ["BaseColorTexture_Rotation", "BaseColorTexture_TexCoord", "MetallicRoughnessTexture_Rotation", "MetallicRoughnessTexture_TexCoord", "MetallicFactor", "RoughnessFactor", "NormalTexture_Rotation", "NormalTexture_TexCoord", "NormalScale", "OcclusionTexture_Rotation", "OcclusionTexture_TexCoord", "OcclusionStrength", "IOR", "SpecularTexture_Rotation", "SpecularTexture_TexCoord", "SpecularFactor", "EmissiveTexture_Rotation", "EmissiveTexture_TexCoord", "EmissiveStrength", "AlphaCutoff", "IridescenceIOR", "IridescenceFactor", "IridescenceThicknessMinimum", "IridescenceThicknessMaximum", "IridescenceTexture_Rotation", "IridescenceTexture_TexCoord", "IridescenceThicknessTexture_Rotation", "IridescenceThicknessTexture_TexCoord", "AnisotropyStrength", "AnisotropyRotation", "AnisotropyTexture_Rotation", "AnisotropyTexture_TexCoord"]
+ vectors ["BaseColorFactor", "MetallicRoughnessTexture_OffsetScale", "BaseColorTexture_OffsetScale", "NormalTexture_OffsetScale", "OcclusionTexture_OffsetScale", "SpecularTexture_OffsetScale", "EmissiveTexture_OffsetScale", "EmissiveFactor", "SpecularTexture_TilingMethod", "OcclusionTexture_TilingMethod", "NormalTexture_TilingMethod", "EmissiveTexture_TilingMethod", "MetallicRoughnessTexture_TilingMethod", "BaseColorTexture_TilingMethod", "IridescenceTexture_TilingMethod", "IridescenceThicknessTexture_TilingMethod", "IridescenceTexture_OffsetScale", "IridescenceThicknessTexture_OffsetScale", "AnisotropyTexture_OffsetScale", "AnisotropyTexture_TilingMethod"]
+ textures ["BaseColorTexture", "MetallicRoughnessTexture", "NormalTexture", "OcclusionTexture", "SpecularTexture", "EmissiveTexture", "IridescenceTexture", "IridescenceThicknessTexture", "AnisotropyTexture"]
+ switches ["DisableSwitchNaniteTransformUV", "bHasIridescence", "bHasBaseColorTexture", "bHasMetallicRoughnessTexture", "bHasEmissiveTexture", "bHasNormalTexture", "bHasOcclusionTexture", "bHasSpecularTexture", "bHasAnisotropyTextureAndOrRotation"]
+asset /Game/Casa/Personnage/Morocco/morocco/Materials/model.model MaterialInstanceConstant
+asset /Game/Casa/Personnage/Morocco/morocco/SkeletalMeshes/morocco.morocco SkeletalMesh
+asset /Game/Casa/Personnage/Morocco/morocco/SkeletalMeshes/morocco_PhysicsAsset.morocco_PhysicsAsset PhysicsAsset
+asset /Game/Casa/Personnage/Morocco/morocco/SkeletalMeshes/morocco_Skeleton.morocco_Skeleton Skeleton
+asset /Game/Casa/Personnage/Morocco/morocco/SkeletalMeshes/moroccoGIFReference.moroccoGIFReference AnimSequence
+asset /Game/Casa/Personnage/Morocco/morocco/SkeletalMeshes/moroccoIdle.moroccoIdle AnimSequence
+asset /Game/Casa/Personnage/Morocco/morocco/SkeletalMeshes/moroccoJump.moroccoJump AnimSequence
+asset /Game/Casa/Personnage/Morocco/morocco/SkeletalMeshes/moroccoRun.moroccoRun AnimSequence
+asset /Game/Casa/Personnage/Morocco/morocco/SkeletalMeshes/moroccoWalk.moroccoWalk AnimSequence
+asset /Game/Casa/Personnage/Morocco/morocco/Textures/texture_diffuse.texture_diffuse Texture2D
+   srgb True flipg False comp <TextureCompressionSettings.TC_DEFAULT: 0> 1024
+asset /Game/Casa/Personnage/Morocco/morocco/Textures/texture_metallic-texture_roughness.texture_metallic-texture_roughness Texture2D
+   srgb False flipg False comp <TextureCompressionSettings.TC_DEFAULT: 0> 1024
+asset /Game/Casa/Personnage/Morocco/morocco/Textures/texture_normal.texture_normal Texture2D
+   srgb False flipg True comp <TextureCompressionSettings.TC_NORMALMAP: 1> 1024
+asset /Game/Casa/Personnage/MoroccoTissu/morocco_tissu.morocco_tissu SkeletalMesh
+RTG ops 5
+  op 0 ?
+  op 1 ?
+  op 2 ?
+  op 3 ?
+  op 4 ?
+ methods ['acquire_editor_element_handle', 'add_default_ops', 'add_new_retarget_override_set', 'add_retarget_op', 'assign_ik_rig_to_all_ops', 'auto_align_all_bones', 'auto_align_bones', 'auto_map_chains', 'call_method', 'cast', 'create_retarget_pose', 'duplicate_retarget_override_set', 'duplicate_retarget_pose', 'get_all_chain_settings', 'get_all_target_ik_rigs', 'get_class', 'get_controller', 'get_current_retarget_pose', 'get_current_retarget_pose_name', 'get_default_object', 'get_editor_property', 'get_fname', 'get_full_name', 'get_global_settings', 'get_ik_rig', 'get_index_of_op_by_name', 'get_name', 'get_num_retarget_ops', 'get_op_controller', 'get_op_name', 'get_outer', 'get_outermost', 'get_package', 'get_parent_op_by_name', 'get_parent_override_set', 'get_path_name', 'get_preview_mesh', 'get_retarget_chain_settings', 'get_retarget_op_enabled', 'get_retarget_poses', 'get_root_offset_in_retarget_pose', 'get_root_settings', 'get_rotation_offset_for_retarget_pose_bone', 'get_source_chain', 'get_target_ik_rig_for_op', 'get_typed_outer', 'get_world', 'is_editor_property_overridden', 'is_package_external', 'modify', 'move_retarget_op_in_stack', 'remove_all_ops', 'remove_retarget_op', 'remove_retarget_override_set', 'remove_retarget_pose', 'rename', 'rename_retarget_override_set', 'rename_retarget_pose', 'reset_chain_settings_in_all_ops', 'reset_chain_settings_to_default', 'reset_editor_property', 'reset_retarget_pose', 'run_op_initial_setup', 'set_current_retarget_pose', 'set_editor_properties', 'set_editor_property', 'set_global_settings', 'set_ik_rig', 'set_op_name', 'set_parent_op_by_name', 'set_parent_override_set', 'set_preview_mesh', 'set_retarget_chain_settings', 'set_retarget_op_enabled', 'set_root_offset_in_retarget_pose', 'set_root_settings', 'set_rotation_offset_for_retarget_pose_bone', 'set_source_chain', 'snap_bone_to_ground', 'static_class']
+idle /Game/Casa/Personnage/Anims/MM_Idle_Morocco
+idle /Game/Characters/Mannequins/Anims/Unarmed/MM_Idle
+idle /Game/Crowd/Character/Anims/Loco/MTU_Set/MTU_N_Idle_E
+idle /Game/Crowd/Character/Anims/Loco/MTU_Set/MTU_N_Idle_D
+idle /Game/Crowd/Character/Anims/Loco/MTU_Set/MTU_N_Idle_C
+idle /Game/Crowd/Character/Anims/Loco/MTU_Set/MTU_N_Idle_B
+idle /Game/Crowd/Character/Anims/Loco/MTU_Set/MTU_N_Idle
+idle /Game/Crowd/Character/Anims/Loco/MTO_Set/MTO_N_Idle_E
+idle /Game/Crowd/Character/Anims/Loco/MTO_Set/MTO_N_Idle_D
+idle /Game/Crowd/Character/Anims/Loco/MTO_Set/MTO_N_Idle_C
+idle /Game/Crowd/Character/Anims/Loco/MTO_Set/MTO_N_Idle_B
+idle /Game/Crowd/Character/Anims/Loco/MTO_Set/MTO_N_Idle
+idle /Game/Crowd/Character/Anims/Loco/MTN_Set/MTN_N_Idle_E
+idle /Game/Crowd/Character/Anims/Loco/MTN_Set/MTN_N_Idle_D
+idle /Game/Crowd/Character/Anims/Loco/MTN_Set/MTN_N_Idle_C
+idle /Game/Crowd/Character/Anims/Loco/MTN_Set/MTN_N_Idle_B
+idle /Game/Crowd/Character/Anims/Loco/MTN_Set/MTN_N_Idle
+idle /Game/Crowd/Character/Anims/Loco/FTU_Set/FTU_N_Idle_VarD
+idle /Game/Crowd/Character/Anims/Loco/FTU_Set/FTU_N_Idle_VarC
+idle /Game/Crowd/Character/Anims/Loco/FTU_Set/FTU_N_Idle_VarB
+idle /Game/Crowd/Character/Anims/Loco/FTU_Set/FTU_N_Idle_VarA
+idle /Game/Crowd/Character/Anims/Loco/FTU_Set/FTU_N_Idle_Base
+idle /Game/Crowd/Character/Anims/Loco/FTU_Set/FTU_CupIdle_1
+idle /Game/Crowd/Character/Anims/Loco/FTU_Set/FTU_CellPhoneIdle_1
+idle /Game/Crowd/Character/Anims/Loco/FTO_Set/FTO_N_Idle_VarD
+idle /Game/Crowd/Character/Anims/Loco/FTO_Set/FTO_N_Idle_VarC
+idle /Game/Crowd/Character/Anims/Loco/FTO_Set/FTO_N_Idle_VarB
+idle /Game/Crowd/Character/Anims/Loco/FTO_Set/FTO_N_Idle_VarA
+idle /Game/Crowd/Character/Anims/Loco/FTO_Set/FTO_N_Idle_Base
+idle /Game/Crowd/Character/Anims/Loco/FTO_Set/FTO_CupIdle_1
+idle /Game/Crowd/Character/Anims/Loco/FTO_Set/FTO_CellPhoneIdle_1
+idle /Game/Crowd/Character/Anims/Loco/FTN_Set/FTN_N_Idle_VarD
+idle /Game/Crowd/Character/Anims/Loco/FTN_Set/FTN_N_Idle_VarC
+idle /Game/Crowd/Character/Anims/Loco/FTN_Set/FTN_N_Idle_VarB
+idle /Game/Crowd/Character/Anims/Loco/FTN_Set/FTN_N_Idle_VarA
+idle /Game/Crowd/Character/Anims/Loco/FTN_Set/FTN_N_Idle_Base
+idle /Game/Crowd/Character/Anims/Loco/FTN_Set/FTN_CupIdle_1
+idle /Game/Crowd/Character/Anims/Loco/FTN_Set/FTN_CellPhoneIdle_1
+idle /Game/Crowd/Character/Anims/Loco/MTN_N_Idle
+idle /Game/Characters/UEFN_Mannequin/Animations/Slide/M_Relaxed_Slide_KneesOut_Out_Idle_Stand
+idle /Game/Characters/UEFN_Mannequin/Animations/Slide/M_Relaxed_Slide_KneesOut_Out_Idle_Crouch
+idle /Game/Characters/UEFN_Mannequin/Animations/Slide/M_Relaxed_Slide_FootOut_Out_Idle_Stand
+idle /Game/Characters/UEFN_Mannequin/Animations/Slide/M_Relaxed_Slide_FootOut_Out_Idle_Crouch
+idle /Game/Characters/UEFN_Mannequin/Animations/Slide/M_Neutral_Slide_KneesOut_Out_Idle_Stand
+idle /Game/Characters/UEFN_Mannequin/Animations/Slide/M_Neutral_Slide_KneesOut_Out_Idle_Crouch
+idle /Game/Characters/UEFN_Mannequin/Animations/Slide/M_Neutral_Slide_FootOut_Out_Idle_Stand
+idle /Game/Characters/UEFN_Mannequin/Animations/Slide/M_Neutral_Slide_FootOut_Out_Idle_Crouch
+idle /Game/Characters/UEFN_Mannequin/Animations/LookAtPOI/LookAtPOI_test_relaxed_idle_loop_add
+idle /Game/Characters/UEFN_Mannequin/Animations/LookAtPOI/LookAtPOI_test_relaxed_idle_loop
+idle /Game/Characters/UEFN_Mannequin/Animations/LookAtPOI/LookAtPOI_test_patrol_idle_loop_V2
+idle /Game/Characters/UEFN_Mannequin/Animations/Interactions/Bench/M_interaction_bench_idle_loop
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Relaxed_Stand_Idle_Loop
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Relaxed_Stand_Idle_Break_v12
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Relaxed_Stand_Idle_Break_v11
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Relaxed_Stand_Idle_Break_v10
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Relaxed_Stand_Idle_Break_v09
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Relaxed_Stand_Idle_Break_v08
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Relaxed_Stand_Idle_Break_v07
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Relaxed_Stand_Idle_Break_v06
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Relaxed_Stand_Idle_Break_v05
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Relaxed_Stand_Idle_Break_v04
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Relaxed_Stand_Idle_Break_v03
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Relaxed_Stand_Idle_Break_v02
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Relaxed_Stand_Idle_Break_v01
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Stand_Idle_Loop
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Stand_Idle_Break_v06
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Stand_Idle_Break_v05
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Stand_Idle_Break_v04
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Stand_Idle_Break_v03
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Stand_Idle_Break_v02
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Stand_Idle_Break_v01
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Idle_turn_right
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Idle_turn_left
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Crouch_Idle_Loop
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Crouch_Idle_Break_v05
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Crouch_Idle_Break_v04
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Crouch_Idle_Break_v03
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Crouch_Idle_Break_v02
+idle /Game/Characters/UEFN_Mannequin/Animations/Idle/M_Neutral_Crouch_Idle_Break_v01
+idle /Game/Characters/UEFN_Mannequin/Animations/Crouch/M_Neutral_Crouch_Idle_Turn_180_R
+idle /Game/Characters/UEFN_Mannequin/Animations/Crouch/M_Neutral_Crouch_Idle_Turn_180_L
+idle /Game/Characters/UEFN_Mannequin/Animations/Crouch/M_Neutral_Crouch_Idle_Turn_135_R
+idle /Game/Characters/UEFN_Mannequin/Animations/Crouch/M_Neutral_Crouch_Idle_Turn_135_L
+idle /Game/Characters/UEFN_Mannequin/Animations/Crouch/M_Neutral_Crouch_Idle_Turn_090_R
+idle /Game/Characters/UEFN_Mannequin/Animations/Crouch/M_Neutral_Crouch_Idle_Turn_090_L
+idle /Game/Characters/UEFN_Mannequin/Animations/Crouch/M_Neutral_Crouch_Idle_Turn_045_R
+idle /Game/Characters/UEFN_Mannequin/Animations/Crouch/M_Neutral_Crouch_Idle_Turn_045_L
+idle /Game/Characters/UEFN_Mannequin/Animations/Avoidance/M_Neutral_avoid_idle_move_1_0m_RR_Rfoot
+idle /Game/Characters/UEFN_Mannequin/Animations/Avoidance/M_Neutral_avoid_idle_move_1_0m_LL_Lfoot
+idle /Game/Characters/UEFN_Mannequin/Animations/Avoidance/M_Neutral_avoid_idle_move_1_0m_F_Rfoot
+idle /Game/Characters/UEFN_Mannequin/Animations/Avoidance/M_Neutral_avoid_idle_move_1_0m_B_Lfoot
+idle /Game/Characters/UEFN_Mannequin/Animations/Avoidance/M_Neutral_avoid_idle_move_0_6m_RR_Rfoot
+idle /Game/Characters/UEFN_Mannequin/Animations/Avoidance/M_Neutral_avoid_idle_move_0_6m_LL_Lfoot
+idle /Game/Characters/UEFN_Mannequin/Animations/Avoidance/M_Neutral_avoid_idle_move_0_6m_F_Rfoot
+idle /Game/Characters/UEFN_Mannequin/Animations/Avoidance/M_Neutral_avoid_idle_move_0_6m_FR_Rfoot
+idle /Game/Characters/UEFN_Mannequin/Animations/Avoidance/M_Neutral_avoid_idle_move_0_6m_FL_Lfoot
+idle /Game/Characters/UEFN_Mannequin/Animations/Avoidance/M_Neutral_avoid_idle_move_0_6m_B_Lfoot
+idle /Game/Characters/UEFN_Mannequin/Animations/Avoidance/M_Neutral_avoid_idle_move_0_6m_BR_Rfoot
+idle /Game/Characters/UEFN_Mannequin/Animations/Avoidance/M_Neutral_avoid_idle_move_0_6m_BL_Lfoot
+idle /Game/Characters/Mannequins/Anims/Rifle/AIM/MM_Rifle_Idle_ADS_AO_CU
+idle /Game/Characters/Mannequins/Anims/Rifle/AIM/MM_Rifle_Idle_ADS_AO_CD
+idle /Game/Characters/Mannequins/Anims/Rifle/AIM/MM_Rifle_Idle_ADS_AO_CC
+idle /Game/Characters/Mannequins/Anims/Rifle/MF_Rifle_Idle_ADS
+idle /Game/Characters/Mannequins/Anims/Pistol/Aim/MF_Pistol_Idle_ADS_AO_CU
+idle /Game/Characters/Mannequins/Anims/Pistol/Aim/MF_Pistol_Idle_ADS_AO_CD
+idle /Game/Characters/Mannequins/Anims/Pistol/Aim/MF_Pistol_Idle_ADS1
+idle /Game/Characters/Mannequins/Anims/Pistol/MF_Pistol_Idle_ADS
+idle /Game/Character/Player/Female/Anims/Locomotion/AimOffsets/FP_Idle_AO_RU
+idle /Game/Character/Player/Female/Anims/Locomotion/AimOffsets/FP_Idle_AO_RD
+idle /Game/Character/Player/Female/Anims/Locomotion/AimOffsets/FP_Idle_AO_RC
+idle /Game/Character/Player/Female/Anims/Locomotion/AimOffsets/FP_Idle_AO_RBU
+idle /Game/Character/Player/Female/Anims/Locomotion/AimOffsets/FP_Idle_AO_RBD
+idle /Game/Character/Player/Female/Anims/Locomotion/AimOffsets/FP_Idle_AO_RBC
+idle /Game/Character/Player/Female/Anims/Locomotion/AimOffsets/FP_Idle_AO_LU
+idle /Game/Character/Player/Female/Anims/Locomotion/AimOffsets/FP_Idle_AO_LD
+idle /Game/Character/Player/Female/Anims/Locomotion/AimOffsets/FP_Idle_AO_LC
+idle /Game/Character/Player/Female/Anims/Locomotion/AimOffsets/FP_Idle_AO_LBU
+idle /Game/Character/Player/Female/Anims/Locomotion/AimOffsets/FP_Idle_AO_LBD
+idle /Game/Character/Player/Female/Anims/Locomotion/AimOffsets/FP_Idle_AO_LBC
+idle /Game/Character/Player/Female/Anims/Locomotion/AimOffsets/FP_Idle_AO_CU
+idle /Game/Character/Player/Female/Anims/Locomotion/AimOffsets/FP_Idle_AO_CD
+idle /Game/Character/Player/Female/Anims/Locomotion/AimOffsets/FP_Idle_AO_CC
+idle /Game/Character/Player/Female/Anims/Locomotion/FP_Idle_CrowdReact_Right
+idle /Game/Character/Player/Female/Anims/Locomotion/FP_Idle_CrowdReact_Left
+idle /Game/Character/Player/Female/Anims/Locomotion/FP_IdleBase
+idle /Game/Casa/Personnage/Morocco/morocco/SkeletalMeshes/moroccoIdle
+idle /Game/Casa/Personnage/Joueur2/moroccoIdle_Joueur2
+idles total 127

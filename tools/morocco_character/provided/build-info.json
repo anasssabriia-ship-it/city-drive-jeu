@@ -1,0 +1,34 @@
+{
+  "source": "/home/videtics/Téléchargements/a13a6e42-8d72-4490-927b-143363169ca7 (1)/base_basic_pbr.glb",
+  "source_faces": 500000,
+  "vertices": 12016,
+  "triangles": 23999,
+  "bones": 21,
+  "unweighted_vertices": 0,
+  "textures": {
+    "texture_diffuse": [
+      1024,
+      1024
+    ],
+    "texture_metallic-texture_roughness": [
+      1024,
+      1024
+    ],
+    "texture_normal": [
+      1024,
+      1024
+    ]
+  },
+  "bytes": 3017948,
+  "animations": [
+    "Idle",
+    "Walk",
+    "Run",
+    "Jump",
+    "GIFReference"
+  ],
+  "motion_source": "gif-motion.json",
+  "separated_contact_edges": 21,
+  "removed_degenerate_contact_faces": 0,
+  "removed_export_contact_triangles": 1
+}

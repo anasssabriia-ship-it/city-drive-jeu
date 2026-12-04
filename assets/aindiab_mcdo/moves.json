@@ -1,0 +1,6 @@
+{
+ "_doc": "tools/mcdo_aindiab_v3 (2026-11-09, l'utilisateur, rectangle bleu) : le commissariat placé dans Godot déplacé près du McDo d'Aïn Diab (src/main.js, comme assets/corniche_elargie/moves.json : url, position actuelle x z, déplacement x z)",
+ "moves": [
+  {"url": "assets/godot/commissariat_3d_v2.glb", "at": [-4081.008, 939.758], "by": [-7.84, 5.47]}
+ ]
+}

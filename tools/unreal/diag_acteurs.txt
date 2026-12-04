@@ -1,0 +1,17 @@
+SM_corniche_escaliers_escalier_7 | StaticMeshActor | mesh /Game/Casa/Reperes/SM_corniche_escaliers_escalier_7.SM_corniche_escaliers_escalier_7 | visible True | z 0
+SM_tile__5__2 | StaticMeshActor | mesh /Game/Casa/Tuiles/SM_tile__5__2.SM_tile__5__2 | visible True | z 0
+SM_corniche_escaliers_escalier_0 | StaticMeshActor | mesh /Game/Casa/Reperes/SM_corniche_escaliers_escalier_0.SM_corniche_escaliers_escalier_0 | visible True | z 0
+SM_mur_vegetalise_haies | StaticMeshActor | mesh /Game/Casa/Reperes/SM_mur_vegetalise_haies.SM_mur_vegetalise_haies | visible True | z 0
+SM_tile__5__2 | StaticMeshActor | mesh /Game/Casa/Tuiles/SM_tile__5__2.SM_tile__5__2 | visible True | z 0
+SM_cafe_vagues_mur_blanc | StaticMeshActor | mesh /Game/Casa/Reperes/SM_cafe_vagues_mur_blanc.SM_cafe_vagues_mur_blanc | visible True | z 0
+SM_corniche_escaliers_escalier_6 | StaticMeshActor | mesh /Game/Casa/Reperes/SM_corniche_escaliers_escalier_6.SM_corniche_escaliers_escalier_6 | visible True | z 0
+SM_mur_foret_mur_blanc | StaticMeshActor | mesh /Game/Casa/Reperes/SM_mur_foret_mur_blanc.SM_mur_foret_mur_blanc | visible True | z 0
+SM_corniche_escaliers_escalier_4 | StaticMeshActor | mesh /Game/Casa/Reperes/SM_corniche_escaliers_escalier_4.SM_corniche_escaliers_escalier_4 | visible True | z 0
+SM_corniche_escaliers_escalier_2 | StaticMeshActor | mesh /Game/Casa/Reperes/SM_corniche_escaliers_escalier_2.SM_corniche_escaliers_escalier_2 | visible True | z 0
+SM_corniche_escaliers_escalier_3 | StaticMeshActor | mesh /Game/Casa/Reperes/SM_corniche_escaliers_escalier_3.SM_corniche_escaliers_escalier_3 | visible True | z 0
+SM_cafe_vagues_mur_blanc | StaticMeshActor | mesh /Game/Casa/Reperes/SM_cafe_vagues_mur_blanc.SM_cafe_vagues_mur_blanc | visible True | z 0
+SM_corniche_escaliers_escalier_1 | StaticMeshActor | mesh /Game/Casa/Reperes/SM_corniche_escaliers_escalier_1.SM_corniche_escaliers_escalier_1 | visible True | z 0
+SM_tile__5__2 | StaticMeshActor | mesh /Game/Casa/Tuiles/SM_tile__5__2.SM_tile__5__2 | visible True | z 0
+SM_corniche_escaliers_escalier_5 | StaticMeshActor | mesh /Game/Casa/Reperes/SM_corniche_escaliers_escalier_5.SM_corniche_escaliers_escalier_5 | visible True | z 0
+SM_tile__5__2 | StaticMeshActor | mesh /Game/Casa/Tuiles/SM_tile__5__2.SM_tile__5__2 | visible True | z 0
+SM_mur_vegetalise_mur | StaticMeshActor | mesh /Game/Casa/Reperes/SM_mur_vegetalise_mur.SM_mur_vegetalise_mur | visible True | z 0

@@ -1,0 +1,14 @@
+{
+ "_doc": "tools/decoupe_ensembles.py : assets/centre_buildings.glb en cases de 700 m",
+ "parts": [
+  "assets/centre_buildings_parts/centre_buildings_0.glb",
+  "assets/centre_buildings_parts/centre_buildings_1.glb",
+  "assets/centre_buildings_parts/centre_buildings_2.glb",
+  "assets/centre_buildings_parts/centre_buildings_3.glb",
+  "assets/centre_buildings_parts/centre_buildings_4.glb",
+  "assets/centre_buildings_parts/centre_buildings_5.glb",
+  "assets/centre_buildings_parts/centre_buildings_6.glb",
+  "assets/centre_buildings_parts/centre_buildings_7.glb",
+  "assets/centre_buildings_parts/centre_buildings_8.glb"
+ ]
+}

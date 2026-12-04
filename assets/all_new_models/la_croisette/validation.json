@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "baie_facade_percee": true,
+    "trumeau_solide": true,
+    "textures_embarquees": true,
+    "moins_de_10_mo": true,
+    "sans_extension_obligatoire": true,
+    "enseigne_en_geometrie": true,
+    "ancre_en_geometrie": true,
+    "garde_corps_en_geometrie": true
+  },
+  "bytes": 1972912,
+  "sha256": "255dbe4fe9d13fed6eda9cd903c533cdd362d1002e255311713e24b2a916982a",
+  "images": 9
+}

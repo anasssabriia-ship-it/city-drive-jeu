@@ -1,0 +1,3 @@
+texture /Game/Casa/Textures/MetaRoad/T_MR_Trottoir_C
+texture /Game/Casa/Textures/MetaRoad/T_MR_Trottoir_N
+FINI

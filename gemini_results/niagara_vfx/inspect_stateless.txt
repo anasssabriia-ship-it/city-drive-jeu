@@ -1,0 +1,43 @@
+=== /Niagara/DefaultAssets/Templates/Systems/DirectionalBurstLightweight.DirectionalBurstLightweight ===
+  sys.emitter_handles ERR: NiagaraSystem: Failed to find property 'emitter_handles' for attribute 'emitter_handles' on 'NiagaraSystem'
+  sys.fixed_bounds = <Struct 'Box' (0x0000020C14FDAB90) {min: {x: -100.000000, y: -100.000000, z: -100.000000}, max: {x: 100.000000, y: 100.000000, z: 100.000000}, is_valid: True}>
+  sys.b_fixed_bounds ERR: NiagaraSystem: Failed to find property 'b_fixed_bounds' for attribute 'b_fixed_bounds' on 'NiagaraSystem'
+  cls: MovieSceneNiagaraEmitterSection
+  cls: MovieSceneNiagaraEmitterSectionBase
+  cls: MovieSceneNiagaraEmitterTrack
+  cls: MovieSceneNiagaraSystemSpawnSection
+  cls: MovieSceneNiagaraSystemTrack
+  cls: NiagaraEmitter
+  cls: NiagaraEmitterBase
+  cls: NiagaraEmitterCalculateBoundMode
+  cls: NiagaraEmitterDefaultSummaryState
+  cls: NiagaraEmitterFactoryNew
+  cls: NiagaraEmitterImportance
+  cls: NiagaraEmitterProperties
+  cls: NiagaraEmitterScalabilityOverride
+  cls: NiagaraEmitterScalabilityOverrides
+  cls: NiagaraEmitterScalabilitySettings
+  cls: NiagaraEmitterScalabilitySettingsArray
+  cls: NiagaraEmitterScriptProperties
+  cls: NiagaraStatelessEmitterTemplateFactoryNew
+  cls: NiagaraSystem
+  cls: NiagaraSystemCollection
+  cls: NiagaraSystemCollectionData
+  cls: NiagaraSystemFactoryNew
+  cls: NiagaraSystemPSOPrecacheSettings
+  cls: NiagaraSystemPSOPrecachingDelayMode
+  cls: NiagaraSystemPSOPrecachingPriorityBoost
+  cls: NiagaraSystemReadinessSettings
+  cls: NiagaraSystemScalabilityOverride
+  cls: NiagaraSystemScalabilityOverrides
+  cls: NiagaraSystemScalabilitySettings
+  cls: NiagaraSystemScalabilitySettingsArray
+  cls: NiagaraSystemSpawnSectionEndBehavior
+  cls: NiagaraSystemSpawnSectionEvaluateBehavior
+  cls: NiagaraSystemSpawnSectionStartBehavior
+  cls: NiagaraSystemVisibilityCullingSettings
+  cls: OnNiagaraSystemFinished
+  cls: UpgradeNiagaraEmitterContext
+  cls: VersionedNiagaraEmitterData
+DUP: <Object '/Game/Casa/Effets/_TestProbe._TestProbe' (0x0000020BFE7C0000) Class 'NiagaraSystem'>
+export_text err: type object 'EditorAssetLibrary' has no attribute 'export_text'

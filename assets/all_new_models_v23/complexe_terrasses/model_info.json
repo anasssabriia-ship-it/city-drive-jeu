@@ -1,0 +1,81 @@
+{
+  "model": "complexe_terrasses",
+  "dimensions_metres": [
+    39.2,
+    29.2,
+    17.2
+  ],
+  "views": {
+    "direction": [
+      1,
+      -1.6,
+      0.65
+    ]
+  },
+  "description": "Terraced contemporary commercial building, reconstructed from multi-view collage. Four stepped levels, actual recessed windows, glass balconies, inclined timber sunshades, low glass pavilion with timber wrap, circular source sign, roof furniture, pergola, HVAC, antennas and geometric planting. Dimensions, hidden details and planting inferred.",
+  "vertices": 71668,
+  "triangles": 70052,
+  "geometry_groups": [
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Dalles",
+    "Toitures",
+    "Bandeaux",
+    "Joints_parement",
+    "Balcons",
+    "Garde_corps_verre",
+    "Garde_corps",
+    "Brise_soleil_pavillon",
+    "Ossature_bois",
+    "Brise_soleil_incline",
+    "Pergola",
+    "Enseigne",
+    "Logo",
+    "Socle",
+    "Parvis",
+    "Escaliers",
+    "Jardinieres",
+    "Vegetation",
+    "Arbres",
+    "Mobilier",
+    "Joints_dalles",
+    "Climatisation",
+    "Antennes",
+    "Reseaux",
+    "Portes_service"
+  ],
+  "ray_checks": [
+    {
+      "name": "baie_facade_percee",
+      "origin": [
+        3,
+        1,
+        2
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": false
+    },
+    {
+      "name": "pilier_solide",
+      "origin": [
+        0.15,
+        1,
+        2
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

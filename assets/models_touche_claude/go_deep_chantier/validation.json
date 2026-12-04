@@ -1,0 +1,49 @@
+{
+  "checks": {
+    "travee_ouverte_droite": {
+      "passed": true,
+      "hit": null,
+      "expected": "clear_structure"
+    },
+    "mur_arriere_beton": {
+      "passed": true,
+      "hit": [
+        -15.0,
+        17.040000915527344,
+        7.0
+      ],
+      "expected": "hit_structure"
+    },
+    "textures_embarquees": {
+      "passed": true
+    },
+    "textures_2048_max": {
+      "passed": true
+    },
+    "sans_extension_obligatoire": {
+      "passed": true
+    },
+    "bounds_conserves": {
+      "passed": true
+    },
+    "geometrie_finie": {
+      "passed": true
+    }
+  },
+  "passed": true,
+  "sha256": "62fbf3afea623f4a39369bfc7010b502f073e0b0341e18c73456f276b255d84d",
+  "bytes": 1822516,
+  "embedded_images": 3,
+  "bounds_after_reimport": [
+    [
+      -27.350000381469727,
+      -0.8280003070831299,
+      0.0
+    ],
+    [
+      30.0,
+      17.299999237060547,
+      13.0
+    ]
+  ]
+}

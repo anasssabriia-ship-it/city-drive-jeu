@@ -1,0 +1,6 @@
+{
+  "src": "assets/cars/lamborghini_gallardo.glb",
+  "out": "assets/cars/lamborghini_gallardo_lite.glb",
+  "name": "lamborghini_gallardo",
+  "lods": true
+}

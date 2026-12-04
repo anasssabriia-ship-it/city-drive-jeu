@@ -1,0 +1,1 @@
+assets/zerktouni_buildings_parts/zerktouni_buildings_1.glb,assets/cafes_parts/cafes_1.glb

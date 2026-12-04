@@ -1,0 +1,161 @@
+{
+  "key": "mediatheque_hassan_ii",
+  "image_size": [
+    1774,
+    887
+  ],
+  "direction": [
+    -1.4,
+    -1.7,
+    0.7
+  ],
+  "patches": [
+    {
+      "name": "porte_tour_0",
+      "group": "Vitrages_arques",
+      "axis": 0,
+      "fixed": 0.31,
+      "bounds": [
+        2.5650000000000004,
+        5.835,
+        0.35,
+        8.5
+      ],
+      "quad": [
+        [
+          109,
+          260
+        ],
+        [
+          143,
+          260
+        ],
+        [
+          143,
+          333
+        ],
+        [
+          109,
+          333
+        ]
+      ],
+      "texture": "textures/porte_tour_0.jpg",
+      "texture_size": [
+        68,
+        146
+      ]
+    },
+    {
+      "name": "porte_tour_1",
+      "group": "Vitrages_arques",
+      "axis": 0,
+      "fixed": 0.31,
+      "bounds": [
+        7.99,
+        12.01,
+        0.35,
+        9.7
+      ],
+      "quad": [
+        [
+          164,
+          253
+        ],
+        [
+          203,
+          253
+        ],
+        [
+          203,
+          333
+        ],
+        [
+          164,
+          333
+        ]
+      ],
+      "texture": "textures/porte_tour_1.jpg",
+      "texture_size": [
+        78,
+        160
+      ]
+    },
+    {
+      "name": "porte_tour_2",
+      "group": "Vitrages_arques",
+      "axis": 0,
+      "fixed": 0.31,
+      "bounds": [
+        14.165000000000001,
+        17.435000000000002,
+        0.35,
+        8.5
+      ],
+      "quad": [
+        [
+          219,
+          260
+        ],
+        [
+          253,
+          260
+        ],
+        [
+          253,
+          333
+        ],
+        [
+          219,
+          333
+        ]
+      ],
+      "texture": "textures/porte_tour_2.jpg",
+      "texture_size": [
+        68,
+        146
+      ]
+    },
+    {
+      "name": "baie_tour_haute",
+      "group": "Vitrages_arques",
+      "axis": 0,
+      "fixed": 0.31,
+      "bounds": [
+        7.62,
+        12.38,
+        15.3,
+        24.4
+      ],
+      "quad": [
+        [
+          167,
+          71
+        ],
+        [
+          204,
+          71
+        ],
+        [
+          204,
+          148
+        ],
+        [
+          167,
+          148
+        ]
+      ],
+      "texture": "textures/baie_tour_haute.jpg",
+      "texture_size": [
+        74,
+        154
+      ]
+    }
+  ],
+  "note": "Portes cintrées et grande baie de la tour différenciées par quatre extractions locales, sans recouvrir les sculptures ni combler les arcs.",
+  "geometry_fixes": [],
+  "source": "assets/all_new_models/mediatheque_hassan_ii/mediatheque_hassan_ii_3d_v2.glb",
+  "source_sha256": "8de7b381251e5810da40509d8a3e3a1331d448184e95ff85cca762a9324f2d2d",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/mediatheque_hassan_ii/reference.png",
+  "reference_sha256": "00fa9442a54459e46e3f399d6575f594a941db318dd2d88d80c5796209e2a02c",
+  "glb": "mediatheque_hassan_ii_3d_v2.glb"
+}

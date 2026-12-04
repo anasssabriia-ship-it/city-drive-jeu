@@ -1,0 +1,34 @@
+{
+  "id": 5,
+  "palette": "Bleu_brume",
+  "architecture": "Corniche_classique",
+  "source_catalogue_model": 5,
+  "maison": {
+    "file": "maison_05.glb",
+    "dimensions_blender_m": [
+      11.465679119110106,
+      25.76879962921143,
+      7.539999783039093
+    ],
+    "source_translation_blender": [
+      20.330999521255492,
+      21.027599773406983,
+      0.44999998807907104
+    ],
+    "triangles": 3330
+  },
+  "portail": {
+    "file": "portail_05.glb",
+    "dimensions_blender_m": [
+      4.019998550415039,
+      0.21000003814697266,
+      2.040000021457672
+    ],
+    "source_translation_blender": [
+      19.199999809265137,
+      2.115000009536743,
+      0.18000000715255737
+    ],
+    "triangles": 344
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "bytes": 2791156,
+  "beforeBytes": 2688360,
+  "triangles": 23999,
+  "bones": 21,
+  "handVerticesModified": 1551,
+  "geometryChanges": "hands only; silhouette, face and clothing retained",
+  "unchanged": [
+    "texture bytes",
+    "palette and materials",
+    "UV",
+    "triangle indices"
+  ],
+  "rebuilt": [
+    "pelvis/knee/ankle rest positions and inverse binds",
+    "sneaker weights",
+    "Idle/Walk/Run/Jump"
+  ],
+  "referenceDuration": 1.68,
+  "beforeSha256": "318b28451c1a4d494da86132eeb7ee1b32f1ea3e1864dc2c35b9301212bfdd70",
+  "afterSha256": "78aa97ecd7423c976ef48f9495624701033a75d0183b2faf1a4964b3c791aa9a",
+  "electronLaunched": false,
+  "previewScope": "Blender renders of actual Player + Three.js foot-plant snapshots"
+}

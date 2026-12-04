@@ -1,0 +1,15 @@
+{
+ "_doc": "OpenStreetMap (tools/geo.py to_game) -> city model: [x, z] -> A[:, :2] @ [x, z] + A[:, 2] (tools/build_tram.py)",
+ "affine": [
+  [
+   0.99907845,
+   -0.01334331,
+   32.80139021
+  ],
+  [
+   0.0133615,
+   1.00379325,
+   -22.71282069
+  ]
+ ]
+}

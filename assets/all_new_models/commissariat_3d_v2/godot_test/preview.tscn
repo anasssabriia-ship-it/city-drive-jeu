@@ -1,0 +1,56 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://commissariat_3d_v2.glb" id="1_model"]
+[ext_resource type="Script" path="res://orbit.gd" id="2_orbit"]
+
+[sub_resource type="Environment" id="Environment_preview"]
+background_mode = 1
+background_color = Color(0.32, 0.35, 0.39, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.8, 0.84, 0.9, 1)
+ambient_light_energy = 0.65
+tonemap_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="Material_gray"]
+albedo_color = Color(0.63, 0.63, 0.6, 1)
+roughness = 0.85
+cull_mode = 2
+
+[node name="InspectionCommissariatV2" type="Node3D"]
+script = ExtResource("2_orbit")
+clay_material = SubResource("Material_gray")
+
+[node name="Commissariat" parent="." instance=ExtResource("1_model")]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+current = true
+fov = 40.0
+near = 0.05
+far = 300.0
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.85, -0.55, 0)
+light_energy = 1.25
+shadow_enabled = true
+directional_shadow_max_distance = 80.0
+
+[node name="Fill" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.4, 2.4, 0)
+light_energy = 0.35
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_preview")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Instructions" type="Label" parent="CanvasLayer"]
+offset_left = 20.0
+offset_top = 18.0
+offset_right = 1250.0
+offset_bottom = 85.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+theme_override_font_sizes/font_size = 18
+text = "COMMISSARIAT — VERSION 3D V2\nGlisser : tourner · Molette : zoom · 1 : façade · 2 : hauteur · 3 : arrière · 4 : détails · M : géométrie sans textures"
+

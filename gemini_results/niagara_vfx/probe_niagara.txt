@@ -1,0 +1,53 @@
+Niagara attrs (363): AnimNotifyState_TimedNiagaraEffect, AnimNotifyState_TimedNiagaraEffectAdvanced, AnimNotify_PlayNiagaraEffect, AsyncNiagaraCaptureSimCache, AsyncNiagaraCaptureSimCache_OnCaptureComplete, FNiagaraCompileEventSeverity, GroomNiagaraSolvers, MovieSceneNiagaraBoolParameterTrack, MovieSceneNiagaraCacheParams, MovieSceneNiagaraCacheSection, MovieSceneNiagaraCacheTrack, MovieSceneNiagaraColorParameterTrack, MovieSceneNiagaraEmitterSection, MovieSceneNiagaraEmitterSectionBase, MovieSceneNiagaraEmitterTrack, MovieSceneNiagaraFloatParameterTrack, MovieSceneNiagaraIntegerParameterTrack, MovieSceneNiagaraParameterTrack, MovieSceneNiagaraSystemSpawnSection, MovieSceneNiagaraSystemTrack, MovieSceneNiagaraTrack, MovieSceneNiagaraTrackRecorder, MovieSceneNiagaraVectorParameterTrack, NiagaraActor, NiagaraAgeUpdateMode, NiagaraAnimNotifyProgressType, NiagaraAssetTagDefinitionReference, NiagaraBakerFunctionLibrary, NiagaraBakerStaticMeshFactoryNew, NiagaraBaselineController, NiagaraBaselineController_Basic, NiagaraBoolDisplayMode, NiagaraBoolParameterMetaData, NiagaraCVarConditionResponse, NiagaraClipboardEditorScriptingUtilities, NiagaraClipboardFunctionInput, NiagaraClipboardFunction_OnPastedFunctionCallNode, NiagaraCompilationMode, NiagaraCompileErrorSeverity, NiagaraComponent, NiagaraCullProxyComponent, NiagaraCullProxyMode, NiagaraCullReaction, NiagaraCulledComponentInfo, NiagaraDIRigidMeshCollisionFunctionLibrary, NiagaraDataChannel, NiagaraDataChannelAsset, NiagaraDataChannelAssetFactoryNew, NiagaraDataChannelHandler, NiagaraDataChannelHandler_GameplayBurst, NiagaraDataChannelHandler_Global, NiagaraDataChannelHandler_Islands, NiagaraDataChannelHandler_MapBase, NiagaraDataChannelLibrary, NiagaraDataChannelReader, NiagaraDataChannelReference, NiagaraDataChannelSearchParameters, NiagaraDataChannelUpdateContext, NiagaraDataChannelVariable, NiagaraDataChannelWriter
+
+--- NiagaraSystem (31) ---
+acquire_editor_element_handle, asset_tags, call_method, cast, cast_shadow, custom_depth_stencil_value, custom_depth_stencil_write_mask, get_class, get_default_object, get_editor_property, get_fname, get_full_name, get_name, get_outer, get_outermost, get_package, get_path_name, get_typed_outer, get_world, is_editor_property_overridden, is_package_external, modify, receives_decals, rename, render_custom_depth, reset_editor_property, set_editor_properties, set_editor_property, static_class, translucency_sort_distance_offset, translucency_sort_priority
+
+--- NiagaraComponent (498) ---
+absolute_location, absolute_rotation, absolute_scale, acquire_editor_element_handle, activate, add_angular_impulse_in_degrees, add_angular_impulse_in_radians, add_asset_user_data_of_class, add_force, add_force_at_location, add_force_at_location_local, add_force_at_position, add_impulse, add_impulse_at_location, add_impulse_at_position, add_local_offset, add_local_rotation, add_local_transform, add_radial_force, add_radial_impulse, add_relative_location, add_relative_rotation, add_tick_prerequisite_actor, add_tick_prerequisite_component, add_torque_in_degrees, add_torque_in_radians, add_velocity_change_impulse_at_location, add_world_offset, add_world_rotation, add_world_transform, add_world_transform_keep_scale, advance_simulation, advance_simulation_by_time, affect_distance_field_lighting, affect_dynamic_indirect_lighting, affect_indirect_lighting_while_hidden, allow_cull_distance_volume, allow_scalability, always_create_physics_state, apply_impulse_on_damage, attach_to, attach_to_component, auto_activate, auto_attach_location_rule, auto_attach_parent, auto_attach_rotation_rule, auto_attach_scale_rule, auto_attach_socket_name, auto_attach_weld_simulated_bodies, auto_manage_attachment, b_absolute_translation, body_instance, box_overlap_component, cached_max_draw_distance, call_method, can_be_character_base, can_character_step_up, can_character_step_up_on, cast, cast_cinematic_shadow, cast_contact_shadow, cast_dynamic_shadow, cast_far_shadow, cast_hidden_shadow, cast_inset_shadow, cast_shadow, cast_shadow_as_two_sided, cast_static_shadow, cast_volumetric_translucent_shadow, clear_emitter_fixed_bounds, clear_move_ignore_actors, clear_move_ignore_components, clear_parameter_collection_overrides, clear_sim_cache, clear_system_fixed_bounds, component_has_tag, component_tags, copy_array_of_move_ignore_actors, copy_array_of_move_ignore_components, create_and_set_material_instance_dynamic
+
+--- NiagaraSpriteRendererProperties (25) ---
+acquire_editor_element_handle, call_method, cast, cutout_ignore_sub_uv, get_class, get_default_object, get_editor_property, get_fname, get_full_name, get_name, get_outer, get_outermost, get_package, get_path_name, get_typed_outer, get_world, is_editor_property_overridden, is_package_external, modify, rename, reset_editor_property, set_editor_properties, set_editor_property, static_class, use_material_cutout_texture
+
+--- NiagaraFunctionLibrary (45) ---
+acquire_editor_element_handle, acquire_niagara_gpu_ray_traced_collision_group, call_method, cast, create_niagara_parameter_collection_instance, get_all_emitters, get_all_user_parameters, get_class, get_default_object, get_editor_property, get_fname, get_full_name, get_name, get_niagara_parameter_collection, get_outer, get_outermost, get_package, get_path_name, get_typed_outer, get_world, is_editor_property_overridden, is_package_external, modify, override_system_user_variable_skeletal_mesh_component, override_system_user_variable_static_mesh, override_system_user_variable_static_mesh_component, release_niagara_gpu_ray_traced_collision_group, rename, reset_editor_property, set_actor_niagara_gpu_ray_traced_collision_group, set_component_niagara_gpu_ray_traced_collision_group, set_editor_properties, set_editor_property, set_scene_capture2d_data_interface_managed_mode, set_skeletal_mesh_data_interface_filtered_bones, set_skeletal_mesh_data_interface_filtered_sockets, set_skeletal_mesh_data_interface_sampling_regions, set_texture2d_array_object, set_texture_object, set_volume_texture_object, spawn_system_at_location, spawn_system_at_location_with_params, spawn_system_attached, spawn_system_attached_with_params, static_class
+
+--- NiagaraScript (42) ---
+acquire_editor_element_handle, call_method, cast, category, collapsed_view_format, conversion_utility, deprecated, deprecation_message, deprecation_recommendation, description, experimental, experimental_message, expose_to_library, get_class, get_default_object, get_editor_property, get_fname, get_full_name, get_name, get_outer, get_outermost, get_package, get_path_name, get_typed_outer, get_world, is_editor_property_overridden, is_package_external, keywords, library_visibility, modify, module_usage_bitmask, note_message, numeric_output_type_selection_mode, provided_dependencies, rename, required_dependencies, reset_editor_property, script_meta_data, set_editor_properties, set_editor_property, source, static_class
+
+--- NiagaraEmitter (54) ---
+acquire_editor_element_handle, allocation_mode, asset_tags, attributes_to_preserve, call_method, cast, determinism, editor_data, editor_parameters, emitter_spawn_script_props, emitter_update_script_props, event_handler_script_props, get_class, get_default_object, get_editor_property, get_fname, get_full_name, get_name, get_outer, get_outermost, get_package, get_path_name, get_typed_outer, get_world, gpu_compute_script, graph_source, interpolated_spawning, is_editor_property_overridden, is_package_external, local_space, max_gpu_particles_spawn_per_frame, modify, parent, parent_at_last_merge, parent_scratch_pad_scripts, platforms, pre_allocation_count, random_seed, rename, renderer_bindings, renderer_properties, requires_persistent_i_ds, reset_editor_property, scalability_overrides, scratch_pad_scripts, set_editor_properties, set_editor_property, shared_event_generator_ids, sim_target, simulation_stages, spawn_script_props, static_class, template_specification, update_script_props
+
+ASSET /Niagara/DefaultAssets/Templates/Systems/DirectionalBurstLightweight.DirectionalBurstLightweight -> NiagaraSystem
+  warmup_time=0.0
+  warmup_tick_count=0
+  fixed_bounds=<Struct 'Box' (0x0000018B51A14B90) {min: {x: -100.000000, y: -100.000000, z: -100.000000}, max: {x: 100.000000, y: 100.000000, z: 100.000000}, is_valid: True}>
+  effect_type=None
+
+ASSET /Niagara/DefaultAssets/Templates/Systems/FountainLightweight.FountainLightweight -> NiagaraSystem
+  warmup_time=0.0
+  warmup_tick_count=0
+  fixed_bounds=<Struct 'Box' (0x0000018B51A15B90) {min: {x: -100.000000, y: -100.000000, z: -100.000000}, max: {x: 100.000000, y: 100.000000, z: 100.000000}, is_valid: True}>
+  effect_type=None
+
+ASSET /Niagara/DefaultAssets/Templates/Systems/MinimalLightweight.MinimalLightweight -> NiagaraSystem
+  warmup_time=0.0
+  warmup_tick_count=0
+  fixed_bounds=<Struct 'Box' (0x0000018B51A17B90) {min: {x: -100.000000, y: -100.000000, z: -100.000000}, max: {x: 100.000000, y: 100.000000, z: 100.000000}, is_valid: True}>
+  effect_type=None
+
+ASSET /Niagara/DefaultAssets/Templates/Emitters/HangingParticulates.HangingParticulates -> NiagaraEmitter
+
+ASSET /Niagara/DefaultAssets/Templates/Emitters/BlowingParticles.BlowingParticles -> NiagaraEmitter
+
+ASSET /Game/Effect/Niagara/Pyro/NS_CarHood_Smoke.NS_CarHood_Smoke -> NiagaraSystem
+  warmup_time=0.0
+  warmup_tick_count=0
+  fixed_bounds=<Struct 'Box' (0x0000018B547B4B90) {min: {x: -100.000000, y: -100.000000, z: -100.000000}, max: {x: 100.000000, y: 100.000000, z: 100.000000}, is_valid: True}>
+  effect_type=<Object '/Game/Effect/Niagara/EffectTypes/EffectType_ExcludeFromXSS_CarHood_Smoke.EffectType_ExcludeFromXSS_CarHood_Smoke' (0x0000018B545AC800) Class 'NiagaraEffectType'>
+
+ASSET /Game/Effect/Niagara/Pyro/NS_TireSmoke_Skid.NS_TireSmoke_Skid -> NiagaraSystem
+  warmup_time=0.0
+  warmup_tick_count=0
+  fixed_bounds=<Struct 'Box' (0x0000018B5539BB90) {min: {x: -10000.000000, y: -10000.000000, z: -10000.000000}, max: {x: 10000.000000, y: 10000.000000, z: 10000.000000}, is_valid: True}>
+  effect_type=<Object '/Game/Effect/Niagara/EffectTypes/EffectType_ExcludeFromXSS_TireSkid.EffectType_ExcludeFromXSS_TireSkid' (0x0000018B554785C0) Class 'NiagaraEffectType'>

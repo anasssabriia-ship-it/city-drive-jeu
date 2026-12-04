@@ -1,0 +1,2 @@
+gazon <Object '/Game/Casa/Materiaux/M_Casa_Gazon.M_Casa_Gazon' (0x0000022CC9140E00) Class 'Material'>
+maillages réglés 85

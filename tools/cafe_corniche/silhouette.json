@@ -1,0 +1,12 @@
+{
+ "_doc": "V3 step 1 (tools/PIPELINE_V3_SILHOUETTE.md), from tools/cafe_corniche/reference.png (the user's sheet, 2026-11-03). Metres; 'visible' = read on the sheet, 'estimated' = inferred. Total length fitted to the site: 30.3 m (sheet 28 m) between the Restaurant le row and the corniche's east end.",
+ "plan": {"shape": "two rectangles side by side along the street: the white block (right on the sheet) and the long glazed terrace (left), a charcoal brick pier between", "visible": true,
+          "white_block": {"length": 13.5, "depth": 9.6, "corners": "sharp"}, "pier": {"length": 1.0, "depth": 9.6},
+          "terrace": {"length": 15.8, "depth": 7.2, "setback_from_front": 0.6, "estimated": "depth"}},
+ "volumes": {"white_block_height": 5.8, "parapet": 0.35, "floor_raised": 0.9, "terrace_height": [3.2, 3.6], "terrace_roofs": "two flat roofs, the far one higher, dark metal, 0.45 m overhang", "visible": true},
+ "projections": {"awnings": "4 black fabric awnings, one per bay, sloped, 1.0 m out, 0.75 m tall", "terrace_roof_overhang": 0.45, "coping": "parapet cap 0.05 m out", "visible": true},
+ "depths": {"storefront_recess": 0.25, "terrace_glass": "flush in a black steel frame", "visible": true},
+ "roof": {"shape": "flat", "equipment": "a domed skylight near the front left, two AC units, a parapet", "visible": true},
+ "signature": ["COFFEESHOP sign panel (bay 1, black board, green logo)", "COFFEE SHOP sign box over the terrace", "olive green panel wall on the terrace front", "wide beige stone stair to the storefront", "concrete planters with bushes, black railings on the terrace's low wall", "side: vent grille, service door, roof ladder"],
+ "facade_bays": {"count": 4, "width": 2.35, "gap": 0.55, "bottom": 0.9, "top": 4.15, "first_is_sign": true, "visible": true}
+}

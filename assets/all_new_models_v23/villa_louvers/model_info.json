@@ -1,0 +1,71 @@
+{
+  "key": "villa_louvers",
+  "method": "revision_locale_reference",
+  "source": "assets/all_new_models/villa_louvers/villa_louvers_3d_v2.glb",
+  "source_sha256": "d267577169a3fc65d9d8aab2a890b78bbc9064fd833f4853b29e7081da04f8f9",
+  "glb": "villa_louvers_3d_v2.glb",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villa_louvers/reference.png",
+  "patches": [
+    {
+      "name": "rideau_balcon_gauche",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "rideau_derriere_lames",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "porte_basse_gauche",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "fenetre_retour",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    }
+  ],
+  "bevelled_groups": [
+    "Huisseries",
+    "Portiques_bois"
+  ],
+  "ground_translation": 0,
+  "preserved_source_groups": [
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Planchers",
+    "Toitures",
+    "Poignees",
+    "Balcons",
+    "Jardinieres",
+    "Garde_corps",
+    "Verres_balcons",
+    "Acroteres",
+    "Portiques_bois",
+    "Ossature_bois",
+    "Brise_soleil",
+    "Local_toit",
+    "Toiture_courbe",
+    "Nervures_toit",
+    "Pergolas",
+    "Cheminees",
+    "Antenne",
+    "Parabole",
+    "Mobilier",
+    "Cloture",
+    "Portail",
+    "Luminaires",
+    "Vegetation",
+    "Pots",
+    "Socle"
+  ],
+  "note": "Quatre vitrages de façade individualisés et veinage du bois recalé à l’échelle ; brise-soleil et portiques conservés en 3D.",
+  "limits": "Les volumes cachés restent estimés. Les vitrages photographiques sont opaques ; les cadres, ouvertures et volumes conservent leur relief réel. Fidélité non garantie pixel pour pixel."
+}

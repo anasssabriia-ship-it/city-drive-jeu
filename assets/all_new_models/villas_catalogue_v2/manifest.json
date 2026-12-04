@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "file": "villa_01.glb",
+    "bytes": 16738272,
+    "triangles": 257846,
+    "sha256": "78fb2992f0bafbf8e59954fcb98a9cc37279361310d5d631f79a712acc772882",
+    "reference": "villa_01/reference.jpg"
+  },
+  {
+    "id": 2,
+    "file": "villa_02.glb",
+    "bytes": 16753744,
+    "triangles": 258038,
+    "sha256": "483020f28924be1f2eb54b84803c9c53b918adbfd9cbe11938957beb2200e186",
+    "reference": "villa_02/reference.jpg"
+  },
+  {
+    "id": 3,
+    "file": "villa_03.glb",
+    "bytes": 16738244,
+    "triangles": 257834,
+    "sha256": "c1de40892ef3dfe386cbb9f51bfef421e375d5a29619f25a3e86aae19d058b4f",
+    "reference": "villa_03/reference.jpg"
+  },
+  {
+    "id": 4,
+    "file": "villa_04.glb",
+    "bytes": 16739312,
+    "triangles": 257858,
+    "sha256": "eee95d9d087aa48b0f7472dc86f555ecd0a70f62eac1d297cd041edb9077bc15",
+    "reference": "villa_04/reference.jpg"
+  },
+  {
+    "id": 5,
+    "file": "villa_05.glb",
+    "bytes": 16748772,
+    "triangles": 257990,
+    "sha256": "1c7240494db9e7c05993954b95ad78ecd80d0eff18703d352021a1154bee33f1",
+    "reference": "villa_05/reference.jpg"
+  },
+  {
+    "id": 6,
+    "file": "villa_06.glb",
+    "bytes": 16753820,
+    "triangles": 258038,
+    "sha256": "96110a576b65832de64e0f0ee3d6f41389f18ce7e5b5e97c2d5533b906cc0f3b",
+    "reference": "villa_06/reference.jpg"
+  },
+  {
+    "id": 7,
+    "file": "villa_07.glb",
+    "bytes": 16740980,
+    "triangles": 257858,
+    "sha256": "37f8b4f646bde900a7ca8244f11026bbee65e5bb2a8b19f912d3c6c053da6949",
+    "reference": "villa_07/reference.jpg"
+  },
+  {
+    "id": 8,
+    "file": "villa_08.glb",
+    "bytes": 16739732,
+    "triangles": 257858,
+    "sha256": "ae6b4d7cfb0e6162cedea6a7477b0fe933ded9d573cf299b143794e77871dc77",
+    "reference": "villa_08/reference.jpg"
+  },
+  {
+    "id": 9,
+    "file": "villa_09.glb",
+    "bytes": 16739552,
+    "triangles": 257834,
+    "sha256": "38b4ed29199b8d6b82342be0eacccbd452477c5380d1a255957ac08e37030410",
+    "reference": "villa_09/reference.jpg"
+  },
+  {
+    "id": 10,
+    "file": "villa_10.glb",
+    "bytes": 16738284,
+    "triangles": 257834,
+    "sha256": "cb881466dac61d49250ebcd5d0e0df4ee6685a87700dc12db1120fbae69e0c9f",
+    "reference": "villa_10/reference.jpg"
+  },
+  {
+    "id": 11,
+    "file": "villa_11.glb",
+    "bytes": 16739744,
+    "triangles": 257858,
+    "sha256": "4058d4e8cdff252812060a48c845020e15cbc67b6bfadde2ef3864bec26388f4",
+    "reference": "villa_11/reference.jpg"
+  },
+  {
+    "id": 12,
+    "file": "villa_12.glb",
+    "bytes": 16742256,
+    "triangles": 257870,
+    "sha256": "3415f34dd8d74559d66ea86af54a24ecd3d353de86e5dceb8172207e3453f53d",
+    "reference": "villa_12/reference.jpg"
+  },
+  {
+    "id": 13,
+    "file": "villa_13.glb",
+    "bytes": 16740692,
+    "triangles": 257858,
+    "sha256": "6216546c885a7836e2d68692af15147af33818ffe89dfedd8522e07ec73dddd2",
+    "reference": "villa_13/reference.jpg"
+  },
+  {
+    "id": 14,
+    "file": "villa_14.glb",
+    "bytes": 16738008,
+    "triangles": 257834,
+    "sha256": "229124857f3bfce9ab779ecc510e1ba3594e88e5cdf46633628e61a00b3cc6bd",
+    "reference": "villa_14/reference.jpg"
+  },
+  {
+    "id": 15,
+    "file": "villa_15.glb",
+    "bytes": 16737404,
+    "triangles": 257822,
+    "sha256": "34edeafdcd433d29f1670ec9ddbecb0c0f15a2f2f94ff27b2b70eb80e49993ba",
+    "reference": "villa_15/reference.jpg"
+  },
+  {
+    "id": 16,
+    "file": "villa_16.glb",
+    "bytes": 16743368,
+    "triangles": 257894,
+    "sha256": "a3a5f6c0580d2cc24e19ac968eca7fa60e677d01edbfeb857fad9105954472ff",
+    "reference": "villa_16/reference.jpg"
+  },
+  {
+    "id": 17,
+    "file": "villa_17.glb",
+    "bytes": 16738576,
+    "triangles": 257834,
+    "sha256": "3010aa4cb8260b6534ab23c9a070640b9ddca8a6ca5a479640005728abbbe1bb",
+    "reference": "villa_17/reference.jpg"
+  },
+  {
+    "id": 18,
+    "file": "villa_18.glb",
+    "bytes": 16741444,
+    "triangles": 257858,
+    "sha256": "a8b49d88e36b1ad013b1d521bca1fbe95f0999cce4738ef3e630f3f8075d11f3",
+    "reference": "villa_18/reference.jpg"
+  },
+  {
+    "id": 19,
+    "file": "villa_19.glb",
+    "bytes": 16739412,
+    "triangles": 257846,
+    "sha256": "01f3ea41c6f396d2d9630c66e872887ab5ed323468daadef6f785a0a33753f3f",
+    "reference": "villa_19/reference.jpg"
+  },
+  {
+    "id": 20,
+    "file": "villa_20.glb",
+    "bytes": 16751152,
+    "triangles": 258014,
+    "sha256": "a17f08a922b5d7082629d692270e3922d0c8df4715fca31727d3796a57561cc3",
+    "reference": "villa_20/reference.jpg"
+  },
+  {
+    "id": 21,
+    "file": "villa_21.glb",
+    "bytes": 16738624,
+    "triangles": 257834,
+    "sha256": "fcbcc555d2d554b2199a5bf8d921775dc785938bcef9fad2a2753dd0c707090c",
+    "reference": "villa_21/reference.jpg"
+  },
+  {
+    "id": 22,
+    "file": "villa_22.glb",
+    "bytes": 16740200,
+    "triangles": 257858,
+    "sha256": "f81694b8c6fe07b5ac859eab96184a2ef976c985ae53e59434cbecae0621f9f1",
+    "reference": "villa_22/reference.jpg"
+  },
+  {
+    "id": 23,
+    "file": "villa_23.glb",
+    "bytes": 16742844,
+    "triangles": 257870,
+    "sha256": "35a80a8825b463621e1a75dc4327089c5363b9263e79982f8c74a7cc89c5b6a6",
+    "reference": "villa_23/reference.jpg"
+  },
+  {
+    "id": 24,
+    "file": "villa_24.glb",
+    "bytes": 16738716,
+    "triangles": 257834,
+    "sha256": "f630f30a23dd184c27e739b484696b599beee68f2c5da2f1e9379352a99656d7",
+    "reference": "villa_24/reference.jpg"
+  },
+  {
+    "id": 25,
+    "file": "villa_25.glb",
+    "bytes": 16737496,
+    "triangles": 257822,
+    "sha256": "cafd14796ed01abe855e401947f803b9f626897196e223c4ecd633b58f94773b",
+    "reference": "villa_25/reference.jpg"
+  },
+  {
+    "id": 26,
+    "file": "villa_26.glb",
+    "bytes": 16740480,
+    "triangles": 257858,
+    "sha256": "aabe5e38ed175b9a328cab40c51a5c4f8ee249fe296c6afab9d5c59dafb60ff1",
+    "reference": "villa_26/reference.jpg"
+  },
+  {
+    "id": 27,
+    "file": "villa_27.glb",
+    "bytes": 16738732,
+    "triangles": 257834,
+    "sha256": "2a3e5c6b869cfbe57a8ca6380c0df95735e40c653d83ba6056b79ad2295bf453",
+    "reference": "villa_27/reference.jpg"
+  },
+  {
+    "id": 28,
+    "file": "villa_28.glb",
+    "bytes": 16754220,
+    "triangles": 258050,
+    "sha256": "de2a198b73a4264384e5ab610ea583f86bf27e0695a46f5105d1c13484e28bcd",
+    "reference": "villa_28/reference.jpg"
+  },
+  {
+    "id": 29,
+    "file": "villa_29.glb",
+    "bytes": 16737060,
+    "triangles": 257822,
+    "sha256": "9f468d6e6fd217ab72690ab9ebc26c8b9595d0a259098d9a96bb7d8f284c6817",
+    "reference": "villa_29/reference.jpg"
+  },
+  {
+    "id": 30,
+    "file": "villa_30.glb",
+    "bytes": 16750376,
+    "triangles": 257990,
+    "sha256": "faf2b86a201bd4ce07ff68d52b3e52b03fe56a4a1965fd48f391a2d7b71c67db",
+    "reference": "villa_30/reference.jpg"
+  },
+  {
+    "id": 31,
+    "file": "villa_31.glb",
+    "bytes": 16742516,
+    "triangles": 257882,
+    "sha256": "9d67d51702e3510c403a519fdc66869e33813cbb768ab652cbd76858c24e1c27",
+    "reference": "villa_31/reference.jpg"
+  },
+  {
+    "id": 32,
+    "file": "villa_32.glb",
+    "bytes": 16739656,
+    "triangles": 257858,
+    "sha256": "a34c6af672ab3dc814579ae397f1dff4c0733b24066dd5092567e1ad2be31bc9",
+    "reference": "villa_32/reference.jpg"
+  },
+  {
+    "id": 33,
+    "file": "villa_33.glb",
+    "bytes": 16740460,
+    "triangles": 257846,
+    "sha256": "885661db23200069303ca90c0ac9f9b2931aa1c574625e808c8c34d91846762b",
+    "reference": "villa_33/reference.jpg"
+  },
+  {
+    "id": 34,
+    "file": "villa_34.glb",
+    "bytes": 16738444,
+    "triangles": 257846,
+    "sha256": "85e7c03afcdb0581da6d4f433298afef47ceca8efbbc056b57d6b64f3e237701",
+    "reference": "villa_34/reference.jpg"
+  },
+  {
+    "id": 35,
+    "file": "villa_35.glb",
+    "bytes": 16749772,
+    "triangles": 258002,
+    "sha256": "188b311e0716bdd228e01d654c08c13253f839c0cb8928e6cbc2ab8b9e1ab515",
+    "reference": "villa_35/reference.jpg"
+  },
+  {
+    "id": 36,
+    "file": "villa_36.glb",
+    "bytes": 16743156,
+    "triangles": 257882,
+    "sha256": "e42b679b980ff7c70462213d5fdef37a9f38a8eb35de83c52ba328f80383a89c",
+    "reference": "villa_36/reference.jpg"
+  },
+  {
+    "id": 37,
+    "file": "villa_37.glb",
+    "bytes": 16749984,
+    "triangles": 258014,
+    "sha256": "46c9b1570e916c399e90d6c2df42ff193a2d1dc81bf00007b1fc46a4533fbe19",
+    "reference": "villa_37/reference.jpg"
+  },
+  {
+    "id": 38,
+    "file": "villa_38.glb",
+    "bytes": 16742112,
+    "triangles": 257870,
+    "sha256": "1c27bc29111a07b3b9c065e1597b8074dc851bb00d54fcb079e8b4c8a8d80c08",
+    "reference": "villa_38/reference.jpg"
+  },
+  {
+    "id": 39,
+    "file": "villa_39.glb",
+    "bytes": 16737344,
+    "triangles": 257822,
+    "sha256": "3486c13050cc73df53aee39b0e2cd6f06ed90f4426ca076914a78c2ef91564f6",
+    "reference": "villa_39/reference.jpg"
+  },
+  {
+    "id": 40,
+    "file": "villa_40.glb",
+    "bytes": 16752384,
+    "triangles": 258038,
+    "sha256": "e40ad3cee8adcba637c6b852c8c66cd521db40e4b9e5ecda2e1995a12f76f003",
+    "reference": "villa_40/reference.jpg"
+  },
+  {
+    "id": 41,
+    "file": "villa_41.glb",
+    "bytes": 16739508,
+    "triangles": 257846,
+    "sha256": "d5b9f9bc3025ed54864f3cd86bd845c2016ff19247175396b3f5b97e00333dd3",
+    "reference": "villa_41/reference.jpg"
+  },
+  {
+    "id": 42,
+    "file": "villa_42.glb",
+    "bytes": 16740464,
+    "triangles": 257858,
+    "sha256": "e5d8af244fe6eaa78bd2acdba2ea79e58789873046d58d895e695b0e0e906ce1",
+    "reference": "villa_42/reference.jpg"
+  },
+  {
+    "id": 43,
+    "file": "villa_43.glb",
+    "bytes": 16741692,
+    "triangles": 257870,
+    "sha256": "8a3dda1a73a2ee45cc5d7abb90a990cdd82fc1b092c1bd8c6edda0786e5e5b90",
+    "reference": "villa_43/reference.jpg"
+  },
+  {
+    "id": 44,
+    "file": "villa_44.glb",
+    "bytes": 16738860,
+    "triangles": 257846,
+    "sha256": "a0d2c67ade9ad054f8ad50f3d43cff1add63940b36790eade3a4714ea74ec9c6",
+    "reference": "villa_44/reference.jpg"
+  },
+  {
+    "id": 45,
+    "file": "villa_45.glb",
+    "bytes": 16736408,
+    "triangles": 257810,
+    "sha256": "a4f0659cab940124cc3550f2a2a876ba6635fed85c295e2f9ce735c5770d06b7",
+    "reference": "villa_45/reference.jpg"
+  },
+  {
+    "id": 46,
+    "file": "villa_46.glb",
+    "bytes": 16754748,
+    "triangles": 258050,
+    "sha256": "28c91381705a8e13fa18838c9ebf5e0022c369de7dd2eea60d1d0cd8c7b201c3",
+    "reference": "villa_46/reference.jpg"
+  },
+  {
+    "id": 47,
+    "file": "villa_47.glb",
+    "bytes": 16741084,
+    "triangles": 257870,
+    "sha256": "6ee1c9b2bc8bd5e0c2c4df0f98e941f4b5db548acb6503b20d05b396a3cb24bc",
+    "reference": "villa_47/reference.jpg"
+  },
+  {
+    "id": 48,
+    "file": "villa_48.glb",
+    "bytes": 16742308,
+    "triangles": 257870,
+    "sha256": "9124400f01b625871754a9292798502bd3193596fec7f73b9db549d8cfd5e938",
+    "reference": "villa_48/reference.jpg"
+  },
+  {
+    "id": 49,
+    "file": "villa_49.glb",
+    "bytes": 16739764,
+    "triangles": 257858,
+    "sha256": "4655211c8f9bc8bb99df2cb5e6816ef063b37830def49a56160e485b5f2472a3",
+    "reference": "villa_49/reference.jpg"
+  },
+  {
+    "id": 50,
+    "file": "villa_50.glb",
+    "bytes": 16738016,
+    "triangles": 257834,
+    "sha256": "8a7acc1830ac2c168420d25e1865e2b3c8441f527cce8126c6acf8e2cb637a45",
+    "reference": "villa_50/reference.jpg"
+  }
+]

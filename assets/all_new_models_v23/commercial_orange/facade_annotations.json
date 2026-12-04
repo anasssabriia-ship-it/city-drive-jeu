@@ -1,0 +1,443 @@
+{
+  "key": "commercial_orange",
+  "image_size": [
+    1678,
+    937
+  ],
+  "direction": [
+    -0.7,
+    -1.7,
+    0.5
+  ],
+  "patches": [
+    {
+      "name": "orange_rdc_0",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -4.46,
+      "bounds": [
+        -11.41,
+        -9.489999999999998,
+        0.45999999999999996,
+        4.01
+      ],
+      "quad": [
+        [
+          258,
+          635
+        ],
+        [
+          328,
+          638
+        ],
+        [
+          328,
+          800
+        ],
+        [
+          258,
+          800
+        ]
+      ],
+      "texture": "textures/orange_rdc_0.jpg",
+      "texture_size": [
+        140,
+        330
+      ]
+    },
+    {
+      "name": "orange_rdc_1",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -4.46,
+      "bounds": [
+        -1.01,
+        0.41000000000000003,
+        0.45999999999999996,
+        4.01
+      ],
+      "quad": [
+        [
+          896,
+          661
+        ],
+        [
+          943,
+          662
+        ],
+        [
+          943,
+          798
+        ],
+        [
+          896,
+          797
+        ]
+      ],
+      "texture": "textures/orange_rdc_1.jpg",
+      "texture_size": [
+        94,
+        272
+      ]
+    },
+    {
+      "name": "orange_rdc_2",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -4.46,
+      "bounds": [
+        3.49,
+        6.81,
+        0.44,
+        3.68
+      ],
+      "quad": [
+        [
+          1114,
+          627
+        ],
+        [
+          1207,
+          641
+        ],
+        [
+          1207,
+          769
+        ],
+        [
+          1114,
+          766
+        ]
+      ],
+      "texture": "textures/orange_rdc_2.jpg",
+      "texture_size": [
+        188,
+        278
+      ]
+    },
+    {
+      "name": "orange_rdc_3",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -4.46,
+      "bounds": [
+        7.39,
+        10.66,
+        0.44,
+        3.68
+      ],
+      "quad": [
+        [
+          1269,
+          650
+        ],
+        [
+          1360,
+          659
+        ],
+        [
+          1360,
+          769
+        ],
+        [
+          1269,
+          769
+        ]
+      ],
+      "texture": "textures/orange_rdc_3.jpg",
+      "texture_size": [
+        182,
+        238
+      ]
+    },
+    {
+      "name": "orange_rdc_4",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -4.46,
+      "bounds": [
+        11.19,
+        14.21,
+        0.44,
+        3.68
+      ],
+      "quad": [
+        [
+          1415,
+          664
+        ],
+        [
+          1492,
+          674
+        ],
+        [
+          1492,
+          772
+        ],
+        [
+          1415,
+          770
+        ]
+      ],
+      "texture": "textures/orange_rdc_4.jpg",
+      "texture_size": [
+        155,
+        212
+      ]
+    },
+    {
+      "name": "orange_haut_0",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -4.46,
+      "bounds": [
+        -12.010000000000002,
+        -10.19,
+        6.19,
+        8.31
+      ],
+      "quad": [
+        [
+          230,
+          346
+        ],
+        [
+          322,
+          355
+        ],
+        [
+          322,
+          471
+        ],
+        [
+          230,
+          465
+        ]
+      ],
+      "texture": "textures/orange_haut_0.jpg",
+      "texture_size": [
+        184,
+        238
+      ]
+    },
+    {
+      "name": "orange_haut_1",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -4.46,
+      "bounds": [
+        -7.16,
+        -1.69,
+        6.09,
+        8.280000000000001
+      ],
+      "quad": [
+        [
+          538,
+          371
+        ],
+        [
+          787,
+          397
+        ],
+        [
+          787,
+          502
+        ],
+        [
+          538,
+          481
+        ]
+      ],
+      "texture": "textures/orange_haut_1.jpg",
+      "texture_size": [
+        500,
+        220
+      ]
+    },
+    {
+      "name": "orange_haut_2",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -4.46,
+      "bounds": [
+        0.49,
+        2.31,
+        6.14,
+        8.280000000000001
+      ],
+      "quad": [
+        [
+          860,
+          404
+        ],
+        [
+          961,
+          415
+        ],
+        [
+          961,
+          513
+        ],
+        [
+          860,
+          505
+        ]
+      ],
+      "texture": "textures/orange_haut_2.jpg",
+      "texture_size": [
+        203,
+        202
+      ]
+    },
+    {
+      "name": "orange_haut_3",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -4.46,
+      "bounds": [
+        3.29,
+        6.71,
+        5.99,
+        8.23
+      ],
+      "quad": [
+        [
+          1042,
+          424
+        ],
+        [
+          1206,
+          450
+        ],
+        [
+          1206,
+          544
+        ],
+        [
+          1042,
+          526
+        ]
+      ],
+      "texture": "textures/orange_haut_3.jpg",
+      "texture_size": [
+        332,
+        204
+      ]
+    },
+    {
+      "name": "orange_haut_4",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -4.46,
+      "bounds": [
+        7.09,
+        10.260000000000002,
+        5.89,
+        8.16
+      ],
+      "quad": [
+        [
+          1270,
+          468
+        ],
+        [
+          1362,
+          486
+        ],
+        [
+          1362,
+          559
+        ],
+        [
+          1270,
+          550
+        ]
+      ],
+      "texture": "textures/orange_haut_4.jpg",
+      "texture_size": [
+        187,
+        164
+      ]
+    },
+    {
+      "name": "orange_haut_5",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -4.46,
+      "bounds": [
+        10.69,
+        13.91,
+        5.69,
+        8.06
+      ],
+      "quad": [
+        [
+          1411,
+          494
+        ],
+        [
+          1493,
+          510
+        ],
+        [
+          1493,
+          579
+        ],
+        [
+          1411,
+          570
+        ]
+      ],
+      "texture": "textures/orange_haut_5.jpg",
+      "texture_size": [
+        167,
+        152
+      ]
+    },
+    {
+      "name": "orange_haut_6",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -4.46,
+      "bounds": [
+        14.29,
+        14.96,
+        5.54,
+        7.56
+      ],
+      "quad": [
+        [
+          1559,
+          510
+        ],
+        [
+          1580,
+          514
+        ],
+        [
+          1580,
+          584
+        ],
+        [
+          1559,
+          580
+        ]
+      ],
+      "texture": "textures/orange_haut_6.jpg",
+      "texture_size": [
+        64,
+        140
+      ]
+    }
+  ],
+  "note": "Deux niveaux reconstruits conformément à l’image, douze baies et portes avec textures propres, enseignes et bandeaux orange en relief.",
+  "geometry_fixes": [
+    "orange_two_storeys"
+  ],
+  "source": "assets/all_new_models/commercial_orange/commercial_orange_3d_v3.glb",
+  "source_sha256": "5e6785de6f3d7ffc8338d0fe5a24fc5ca14ce0b74351cbc075b2d1ee7d4e7ba3",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261026/commercial_orange_v3/reference/commercial_orange.png",
+  "reference_sha256": "40ca58fab6fb342d65826950c0e8f03d629610b070b48f9f50de02034256189a",
+  "glb": "commercial_orange_3d_v3.glb"
+}

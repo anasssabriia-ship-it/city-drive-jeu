@@ -1,0 +1,34 @@
+{
+  "id": 6,
+  "palette": "Pierre",
+  "architecture": "Pergola_de_jardin",
+  "source_catalogue_model": 6,
+  "maison": {
+    "file": "maison_06.glb",
+    "dimensions_blender_m": [
+      21.789649233818054,
+      22.52383967590332,
+      7.760000050067902
+    ],
+    "source_translation_blender": [
+      15.84397444009781,
+      18.37967980194092,
+      0.44999998807907104
+    ],
+    "triangles": 6546
+  },
+  "portail": {
+    "file": "portail_06.glb",
+    "dimensions_blender_m": [
+      4.228586196899414,
+      0.24000000953674316,
+      2.1499999165534973
+    ],
+    "source_translation_blender": [
+      19.199999809265137,
+      2.1299999952316284,
+      0.18000000715255737
+    ],
+    "triangles": 930
+  }
+}

@@ -1,0 +1,13 @@
+IMPORTE SM_marquages_gemini_marquages_quartiers_modifies | Z=[7.50, 7.50] cm | X=[-120031, 112045] Y=[-805, 104076]
+IMPORTE SM_marquages_arrondis_m__1_0 | Z=[5.40, 6.20] cm | X=[-200238, 212] Y=[-10, 200142]
+IMPORTE SM_marquages_arrondis_m_0_0 | Z=[5.00, 6.20] cm | X=[-244, 200205] Y=[-230, 200243]
+WP_DESC trouve: SM_marquages_arrondis_m__1_0 (<Struct 'Guid' (0x000001B0D1C778C0) {}>)
+WP_DESC trouve: SM_marquages_arrondis_m_0_0 (<Struct 'Guid' (0x000001B0D1C7AF00) {}>)
+WP_LOAD charge 2 acteur(s) sur 2617
+DETRUITS 2 ancien(s) acteur(s)
+POSE SM_marquages_gemini_marquages_quartiers_modifies -> StaticMeshActor_UAID_00D86139ACAD101903_1827439047 loc=<Struct 'Vector' (0x000001B0973E7C60) {x: 0.000000, y: 0.000000, z: 0.000000}>
+POSE SM_marquages_arrondis_m__1_0 -> StaticMeshActor_UAID_00D86139ACAD101903_1827446048 loc=<Struct 'Vector' (0x000001B0973E7C60) {x: 0.000000, y: 0.000000, z: 0.000000}>
+POSE SM_marquages_arrondis_m_0_0 -> StaticMeshActor_UAID_00D86139ACAD101903_1827450049 loc=<Struct 'Vector' (0x000001B0973E7C60) {x: 0.000000, y: 0.000000, z: 0.000000}>
+SAUVE_OK
+EMPREINTES_OK
+SANS_COLLISION_OK

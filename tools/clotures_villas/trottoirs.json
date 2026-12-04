@@ -1,0 +1,1995 @@
+{
+ "jobs": [
+  {
+   "name": "SM_ClotureJardin_Trottoir_m7_m4_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m7_m4_10.glb",
+   "kind": "sol",
+   "triangles": 936
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m7_m4_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m7_m4_11.glb",
+   "kind": "sol",
+   "triangles": 149
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m6_m4_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m6_m4_00.glb",
+   "kind": "sol",
+   "triangles": 4478
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m6_m4_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m6_m4_01.glb",
+   "kind": "sol",
+   "triangles": 3690
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m6_m4_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m6_m4_10.glb",
+   "kind": "sol",
+   "triangles": 4220
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m6_m4_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m6_m4_11.glb",
+   "kind": "sol",
+   "triangles": 2787
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m6_m3_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m6_m3_01.glb",
+   "kind": "sol",
+   "triangles": 4821
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m6_m3_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m6_m3_10.glb",
+   "kind": "sol",
+   "triangles": 122
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m6_m3_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m6_m3_11.glb",
+   "kind": "sol",
+   "triangles": 372
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m5_m4_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m5_m4_00.glb",
+   "kind": "sol",
+   "triangles": 5859
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m5_m4_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m5_m4_01.glb",
+   "kind": "sol",
+   "triangles": 145
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m5_m4_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m5_m4_10.glb",
+   "kind": "sol",
+   "triangles": 191
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m5_m3_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m5_m3_00.glb",
+   "kind": "sol",
+   "triangles": 6131
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m5_m3_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m5_m3_01.glb",
+   "kind": "sol",
+   "triangles": 390
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m5_m3_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m5_m3_10.glb",
+   "kind": "sol",
+   "triangles": 6694
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m5_m2_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m5_m2_01.glb",
+   "kind": "sol",
+   "triangles": 113
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m5_m2_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m5_m2_10.glb",
+   "kind": "sol",
+   "triangles": 563
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m5_m2_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m5_m2_11.glb",
+   "kind": "sol",
+   "triangles": 6400
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m4_m4_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m4_m4_10.glb",
+   "kind": "sol",
+   "triangles": 782
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m4_m4_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m4_m4_11.glb",
+   "kind": "sol",
+   "triangles": 458
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m4_m3_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m4_m3_00.glb",
+   "kind": "sol",
+   "triangles": 4966
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m4_m3_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m4_m3_01.glb",
+   "kind": "sol",
+   "triangles": 2727
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m4_m3_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m4_m3_10.glb",
+   "kind": "sol",
+   "triangles": 4606
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m4_m3_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m4_m3_11.glb",
+   "kind": "sol",
+   "triangles": 3080
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m4_m2_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m4_m2_00.glb",
+   "kind": "sol",
+   "triangles": 2431
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m4_m2_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m4_m2_01.glb",
+   "kind": "sol",
+   "triangles": 6051
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m4_m2_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m4_m2_10.glb",
+   "kind": "sol",
+   "triangles": 4564
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m4_m2_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m4_m2_11.glb",
+   "kind": "sol",
+   "triangles": 5499
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m4_m1_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m4_m1_11.glb",
+   "kind": "sol",
+   "triangles": 62
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m5_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m5_10.glb",
+   "kind": "sol",
+   "triangles": 2108
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m4_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m4_00.glb",
+   "kind": "sol",
+   "triangles": 6057
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m4_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m4_01.glb",
+   "kind": "sol",
+   "triangles": 6312
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m4_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m4_10.glb",
+   "kind": "sol",
+   "triangles": 8152
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m4_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m4_11.glb",
+   "kind": "sol",
+   "triangles": 10137
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m3_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m3_00.glb",
+   "kind": "sol",
+   "triangles": 6164
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m3_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m3_01.glb",
+   "kind": "sol",
+   "triangles": 4246
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m3_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m3_10.glb",
+   "kind": "sol",
+   "triangles": 3407
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m3_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m3_11.glb",
+   "kind": "sol",
+   "triangles": 3716
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m2_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m2_00.glb",
+   "kind": "sol",
+   "triangles": 6612
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m2_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m2_01.glb",
+   "kind": "sol",
+   "triangles": 6155
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m2_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m2_10.glb",
+   "kind": "sol",
+   "triangles": 8155
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m2_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m2_11.glb",
+   "kind": "sol",
+   "triangles": 1970
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m1_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m1_00.glb",
+   "kind": "sol",
+   "triangles": 856
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m1_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m1_01.glb",
+   "kind": "sol",
+   "triangles": 4807
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m1_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m1_10.glb",
+   "kind": "sol",
+   "triangles": 7619
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_m1_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_m1_11.glb",
+   "kind": "sol",
+   "triangles": 7567
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m3_0_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m3_0_11.glb",
+   "kind": "sol",
+   "triangles": 1372
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m9_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m9_10.glb",
+   "kind": "sol",
+   "triangles": 176
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m8_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m8_00.glb",
+   "kind": "sol",
+   "triangles": 499
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m8_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m8_10.glb",
+   "kind": "sol",
+   "triangles": 6829
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m8_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m8_11.glb",
+   "kind": "sol",
+   "triangles": 663
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m7_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m7_10.glb",
+   "kind": "sol",
+   "triangles": 175
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m7_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m7_11.glb",
+   "kind": "sol",
+   "triangles": 4347
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m6_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m6_10.glb",
+   "kind": "sol",
+   "triangles": 594
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m6_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m6_11.glb",
+   "kind": "sol",
+   "triangles": 5099
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m5_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m5_00.glb",
+   "kind": "sol",
+   "triangles": 276
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m5_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m5_10.glb",
+   "kind": "sol",
+   "triangles": 653
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m5_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m5_11.glb",
+   "kind": "sol",
+   "triangles": 800
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m4_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m4_00.glb",
+   "kind": "sol",
+   "triangles": 3251
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m4_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m4_01.glb",
+   "kind": "sol",
+   "triangles": 2085
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m4_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m4_10.glb",
+   "kind": "sol",
+   "triangles": 952
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m4_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m4_11.glb",
+   "kind": "sol",
+   "triangles": 77
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m3_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m3_00.glb",
+   "kind": "sol",
+   "triangles": 4620
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m3_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m3_01.glb",
+   "kind": "sol",
+   "triangles": 5042
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m3_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m3_10.glb",
+   "kind": "sol",
+   "triangles": 1064
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m3_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m3_11.glb",
+   "kind": "sol",
+   "triangles": 3895
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m2_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m2_00.glb",
+   "kind": "sol",
+   "triangles": 6271
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m2_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m2_01.glb",
+   "kind": "sol",
+   "triangles": 9017
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m2_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m2_10.glb",
+   "kind": "sol",
+   "triangles": 1990
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m2_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m2_11.glb",
+   "kind": "sol",
+   "triangles": 5951
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m1_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m1_00.glb",
+   "kind": "sol",
+   "triangles": 4307
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m1_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m1_01.glb",
+   "kind": "sol",
+   "triangles": 6298
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m1_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m1_10.glb",
+   "kind": "sol",
+   "triangles": 216
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_m1_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_m1_11.glb",
+   "kind": "sol",
+   "triangles": 318
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m2_0_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m2_0_01.glb",
+   "kind": "sol",
+   "triangles": 205
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m10_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m10_00.glb",
+   "kind": "sol",
+   "triangles": 2052
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m9_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m9_00.glb",
+   "kind": "sol",
+   "triangles": 3000
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m9_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m9_10.glb",
+   "kind": "sol",
+   "triangles": 608
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m9_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m9_11.glb",
+   "kind": "sol",
+   "triangles": 77
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m8_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m8_00.glb",
+   "kind": "sol",
+   "triangles": 1359
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m8_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m8_01.glb",
+   "kind": "sol",
+   "triangles": 4009
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m8_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m8_10.glb",
+   "kind": "sol",
+   "triangles": 3133
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m8_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m8_11.glb",
+   "kind": "sol",
+   "triangles": 31
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m7_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m7_00.glb",
+   "kind": "sol",
+   "triangles": 2008
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m7_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m7_01.glb",
+   "kind": "sol",
+   "triangles": 2529
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m7_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m7_10.glb",
+   "kind": "sol",
+   "triangles": 2434
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m7_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m7_11.glb",
+   "kind": "sol",
+   "triangles": 4776
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m6_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m6_00.glb",
+   "kind": "sol",
+   "triangles": 9165
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m6_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m6_01.glb",
+   "kind": "sol",
+   "triangles": 8170
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m6_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m6_10.glb",
+   "kind": "sol",
+   "triangles": 7988
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m6_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m6_11.glb",
+   "kind": "sol",
+   "triangles": 7735
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m5_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m5_00.glb",
+   "kind": "sol",
+   "triangles": 6280
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m5_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m5_01.glb",
+   "kind": "sol",
+   "triangles": 8366
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m5_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m5_10.glb",
+   "kind": "sol",
+   "triangles": 6960
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m5_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m5_11.glb",
+   "kind": "sol",
+   "triangles": 8948
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m4_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m4_01.glb",
+   "kind": "sol",
+   "triangles": 3099
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m4_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m4_10.glb",
+   "kind": "sol",
+   "triangles": 274
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m4_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m4_11.glb",
+   "kind": "sol",
+   "triangles": 382
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m3_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m3_00.glb",
+   "kind": "sol",
+   "triangles": 1
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m3_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m3_01.glb",
+   "kind": "sol",
+   "triangles": 130
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m3_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m3_10.glb",
+   "kind": "sol",
+   "triangles": 271
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m3_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m3_11.glb",
+   "kind": "sol",
+   "triangles": 382
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_m1_m2_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_m1_m2_01.glb",
+   "kind": "sol",
+   "triangles": 399
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m8_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m8_00.glb",
+   "kind": "sol",
+   "triangles": 473
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m8_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m8_01.glb",
+   "kind": "sol",
+   "triangles": 155
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m8_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m8_10.glb",
+   "kind": "sol",
+   "triangles": 252
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m8_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m8_11.glb",
+   "kind": "sol",
+   "triangles": 93
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m7_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m7_00.glb",
+   "kind": "sol",
+   "triangles": 5998
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m7_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m7_01.glb",
+   "kind": "sol",
+   "triangles": 3704
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m7_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m7_10.glb",
+   "kind": "sol",
+   "triangles": 5778
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m7_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m7_11.glb",
+   "kind": "sol",
+   "triangles": 6702
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m6_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m6_00.glb",
+   "kind": "sol",
+   "triangles": 4488
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m6_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m6_01.glb",
+   "kind": "sol",
+   "triangles": 2237
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m6_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m6_10.glb",
+   "kind": "sol",
+   "triangles": 3121
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m6_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m6_11.glb",
+   "kind": "sol",
+   "triangles": 5159
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m5_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m5_00.glb",
+   "kind": "sol",
+   "triangles": 8016
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m5_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m5_01.glb",
+   "kind": "sol",
+   "triangles": 9353
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m5_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m5_10.glb",
+   "kind": "sol",
+   "triangles": 6088
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m5_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m5_11.glb",
+   "kind": "sol",
+   "triangles": 6330
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m4_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m4_01.glb",
+   "kind": "sol",
+   "triangles": 30
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m4_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m4_11.glb",
+   "kind": "sol",
+   "triangles": 887
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m3_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m3_00.glb",
+   "kind": "sol",
+   "triangles": 756
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m3_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m3_01.glb",
+   "kind": "sol",
+   "triangles": 7030
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m3_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m3_10.glb",
+   "kind": "sol",
+   "triangles": 159
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_0_m3_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_0_m3_11.glb",
+   "kind": "sol",
+   "triangles": 2520
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m9_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m9_00.glb",
+   "kind": "sol",
+   "triangles": 915
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m8_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m8_01.glb",
+   "kind": "sol",
+   "triangles": 1237
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m7_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m7_00.glb",
+   "kind": "sol",
+   "triangles": 652
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m7_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m7_01.glb",
+   "kind": "sol",
+   "triangles": 1493
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m6_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m6_00.glb",
+   "kind": "sol",
+   "triangles": 8151
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m6_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m6_01.glb",
+   "kind": "sol",
+   "triangles": 2359
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m6_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m6_10.glb",
+   "kind": "sol",
+   "triangles": 6299
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m6_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m6_11.glb",
+   "kind": "sol",
+   "triangles": 26
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m5_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m5_00.glb",
+   "kind": "sol",
+   "triangles": 8560
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m5_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m5_01.glb",
+   "kind": "sol",
+   "triangles": 7326
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m5_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m5_10.glb",
+   "kind": "sol",
+   "triangles": 3306
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m5_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m5_11.glb",
+   "kind": "sol",
+   "triangles": 3581
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m4_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m4_01.glb",
+   "kind": "sol",
+   "triangles": 6459
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m4_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m4_10.glb",
+   "kind": "sol",
+   "triangles": 713
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m4_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m4_11.glb",
+   "kind": "sol",
+   "triangles": 3772
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m3_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m3_10.glb",
+   "kind": "sol",
+   "triangles": 904
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_1_m3_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_1_m3_11.glb",
+   "kind": "sol",
+   "triangles": 2620
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_2_m5_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_2_m5_00.glb",
+   "kind": "sol",
+   "triangles": 306
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_2_m4_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_2_m4_00.glb",
+   "kind": "sol",
+   "triangles": 1564
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_2_m4_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_2_m4_01.glb",
+   "kind": "sol",
+   "triangles": 562
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_2_m3_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_2_m3_00.glb",
+   "kind": "sol",
+   "triangles": 413
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_2_m3_01",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_2_m3_01.glb",
+   "kind": "sol",
+   "triangles": 8723
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_2_m3_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_2_m3_11.glb",
+   "kind": "sol",
+   "triangles": 137
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_3_m4_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_3_m4_10.glb",
+   "kind": "sol",
+   "triangles": 117
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_4_m9_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_4_m9_00.glb",
+   "kind": "sol",
+   "triangles": 124
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_5_m3_00",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_5_m3_00.glb",
+   "kind": "sol",
+   "triangles": 301
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_5_m3_10",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_5_m3_10.glb",
+   "kind": "sol",
+   "triangles": 662
+  },
+  {
+   "name": "SM_ClotureJardin_Trottoir_5_m3_11",
+   "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Trottoir_5_m3_11.glb",
+   "kind": "sol",
+   "triangles": 6
+  }
+ ],
+ "poses": [
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m7_m4_10",
+   "x": -6250,
+   "y": 3250,
+   "aire": 3299,
+   "gazon": 2387
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m7_m4_11",
+   "x": -6250,
+   "y": 3750,
+   "aire": 595,
+   "gazon": 127
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m6_m4_00",
+   "x": -5750,
+   "y": 3250,
+   "aire": 15651,
+   "gazon": 8188
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m6_m4_01",
+   "x": -5750,
+   "y": 3750,
+   "aire": 15146,
+   "gazon": 6657
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m6_m4_10",
+   "x": -5250,
+   "y": 3250,
+   "aire": 15718,
+   "gazon": 8930
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m6_m4_11",
+   "x": -5250,
+   "y": 3750,
+   "aire": 10495,
+   "gazon": 4897
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m6_m3_01",
+   "x": -5750,
+   "y": 2750,
+   "aire": 15938,
+   "gazon": 4767
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m6_m3_10",
+   "x": -5250,
+   "y": 2250,
+   "aire": 648,
+   "gazon": 102
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m6_m3_11",
+   "x": -5250,
+   "y": 2750,
+   "aire": 1664,
+   "gazon": 92
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m5_m4_00",
+   "x": -4750,
+   "y": 3250,
+   "aire": 21497,
+   "gazon": 6920
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m5_m4_01",
+   "x": -4750,
+   "y": 3750,
+   "aire": 576,
+   "gazon": 272
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m5_m4_10",
+   "x": -4250,
+   "y": 3250,
+   "aire": 924,
+   "gazon": 715
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m5_m3_00",
+   "x": -4750,
+   "y": 2250,
+   "aire": 21820,
+   "gazon": 7563
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m5_m3_01",
+   "x": -4750,
+   "y": 2750,
+   "aire": 1600,
+   "gazon": 1073
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m5_m3_10",
+   "x": -4250,
+   "y": 2250,
+   "aire": 23924,
+   "gazon": 6002
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m5_m2_01",
+   "x": -4750,
+   "y": 1750,
+   "aire": 221,
+   "gazon": 669
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m5_m2_10",
+   "x": -4250,
+   "y": 1250,
+   "aire": 1684,
+   "gazon": 536
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m5_m2_11",
+   "x": -4250,
+   "y": 1750,
+   "aire": 23276,
+   "gazon": 10088
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m4_m4_10",
+   "x": -3250,
+   "y": 3250,
+   "aire": 2429,
+   "gazon": 283
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m4_m4_11",
+   "x": -3250,
+   "y": 3750,
+   "aire": 1508,
+   "gazon": 299
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m4_m3_00",
+   "x": -3750,
+   "y": 2250,
+   "aire": 18930,
+   "gazon": 9606
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m4_m3_01",
+   "x": -3750,
+   "y": 2750,
+   "aire": 12021,
+   "gazon": 5124
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m4_m3_10",
+   "x": -3250,
+   "y": 2250,
+   "aire": 17330,
+   "gazon": 8218
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m4_m3_11",
+   "x": -3250,
+   "y": 2750,
+   "aire": 11475,
+   "gazon": 6386
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m4_m2_00",
+   "x": -3750,
+   "y": 1250,
+   "aire": 9649,
+   "gazon": 1659
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m4_m2_01",
+   "x": -3750,
+   "y": 1750,
+   "aire": 22755,
+   "gazon": 7462
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m4_m2_10",
+   "x": -3250,
+   "y": 1250,
+   "aire": 14982,
+   "gazon": 8468
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m4_m2_11",
+   "x": -3250,
+   "y": 1750,
+   "aire": 20504,
+   "gazon": 8703
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m4_m1_11",
+   "x": -3250,
+   "y": 750,
+   "aire": 419,
+   "gazon": 276
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m5_10",
+   "x": -2250,
+   "y": 4250,
+   "aire": 5012,
+   "gazon": 3077
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m4_00",
+   "x": -2750,
+   "y": 3250,
+   "aire": 18790,
+   "gazon": 7699
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m4_01",
+   "x": -2750,
+   "y": 3750,
+   "aire": 21704,
+   "gazon": 3812
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m4_10",
+   "x": -2250,
+   "y": 3250,
+   "aire": 22739,
+   "gazon": 5760
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m4_11",
+   "x": -2250,
+   "y": 3750,
+   "aire": 28579,
+   "gazon": 8376
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m3_00",
+   "x": -2750,
+   "y": 2250,
+   "aire": 22102,
+   "gazon": 8620
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m3_01",
+   "x": -2750,
+   "y": 2750,
+   "aire": 14395,
+   "gazon": 9030
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m3_10",
+   "x": -2250,
+   "y": 2250,
+   "aire": 13998,
+   "gazon": 3591
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m3_11",
+   "x": -2250,
+   "y": 2750,
+   "aire": 12437,
+   "gazon": 5916
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m2_00",
+   "x": -2750,
+   "y": 1250,
+   "aire": 22794,
+   "gazon": 6648
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m2_01",
+   "x": -2750,
+   "y": 1750,
+   "aire": 21557,
+   "gazon": 9900
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m2_10",
+   "x": -2250,
+   "y": 1250,
+   "aire": 25235,
+   "gazon": 6862
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m2_11",
+   "x": -2250,
+   "y": 1750,
+   "aire": 7286,
+   "gazon": 5840
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m1_00",
+   "x": -2750,
+   "y": 250,
+   "aire": 2902,
+   "gazon": 1736
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m1_01",
+   "x": -2750,
+   "y": 750,
+   "aire": 17576,
+   "gazon": 7832
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m1_10",
+   "x": -2250,
+   "y": 250,
+   "aire": 26435,
+   "gazon": 7642
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_m1_11",
+   "x": -2250,
+   "y": 750,
+   "aire": 25823,
+   "gazon": 12893
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m3_0_11",
+   "x": -2250,
+   "y": -250,
+   "aire": 3598,
+   "gazon": 3338
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m9_10",
+   "x": -1250,
+   "y": 8250,
+   "aire": 923,
+   "gazon": 47
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m8_00",
+   "x": -1750,
+   "y": 7250,
+   "aire": 2055,
+   "gazon": 185
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m8_10",
+   "x": -1250,
+   "y": 7250,
+   "aire": 21104,
+   "gazon": 8661
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m8_11",
+   "x": -1250,
+   "y": 7750,
+   "aire": 2997,
+   "gazon": 2856
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m7_10",
+   "x": -1250,
+   "y": 6250,
+   "aire": 719,
+   "gazon": 74
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m7_11",
+   "x": -1250,
+   "y": 6750,
+   "aire": 9632,
+   "gazon": 6815
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m6_10",
+   "x": -1250,
+   "y": 5250,
+   "aire": 2911,
+   "gazon": 661
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m6_11",
+   "x": -1250,
+   "y": 5750,
+   "aire": 17731,
+   "gazon": 4787
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m5_00",
+   "x": -1750,
+   "y": 4250,
+   "aire": 828,
+   "gazon": 1190
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m5_10",
+   "x": -1250,
+   "y": 4250,
+   "aire": 3012,
+   "gazon": 768
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m5_11",
+   "x": -1250,
+   "y": 4750,
+   "aire": 2784,
+   "gazon": 1110
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m4_00",
+   "x": -1750,
+   "y": 3250,
+   "aire": 8593,
+   "gazon": 4682
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m4_01",
+   "x": -1750,
+   "y": 3750,
+   "aire": 6451,
+   "gazon": 2734
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m4_10",
+   "x": -1250,
+   "y": 3250,
+   "aire": 3690,
+   "gazon": 1698
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m4_11",
+   "x": -1250,
+   "y": 3750,
+   "aire": 52,
+   "gazon": 21
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m3_00",
+   "x": -1750,
+   "y": 2250,
+   "aire": 14860,
+   "gazon": 4812
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m3_01",
+   "x": -1750,
+   "y": 2750,
+   "aire": 17076,
+   "gazon": 8924
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m3_10",
+   "x": -1250,
+   "y": 2250,
+   "aire": 2262,
+   "gazon": 1417
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m3_11",
+   "x": -1250,
+   "y": 2750,
+   "aire": 10779,
+   "gazon": 3166
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m2_00",
+   "x": -1750,
+   "y": 1250,
+   "aire": 20156,
+   "gazon": 6119
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m2_01",
+   "x": -1750,
+   "y": 1750,
+   "aire": 29529,
+   "gazon": 9466
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m2_10",
+   "x": -1250,
+   "y": 1250,
+   "aire": 7232,
+   "gazon": 2086
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m2_11",
+   "x": -1250,
+   "y": 1750,
+   "aire": 20302,
+   "gazon": 7535
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m1_00",
+   "x": -1750,
+   "y": 250,
+   "aire": 15295,
+   "gazon": 5156
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m1_01",
+   "x": -1750,
+   "y": 750,
+   "aire": 23091,
+   "gazon": 11147
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m1_10",
+   "x": -1250,
+   "y": 250,
+   "aire": 970,
+   "gazon": 818
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_m1_11",
+   "x": -1250,
+   "y": 750,
+   "aire": 554,
+   "gazon": 158
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m2_0_01",
+   "x": -1750,
+   "y": -250,
+   "aire": 596,
+   "gazon": 100
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m10_00",
+   "x": -750,
+   "y": 9250,
+   "aire": 7214,
+   "gazon": 2065
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m9_00",
+   "x": -750,
+   "y": 8250,
+   "aire": 11771,
+   "gazon": 5781
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m9_10",
+   "x": -250,
+   "y": 8250,
+   "aire": 2313,
+   "gazon": 2613
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m9_11",
+   "x": -250,
+   "y": 8750,
+   "aire": 217,
+   "gazon": 957
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m8_00",
+   "x": -750,
+   "y": 7250,
+   "aire": 4807,
+   "gazon": 2241
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m8_01",
+   "x": -750,
+   "y": 7750,
+   "aire": 14198,
+   "gazon": 5757
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m8_10",
+   "x": -250,
+   "y": 7250,
+   "aire": 13399,
+   "gazon": 9139
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m8_11",
+   "x": -250,
+   "y": 7750,
+   "aire": 214,
+   "gazon": 5
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m7_00",
+   "x": -750,
+   "y": 6250,
+   "aire": 6210,
+   "gazon": 3322
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m7_01",
+   "x": -750,
+   "y": 6750,
+   "aire": 9962,
+   "gazon": 2948
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m7_10",
+   "x": -250,
+   "y": 6250,
+   "aire": 11192,
+   "gazon": 4882
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m7_11",
+   "x": -250,
+   "y": 6750,
+   "aire": 18438,
+   "gazon": 11818
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m6_00",
+   "x": -750,
+   "y": 5250,
+   "aire": 22234,
+   "gazon": 13761
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m6_01",
+   "x": -750,
+   "y": 5750,
+   "aire": 23182,
+   "gazon": 12554
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m6_10",
+   "x": -250,
+   "y": 5250,
+   "aire": 24824,
+   "gazon": 16086
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m6_11",
+   "x": -250,
+   "y": 5750,
+   "aire": 23376,
+   "gazon": 12030
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m5_00",
+   "x": -750,
+   "y": 4250,
+   "aire": 16735,
+   "gazon": 11525
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m5_01",
+   "x": -750,
+   "y": 4750,
+   "aire": 24185,
+   "gazon": 14238
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m5_10",
+   "x": -250,
+   "y": 4250,
+   "aire": 18985,
+   "gazon": 6552
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m5_11",
+   "x": -250,
+   "y": 4750,
+   "aire": 26185,
+   "gazon": 13145
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m4_01",
+   "x": -750,
+   "y": 3750,
+   "aire": 9237,
+   "gazon": 3367
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m4_10",
+   "x": -250,
+   "y": 3250,
+   "aire": 419,
+   "gazon": 430
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m4_11",
+   "x": -250,
+   "y": 3750,
+   "aire": 1521,
+   "gazon": 325
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m3_00",
+   "x": -750,
+   "y": 2250,
+   "aire": 0,
+   "gazon": 41
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m3_01",
+   "x": -750,
+   "y": 2750,
+   "aire": 522,
+   "gazon": 4
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m3_10",
+   "x": -250,
+   "y": 2250,
+   "aire": 620,
+   "gazon": 205
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m3_11",
+   "x": -250,
+   "y": 2750,
+   "aire": 1210,
+   "gazon": 117
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_m1_m2_01",
+   "x": -750,
+   "y": 1750,
+   "aire": 597,
+   "gazon": 289
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m8_00",
+   "x": 250,
+   "y": 7250,
+   "aire": 2026,
+   "gazon": 2141
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m8_01",
+   "x": 250,
+   "y": 7750,
+   "aire": 608,
+   "gazon": 611
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m8_10",
+   "x": 750,
+   "y": 7250,
+   "aire": 1050,
+   "gazon": 168
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m8_11",
+   "x": 750,
+   "y": 7750,
+   "aire": 689,
+   "gazon": 53
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m7_00",
+   "x": 250,
+   "y": 6250,
+   "aire": 20734,
+   "gazon": 11189
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m7_01",
+   "x": 250,
+   "y": 6750,
+   "aire": 17355,
+   "gazon": 8490
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m7_10",
+   "x": 750,
+   "y": 6250,
+   "aire": 18479,
+   "gazon": 13319
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m7_11",
+   "x": 750,
+   "y": 6750,
+   "aire": 21078,
+   "gazon": 13911
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m6_00",
+   "x": 250,
+   "y": 5250,
+   "aire": 14324,
+   "gazon": 5834
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m6_01",
+   "x": 250,
+   "y": 5750,
+   "aire": 8221,
+   "gazon": 3144
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m6_10",
+   "x": 750,
+   "y": 5250,
+   "aire": 9858,
+   "gazon": 4554
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m6_11",
+   "x": 750,
+   "y": 5750,
+   "aire": 16228,
+   "gazon": 4696
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m5_00",
+   "x": 250,
+   "y": 4250,
+   "aire": 23566,
+   "gazon": 8975
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m5_01",
+   "x": 250,
+   "y": 4750,
+   "aire": 25830,
+   "gazon": 8802
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m5_10",
+   "x": 750,
+   "y": 4250,
+   "aire": 15821,
+   "gazon": 9802
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m5_11",
+   "x": 750,
+   "y": 4750,
+   "aire": 21832,
+   "gazon": 6421
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m4_01",
+   "x": 250,
+   "y": 3750,
+   "aire": 94,
+   "gazon": 210
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m4_11",
+   "x": 750,
+   "y": 3750,
+   "aire": 2732,
+   "gazon": 1253
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m3_00",
+   "x": 250,
+   "y": 2250,
+   "aire": 3286,
+   "gazon": 191
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m3_01",
+   "x": 250,
+   "y": 2750,
+   "aire": 20521,
+   "gazon": 6530
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m3_10",
+   "x": 750,
+   "y": 2250,
+   "aire": 676,
+   "gazon": 27
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_0_m3_11",
+   "x": 750,
+   "y": 2750,
+   "aire": 7818,
+   "gazon": 1720
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m9_00",
+   "x": 1250,
+   "y": 8250,
+   "aire": 3665,
+   "gazon": 1366
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m8_01",
+   "x": 1250,
+   "y": 7750,
+   "aire": 4014,
+   "gazon": 2596
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m7_00",
+   "x": 1250,
+   "y": 6250,
+   "aire": 2326,
+   "gazon": 777
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m7_01",
+   "x": 1250,
+   "y": 6750,
+   "aire": 4987,
+   "gazon": 3639
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m6_00",
+   "x": 1250,
+   "y": 5250,
+   "aire": 23929,
+   "gazon": 10745
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m6_01",
+   "x": 1250,
+   "y": 5750,
+   "aire": 8216,
+   "gazon": 2988
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m6_10",
+   "x": 1750,
+   "y": 5250,
+   "aire": 19929,
+   "gazon": 7754
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m6_11",
+   "x": 1750,
+   "y": 5750,
+   "aire": 217,
+   "gazon": 0
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m5_00",
+   "x": 1250,
+   "y": 4250,
+   "aire": 25177,
+   "gazon": 11772
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m5_01",
+   "x": 1250,
+   "y": 4750,
+   "aire": 20156,
+   "gazon": 12240
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m5_10",
+   "x": 1750,
+   "y": 4250,
+   "aire": 10122,
+   "gazon": 4997
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m5_11",
+   "x": 1750,
+   "y": 4750,
+   "aire": 11327,
+   "gazon": 8185
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m4_01",
+   "x": 1250,
+   "y": 3750,
+   "aire": 21202,
+   "gazon": 6625
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m4_10",
+   "x": 1750,
+   "y": 3250,
+   "aire": 2299,
+   "gazon": 443
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m4_11",
+   "x": 1750,
+   "y": 3750,
+   "aire": 11340,
+   "gazon": 4426
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m3_10",
+   "x": 1750,
+   "y": 2250,
+   "aire": 2410,
+   "gazon": 1308
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_1_m3_11",
+   "x": 1750,
+   "y": 2750,
+   "aire": 6808,
+   "gazon": 2244
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_2_m5_00",
+   "x": 2250,
+   "y": 4250,
+   "aire": 1169,
+   "gazon": 427
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_2_m4_00",
+   "x": 2250,
+   "y": 3250,
+   "aire": 5094,
+   "gazon": 1348
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_2_m4_01",
+   "x": 2250,
+   "y": 3750,
+   "aire": 1675,
+   "gazon": 683
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_2_m3_00",
+   "x": 2250,
+   "y": 2250,
+   "aire": 1414,
+   "gazon": 397
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_2_m3_01",
+   "x": 2250,
+   "y": 2750,
+   "aire": 24496,
+   "gazon": 8022
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_2_m3_11",
+   "x": 2750,
+   "y": 2750,
+   "aire": 397,
+   "gazon": 5
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_3_m4_10",
+   "x": 3750,
+   "y": 3250,
+   "aire": 550,
+   "gazon": 1847
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_4_m9_00",
+   "x": 4250,
+   "y": 8250,
+   "aire": 501,
+   "gazon": 637
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_5_m3_00",
+   "x": 5250,
+   "y": 2250,
+   "aire": 1127,
+   "gazon": 91
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_5_m3_10",
+   "x": 5750,
+   "y": 2250,
+   "aire": 2779,
+   "gazon": 777
+  },
+  {
+   "nom": "SM_ClotureJardin_Trottoir_5_m3_11",
+   "x": 5750,
+   "y": 2750,
+   "aire": 15,
+   "gazon": 2
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "textures_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "tous_extraits_affectes": true,
+    "modifications_effectives": true,
+    "coordonnees_finies": true,
+    "reimport_3D_reussi": true,
+    "surface_vitrage_lounge": true,
+    "surface_vitrage_intermediaire": true,
+    "surface_vitrine_oliver": true,
+    "surface_pershing_lettres": true,
+    "surfaces_hi3d_controlees": true
+  },
+  "bytes": 10086604,
+  "sha256": "1bfe06cdf10a30e499e6024cbb407ed09ce1a11d73b49f82012892ba3a41f157",
+  "images": 12,
+  "patches_verified": 4,
+  "method": "revision_locale_reference"
+}

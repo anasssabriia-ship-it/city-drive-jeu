@@ -1,0 +1,5 @@
+{
+  "src": "assets/cars/camaro_1970.glb",
+  "out": "assets/cars/camaro_1970_lite.glb",
+  "name": "camaro_1970"
+}

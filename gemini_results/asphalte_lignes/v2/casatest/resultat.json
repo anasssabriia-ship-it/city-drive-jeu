@@ -1,0 +1,9 @@
+﻿{
+    "scenario":  "entree",
+    "code_sortie":  0,
+    "erreurs_critiques":  0,
+    "alertes_pietons":  0,
+    "reprises_pietons":  0,
+    "entree_terminee":  true,
+    "sortie_terminee":  true
+}

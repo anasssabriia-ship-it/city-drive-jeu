@@ -1,0 +1,77 @@
+{
+  "key": "hotel_balcons_reference",
+  "description": "Hôtel de sept niveaux, six balcons profonds, pierre jointoyée, marquise, enseigne et hall en retrait, élévations complètes. — refinement Codex sur la version Claude.",
+  "dimensions_metres": [
+    25,
+    16,
+    25.8
+  ],
+  "bounds_blender": [
+    [
+      -13.189146041870117,
+      -3.5299999713897705,
+      0.0
+    ],
+    [
+      13.411266326904297,
+      16.299999237060547,
+      25.790000915527344
+    ]
+  ],
+  "triangles": 101094,
+  "vertices": 148878,
+  "mesh_objects": 78,
+  "materials": 20,
+  "bytes": 6529016,
+  "features": {
+    "storeys": 7,
+    "upper_balconies": 6,
+    "front_window_bays": 24,
+    "rear_windows": 21,
+    "side_windows": 28,
+    "marquise": true,
+    "inclined_flag_masts": 6,
+    "real_openings": true,
+    "copings_and_rail_anchors": true,
+    "palm_canopies_rebuilt": 2,
+    "arabic_glyphs_from_reference_cleaned": true,
+    "glazing_variations": true,
+    "gold_entry_portal": true
+  },
+  "ray_checks": [
+    {
+      "name": "baie_hotel_etage",
+      "origin": [
+        -9.05,
+        -3.5,
+        5.5
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 4.2,
+      "expect": "clear_structure"
+    },
+    {
+      "name": "trumeau_hotel",
+      "origin": [
+        0,
+        -0.5,
+        6.6
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 0.8,
+      "expect": "hit_structure"
+    }
+  ],
+  "limits": "Dimensions approximate from reference; hidden connections and construction details interpreted. No full habitable interiors. Not automatically placed in the city.",
+  "source_claude_sha256": "853ec45eb2dcd877a5fd03e7c1bff22342781029c9a43a336a9a4f73c09819a2",
+  "source_claude_bytes": 5160212,
+  "source_preserved": true
+}

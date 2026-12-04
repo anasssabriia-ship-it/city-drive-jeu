@@ -1,0 +1,69 @@
+{
+  "key": "cloture_vegetalisee_portail",
+  "description": "Clôture : socle en granit, poteaux plats anthracite, cinq lisses rondes, portillon, haies taillées et deux palmiers.",
+  "dimensions_metres": [
+    13.0,
+    2.5,
+    3.0
+  ],
+  "bounds_blender": [
+    [
+      -0.40287700295448303,
+      -1.528898000717163,
+      0.0
+    ],
+    [
+      13.020000457763672,
+      3.864234447479248,
+      3.791400909423828
+    ]
+  ],
+  "triangles": 36100,
+  "vertices": 58936,
+  "mesh_objects": 20,
+  "materials": 12,
+  "bytes": 2596768,
+  "features": {
+    "run_m": 13.0,
+    "return_m": 2.2,
+    "plinth": "granit 0.45 m",
+    "rails": 5,
+    "posts": 11,
+    "gate": true,
+    "hedges": 3,
+    "palms": 2
+  },
+  "ray_checks": [
+    {
+      "name": "entre_lisses",
+      "origin": [
+        6.0,
+        -1.0,
+        0.97
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 0.5,
+      "expect": "clear_structure"
+    },
+    {
+      "name": "socle",
+      "origin": [
+        6.0,
+        -1.0,
+        0.2
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 1.5,
+      "expect": "hit_structure"
+    }
+  ],
+  "limits": "Dimensions approximate from reference; hidden connections and construction details interpreted. No full habitable interiors. Not automatically placed in the city."
+}

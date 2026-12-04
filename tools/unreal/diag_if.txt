@@ -1,0 +1,23 @@
+charge /Game/Vehicle/Material/MaterialFunction/VehicleImperfection -> OK
+charge /Game/Vehicle/Material/MaterialFunction/VehicleEmissive -> OK
+charge /Game/Vehicle/Material/MaterialFunction/DynamicVehicleDamage -> OK
+charge /Game/Vehicle/Material/MaterialFunction/HSV_Modulate -> OK
+charge /Game/Vehicle/Material/MaterialFunction/LocalPositionMasks -> OK
+charge /Game/Material/MaterialFunction/ColorCorrectHSV -> OK
+charge /Game/Material/MaterialFunction/MF_MaskEdge -> OK
+charge /Game/Material/MaterialFunction/MF_NormalStrength -> OK
+charge /Game/Crowd/Character/Shared/MaterialFunctions/MF_NormalStrength -> OK
+charge /Game/Effect/Vehicle/Material/Game_BrokenWindshieldFunction -> OK
+charge /Engine/Functions/Engine_MaterialFunctions02/SafeNormalize -> OK
+charge /Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals -> OK
+charge /Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp -> OK
+charge /Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerpWithTwoHeightMaps -> OK
+charge /Engine/Functions/Engine_MaterialFunctions02/Texturing/RaiseBlackLevelsByPercentage -> OK
+charge /Engine/Functions/Engine_MaterialFunctions03/Procedurals/HeightToNormalSmooth -> OK
+charge /Engine/Functions/Engine_MaterialFunctions02/Utility/AppendMany -> OK
+charge /Engine/Functions/Engine_MaterialFunctions03/Math/RemapValueRange -> OK
+charge /Engine/Functions/Engine_MaterialFunctions02/UVs/BoundingBoxBased_0-1_UVW -> OK
+charge /Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient -> OK
+  graphe /Game/Vehicle/Material/MaterialFunction/VehicleImperfection indisponible : MaterialFunction: Failed to find property 'ed_graph' for attribute 'ed_graph' on 'MaterialFunction'
+  graphe /Game/Vehicle/Material/MaterialFunction/VehicleEmissive indisponible : MaterialFunction: Failed to find property 'ed_graph' for attribute 'ed_graph' on 'MaterialFunction'
+  graphe /Game/Vehicle/Material/MaterialFunction/DynamicVehicleDamage indisponible : MaterialFunction: Failed to find property 'ed_graph' for attribute 'ed_graph' on 'MaterialFunction'

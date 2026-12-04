@@ -1,0 +1,74 @@
+{
+  "key": "aksal_mall",
+  "method": "revision_locale_reference",
+  "source": "assets/all_new_models/aksal_mall/aksal_mall_3d_v2.glb",
+  "source_sha256": "d17c22ecff792ba9283a03bddf9c1e74040b2c8477475e1acd38ae055dca9fc6",
+  "glb": "aksal_mall_3d_v2.glb",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/aksal_mall/reference.png",
+  "patches": [
+    {
+      "name": "atrium_gauche",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "atrium_central_gauche",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "atrium_central_droit",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    }
+  ],
+  "bevelled_groups": [
+    "Huisseries"
+  ],
+  "ground_translation": 0,
+  "preserved_source_groups": [
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Ossature_atriums",
+    "Pilastres",
+    "Joints_facade",
+    "Volumes_arriere",
+    "Planchers",
+    "Toiture",
+    "Acroteres",
+    "Facade_rouge",
+    "Facade_courbe",
+    "Corniches_courbes",
+    "Vitrages_entrees",
+    "Etoiles_marocaines",
+    "Auvents",
+    "Cages_techniques",
+    "Nervures_cage",
+    "Verrieres_bombees",
+    "Ossature_verrieres",
+    "Coque_sphere",
+    "Panneaux_sphere",
+    "Oculus",
+    "Socle_sphere",
+    "Rambarde_sphere",
+    "Acces_sphere",
+    "Tour_structure",
+    "Vitrages_tour",
+    "Joints_tour",
+    "Tour_sommet",
+    "Enseignes",
+    "Centrales_air",
+    "Ventilateurs",
+    "Gaines",
+    "Volumes_toiture",
+    "Coursives_toiture",
+    "Socle",
+    "Socle_tour"
+  ],
+  "note": "Deux atriums vitrés différenciés, photographies locales et arêtes des menuiseries adoucies ; coque et coupoles conservées.",
+  "limits": "Les volumes cachés restent estimés. Les vitrages photographiques sont opaques ; les cadres, ouvertures et volumes conservent leur relief réel. Fidélité non garantie pixel pour pixel."
+}

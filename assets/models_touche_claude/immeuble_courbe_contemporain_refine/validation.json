@@ -1,0 +1,59 @@
+{
+  "checks": {
+    "baie_vitree_courbe": {
+      "passed": true,
+      "hit": null,
+      "expected": "clear_structure"
+    },
+    "mur_arriere_courbe": {
+      "passed": true,
+      "hit": [
+        -1.0,
+        15.149999618530273,
+        8.699999809265137
+      ],
+      "expected": "hit_structure"
+    },
+    "textures_embarquees": {
+      "passed": true
+    },
+    "textures_2048_max": {
+      "passed": true
+    },
+    "sans_extension_obligatoire": {
+      "passed": true
+    },
+    "bounds_conserves": {
+      "passed": true
+    },
+    "geometrie_finie": {
+      "passed": true
+    },
+    "source_claude_intacte": {
+      "passed": true
+    },
+    "textures_source_conservees": {
+      "passed": true,
+      "textures_perdues": []
+    },
+    "perforations_alpha_mask": {
+      "passed": true
+    }
+  },
+  "passed": true,
+  "sha256": "8d8cfea6a6e58b2faa215a9985e391da6844a767ceda7810dc2bc1f338e7b830",
+  "bytes": 6151720,
+  "embedded_images": 6,
+  "bounds_after_reimport": [
+    [
+      -15.5,
+      -7.686420917510986,
+      -0.05000000074505806
+    ],
+    [
+      15.0,
+      15.399999618530273,
+      20.510000228881836
+    ]
+  ]
+}

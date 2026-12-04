@@ -1,0 +1,318 @@
+{
+  "scope": "GLB réimporté dans Blender ; vrais sommets et rayons sur la géométrie exportée, pas une validation exhaustive de chaque triangle.",
+  "bytes": 7099776,
+  "sha256": "a457c22bb02f21d5ba253a5e9a9d6a3857d66d175040ea23259ddb07d6a85ed7",
+  "images_embedded": 10,
+  "extensions_required": [],
+  "bounds_blender": {
+    "min": [
+      -188.8031463623047,
+      -38.310001373291016,
+      -24.24657440185547
+    ],
+    "max": [
+      188.5291748046875,
+      119.30999755859375,
+      210.0
+    ]
+  },
+  "probes": [
+    {
+      "id": "portail_1",
+      "door_back": {
+        "point": [
+          -118.49314880371094,
+          -3.3999996185302734,
+          5.0
+        ],
+        "normal": [
+          -0.0,
+          -1.0,
+          0.0
+        ],
+        "distance": 16.600000381469727
+      },
+      "niche_back": {
+        "point": [
+          -113.29315185546875,
+          -4.7999982833862305,
+          10.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ],
+        "distance": 15.20000171661377
+      },
+      "door_extra_depth": 1.399998664855957
+    },
+    {
+      "id": "portail_2",
+      "door_back": {
+        "point": [
+          -83.5616455078125,
+          -3.3999996185302734,
+          5.0
+        ],
+        "normal": [
+          -0.0,
+          -1.0,
+          0.0
+        ],
+        "distance": 16.600000381469727
+      },
+      "niche_back": {
+        "point": [
+          -78.36164093017578,
+          -4.800000190734863,
+          10.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ],
+        "distance": 15.199999809265137
+      },
+      "door_extra_depth": 1.4000005722045898
+    },
+    {
+      "id": "portail_3",
+      "door_back": {
+        "point": [
+          -47.39725875854492,
+          -3.3999977111816406,
+          5.0
+        ],
+        "normal": [
+          -0.0,
+          -1.0,
+          0.0
+        ],
+        "distance": 16.60000228881836
+      },
+      "niche_back": {
+        "point": [
+          -42.197261810302734,
+          -4.800000190734863,
+          10.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ],
+        "distance": 15.199999809265137
+      },
+      "door_extra_depth": 1.4000024795532227
+    },
+    {
+      "id": "portail_4",
+      "door_back": {
+        "point": [
+          35.61643981933594,
+          -3.3999977111816406,
+          5.0
+        ],
+        "normal": [
+          -0.0,
+          -1.0,
+          0.0
+        ],
+        "distance": 16.60000228881836
+      },
+      "niche_back": {
+        "point": [
+          40.816436767578125,
+          -4.800000190734863,
+          10.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ],
+        "distance": 15.199999809265137
+      },
+      "door_extra_depth": 1.4000024795532227
+    },
+    {
+      "id": "portail_5",
+      "door_back": {
+        "point": [
+          75.61643981933594,
+          -3.3999996185302734,
+          5.0
+        ],
+        "normal": [
+          -0.0,
+          -1.0,
+          0.0
+        ],
+        "distance": 16.600000381469727
+      },
+      "niche_back": {
+        "point": [
+          80.81643676757812,
+          -4.800000190734863,
+          10.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ],
+        "distance": 15.199999809265137
+      },
+      "door_extra_depth": 1.4000005722045898
+    },
+    {
+      "id": "portail_6",
+      "door_back": {
+        "point": [
+          118.08219146728516,
+          -3.3999996185302734,
+          5.0
+        ],
+        "normal": [
+          -0.0,
+          -1.0,
+          0.0
+        ],
+        "distance": 16.600000381469727
+      },
+      "niche_back": {
+        "point": [
+          123.28218841552734,
+          -4.80000114440918,
+          10.0
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          -0.0
+        ],
+        "distance": 15.19999885559082
+      },
+      "door_extra_depth": 1.4000015258789062
+    },
+    {
+      "id": "galerie_476_0",
+      "open_ray": true
+    },
+    {
+      "id": "galerie_476_1",
+      "open_ray": true
+    },
+    {
+      "id": "galerie_476_2",
+      "open_ray": true
+    },
+    {
+      "id": "galerie_663_0",
+      "open_ray": true
+    },
+    {
+      "id": "galerie_663_1",
+      "open_ray": true
+    },
+    {
+      "id": "galerie_663_2",
+      "open_ray": true
+    },
+    {
+      "id": "galerie_858_0",
+      "open_ray": true
+    },
+    {
+      "id": "galerie_858_1",
+      "open_ray": true
+    },
+    {
+      "id": "galerie_858_2",
+      "open_ray": true
+    },
+    {
+      "id": "pile_12",
+      "gap_open": true,
+      "pier_hit": 6.77000093460083
+    },
+    {
+      "id": "pile_25",
+      "gap_open": true,
+      "pier_hit": 6.770000457763672
+    },
+    {
+      "id": "pile_38",
+      "gap_open": true,
+      "pier_hit": 6.770000457763672
+    },
+    {
+      "id": "pile_51",
+      "gap_open": true,
+      "pier_hit": 6.77000093460083
+    },
+    {
+      "id": "pile_64",
+      "gap_open": true,
+      "pier_hit": 6.77000093460083
+    },
+    {
+      "id": "baie_minaret_709",
+      "recess": 1.1,
+      "hit": {
+        "point": [
+          -4.109589099884033,
+          -13.131509780883789,
+          94.93150329589844
+        ],
+        "normal": [
+          -0.0,
+          -0.9999999403953552,
+          0.0
+        ],
+        "distance": 16.86849021911621
+      }
+    },
+    {
+      "id": "baie_minaret_739",
+      "recess": 1.1,
+      "hit": {
+        "point": [
+          4.109589099884033,
+          -13.131509780883789,
+          94.93150329589844
+        ],
+        "normal": [
+          -0.0,
+          -0.9999999403953552,
+          0.0
+        ],
+        "distance": 16.86849021911621
+      }
+    }
+  ],
+  "triangles": 102436,
+  "degenerate_triangles": 0,
+  "mesh_objects": 43,
+  "lantern_grille": {
+    "samples": 17,
+    "rays_through_holes": 6,
+    "rays_hitting_bars": 11,
+    "back_recess_m": 2
+  },
+  "placed_hybrid_bounds_blender": {
+    "min": [
+      -111.32652282714844,
+      -48.020103454589844,
+      -7.951972484588623
+    ],
+    "max": [
+      150.83486938476562,
+      171.0290985107422,
+      209.5
+    ]
+  },
+  "integration": "Non intégrée : emprise de la nouvelle référence plus large et socle plus profond ; placement et zone de remplacement à réétudier avant intégration."
+}

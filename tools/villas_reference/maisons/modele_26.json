@@ -1,0 +1,34 @@
+{
+  "id": 26,
+  "palette": "Terracotta",
+  "architecture": "Patio_vegetal",
+  "source_catalogue_model": 26,
+  "maison": {
+    "file": "maison_26.glb",
+    "dimensions_blender_m": [
+      22.5139491891861,
+      22.52383967590332,
+      6.879999935626984
+    ],
+    "source_translation_blender": [
+      17.039424407482148,
+      18.37967980194092,
+      0.44999998807907104
+    ],
+    "triangles": 4714
+  },
+  "portail": {
+    "file": "portail_26.glb",
+    "dimensions_blender_m": [
+      4.019998550415039,
+      0.21000003814697266,
+      2.040000021457672
+    ],
+    "source_translation_blender": [
+      19.199999809265137,
+      2.115000009536743,
+      0.18000000715255737
+    ],
+    "triangles": 180
+  }
+}

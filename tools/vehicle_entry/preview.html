@@ -1,0 +1,24 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Entrée en voiture</title>
+<style>body{margin:0;background:#25292c;color:white;font:15px system-ui}aside{position:absolute;left:18px;top:18px}button{padding:10px;margin:4px;border:1px solid #888;background:#353c42;color:white;cursor:pointer}p{max-width:390px;line-height:1.5}</style>
+<script type="importmap">{"imports":{"three":"../../vendor/three/three.module.js","three/addons/":"../../vendor/three/addons/"}}</script>
+<aside><p>Entrée en voiture — fais glisser pour changer de vue.</p><button id="play">Rejouer</button><button id="other">Depuis l’autre côté</button><button id="cancel">Annuler</button><p id="status">Chargement…</p></aside>
+<script type="module">
+import * as T from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {loadCarModel} from '../../src/carGltf.js';import {BMW_M8_FINISH} from '../../src/vehicleFinish.js';
+import {loadCharacterModel} from '../../src/characterModel.js';import {Car} from '../../src/car.js';import {Player} from '../../src/player.js';
+import {VehicleEntry} from '../../src/vehicleEntry.js';import {planVehicleEntry} from '../../src/vehicleEntryPath.js';
+const scene=new T.Scene();scene.background=new T.Color('#353a3d');const camera=new T.PerspectiveCamera(40,innerWidth/innerHeight,.1,100);camera.position.set(6,3,6);
+const renderer=new T.WebGLRenderer({antialias:true});renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.shadowMap.enabled=true;document.body.append(renderer.domElement);
+scene.add(new T.HemisphereLight(0xffffff,0x777777,2));const light=new T.DirectionalLight(0xffffff,2.5);light.position.set(3,6,4);light.castShadow=true;light.shadow.mapSize.set(2048,2048);scene.add(light);
+const floor=new T.Mesh(new T.PlaneGeometry(100,100),new T.MeshStandardMaterial({color:0x555b5f,roughness:1}));floor.rotation.x=-Math.PI/2;floor.position.y=-.01;floor.receiveShadow=true;scene.add(floor);
+const orbit=new OrbitControls(camera,renderer.domElement);orbit.target.set(.5,.9,0);orbit.update();
+const status=document.querySelector('#status'),world={groundHeight:()=>0,pushSphere:()=>false};
+const [cm,pm]=await Promise.all([loadCarModel('../../assets/cars/bmw_m8.glb',null,{length:5.08,finish:BMW_M8_FINISH}),loadCharacterModel('../../assets/characters/morocco/morocco.glb',{height:1.8,embeddedLocomotion:true})]);
+const car=new Car(scene,cm),player=new Player(scene,pm);car.updateVisuals(0);
+const entry=new VehicleEntry({player,world,onComplete:()=>{player.group.visible=false;status.textContent='Installé au volant.';},onCancel:()=>status.textContent='Entrée annulée.'});
+function replay(side=1){entry.cancel(true);player.group.visible=true;player.position.set(side*2.7,0,-.65);player.yaw=0;player.group.rotation.set(0,0,0);player.speed=0;player.onGround=true;player.rig.apply(.1,1,{speed:0,onGround:true});const ok=entry.start(car,planVehicleEntry(player,car,world));status.textContent=ok?'Approche, ouverture et installation…':'Passage indisponible.';}
+document.querySelector('#play').onclick=()=>replay();document.querySelector('#other').onclick=()=>replay(-1);document.querySelector('#cancel').onclick=()=>entry.cancel();
+const clock=new T.Clock();renderer.setAnimationLoop(()=>{const dt=Math.min(.05,clock.getDelta());if(entry.active)entry.update(dt);else if(player.group.visible)player.rig.apply(dt,1,{speed:0,onGround:true});renderer.render(scene,camera);});
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);});
+window.vehicleEntryPreview={entry,player,car,replay};replay();
+</script></html>

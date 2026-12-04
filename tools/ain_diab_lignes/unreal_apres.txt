@@ -1,0 +1,5 @@
+SM_073_route_0 : 1 emplacement(s) masqué(s)
+SM_074_route_1 : 1 emplacement(s) masqué(s)
+SM_075_route_2 : 1 emplacement(s) masqué(s)
+SM_076_route_3 : 1 emplacement(s) masqué(s)
+ok sans_collision

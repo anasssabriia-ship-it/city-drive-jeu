@@ -1,0 +1,6 @@
+{
+  "src": "assets/cars/ford_fusion.glb",
+  "out": "assets/cars/ford_fusion_lite.glb",
+  "name": "ford_fusion",
+  "front": "+y"
+}

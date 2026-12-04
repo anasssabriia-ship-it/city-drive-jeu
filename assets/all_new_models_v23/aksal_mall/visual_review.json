@@ -1,0 +1,11 @@
+{
+  "sha256": "ec53f4dad7ad994c43e4fb5bda04728dae59a9170f38837686e7796d725e8bfd",
+  "note": "Vues du GLB exporté inspectées : volumes conservés, textures des atriums et boutiques localisées, aucune façade remplacée par une image complète.",
+  "views": [
+    "facade",
+    "avant",
+    "hauteur",
+    "arriere",
+    "geometrie"
+  ]
+}

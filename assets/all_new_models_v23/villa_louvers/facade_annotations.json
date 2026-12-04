@@ -1,0 +1,161 @@
+{
+  "key": "villa_louvers",
+  "image_size": [
+    1672,
+    941
+  ],
+  "direction": [
+    -1,
+    -1.6,
+    0.65
+  ],
+  "patches": [
+    {
+      "name": "rideau_balcon_gauche",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": 4.18,
+      "bounds": [
+        1.04,
+        7.51,
+        3.74,
+        6.41
+      ],
+      "quad": [
+        [
+          513,
+          255
+        ],
+        [
+          640,
+          267
+        ],
+        [
+          640,
+          320
+        ],
+        [
+          513,
+          340
+        ]
+      ],
+      "texture": "textures/rideau_balcon_gauche.jpg",
+      "texture_size": [
+        257,
+        170
+      ]
+    },
+    {
+      "name": "rideau_derriere_lames",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": 1.38,
+      "bounds": [
+        9.14,
+        15.31,
+        3.84,
+        8.71
+      ],
+      "quad": [
+        [
+          1174,
+          290
+        ],
+        [
+          1203,
+          295
+        ],
+        [
+          1203,
+          313
+        ],
+        [
+          1174,
+          309
+        ]
+      ],
+      "texture": "textures/rideau_derriere_lames.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "porte_basse_gauche",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": 0.88,
+      "bounds": [
+        5.44,
+        7.61,
+        0.19,
+        2.71
+      ],
+      "quad": [
+        [
+          726,
+          423
+        ],
+        [
+          842,
+          438
+        ],
+        [
+          842,
+          470
+        ],
+        [
+          726,
+          450
+        ]
+      ],
+      "texture": "textures/porte_basse_gauche.jpg",
+      "texture_size": [
+        235,
+        64
+      ]
+    },
+    {
+      "name": "fenetre_retour",
+      "group": "Vitrages",
+      "axis": 1,
+      "fixed": 8.12,
+      "bounds": [
+        2.44,
+        3.31,
+        4.04,
+        6.26
+      ],
+      "quad": [
+        [
+          848,
+          229
+        ],
+        [
+          873,
+          224
+        ],
+        [
+          873,
+          322
+        ],
+        [
+          848,
+          327
+        ]
+      ],
+      "texture": "textures/fenetre_retour.jpg",
+      "texture_size": [
+        64,
+        196
+      ]
+    }
+  ],
+  "note": "Quatre vitrages de façade individualisés et veinage du bois recalé à l’échelle ; brise-soleil et portiques conservés en 3D.",
+  "geometry_fixes": [],
+  "source": "assets/all_new_models/villa_louvers/villa_louvers_3d_v2.glb",
+  "source_sha256": "d267577169a3fc65d9d8aab2a890b78bbc9064fd833f4853b29e7081da04f8f9",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/villa_louvers/reference.png",
+  "reference_sha256": "bdc09d669d7a22d77ba1ec41a4a7a2812c9a5681da89a70b6a93785ea5d1d0ba",
+  "glb": "villa_louvers_3d_v2.glb"
+}

@@ -1,0 +1,6 @@
+Matières réalistes r_* (2026-11-07) : ambientCG.com, CC0 1.0 (domaine public), 2K JPG retintés aux couleurs de la planche
+de l'utilisateur (tools/villa_cotiere/textures.py) : Plaster001 (stuc de la villa), Plaster007 (enduit sable des murs),
+Concrete046 (chaperons, bordures blanches, allée), Concrete034 (bordure de trottoir), Tiles107 (dallage terre cuite),
+Ground048 (terre des bacs), Bark012 (écorce du pin et des petits arbres), Metal029 (portail).
+Écorce du palmier : dattier PlantCatalog (CC-BY, déjà crédité dans index.html). Le reste : découpes de la planche de
+l'utilisateur ou dessiné par le script (palmes, rameaux, feuilles, salissures).

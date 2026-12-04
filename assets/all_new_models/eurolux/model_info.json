@@ -1,0 +1,55 @@
+{
+  "key": "eurolux",
+  "source_glb": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261025/buildings_3d_v2/immeuble_eurolux/immeuble_eurolux_3d_v2.glb",
+  "reference_image": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261026/batiments_v3/references/eurolux.jpeg",
+  "glb": "eurolux_3d_v3.glb",
+  "high_detail_glb": "eurolux_3d_v3_high_draco.glb",
+  "high_detail_bytes": 159488,
+  "bytes": 1172048,
+  "source_triangles": 18603,
+  "triangles_after": 18603,
+  "dimensions_estimated_metres": [
+    24.6,
+    19.3,
+    17.8
+  ],
+  "textures": [
+    {
+      "name": "eurolux_aluminium.jpg",
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "eurolux_beton.jpg",
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "eurolux_enduit.jpg",
+      "size": [
+        384,
+        384
+      ]
+    },
+    {
+      "name": "eurolux_vitrage.jpg",
+      "size": [
+        384,
+        384
+      ]
+    }
+  ],
+  "validation": {
+    "godot_compatible_uncompressed": true,
+    "under_10mb": true,
+    "textures_embedded": true,
+    "geometry_nonempty": true,
+    "godot_glb_has_no_compression_extension": true,
+    "embedded_images": true,
+    "image_count": 4
+  }
+}

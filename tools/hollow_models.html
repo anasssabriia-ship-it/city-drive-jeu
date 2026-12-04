@@ -1,0 +1,116 @@
+<!doctype html><html><body>
+<!-- Page driven by tools/hollow_models.py: which triangles of a glTF model
+     can be seen from outside. Served from the game folder. -->
+<script type="importmap">{"imports":{"three":"/vendor/three/three.module.js","three/addons/":"/vendor/three/addons/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const SIZE = 2048;
+const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setSize(SIZE, SIZE, false);
+renderer.outputColorSpace = THREE.LinearSRGBColorSpace;
+renderer.toneMapping = THREE.NoToneMapping;
+renderer.autoClear = false;
+const gl = renderer.getContext();
+
+// See-through materials (glass, cut-out leaves and railings) hide nothing
+const seeThrough = (m) => m.transparent || m.opacity < 1 || m.alphaTest > 0 || m.transmission > 0;
+
+// Triangle ids as colors (24 bits, 0 = nothing)
+function idMesh(geometry, first, material) {
+  const n = geometry.attributes.position.count / 3;
+  const color = new Uint8Array(n * 9);
+  for (let t = 0; t < n; t++) {
+    const v = first + t;
+    for (let k = 0; k < 3; k++) color.set([v & 255, (v >> 8) & 255, (v >> 16) & 255], t * 9 + k * 3);
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', geometry.attributes.position);
+  g.setAttribute('color', new THREE.BufferAttribute(color, 3, true));
+  return new THREE.Mesh(g, material);
+}
+
+// prefix: only the nodes under one whose name starts with it (a level of detail)
+// dirs: view directions; below: lowest direction (y of the unit vector toward the viewer)
+// resolution: wanted meters per pixel (the view is split into tiles to get it)
+window.visibility = async (url, { prefix = '', dirs = 160, below = -0.3, resolution = 0.02, maxTiles = 8 } = {}) => {
+  const gltf = await new GLTFLoader().loadAsync(url);
+  gltf.scene.updateMatrixWorld(true);
+  const opaque = new THREE.Scene(), clear = new THREE.Scene();
+  const solid = new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.DoubleSide });
+  const glass = new THREE.MeshBasicMaterial({ vertexColors: true, side: THREE.DoubleSide, depthWrite: false });
+  const ranges = [];
+  let id = 1;
+  gltf.scene.traverse((o) => {
+    if (!o.isMesh) return;
+    if (prefix) { let p = o, ok = false; for (; p; p = p.parent) if (p.name.startsWith(prefix)) ok = true; if (!ok) return; }
+    const as = gltf.parser.associations.get(o);
+    if (!as || as.primitives === undefined) return;
+    const g = (o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone()).applyMatrix4(o.matrixWorld);
+    const n = g.attributes.position.count / 3;
+    const through = [].concat(o.material).some(seeThrough);
+    (through ? clear : opaque).add(idMesh(g, id, through ? glass : solid));
+    ranges.push({ mi: as.meshes, pi: as.primitives, start: id, n });
+    id += n;
+  });
+  if (id >= 1 << 24) throw new Error('too many triangles');
+  const box = new THREE.Box3().setFromObject(opaque).union(new THREE.Box3().setFromObject(clear));
+  const center = box.getCenter(new THREE.Vector3());
+  const radius = box.getSize(new THREE.Vector3()).length() / 2;
+  // Cap closing the model's base (its inside is not seen from under the ground)
+  const size = box.getSize(new THREE.Vector3());
+  const cap = new THREE.Mesh(new THREE.PlaneGeometry(size.x, size.z).rotateX(-Math.PI / 2),
+    new THREE.MeshBasicMaterial({ color: 0, side: THREE.DoubleSide }));
+  cap.position.set(center.x, box.min.y + 0.2, center.z);
+  opaque.add(cap);
+
+  const tiles = Math.min(maxTiles, Math.max(1, Math.ceil(2 * radius / resolution / SIZE)));
+  const half = radius / tiles;
+  const camera = new THREE.OrthographicCamera(-half, half, half, -half, 0.01, radius * 4);
+  const seen = new Uint32Array(id);
+  const pixels = new Uint8Array(SIZE * SIZE * 4);
+  const read = () => {
+    gl.readPixels(0, 0, SIZE, SIZE, gl.RGBA, gl.UNSIGNED_BYTE, pixels);
+    for (let p = 0; p < pixels.length; p += 4) {
+      const v = pixels[p] | (pixels[p + 1] << 8) | (pixels[p + 2] << 16);
+      if (v) seen[v]++;
+    }
+  };
+  const right = new THREE.Vector3(), up = new THREE.Vector3();
+  let views = 0;
+  for (let i = 0; i < dirs; i++) {
+    // Fibonacci directions with y from 1 down to `below`
+    const y = 1 - (i + 0.5) / dirs * (1 - below);
+    const r = Math.sqrt(1 - y * y), phi = i * 2.399963;
+    const d = new THREE.Vector3(r * Math.cos(phi), y, r * Math.sin(phi));
+    camera.up.set(Math.abs(y) > 0.99 ? 1 : 0, Math.abs(y) > 0.99 ? 0 : 1, 0);
+    camera.position.copy(center).addScaledVector(d, radius * 2);
+    camera.lookAt(center);
+    camera.updateMatrixWorld();
+    right.setFromMatrixColumn(camera.matrixWorld, 0);
+    up.setFromMatrixColumn(camera.matrixWorld, 1);
+    for (let tx = 0; tx < tiles; tx++) for (let ty = 0; ty < tiles; ty++) {
+      const ox = -radius + half * (2 * tx + 1), oy = -radius + half * (2 * ty + 1);
+      camera.position.copy(center).addScaledVector(d, radius * 2).addScaledVector(right, ox).addScaledVector(up, oy);
+      camera.updateMatrixWorld();
+      renderer.setClearColor(0, 1);
+      renderer.clear();
+      renderer.render(opaque, camera);
+      read();
+      if (clear.children.length) {
+        renderer.clearColor();          // keeps the depth of the opaque parts
+        renderer.render(clear, camera);
+        read();
+      }
+      views++;
+    }
+  }
+  return {
+    resolution: 2 * half / SIZE, views,
+    primitives: ranges.map((r) => ({ mi: r.mi, pi: r.pi, seen: Array.from(seen.subarray(r.start, r.start + r.n)) })),
+  };
+};
+window.ready = true;
+</script></body></html>

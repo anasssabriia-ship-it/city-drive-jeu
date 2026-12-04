@@ -1,0 +1,70 @@
+{
+  "key": "pont_en_ruine",
+  "description": "Pont ancien à douze arches surbaissées : piles à avant-becs, archivoltes, pilastres, cordon, parapets, voûtes, culées et enrochements.",
+  "dimensions_metres": [
+    112.0,
+    10.4,
+    8.0
+  ],
+  "bounds_blender": [
+    [
+      -6.158541679382324,
+      -1.8007533550262451,
+      -1.2000000476837158
+    ],
+    [
+      118.21897888183594,
+      9.941567420959473,
+      7.5
+    ]
+  ],
+  "triangles": 18332,
+  "vertices": 22552,
+  "mesh_objects": 19,
+  "materials": 13,
+  "bytes": 1189404,
+  "features": {
+    "arches": 12,
+    "clear_span_m": 7.0,
+    "pier_m": 2.0,
+    "length_m": 112.0,
+    "deck_width_m": 8.0,
+    "deck_height_m": 6.0,
+    "cutwaters": "both faces",
+    "parapet_m": 0.9
+  },
+  "ray_checks": [
+    {
+      "name": "arche_ouverte",
+      "origin": [
+        6.5,
+        -3,
+        1.0
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 2.5,
+      "expect": "clear_structure"
+    },
+    {
+      "name": "pile_pleine",
+      "origin": [
+        11.0,
+        -3,
+        1.0
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 3,
+      "expect": "hit_structure",
+      "only_group": "Avant_becs"
+    }
+  ],
+  "limits": "Dimensions approximate from reference; hidden connections and construction details interpreted. No full habitable interiors. Not automatically placed in the city."
+}

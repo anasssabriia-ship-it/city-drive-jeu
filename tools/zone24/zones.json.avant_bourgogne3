@@ -1,0 +1,26 @@
+[
+ {
+  "nom": "zone24",
+  "json": "comparaisons/zone24_20261125/zone24.json",
+  "assets": "assets/zone24",
+  "comparaisons": "comparaisons/zone24_20261125"
+ },
+ {
+  "nom": "zone29",
+  "json": "comparaisons/zone29_20261125/zone29.json",
+  "assets": "assets/zone29",
+  "comparaisons": "comparaisons/zone29_20261125"
+ },
+ {
+  "nom": "bourgogne",
+  "json": "comparaisons/bourgogne_20261126/bourgogne.json",
+  "assets": "assets/bourgogne_retouches",
+  "comparaisons": "comparaisons/bourgogne_20261126"
+ },
+ {
+  "nom": "bourgogne2",
+  "json": "comparaisons/bourgogne2_20261126/bourgogne2.json",
+  "assets": "assets/bourgogne2",
+  "comparaisons": "comparaisons/bourgogne2_20261126"
+ }
+]

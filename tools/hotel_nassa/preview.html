@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><title>Hôtel Nassa — aperçu 3D</title>
+<style>body{margin:0;background:#dce0e3;font:15px system-ui;color:#18252b}canvas{display:block}aside{position:absolute;top:16px;left:16px;padding:16px;background:#fffffff0;border-radius:10px;max-width:340px}h1{font-size:20px;margin:0 0 8px}p{margin:6px 0}button{padding:7px;margin:4px 3px 0 0;cursor:pointer}#status{font-size:13px}</style>
+<aside><h1>Hôtel Nassa</h1><p>Glisser pour tourner · molette pour zoomer · clic droit pour déplacer.</p><button id="all">Ensemble</button><button id="entry">Entrée</button><button id="front">Façade</button><p id="status">Chargement du modèle…</p></aside>
+<script type="importmap">{"imports":{"three":"../../node_modules/three/build/three.module.js","three/addons/":"../../node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+const renderer=new THREE.WebGLRenderer({antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(innerWidth,innerHeight);renderer.toneMapping=THREE.ACESFilmicToneMapping;document.body.append(renderer.domElement);
+const scene=new THREE.Scene();scene.background=new THREE.Color('#dce0e3');
+const camera=new THREE.PerspectiveCamera(40,innerWidth/innerHeight,.1,500);const controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;
+scene.add(new THREE.HemisphereLight(0xf1f5ff,0x8b806a,2.2));const sun=new THREE.DirectionalLight(0xfff4df,3);sun.position.set(-25,40,30);scene.add(sun);
+function view(pos,target){camera.position.set(...pos);controls.target.set(...target);controls.update()}
+const all=()=>view([-52,32,73],[-2,6,-6]);all();
+document.querySelector('#all').onclick=all;document.querySelector('#entry').onclick=()=>view([-27,5,18],[-20,3,6]);document.querySelector('#front').onclick=()=>view([5,8,78],[5,8,-4]);
+new GLTFLoader().load('../../assets/custom_buildings/hotel_nassa/hotel_nassa_3d_v2.glb',g=>{scene.add(g.scene);document.querySelector('#status').textContent='Reconstruction d’après la planche — dimensions estimées.';},undefined,e=>{document.querySelector('#status').textContent='Chargement impossible. Ouvrir cette page depuis le serveur du projet (npm run serve).';console.error(e)});
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
+renderer.setAnimationLoop(()=>{controls.update();renderer.render(scene,camera)});
+</script></html>

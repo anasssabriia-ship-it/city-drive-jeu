@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "baie_etage_percee": true,
+    "mur_solide": true,
+    "textures_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "toutes_baies_mesurees_percees": true
+  },
+  "bytes": 2493988,
+  "sha256": "ca5385d8b8388051a97e59665228d66606998bcb63a0dbdc1d8322403b5a54bd",
+  "images": 14,
+  "measured_opening_ray_count": 8
+}

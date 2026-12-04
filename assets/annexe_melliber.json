@@ -1,0 +1,23 @@
+{
+ "_doc": "tools/build_annexe_melliber.py: the city buildings it replaces",
+ "replace": [
+  [
+   [
+    55.8,
+    5.1
+   ],
+   [
+    77.61,
+    -5.84
+   ],
+   [
+    70.88,
+    -19.25
+   ],
+   [
+    49.07,
+    -8.31
+   ]
+  ]
+ ]
+}

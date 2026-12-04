@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "vitrine_cafe_percee": true,
+    "pilier_rouge_solide": true,
+    "textures_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "toutes_baies_mesurees_percees": true
+  },
+  "bytes": 2533120,
+  "sha256": "b12620eabf0dd3a69e2d4a80185f13ff6189f7ea88c1b352deeb5411a6f72333",
+  "images": 21,
+  "measured_opening_ray_count": 3
+}

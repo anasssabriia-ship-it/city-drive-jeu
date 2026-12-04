@@ -1,0 +1,21 @@
+texture T_Trottoir_Briques True
+texture T_Trottoir_Briques_N True
+texture T_Ecume True
+texture T_Gerbe True
+texture T_Piscine True
+matériau M_Trottoir_Briques
+M_8i8j9i MaterialInstanceConstant
+M_8i8j9i -> parent M_Trottoir_Briques
+matériau M_Ecume
+matériau M_Gerbe
+matériau M_Piscine
+matériau M_Margelle
+matériau M_Allee
+matériau M_SolFriche
+affecté /Game/Casa/Reperes/SM_presque_gratuit_ecume ['ecume']
+affecté /Game/Casa/Reperes/SM_presque_gratuit_gerbes ['gerbe']
+affecté /Game/Casa/Reperes/SM_presque_gratuit_friches ['friche']
+affecté /Game/Casa/Reperes/SM_presque_gratuit_allees_parc ['allee']
+affecté /Game/Casa/Modeles/SM_Piscine_A ['piscine', 'margelle']
+affecté /Game/Casa/Modeles/SM_Piscine_B ['piscine', 'margelle']
+tuile tile_-1_0 réimportée ["/Script/Engine.StaticMesh'/Game/Casa/Tuiles/SM_tile__1_0.SM_tile__1_0'"] emplacements sans matériau []

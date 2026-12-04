@@ -1,0 +1,177 @@
+[
+  {
+    "id": "perf_observability",
+    "priority": "P0",
+    "effort": "moyen",
+    "sources": [
+      "project/src/perf_monitor.cpp",
+      "project/src/profiler.cpp",
+      "project/src/render_overlap.inc"
+    ],
+    "target_game_files": [
+      "src/frameTimings.js",
+      "src/main.js",
+      "src/graphics.js",
+      "electron/main.cjs"
+    ],
+    "reuse": "Adapter les mesures par étape, les essais A/B et les rapports de parcours réel.",
+    "acceptance": "Rapport exportable séparant CPU, attente, streaming et GPU si mesurable ; profils chaud/froid comparables.",
+    "status": "analysé, non intégré"
+  },
+  {
+    "id": "bounded_asset_cache",
+    "priority": "P0",
+    "effort": "moyen",
+    "sources": [
+      "patches/rexglue-sdk.patch:1555",
+      "project/src/main.cpp:723"
+    ],
+    "target_game_files": [
+      "src/city.js",
+      "src/tiles.js",
+      "src/collisionBuilder.js"
+    ],
+    "reuse": "Adapter LRU, budget mémoire et invalidation aux ressources de notre jeu.",
+    "acceptance": "Aller-retour entre secteurs : hits/misses, mémoire bornée, absence de ressource périmée ; gain mesuré avant activation.",
+    "status": "analysé, non intégré"
+  },
+  {
+    "id": "authoring_markers",
+    "priority": "P1",
+    "effort": "petit à moyen",
+    "sources": [
+      "tools/mapconv/blender/saints_reborn_map_exporter/__init__.py",
+      "tools/mapconv/src/gltf_import.cpp"
+    ],
+    "target_game_files": [
+      "src/city.js",
+      "src/main.js",
+      "src/missions.js"
+    ],
+    "reuse": "Reprendre le format extras et la méthode ; clarifier la licence de l’extension avant copie.",
+    "acceptance": "GLB avec spawn/véhicule/mission/interaction conservant PBR, coordonnées et collisions ; aller-retour Blender/Three vérifié.",
+    "status": "analysé, non intégré"
+  },
+  {
+    "id": "first_person",
+    "priority": "P1",
+    "effort": "moyen",
+    "sources": [
+      "core/FirstPerson/main.lua",
+      "core/FirstPerson/mod.ini"
+    ],
+    "target_game_files": [
+      "src/camera.js",
+      "src/player.js",
+      "src/input.js"
+    ],
+    "reuse": "Réimplémenter le comportement dans Three, sans les hooks mémoire du jeu original.",
+    "acceptance": "À pied et en voiture, masquage du visage, limites de rotation, armes, menus et transitions contrôlés.",
+    "status": "analysé, non intégré"
+  },
+  {
+    "id": "editor_scene_schema",
+    "priority": "P1",
+    "effort": "moyen",
+    "sources": [
+      "tools/mapconv/editor/src/scene.h",
+      "tools/mapconv/editor/src/scene.cpp",
+      "tools/mapconv/editor/src/app.cpp"
+    ],
+    "target_game_files": [
+      "assets/godot/edits.json",
+      "src/city.js"
+    ],
+    "reuse": "Adapter scène JSON, références d’assets et historique ; conserver les outils actuels.",
+    "acceptance": "Document versionné, chemins portables, pivot/unité/sens des axes vérifiés, undo/redo et round-trip sans pertes.",
+    "status": "analysé, non intégré"
+  },
+  {
+    "id": "coop_world_scheduler",
+    "priority": "P2",
+    "effort": "gros",
+    "sources": [
+      "core/WhompaysCoop/net.h",
+      "core/WhompaysCoop/world.h",
+      "core/WhompaysCoop/coop.cpp:3174"
+    ],
+    "target_game_files": [
+      "src/main.js",
+      "src/crowd.js",
+      "src/traffic.js",
+      "src/missions.js"
+    ],
+    "reuse": "Porter les concepts d’autorité, snapshots, intérêt et budgets sur un transport adapté.",
+    "acceptance": "Prototype 2 joueurs testé sous latence/pertes et reconnect ; protocole et synchronisation de notre monde définis avant montée en charge.",
+    "status": "analysé, non intégré"
+  },
+  {
+    "id": "gang_backend",
+    "priority": "P2",
+    "effort": "moyen à gros",
+    "sources": [
+      "server/gangs/worker.js",
+      "server/gangs/schema.sql",
+      "server/gangs/d1shim.mjs"
+    ],
+    "target_game_files": [
+      "nouveau backend indépendant du client"
+    ],
+    "reuse": "Réutilisation ciblée du domaine gangs ; protocole DemonWare non nécessaire.",
+    "acceptance": "Identité vérifiée, écritures atomiques, invariant d’appartenance concurrente, limites/expiration, vrais classements implémentés.",
+    "status": "analysé, non intégré"
+  },
+  {
+    "id": "mod_manifest",
+    "priority": "P2",
+    "effort": "moyen",
+    "sources": [
+      "modding/README.md",
+      "project/src/wml/mod_list.cpp",
+      "project/src/wml/fair_play.cpp"
+    ],
+    "target_game_files": [
+      "nouvelle API de contenu JS/JSON"
+    ],
+    "reuse": "Adapter manifeste, options et distinction cosmétique/gameplay.",
+    "acceptance": "API stable, erreurs isolées, contenu versionné et compatibilité des sessions ; aucune adresse mémoire Xbox.",
+    "status": "analysé, non intégré"
+  },
+  {
+    "id": "asset_delivery",
+    "priority": "P2",
+    "effort": "moyen",
+    "sources": [
+      "installer/src/report.rs",
+      "installer/src/pipeline.rs",
+      "installer/src/config.rs"
+    ],
+    "target_game_files": [
+      "package.json",
+      "scripts",
+      "outils de fabrication des assets"
+    ],
+    "reuse": "Reprendre contrôle SHA256, reprise par étapes et séparation données utilisateur/fichiers livrés.",
+    "acceptance": "Manifestes versionnés, détection des corruptions, reprise sans écraser modèles ni sauvegardes.",
+    "status": "analysé, non intégré"
+  },
+  {
+    "id": "reference_gameplay",
+    "priority": "P3",
+    "effort": "variable",
+    "sources": [
+      "modding/mods/LivingStilwater/main.lua",
+      "core/Zombies/zombies.cpp",
+      "tools/mapconv/editor/src/textures.cpp"
+    ],
+    "target_game_files": [
+      "src/crowd.js",
+      "src/traffic.js",
+      "src/missions.js",
+      "src/proceduralTextures.js"
+    ],
+    "reuse": "Inspiration pour densités/persistance, vagues et textures de secours, sans recopier des systèmes déjà présents.",
+    "acceptance": "Identifier une amélioration de comportement observable sans régression de fluidité ou fidélité.",
+    "status": "analysé, non intégré"
+  }
+]

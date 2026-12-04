@@ -1,0 +1,6 @@
+{
+  "src": "assets/cars/tesla_model_s.glb",
+  "out": "assets/cars/tesla_model_s_lite.glb",
+  "name": "tesla_model_s",
+  "lods": true
+}

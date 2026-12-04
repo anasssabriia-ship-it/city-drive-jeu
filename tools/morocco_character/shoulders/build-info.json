@@ -1,0 +1,15 @@
+{
+  "method": "Own clavicle rest, reduced capture variation, sagittal arm swing, stable elbow pole",
+  "frames": 39,
+  "changedBones": [
+    "LeftShoulder",
+    "RightShoulder",
+    "LeftArm",
+    "RightArm",
+    "LeftForeArm",
+    "RightForeArm",
+    "LeftHand",
+    "RightHand"
+  ],
+  "repaintedVertices": 1025
+}

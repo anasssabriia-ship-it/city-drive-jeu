@@ -1,0 +1,73 @@
+{
+  "model": "villa_21",
+  "dimensions_metres": [
+    36.4,
+    25.8,
+    14.5
+  ],
+  "views": {
+    "direction": [
+      0.65,
+      -1.8,
+      0.35
+    ]
+  },
+  "description": "Villa catalogue 21, row 5, column 1; individual two-storey architectural interpretation. Real recessed windows, balcony, gate and tropical mesh garden. Hidden elevations and dimensions inferred; planting reused and adjusted from tropical villa V2.",
+  "vertices": 251925,
+  "triangles": 257834,
+  "geometry_groups": [
+    "Troncs_Palmiers_jardin",
+    "Troncs_Palmiers_hauts",
+    "Troncs_Fougeres",
+    "Sous_bois",
+    "Rachis_Palmiers_jardin",
+    "Rachis_Palmiers_hauts",
+    "Rachis_Fougeres",
+    "Palmiers_eventail",
+    "Haies",
+    "Feuillage_Palmiers_jardin",
+    "Feuillage_Palmiers_hauts",
+    "Feuillage_Fougeres",
+    "Couvre_sol",
+    "Bananiers",
+    "Arbustes",
+    "Agaves",
+    "Socle",
+    "Jardin",
+    "Cloture",
+    "Portail",
+    "Passage",
+    "Luminaires",
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Dalles",
+    "Toitures",
+    "Acroteres",
+    "Balcons",
+    "Garde_corps",
+    "Piliers",
+    "Jardinieres",
+    "Ventilations",
+    "Joints",
+    "Escalier"
+  ],
+  "ray_checks": [
+    {
+      "name": "baie_rdc",
+      "origin": [
+        17.5,
+        4.5,
+        1.8
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.5,
+      "hit": false
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

@@ -1,0 +1,20 @@
+{
+  "stage": "silhouette",
+  "bounds_blender": {
+    "min": [
+      -189.34315490722656,
+      -38.25,
+      -24.24657440185547
+    ],
+    "max": [
+      189.06918334960938,
+      119.25,
+      210.0
+    ]
+  },
+  "triangles": 4716,
+  "mesh_objects": 10,
+  "materials": 14,
+  "axes": "Blender X horizontal, Y profondeur, Z haut ; GLB X horizontal, Y haut, Z arrière",
+  "basis": "silhouette.json, nouvelle référence frontale ; faces cachées et dimensions estimées"
+}

@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "baie_restaurant_percee": true,
+    "trumeau_restaurant_solide": true,
+    "textures_embarquees": true,
+    "moins_de_10_mo": true,
+    "sans_extension_obligatoire": true,
+    "lames_showroom_en_geometrie": true,
+    "enseignes_restaurant_en_geometrie": true,
+    "etoile_toit_en_geometrie": true
+  },
+  "bytes": 7929952,
+  "sha256": "4b6a06fdbe88830667ca93371f70ee95477ea1d6c29de805dc2d38915f5d794f",
+  "images": 9
+}

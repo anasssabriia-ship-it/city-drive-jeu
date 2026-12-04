@@ -1,0 +1,92 @@
+{
+  "model": "kosakura_volumes",
+  "dimensions_metres": {
+    "width": 25.399999618530273,
+    "depth": 17.799999713897705,
+    "height": 13.575000286102295
+  },
+  "views": {
+    "direction": [
+      -1,
+      -1.8,
+      0.7
+    ],
+    "detail": [
+      -1,
+      0,
+      3.9
+    ],
+    "detail_width": 16
+  },
+  "description": "KoSakura V3 silhouette + facade V2.3 : double niveau de baies relevees, enseignes et logos en relief, bardage bois ajoure, mur gauche patine, toiture technique et acces.",
+  "vertices": 4016,
+  "triangles": 6064,
+  "geometry_groups": [
+    "Murs",
+    "Soubassements",
+    "Planchers",
+    "Toitures",
+    "Couvertines",
+    "Casquette",
+    "Appuis",
+    "Noyau_bois",
+    "Bardage_lames",
+    "Caissons_enseignes",
+    "Supports_techniques",
+    "Climatisations",
+    "Events",
+    "Trottoir",
+    "Escaliers"
+  ],
+  "ray_checks": [
+    {
+      "name": "mur_front_plein",
+      "origin": [
+        -11,
+        -1.2,
+        4.0
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.8,
+      "hit": true
+    },
+    {
+      "name": "mur_gauche_plein",
+      "origin": [
+        -13.2,
+        5,
+        4
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "length": 1.8,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image.",
+  "glb": "kosakura_volumes.glb",
+  "stage": "volumes",
+  "pipeline": "V3 silhouette + V2.3 facade (Claude-derived method)",
+  "bounds_blender": {
+    "min": [
+      -12.649999618530273,
+      -2.049999952316284,
+      -0.14000000059604645
+    ],
+    "max": [
+      12.75,
+      12.199999809265137,
+      9.300000190734863
+    ]
+  },
+  "main_frontage": 20.8,
+  "complete_frontage_approx": 24,
+  "letter_depth": 0.16
+}

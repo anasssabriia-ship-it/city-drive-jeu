@@ -1,0 +1,28 @@
+{
+  "files": [
+    {
+      "destination": "/home/videtics/Documents/videtics/gitlab/game/assets/godot/hotel_val_anfa_3d_v2.glb",
+      "backup": "/home/videtics/Documents/videtics/gitlab/game/assets/models_touche_claude/val_anfa_emprise_verte/sauvegarde_avant/hotel_val_anfa_3d_v2.glb",
+      "original_sha256": "4bebd162a562475c1fbda71b8b6874daf6b63a01b7f6f77c08dc06c1c0add2ee",
+      "installed_sha256": "633d28165ce8917e28b789dce2ea7a2c9d1334708cc8fd990bb647bb02ac48ee"
+    },
+    {
+      "destination": "/home/videtics/mygame/props/plants/hotel_val_anfa_3d_v2.glb",
+      "backup": "/home/videtics/Documents/videtics/gitlab/game/assets/models_touche_claude/val_anfa_emprise_verte/sauvegarde_avant/godot_editor_hotel_val_anfa_3d_v2.glb",
+      "original_sha256": "4bebd162a562475c1fbda71b8b6874daf6b63a01b7f6f77c08dc06c1c0add2ee",
+      "installed_sha256": "633d28165ce8917e28b789dce2ea7a2c9d1334708cc8fd990bb647bb02ac48ee"
+    },
+    {
+      "destination": "/home/videtics/Documents/videtics/gitlab/game/assets/godot/hotel_val_anfa_3d_v2.collision.glb",
+      "backup": "/home/videtics/Documents/videtics/gitlab/game/assets/models_touche_claude/val_anfa_emprise_verte/sauvegarde_avant/hotel_val_anfa_3d_v2.collision.glb",
+      "original_sha256": "84ed199ca1971cfa09d271a638b65a8c5211a116419727f10de3da3d6d7d540e",
+      "installed_sha256": "368d4be276df2a8bea18e7e1aa131ab63b1dd7cae88cafd0e3558b0f4bd13ac0"
+    },
+    {
+      "destination": "/home/videtics/Documents/videtics/gitlab/game/assets/godot/hotel_val_anfa_3d_v2.collision.md5",
+      "backup": "/home/videtics/Documents/videtics/gitlab/game/assets/models_touche_claude/val_anfa_emprise_verte/sauvegarde_avant/hotel_val_anfa_3d_v2.collision.md5",
+      "original_sha256": "9685a572962b03d5598d8bc41181339468a706f66973ec86a74f4214eddd2b3b",
+      "installed_sha256": "94c0590a100f02957ae0d9b724a51a3cc95c0cc6b0b5a1ab8aa543da23bcfc3d"
+    }
+  ]
+}

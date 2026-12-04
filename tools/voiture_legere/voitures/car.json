@@ -1,0 +1,6 @@
+{
+  "src": "assets/car.glb",
+  "out": "assets/car_lite.glb",
+  "name": "car",
+  "lods": true
+}

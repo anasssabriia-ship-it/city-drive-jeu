@@ -1,0 +1,56 @@
+{
+  "model": "halle_dents_de_scie_volumes",
+  "dimensions_metres": {
+    "width": 17.229999542236328,
+    "length": 95.55000114440918,
+    "height": 15.864999532699585
+  },
+  "views": {
+    "direction": [
+      0.4,
+      -1,
+      0.1
+    ],
+    "detail": [
+      0,
+      0,
+      7.1
+    ],
+    "detail_width": 21
+  },
+  "description": "Nouvelle halle V3 silhouette dabord, facade V2.3 : neuf dents de toiture, avant-corps en retrait, bandeau de sept vitrages releves, cheminee, pilastres et porte laterale a fentes.",
+  "vertices": 1028,
+  "triangles": 1524,
+  "geometry_groups": [
+    "Planchers",
+    "Murs",
+    "Bandeaux",
+    "Encadrement_avant",
+    "Angles_avant",
+    "Toiture_avant",
+    "Cheminee",
+    "Soubassements",
+    "Toiture_dents_de_scie",
+    "Rives_dents",
+    "Tympans_dents"
+  ],
+  "ray_checks": [],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image.",
+  "pipeline": "V3 silhouette + V2.3 facade (Claude-derived method)",
+  "stage": "volumes",
+  "bounds_blender": {
+    "min": [
+      -8.5,
+      -31.850000381469727,
+      -3.4649999141693115
+    ],
+    "max": [
+      8.729999542236328,
+      63.70000076293945,
+      12.399999618530273
+    ]
+  },
+  "glb": "halle_dents_de_scie_volumes.glb",
+  "window_count": 7,
+  "roof_bays": 9
+}

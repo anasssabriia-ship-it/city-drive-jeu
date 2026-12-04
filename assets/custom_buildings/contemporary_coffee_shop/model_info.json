@@ -1,0 +1,51 @@
+{
+  "model": "contemporary_coffee_shop",
+  "dimensions_metres": [
+    28,
+    9.6,
+    5.8
+  ],
+  "views": [
+    "front",
+    "side/rear",
+    "aerial"
+  ],
+  "description": "Reconstruction de la planche fournie : café blanc à quatre stores noirs, aile vitrée avec pergola, terrasse, escalier, mobilier intérieur, plantations en volume et équipements de toiture. Faces cachées et mobilier interprétés. Dimensions du corps architectural, hors escalier et jardinières. Aucun LOD automatique annoncé.",
+  "vertices": 33640,
+  "triangles": 42520,
+  "geometry_groups": [
+    "Base",
+    "Floor",
+    "Walls",
+    "Vitrages",
+    "Huisseries",
+    "Awnings",
+    "Awning_frames",
+    "Signs",
+    "Roof",
+    "Shoulder",
+    "Accent_stone",
+    "Stairs",
+    "Terrace",
+    "Wing",
+    "Wing_roof",
+    "Wing_frames",
+    "Wing_glass",
+    "Pergola",
+    "Portal",
+    "Terrace_railing",
+    "Furniture",
+    "Interior",
+    "Lighting",
+    "Planters",
+    "Foliage",
+    "Branches",
+    "Spiky_plants",
+    "Flowers",
+    "Roof_equipment",
+    "Rear_details",
+    "Ladder"
+  ],
+  "ray_checks": [],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

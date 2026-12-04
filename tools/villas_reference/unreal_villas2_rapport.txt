@@ -1,0 +1,11 @@
+beige V07mur_Ocre_clair
+beige V07stuc_Ocre_clair
+beige V08mur_Sable
+beige V08stuc_Sable
+beige V09mur_Rose_poudre
+beige V09stuc_Rose_poudre
+SM_ClotureJardin_MurBas sable /Game/Casa/ClotureVillasAffinage/M_EnduitSableClair.M_EnduitSableClair
+SM_ClotureJardin_MurBas creme /Game/Casa/CloturesJardinReference/M_ChaperonCreme.M_ChaperonCreme
+SM_ClotureJardin_PilierChapeau sable /Game/Casa/ClotureVillasAffinage/M_EnduitSableClair.M_EnduitSableClair
+SM_ClotureJardin_PilierChapeau creme /Game/Casa/CloturesJardinReference/M_ChaperonCreme.M_ChaperonCreme
+M_EnduitSableClair -> sable

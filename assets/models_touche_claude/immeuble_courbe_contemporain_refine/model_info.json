@@ -1,0 +1,80 @@
+{
+  "key": "immeuble_courbe_contemporain",
+  "description": "Immeuble contemporain (v2) : bloc blanc à gauche, lame courbe épaisse, cinq étages vitrés aux dalles arrondies, garde-corps perforés décalés (texture découpée), parapet incliné, palmiers. — refinement Codex sur la version Claude.",
+  "dimensions_metres": [
+    30.5,
+    16.6,
+    19.6
+  ],
+  "bounds_blender": [
+    [
+      -15.5,
+      -7.686420917510986,
+      -0.05000000074505806
+    ],
+    [
+      15.0,
+      15.399999618530273,
+      20.510000228881836
+    ]
+  ],
+  "triangles": 90566,
+  "vertices": 132102,
+  "mesh_objects": 52,
+  "materials": 16,
+  "bytes": 6151720,
+  "features": {
+    "storeys": 5,
+    "left_block_with_windows": true,
+    "curved_blade": true,
+    "rounded_slab_bands": 6,
+    "staggered_perforated_spans": 4,
+    "leaning_roof_parapet": true,
+    "perforations": "cut-out texture (MASK)",
+    "rear_windows": 12,
+    "palms": 2,
+    "blade_sweep_ground_to_top_m": 5.4,
+    "blade_foot_continuous_no_internal_caps": true,
+    "curved_glazing_transoms": true,
+    "continuous_perforated_UV": true,
+    "roof_UV_corrected": true,
+    "palm_canopies_rebuilt": 2,
+    "hedge_volume_enriched": true
+  },
+  "ray_checks": [
+    {
+      "name": "baie_vitree_courbe",
+      "origin": [
+        3,
+        -3.5,
+        6.1
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 3.0,
+      "expect": "clear_structure"
+    },
+    {
+      "name": "mur_arriere_courbe",
+      "origin": [
+        -1,
+        16.2,
+        8.7
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "max_distance": 2,
+      "expect": "hit_structure"
+    }
+  ],
+  "limits": "Dimensions approximate from reference; hidden connections and construction details interpreted. No full habitable interiors. Not automatically placed in the city.",
+  "source_claude_sha256": "9c08dbfd6b3bb0866221a79de4d35be85a3ed4887d507b44aa8629bcb470ffb8",
+  "source_claude_bytes": 3797468,
+  "source_preserved": true
+}

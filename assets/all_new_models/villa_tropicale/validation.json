@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "baie_panorama_percee": true,
+    "mur_pierre_solide": true,
+    "textures_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "palmes_en_geometrie": true,
+    "feuilles_larges_en_geometrie": true,
+    "portail_present": true
+  },
+  "bytes": 16930068,
+  "sha256": "c90db122e78a6bb7c1cf17c9d2b3b1c5495c17fb14fc5faedb80b7ed52d1c1aa",
+  "images": 8
+}

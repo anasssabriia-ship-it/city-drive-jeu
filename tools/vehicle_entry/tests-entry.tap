@@ -1,0 +1,69 @@
+(node:10) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/videtics/Documents/videtics/gitlab/game/src/vehicleEntryPath.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /home/videtics/Documents/videtics/gitlab/game/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# Subtest: approach routes around the footprint from either side, at different headings
+ok 1 - approach routes around the footprint from either side, at different headings
+  ---
+  duration_ms: 12.9498
+  ...
+# Subtest: unsafe moving, airborne, reserved or blocked targets are rejected
+ok 2 - unsafe moving, airborne, reserved or blocked targets are rejected
+  ---
+  duration_ms: 1.314626
+  ...
+# Subtest: a vehicle moving onto the approach path cancels the entry
+ok 3 - a vehicle moving onto the approach path cancels the entry
+  ---
+  duration_ms: 7.09345
+  ...
+# Subtest: temporary driver door preserves closed surface, material, and original geometry on cleanup
+ok 4 - temporary driver door preserves closed surface, material, and original geometry on cleanup
+  ---
+  duration_ms: 1.692818
+  ...
+# Subtest: entry remains visible until complete, opens/closes once, and restores reservations
+ok 5 - entry remains visible until complete, opens/closes once, and restores reservations
+  ---
+  duration_ms: 7.77643
+  ...
+# Subtest: cancellation during approach or insertion leaves a visible grounded player outside the car
+ok 6 - cancellation during approach or insertion leaves a visible grounded player outside the car
+  ---
+  duration_ms: 3.642513
+  ...
+# Subtest: real character uses a seated skeleton pose and resumes locomotion after cancellation
+ok 7 - real character uses a seated skeleton pose and resumes locomotion after cancellation
+  ---
+  duration_ms: 208.67247
+  ...
+# Subtest: deferred geometry preparation can be cancelled without modifying a shared model
+ok 8 - deferred geometry preparation can be cancelled without modifying a shared model
+  ---
+  duration_ms: 1.390475
+  ...
+# Subtest: damage and repair cancel entry before touching temporary geometry
+ok 9 - damage and repair cancel entry before touching temporary geometry
+  ---
+  duration_ms: 6.317791
+  ...
+# Subtest: holding the accelerator cannot drive the vehicle before installation finishes
+ok 10 - holding the accelerator cannot drive the vehicle before installation finishes
+  ---
+  duration_ms: 19.956228
+  ...
+# Subtest: actual BMW doorway prepares cooperatively and the character fits beneath the roof
+ok 11 - actual BMW doorway prepares cooperatively and the character fits beneath the roof
+  ---
+  duration_ms: 731.86987
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1024.823

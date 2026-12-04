@@ -1,0 +1,9 @@
+{
+ "frames": 80,
+ "columns": 10,
+ "resolution": 100,
+ "period": 27.123,
+ "fps": 12,
+ "slope": 0.8,
+ "height": 1.6
+}

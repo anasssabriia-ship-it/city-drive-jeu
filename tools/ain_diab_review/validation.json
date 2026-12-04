@@ -1,0 +1,70 @@
+{
+  "length_m": 1418.0,
+  "entry_sidewalk_old_gap_m": 0.7094688506200449,
+  "entry_sidewalk_new_gap_m": 0,
+  "fold_repairs": [
+    {
+      "start": 1380,
+      "end": 1405,
+      "max_boundary_shift": 6.560689090524486
+    }
+  ],
+  "wall_sampling_seams": [
+    {
+      "from": [
+        -4077.13,
+        1001.99
+      ],
+      "to": [
+        -4077.46,
+        1001.62
+      ],
+      "gap": 0.4957822102495766
+    }
+  ],
+  "paint_vertices_outside_pavement": 0,
+  "wall_vertices_inside_pavement": 0,
+  "models": [
+    {
+      "path": "assets/corniche_elargie/route_0.glb",
+      "triangles": 5986,
+      "compressed_geometry_identical": true
+    },
+    {
+      "path": "assets/corniche_elargie/route_1.glb",
+      "triangles": 8292,
+      "compressed_geometry_identical": true
+    },
+    {
+      "path": "assets/corniche_elargie/route_2.glb",
+      "triangles": 4762,
+      "compressed_geometry_identical": true
+    },
+    {
+      "path": "assets/corniche_elargie/route_3.glb",
+      "triangles": 3876,
+      "compressed_geometry_identical": true
+    },
+    {
+      "path": "assets/corniche_elargie/mur_0.glb",
+      "triangles": 508,
+      "compressed_geometry_identical": true
+    },
+    {
+      "path": "assets/corniche_elargie/mur_1.glb",
+      "triangles": 814,
+      "compressed_geometry_identical": true
+    },
+    {
+      "path": "assets/corniche_elargie/mur_2.glb",
+      "triangles": 386,
+      "compressed_geometry_identical": true
+    },
+    {
+      "path": "assets/corniche_elargie/mur_3.glb",
+      "triangles": 254,
+      "compressed_geometry_identical": true
+    }
+  ],
+  "runtime_check": "Electron launch blocked by sandbox; Blender renders reviewed."
+}

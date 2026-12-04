@@ -1,0 +1,7 @@
+texture T_Dalles True
+texture T_Dalles_N True
+texture T_Bordure True
+matériau M_Trottoir_Briques
+matériau M_Bordure
+M_ihuu3v MaterialInstanceConstant
+M_ihuu3v -> parent M_Bordure

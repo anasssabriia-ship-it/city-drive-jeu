@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "textures_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "tous_extraits_affectes": true,
+    "modifications_effectives": true,
+    "coordonnees_finies": true,
+    "reimport_3D_reussi": true,
+    "surface_smoke_vitrine": true,
+    "surface_mobile_vitrine": true,
+    "surface_hotel_lettres": true,
+    "surfaces_hi3d_controlees": true
+  },
+  "bytes": 9446296,
+  "sha256": "e3e7380fd1c04d30bcf81d52038ca73cebaacbfc90e25b1c0875c21697331c37",
+  "images": 10,
+  "patches_verified": 3,
+  "method": "revision_locale_reference"
+}

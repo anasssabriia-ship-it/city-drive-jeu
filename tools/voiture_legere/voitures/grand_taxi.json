@@ -1,0 +1,6 @@
+{
+  "src": "assets/traffic/grand_taxi.glb",
+  "out": "assets/traffic/grand_taxi_lite.glb",
+  "name": "grand_taxi",
+  "lods": true
+}

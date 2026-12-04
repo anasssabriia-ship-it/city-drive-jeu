@@ -1,0 +1,26 @@
+=== proprietes exposees par MaterialExpressionIf ===
+acquire_editor_element_handle, call_method, cast, get_class, get_default_object, get_editor_property, get_fname, get_full_name, get_name, get_outer, get_outermost, get_package, get_path_name, get_typed_outer, get_world, is_editor_property_overridden, is_package_external, material_expression_editor_x, material_expression_editor_y, modify, rename, reset_editor_property, set_editor_properties, set_editor_property, static_class
+
+== VehicleImperfection : 1 If sur 126 expressions
+   If | entrees ['A', 'B', 'A > B', 'A == B', 'A < B']
+   types [15, 15, 15, 15, 15]
+   get_inputs_for_material_expression : echec (MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'
+  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)
+    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material'))
+   get_inputs_for_material_expression : echec (MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'
+  TypeError: NativizeProperty: Cannot nativize 'MaterialExpressionIf' as 'Material' (ObjectProperty)
+    TypeError: NativizeObject: Cannot nativize 'MaterialExpressionIf' as 'Object' (allowed Class type: 'Material'))
+   material_expression_editor_x = -1792
+   material_expression_editor_y = 1278
+
+== DynamicVehicleDamage : 1 If sur 340 expressions
+   If | entrees ['A', 'B', 'A > B', 'A == B', 'A < B']
+   types [15, 15, 15, 1024, 15]
+   get_inputs_for_material_expression : echec (MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'
+  TypeError: NativizeProperty: Cannot nativize 'MaterialFunction' as 'Material' (ObjectProperty)
+    TypeError: NativizeObject: Cannot nativize 'MaterialFunction' as 'Object' (allowed Class type: 'Material'))
+   get_inputs_for_material_expression : echec (MaterialEditingLibrary: Failed to convert parameter 'material' when calling function 'MaterialEditingLibrary.GetInputsForMaterialExpression' on 'Default__MaterialEditingLibrary'
+  TypeError: NativizeProperty: Cannot nativize 'MaterialExpressionIf' as 'Material' (ObjectProperty)
+    TypeError: NativizeObject: Cannot nativize 'MaterialExpressionIf' as 'Object' (allowed Class type: 'Material'))
+   material_expression_editor_x = 224
+   material_expression_editor_y = -2656

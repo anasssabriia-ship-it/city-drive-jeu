@@ -1,0 +1,97 @@
+{
+ "_doc": "Les entrées de club (modèle « Tahiti », tools/build_tahiti_beach.py) que l'utilisateur a posées sur la corniche",
+ "clubs": [
+  {
+   "node": "tahiti_beach2",
+   "k": "2",
+   "letters": "Oasis Beach Club",
+   "tex": "assets/clubs_corniche/club_2",
+   "building": "blanc",
+   "y_wall": 0.57,
+   "z_beach": -3.34,
+   "u": 96.0,
+   "glb": "club_corniche_2.glb"
+  },
+  {
+   "node": "tahiti_beach3",
+   "k": "3",
+   "letters": "Bahia Beach",
+   "tex": "assets/clubs_corniche/club_3",
+   "building": "noir",
+   "y_wall": 1.34,
+   "z_beach": -3.34,
+   "u": 227.9,
+   "glb": "club_corniche_3.glb"
+  },
+  {
+   "node": "tahiti_beach4",
+   "k": "4",
+   "letters": "Sunset Lounge",
+   "tex": "assets/clubs_corniche/club_4",
+   "building": "blanc",
+   "y_wall": 0.9,
+   "z_beach": -3.34,
+   "u": 338.9,
+   "glb": "club_corniche_4.glb"
+  },
+  {
+   "node": "tahiti_beach5",
+   "k": "5",
+   "letters": "Atlantica Beach",
+   "tex": "assets/clubs_corniche/club_5",
+   "building": "noir",
+   "y_wall": 0.52,
+   "z_beach": -3.34,
+   "u": 473.5,
+   "glb": "club_corniche_5.glb"
+  }
+ ],
+ "ouvertures": [
+  [
+   67.07,
+   105.3
+  ],
+  [
+   196.89,
+   236.88
+  ],
+  [
+   307.91,
+   347.93
+  ],
+  [
+   443.53,
+   481.55
+  ],
+  [
+   562.12,
+   599.8
+  ],
+  [
+   550.11,
+   553.55
+  ]
+ ],
+ "emprises": [
+  [
+   561.42,
+   600.5
+  ],
+  [
+   549.31,
+   554.35
+  ]
+ ],
+ "cafe": {
+  "u": [
+   562.42,
+   599.5
+  ]
+ },
+ "enseigne": {
+  "pos": [
+   -4003.668,
+   914.099
+  ]
+ }
+}

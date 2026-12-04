@@ -1,0 +1,6 @@
+MPC_Casa_Meteo (+Nuit) -> True
+MAT /Game/Casa/Effets/M_Casa_FeuAvant -> True
+MAT /Game/Casa/Effets/M_Casa_FeuArriere -> True
+MAT /Game/Casa/Effets/M_Casa_SprayPluie -> True
+CREER_EFFETS_NIAGARA=True
+NUIT_PLUIE_OK

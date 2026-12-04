@@ -1,0 +1,87 @@
+{
+  "model": "villa_louvers",
+  "dimensions_metres": [
+    20,
+    20,
+    12.5
+  ],
+  "views": {
+    "direction": [
+      -1,
+      -1.6,
+      0.65
+    ],
+    "detail": [
+      10,
+      1.5,
+      6
+    ],
+    "detail_width": 13
+  },
+  "description": "Modern villa V2: stepped white volumes, inset windows, timber louver screen, glazed terraces, tall wooden portals, curved roof canopy, rooftop pergolas, chimney, dish and garden wall. Scale and hidden construction details inferred from multi-view sheet.",
+  "vertices": 15314,
+  "triangles": 24744,
+  "geometry_groups": [
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Planchers",
+    "Toitures",
+    "Poignees",
+    "Balcons",
+    "Jardinieres",
+    "Garde_corps",
+    "Verres_balcons",
+    "Acroteres",
+    "Portiques_bois",
+    "Ossature_bois",
+    "Brise_soleil",
+    "Local_toit",
+    "Toiture_courbe",
+    "Nervures_toit",
+    "Pergolas",
+    "Cheminees",
+    "Antenne",
+    "Parabole",
+    "Mobilier",
+    "Cloture",
+    "Portail",
+    "Luminaires",
+    "Vegetation",
+    "Pots",
+    "Socle"
+  ],
+  "ray_checks": [
+    {
+      "name": "baie_gauche_percee",
+      "origin": [
+        5,
+        3,
+        5
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": false
+    },
+    {
+      "name": "mur_gauche_solide",
+      "origin": [
+        0.3,
+        3,
+        5
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image."
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "fichier": "instances.bin",
+    "octets_identiques": true,
+    "sha256_archive": "0c8988a89e3ea13b3fec8bcb04c9d577d4fc81420a209f56feba720923924491"
+  },
+  {
+    "fichier": "routes.bin",
+    "octets_identiques": true,
+    "sha256_archive": "c96c88e36942d92a001f358f55c2337dc2e4e522ca87fbac3922b4cd2c414627"
+  },
+  {
+    "fichier": "sol.bin",
+    "octets_identiques": true,
+    "sha256_archive": "78fcb406145cb2a9c57ba90dee09bba073f2f59e0af61f30e16cadfdcdc43575"
+  },
+  {
+    "fichier": "lumiere.ini",
+    "octets_identiques": false,
+    "sha256_archive": "6c1509e678c91c163b373862fd1485c9a9535adb59a231a78ca00c13facfd992",
+    "parametres_identiques": true,
+    "note": "Les commentaires/encodages peuvent ?tre r??crits lors du staging Unreal ; les 11 valeurs sont compar?es s?par?ment."
+  }
+]

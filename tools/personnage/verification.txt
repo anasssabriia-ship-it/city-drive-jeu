@@ -1,0 +1,7 @@
+slot model /Game/Casa/Personnage/Peau/MI_Casa_PeauJoueur.MI_Casa_PeauJoueur
+slot tshirt /Game/Casa/Personnage/Morocco/morocco/Materials/model.model
+MI parent /Game/Casa/Personnage/Peau/M_Casa_PeauJoueur.M_Casa_PeauJoueur
+M shading <MaterialShadingModel.MSM_SUBSURFACE_PROFILE: 5> textures ["Couleur", "MetalRugosite", "Masques", "Normale", "Meches", "Pores"]
+Couleur <Object '/Game/Casa/Personnage/Peau/T_Morocco_Couleur.T_Morocco_Couleur' (0x00000185BCD2EA00) Class 'Texture2D'>
+tex /Game/Casa/Personnage/Peau/T_Morocco_Couleur.T_Morocco_Couleur 1024
+refs morocco_peau ["/Game/Casa/Personnage/MoroccoPeau/morocco_peau"]

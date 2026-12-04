@@ -1,0 +1,37 @@
+- [PC Windows (2026-11-12)](pc-windows.md) — READ FIRST: new paths C:\dev\game / C:\dev\mygame, tools/chemins.py, sync.ps1/play.ps1, Windows gotchas; older notes use Linux paths
+- [Godot → game workflow](godot-to-game-workflow.md) — play.sh syncs ~/mygame edits to the game; approved method to lighten heavy models (tools/lighten_model.py)
+- [Landmark from picture](landmark-from-picture.md) — approved method to build a game landmark from a photo + map area (college Idrissi)
+- [City tile regen](city-tile-regen.md) — full tile_city.py run: 1 h, close Brave, live log, per-cell shapely only; 2026-10-19 roundabouts/lines/gardens
+- [Landmark streaming (done)](landmark-streaming-plan.md) — landmarks loaded/freed by distance in src/tiles.js, 2026-10-20
+- [Villa zone](villa-zone.md) — Anfa villa quarter from the user scans: rows with no gaps, ficus, LA palms; scripts chain
+- [Game perf](game-perf.md) — 2026-10-21 draw-call/LOD work (tree-by-tree LOD, lod2, far cars), census harness, results
+- [3D generation playbook](3d-generation-playbook.md) — which method per asset, AI image-to-3D models vs 6 GB VRAM, cleanup rules
+- [Graphics look](graphics-look.md) — GTA-like plan (4 steps); steps 1–3 done 2026-10-23, step 4 (Moroccan facade kit v3, facade bands) 2026-10-24; LOD tried & dropped
+- [Warn heavy tasks](warn-heavy-tasks.md) — say up front (French) when a task will use a lot of Claude usage; offer a lighter variant
+- [Touche Claude buildings](touche-claude-buildings.md) — 2026-10-29 rework of the 24 Codex buildings, brief + order + output dirs
+- [Images in game repo](images-in-game-repo.md) — always save comparison/control images under game/comparaisons/<sujet>_<date>/, not only tmp
+- [TODO fluidité blocages](todo-fluidite-blocages.md) — paused 2026-11-02; progress in game/A_FAIRE.txt « Fluidité : blocages en jeu »; hitch recorder → render-backups/accrocs
+- [Corniche Ain Diab sud](corniche-ain-diab-sud.md) — 2026-11-01 corniche continued around the corner to Bellevue: same build script + CORNICHE_CFG, merged sea drop, Bellevue/commissariat shifted
+- [Corniche mall](corniche-mall.md) — 2026-11-02 corniche Val d'Anfa → Aksal mall from the user's sheet: roads.json middle line, build_corniche_mall.py, date palm prop
+- [McDo Aïn Diab](aindiab-mcdo.md) — 2026-11-02 McDonald's block by the corner police station: plan/build scripts, convex-cut gotcha, LOD-follows-player in captures
+- [Shop interiors](shop-interiors.md) — storefront interior pack saved (assets/interiors), shop atlas + shopWindows flag for window depth; used on McDonald's
+- [Player walk/run](player-walk-run.md) — 2026-11-02 cyberpunk plays retargeted Walk/Run of walkrun_and_idle.glb (src/retarget.js); full-rotation retarget + cadence cap (MAX_PACE) done 2026-11-02
+- [Corniche élargie + parking Megarama](corniche-elargie-parking.md) — 2026-11-03 road +1 lane land side to Val d'Anfa, Megarama cut, parking/wall/blue gate, hall lowered; tools/corniche_elargie
+- [Hanout + café moderne](hanout-quartier.md) — 2026-11-05 reusable shop + modern café from user sheets: Real-ESRGAN x4 + single atlas + build.py; not placed yet
+- [Historique du jeu](historique-du-jeu.md) — always append each change to game/HISTORIQUE.md (user asked 2026-11-06)
+- [Personnage marocain](personnage-marocain-v3.md) — player = Codex morocco.glb (2026-11-07), my v3 fallback; rig_v3/anim_v3 chain, shot_player check
+- [Villa côtière kit](villa-cotiere-kit.md) — 2026-11-07 reference villa from the user's sheet: tools/villa_cotiere chain, kit pieces, plants tree_12..16, not placed yet
+- [Clubs corniche](clubs-corniche.md) — 2026-11-08 Tahiti entrance copies → 4 named clubs, corniche railing, building on the sand; chain in tools/clubs_corniche
+- [Îlot Hôtel Azur](azur-quartier.md) — 2026-11-08 sheet block behind/left of Bab Atlas: tools/azur_quartier, landmark AZUR_QUARTIER, glass-name gotcha
+- [Café Les Vagues + Tío Paco](cafe-vagues.md) — 2026-11-09 tools/cafe_vagues; wall cuts via plan.json coupes (OVA runs_construits); maj_depuis_jeu SANS_DEPLACEMENTS=1
+- [Git + GitHub privé](git-github.md) — 2026-11-09 game & Godot repos (LFS), private GitHub via ssh alias github-perso, Gmail author
+- [Corniche refine 2026-11-09](corniche-refine-20261109.md) — noStreetTrees/cutMarkings zone options, flagWave.js, lods_perimes.py, Washingtonia, Kosakura moved
+- [Taxis (Logan rouge, Lodgy blanc)](petit-taxi-logan.md) — 2026-11-09 traffic taxis; wheel naming, glass-first, "body" paint name, AI-mesh repaint method
+- [Mercedes S600/A45](mercedes-voitures.md) — 2026-11-09 player car S600, A45 traffic, logo strip chain, quantized GLB loader gotcha
+- [Voiture légère (outil générique)](s600-lite.md) — 2026-11-10 tools/voiture_legere: any car <1 MB, Aventador-style materials; all 8 traffic cars now *_lite.glb (Fusion removed); traffic cars removed same day
+- [Sons moteur Sonothèque](sons-moteur.md) — 2026-11-11 diesel/essence/sport banks from CC0 recordings, bigsoundbank download trick
+- [Six planches + trois bâtiments](six-planches.md) — 2026-11-11 fences/Gazelle/stairs/wall/green fence/bridge modelled, Codex's 3 buildings finished; not placed in the city yet
+- [GO SLOW + mur végétal](go-slow.md) — 2026-11-11 Codex GO DEEP renamed GO SLOW, placed on corniche to mall from user's top-view strokes; tools/go_slow
+- [Hôtel + clôture Val d'Anfa](hotel-cloture.md) — 2026-11-11 Codex hotel/curved bldg placed, Med wall path generator, planted fence; tools/hotel_cloture
+- [Passage à Unreal](unreal-migration.md) — 2026-11-11 user: game moves to Unreal soon; video study + 8-step migration plan in comparaisons/etude_videos_ia_gta_20261111/ETUDE.md
+- [Bâtiments flous](batiments-flous.md) — 2026-11-11 tools/affiner_flous: rebake packed UVs from 8192 scans + ESRGAN; 16 buildings done; gotchas

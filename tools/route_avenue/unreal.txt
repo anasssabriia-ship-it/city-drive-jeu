@@ -1,0 +1,6 @@
+matériau M_Route_Avenue
+matériau M_Trottoir_Avenue
+M_102865n ancien parent /Game/Casa/PresqueGratuit/M_Route_Avenue.M_Route_Avenue
+M_102865n -> M_Route_Avenue
+M_8i8j9i ancien parent /Game/Casa/PresqueGratuit/M_Trottoir_Avenue.M_Trottoir_Avenue
+M_8i8j9i -> M_Trottoir_Avenue

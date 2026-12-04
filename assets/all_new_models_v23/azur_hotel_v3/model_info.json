@@ -1,0 +1,133 @@
+{
+  "key": "azur_hotel_v3",
+  "method": "revision_locale_reference",
+  "source": "assets/all_new_models/azur_hotel_v3/azur_hotel_affine_v3.glb",
+  "source_sha256": "8462ae457bab2100796b2b77f4955e2d5e4544bf56d77064e94f7de95f99ecc7",
+  "glb": "azur_hotel_affine_v3.glb",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/azur_hotel_v3/reference.png",
+  "patches": [
+    {
+      "name": "smoke_vitrine",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 1862,
+      "corners": [
+        [
+          2.559081792831421,
+          -11.219966888427734,
+          3.2474918365478516
+        ],
+        [
+          2.559081792831421,
+          -8.437908172607422,
+          3.1935338973999023
+        ],
+        [
+          2.559081792831421,
+          -8.437904357910156,
+          0.6366443634033203
+        ],
+        [
+          2.559081792831421,
+          -11.219970703125,
+          0.6311378479003906
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 0
+    },
+    {
+      "name": "mobile_vitrine",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 2985,
+      "corners": [
+        [
+          3.2639920711517334,
+          7.4520263671875,
+          3.0214099884033203
+        ],
+        [
+          3.263984441757202,
+          9.975296020507812,
+          3.0402297973632812
+        ],
+        [
+          3.2639920711517334,
+          9.975296020507812,
+          0.3644142150878906
+        ],
+        [
+          3.2639920711517334,
+          7.452030181884766,
+          0.2861309051513672
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 0
+    },
+    {
+      "name": "hotel_lettres",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 3931,
+      "corners": [
+        [
+          4.044997692108154,
+          -9.656509399414062,
+          8.420998573303223
+        ],
+        [
+          4.0450053215026855,
+          7.0035247802734375,
+          8.12864875793457
+        ],
+        [
+          4.0450053215026855,
+          7.0035247802734375,
+          7.206977844238281
+        ],
+        [
+          4.044997692108154,
+          -9.656509399414062,
+          7.469597816467285
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 24
+    }
+  ],
+  "bevelled_groups": [],
+  "ground_translation": 0,
+  "preserved_source_groups": [
+    "3DGenerator_node_186b5c46-3320-4481-a6bd-29f33b7a4c41",
+    "Panneau hotel",
+    "Panneau smoke",
+    "Panneau exchange",
+    "Panneau mobile",
+    "Panneau upper_glass",
+    "Cadre de vitrage en relief",
+    "Cadre de vitrage en relief.001",
+    "Cadre de vitrage en relief.002",
+    "Cadre de vitrage en relief.003",
+    "Cadre de vitrage en relief.004",
+    "Cadre de vitrage en relief.005",
+    "Cadre de vitrage en relief.006",
+    "Cadre de vitrage en relief.007",
+    "Cadre de vitrage en relief.008",
+    "Cadre de vitrage en relief.009",
+    "Cadre de vitrage en relief.010",
+    "Cadre de vitrage en relief.011"
+  ],
+  "note": "Vitrines des boutiques et panneau hôtel haute résolution recalés sur les baies existantes ; cadres en relief, aucune projection sur les murs.",
+  "limits": "Les volumes cachés restent estimés. Les vitrages photographiques sont opaques ; les cadres, ouvertures et volumes conservent leur relief réel. Fidélité non garantie pixel pour pixel."
+}

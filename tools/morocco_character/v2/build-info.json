@@ -1,0 +1,9 @@
+{
+ "source_faces": 500000,
+ "triangles": 22914,
+ "vertices": 11996,
+ "bones": 21,
+ "bridge_faces_cut": 1086,
+ "weak_weight_vertices": 0,
+ "bytes": 3794044
+}

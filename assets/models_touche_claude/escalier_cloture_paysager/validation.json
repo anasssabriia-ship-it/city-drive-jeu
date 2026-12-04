@@ -1,0 +1,53 @@
+{
+  "checks": {
+    "marche_pleine": {
+      "passed": true,
+      "hit": [
+        2.0,
+        0.0,
+        0.10000000149011612
+      ],
+      "expected": "hit_structure"
+    },
+    "jardiniere": {
+      "passed": true,
+      "hit": [
+        9.0,
+        -0.20000016689300537,
+        0.699999988079071
+      ],
+      "expected": "hit_structure"
+    },
+    "textures_embarquees": {
+      "passed": true
+    },
+    "textures_2048_max": {
+      "passed": true
+    },
+    "sans_extension_obligatoire": {
+      "passed": true
+    },
+    "bounds_conserves": {
+      "passed": true
+    },
+    "geometrie_finie": {
+      "passed": true
+    }
+  },
+  "passed": true,
+  "sha256": "8a3a352a1cf91f2a2f91087fc9392a1cf10117f225064a992ee44b381d03341c",
+  "bytes": 1360124,
+  "embedded_images": 2,
+  "bounds_after_reimport": [
+    [
+      -4.917993545532227,
+      -5.5,
+      -0.03999999910593033
+    ],
+    [
+      15.5,
+      6.150000095367432,
+      5.868443489074707
+    ]
+  ]
+}

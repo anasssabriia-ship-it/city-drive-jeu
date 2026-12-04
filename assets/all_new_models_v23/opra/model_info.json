@@ -1,0 +1,215 @@
+{
+  "key": "opra",
+  "method": "revision_locale_reference",
+  "source": "assets/all_new_models/opra/opra_3d_v3.glb",
+  "source_sha256": "37385e120d4ce469abf455ce33105b6a7ec2e95b276d26ac8e1162aeee05d671",
+  "glb": "opra_3d_v3.glb",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261026/batiments_v3/references/opra_casablanca.png",
+  "patches": [
+    {
+      "name": "enseigne_opra",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 0,
+      "corners": [
+        [
+          6.246345043182373,
+          -16.326339721679688,
+          6.167152404785156
+        ],
+        [
+          6.246345043182373,
+          -4.8358154296875,
+          6.1467437744140625
+        ],
+        [
+          6.246345043182373,
+          -4.8358154296875,
+          1.0567684173583984
+        ],
+        [
+          6.246345043182373,
+          -16.32635498046875,
+          1.0296058654785156
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 35
+    },
+    {
+      "name": "enseigne_arabe",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 0,
+      "corners": [
+        [
+          5.954932689666748,
+          2.852142333984375,
+          4.718868255615234
+        ],
+        [
+          5.9549479484558105,
+          8.856201171875,
+          4.457500457763672
+        ],
+        [
+          5.9549479484558105,
+          8.856201171875,
+          1.080038070678711
+        ],
+        [
+          5.954932689666748,
+          2.8521499633789062,
+          1.5316886901855469
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 36
+    },
+    {
+      "name": "fente_0",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 0,
+      "corners": [
+        [
+          5.6156840324401855,
+          -11.487747192382812,
+          0.5182418823242188
+        ],
+        [
+          5.6156840324401855,
+          -10.090248107910156,
+          0.541473388671875
+        ],
+        [
+          5.615699291229248,
+          -10.090248107910156,
+          -3.8825225830078125
+        ],
+        [
+          5.615699291229248,
+          -11.487747192382812,
+          -3.9533233642578125
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 0
+    },
+    {
+      "name": "fente_1",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 0,
+      "corners": [
+        [
+          5.362983226776123,
+          -8.113204956054688,
+          0.31571006774902344
+        ],
+        [
+          5.362983226776123,
+          -6.870979309082031,
+          0.34693145751953125
+        ],
+        [
+          5.362983226776123,
+          -6.870979309082031,
+          -4.077066421508789
+        ],
+        [
+          5.3629679679870605,
+          -8.113197326660156,
+          -4.155858993530273
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 0
+    },
+    {
+      "name": "fente_2",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 0,
+      "corners": [
+        [
+          5.4164347648620605,
+          -4.928192138671875,
+          0.15793609619140625
+        ],
+        [
+          5.416419506072998,
+          -3.73773193359375,
+          0.1918201446533203
+        ],
+        [
+          5.416419506072998,
+          -3.7377243041992188,
+          -4.232177734375
+        ],
+        [
+          5.416419506072998,
+          -4.928192138671875,
+          -4.313631057739258
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 0
+    },
+    {
+      "name": "fente_3",
+      "method": "plan_mesure_cadres_3D",
+      "flattened_vertices": 0,
+      "corners": [
+        [
+          5.4606547355651855,
+          -2.3083724975585938,
+          0.028188705444335938
+        ],
+        [
+          5.4606547355651855,
+          -1.376708984375,
+          0.07538986206054688
+        ],
+        [
+          5.4606547355651855,
+          -1.376708984375,
+          -4.348608016967773
+        ],
+        [
+          5.460639476776123,
+          -2.3083724975585938,
+          -4.443380355834961
+        ]
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "glyph_contours": 0
+    }
+  ],
+  "bevelled_groups": [],
+  "ground_translation": 6.534097194671631,
+  "preserved_source_groups": [
+    "3DGenerator_node_52115c86-50cb-4b56-a557-e6d9223035ed"
+  ],
+  "note": "Deux enseignes nettes et quatre vitrages de façade sur leurs plans physiques ; lettres dorées extrudées depuis la référence. Origine au sol corrigée.",
+  "limits": "Les volumes cachés restent estimés. Les vitrages photographiques sont opaques ; les cadres, ouvertures et volumes conservent leur relief réel. Fidélité non garantie pixel pour pixel."
+}

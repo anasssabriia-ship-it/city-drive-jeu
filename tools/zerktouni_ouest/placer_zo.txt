@@ -1,0 +1,7 @@
+pose station #11 assets/station_shell/station_shell.glb [  9.7 250.8]
+pose mosquée #12 assets/ibn_hayane/mosquee_ibn_hayane.glb [-543.8 1184.6]
+pose école assets/bourgogne3/ecole_5.glb [-331.6  972.9]
+pose école assets/bourgogne3/ecole_5.glb [-396.5  955.2]
+écoles 2
+pose maison #14 assets/zone24/modules/maison.glb [-423.9 1003.8]
+enceintes 31428 triangles ; arbres 172 ; repères 7

@@ -1,0 +1,53 @@
+{
+  "authored": "procedural deterministic maps; neutral albedo multiplies the existing material colour; normal/ORM linear",
+  "profiles": {
+    "stone": {
+      "size": [
+        256,
+        256
+      ],
+      "mean_srgb": 245.2150421142578,
+      "files": {
+        "color": 40590,
+        "normal": 130921,
+        "orm": 54524
+      }
+    },
+    "coat": {
+      "size": [
+        256,
+        256
+      ],
+      "mean_srgb": 248.50823974609375,
+      "files": {
+        "color": 23767,
+        "normal": 84125,
+        "orm": 28647
+      }
+    },
+    "metal": {
+      "size": [
+        256,
+        256
+      ],
+      "mean_srgb": 246.5612030029297,
+      "files": {
+        "color": 21986,
+        "normal": 61054,
+        "orm": 14437
+      }
+    },
+    "wood": {
+      "size": [
+        256,
+        256
+      ],
+      "mean_srgb": 245.54782104492188,
+      "files": {
+        "color": 22241,
+        "normal": 81544,
+        "orm": 9886
+      }
+    }
+  }
+}

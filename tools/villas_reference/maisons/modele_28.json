@@ -1,0 +1,34 @@
+{
+  "id": 28,
+  "palette": "Sauge",
+  "architecture": "Patio_vegetal",
+  "source_catalogue_model": 28,
+  "maison": {
+    "file": "maison_28.glb",
+    "dimensions_blender_m": [
+      18.83735932159424,
+      21.712599687576294,
+      7.319999992847443
+    ],
+    "source_translation_blender": [
+      14.256839504241944,
+      17.717699809074404,
+      0.44999998807907104
+    ],
+    "triangles": 4282
+  },
+  "portail": {
+    "file": "portail_28.glb",
+    "dimensions_blender_m": [
+      4.019998550415039,
+      0.21000003814697266,
+      2.040000021457672
+    ],
+    "source_translation_blender": [
+      19.199999809265137,
+      2.115000009536743,
+      0.18000000715255737
+    ],
+    "triangles": 360
+  }
+}

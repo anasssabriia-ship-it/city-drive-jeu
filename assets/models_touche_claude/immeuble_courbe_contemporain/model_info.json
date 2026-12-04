@@ -1,0 +1,70 @@
+{
+  "key": "immeuble_courbe_contemporain",
+  "description": "Immeuble contemporain (v2) : bloc blanc à gauche, lame courbe épaisse, cinq étages vitrés aux dalles arrondies, garde-corps perforés décalés (texture découpée), parapet incliné, palmiers.",
+  "dimensions_metres": [
+    30.5,
+    16.6,
+    19.6
+  ],
+  "bounds_blender": [
+    [
+      -15.5,
+      -7.10654878616333,
+      -0.05000000074505806
+    ],
+    [
+      15.0,
+      15.399999618530273,
+      20.510000228881836
+    ]
+  ],
+  "triangles": 52914,
+  "vertices": 68320,
+  "mesh_objects": 46,
+  "materials": 21,
+  "bytes": 3797452,
+  "features": {
+    "storeys": 5,
+    "left_block_with_windows": true,
+    "curved_blade": true,
+    "rounded_slab_bands": 6,
+    "staggered_perforated_spans": 4,
+    "leaning_roof_parapet": true,
+    "perforations": "cut-out texture (MASK)",
+    "rear_windows": 12,
+    "palms": 2
+  },
+  "ray_checks": [
+    {
+      "name": "baie_vitree_courbe",
+      "origin": [
+        3,
+        -3.5,
+        6.1
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 3.0,
+      "expect": "clear_structure"
+    },
+    {
+      "name": "mur_arriere_courbe",
+      "origin": [
+        -1,
+        16.2,
+        8.7
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "max_distance": 2,
+      "expect": "hit_structure"
+    }
+  ],
+  "limits": "Dimensions approximate from reference; hidden connections and construction details interpreted. No full habitable interiors. Not automatically placed in the city."
+}

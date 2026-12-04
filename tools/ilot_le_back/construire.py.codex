@@ -1,0 +1,322 @@
+﻿"""Reconstruction du front bâti « le Back », en cinq maillages indépendants."""
+from pathlib import Path
+import math
+import sys
+import bpy
+import bmesh
+from mathutils import Vector, Matrix
+
+ROOT=Path(__file__).resolve().parents[2]
+sys.path.insert(0,str(ROOT/'tools/facade_kit'))
+from kit import Kit
+OUT=ROOT/'assets/ilot_le_back'
+k=Kit('îlot le Back')
+for name,rgb in {
+    'Ivoire':(.88,.84,.76),'Blanc':(.92,.91,.86),'Ocre pâle':(.84,.68,.43),
+    'Pierre sciée':(.82,.66,.48),'Sous-face':(.53,.43,.33),'Terrasse':(.49,.48,.45),
+    'Cadre sombre':(.036,.038,.040),'Noir boutique':(.022,.023,.024),
+    'Menuiserie dorée':(.63,.287,.047),'Aluminium':(.38,.41,.42),
+    'Métal blanc':(.80,.80,.74),'Boîtier':(.69,.66,.58),'Pales':(.16,.17,.17),
+    'Rideau gris':(.56,.59,.60),'Rideau lin':(.71,.70,.65),'Volet blanc':(.76,.75,.70),
+    'Nervure du rideau':(.42,.46,.48),'Plâtre clair':(.79,.76,.68)
+}.items():
+    metal=.48 if name in ('Cadre sombre','Aluminium','Menuiserie dorée','Métal blanc') else 0
+    k.couleur(name,rgb,.38 if metal else .73,metal=metal)
+for name,color,metal in [
+    ('Verre bleu',(.075,.214,.375),.49),('Verre azur',(.089,.243,.41),.48),
+    ('Verre acier',(.059,.16,.28),.48),('Verre baie',(.091,.165,.236),.24),
+    ('Verre clair',(.15,.23,.31),.21),('Verre ombré',(.047,.079,.094),.23),
+    ('Verre ambré',(.15,.093,.042),.21)]:
+    k.couleur(name,color,.095,metal=metal,coat=.45)
+for name,file,size in [('Calcaire','calcaire.jpg',(5.6,2.80)),('Pierre noire','basalte.jpg',(5.2,2.6))]:
+    k.image(name,str(OUT/'textures'/file),.77)
+    k.echelle[name]=size
+
+def finish(name,anchor):
+    """Met l'origine au pied de l'immeuble pour pouvoir le déplacer séparément."""
+    bmesh.ops.remove_doubles(k.bm,verts=k.bm.verts,dist=.00008)
+    k.bm.to_mesh(k.me);k.bm.free();k.me.name=name
+    mesh=k.me;mesh.transform(Matrix.Translation((-anchor[0],-anchor[1],0)))
+    obj=bpy.data.objects.new(name,mesh);bpy.context.scene.collection.objects.link(obj)
+    obj.location=(anchor[0],anchor[1],0)
+    k.me=bpy.data.meshes.new('Bloc suivant')
+    for mat,index in k.mats.values():k.me.materials.append(mat)
+    k.bm=bmesh.new();k.uv=k.bm.loops.layers.uv.new('UVMap');k.col=k.bm.loops.layers.color.new('Col')
+    return obj
+
+class Face:
+    def __init__(self,a,b):
+        self.a=Vector(a); delta=Vector(b)-self.a;self.L=delta.length;self.d=delta.normalized()
+    def p(self,u,z,w=0):return k.P(self.a,self.d,u,z,w)
+    def box(self,a,b,z,t,w,v,mat):k.boite(self.a,self.d,a,z,b,t,w,v,mat)
+    def panel(self,a,b,z,t,w,mat):k.quad(self.a,self.d,a,z,b,t,w,mat)
+    def wall(self,z,t,holes,mat):k.mur_perce(self.a,self.d,self.L,z,t,holes,mat)
+    def opening(self,a,b,z,t,wall,glass,frame='Cadre sombre',bars=1,cross=0,depth=.23,sill=True,ep=.063):
+        k.fenetre(self.a,self.d,a,z,b,t,wall,prof=depth,cadre=frame,verre=glass,nv=bars,nh=cross,appui=sill,ep=ep)
+    def u(self,px):
+        # Intersection du rayon issu de l'abscisse de la photo avec le plan de façade.
+        s=(px-767)/1650
+        return (s*(50+self.a.y)-self.a.x)/(self.d.x-s*self.d.y)
+
+def tube(a,b,r,mat,sides=8):
+    a=Vector(a);b=Vector(b);d=(b-a).normalized()
+    x=d.cross(Vector((1,0,0)) if abs(d.x)<.8 else Vector((0,1,0))).normalized()
+    y=d.cross(x)
+    ring=[r*(x*math.cos(i*math.tau/sides)+y*math.sin(i*math.tau/sides)) for i in range(sides)]
+    for i,off in enumerate(ring):
+        nex=ring[(i+1)%sides];k.face([a+off,a+nex,b+nex,b+off],mat)
+    k.face([b+v for v in ring],mat);k.face([a+v for v in reversed(ring)],mat)
+
+def back_windows(f,z,h,mat):
+    cols=max(1,int(f.L/3.5));rows=max(1,int((h-z)/3.12))
+    holes=[]
+    for i in range(cols):
+        u=(i+.5)*f.L/cols
+        for j in range(rows):
+            lo=z+j*(h-z)/rows+.9
+            holes.append((u-.64,lo,u+.64,lo+1.26))
+    f.wall(z,h,holes,mat)
+    for a,b,c,d in holes:f.opening(a,c,b,d,mat,'Verre baie',depth=.16,sill=False)
+
+def close_shell(path,faces,h,material,rail=False):
+    k.face([(*p,0) for p in path[::-1]],material)
+    k.face([(*p,h) for p in path],'Terrasse')
+    for f in faces:
+        f.box(0,f.L,h,h+.15,-.15,.048,material)
+        if rail:
+            for z in (h+.36,h+.58):tube(f.p(0,z,-.11),f.p(f.L,z,-.11),.021,'Aluminium')
+            count=max(1,round(f.L/1.65))
+            for i in range(count):
+                u=(i+.4)*f.L/count
+                tube(f.p(u,h+.14,-.11),f.p(u,h+.59,-.11),.019,'Aluminium')
+
+def curtain(f,a,b,z,t,cols,rows,wall='Calcaire'):
+    dep=.15
+    f.opening(a,b,z,t,wall,'Verre bleu',bars=0,cross=0,depth=dep,sill=False,ep=.045)
+    for i in range(cols):
+        x=a+(b-a)*i/cols;end=a+(b-a)*(i+1)/cols
+        for j in range(rows):
+            lo=z+(t-z)*j/rows;hi=z+(t-z)*(j+1)/rows
+            tone=['Verre bleu','Verre bleu','Verre azur','Verre acier'][(7*i+j+j//3)%4]
+            f.panel(x+.018,end-.018,lo+.018,hi-.018,-dep+.014,tone)
+        f.box(x-.023,x+.023,z,t,-.141,-.068,'Cadre sombre')
+    for j in range(rows+1):
+        lo=z+(t-z)*j/rows;f.box(a,b,lo-.022,lo+.022,-.14,-.063,'Cadre sombre')
+    f.box(b-.025,b+.015,z,t,-.14,-.068,'Cadre sombre')
+
+def offices(f,centres,glass_steps=(),loggia=False):
+    base=5.53;pitch=3.10;top=27.8
+    holes=[];windows=[]
+    for row in range(7):
+        bottom=base+row*pitch+.99
+        edge=next((width for low,high,width,n in glass_steps if low<=row<high),0)
+        for i,(center,width) in enumerate(centres):
+            a=center-width/2;b=center+width/2
+            if glass_steps and (b>f.L-edge if f is left else a<edge):continue
+            windows.append((a,b,bottom,bottom+1.40,i,row))
+            holes.append((a,bottom,b,bottom+1.40))
+    for lo,hi,width,n in glass_steps:
+        a,b=(f.L-width,f.L) if f is left else (0,width)
+        holes.append((a,base+lo*pitch,b,base+hi*pitch))
+    if loggia:
+        for i in range(7):
+            lo=base+i*pitch+.20
+            holes.append((.17,lo,1.90,lo+2.86))
+    f.wall(base,top,holes,'Calcaire')
+    for a,b,z,t,i,row in windows:
+        f.opening(a,b,z,t,'Calcaire',['Verre baie','Verre clair','Verre ombré'][(i+row*2)%3])
+        if (row+i)%5!=1:
+            # Pleated curtains are confined to individual panes, below the head of the frame.
+            left_edge=(a+b)/2+.07
+            right_edge=b-.075
+            drop=.54 if (row*3+i)%4==0 else .97
+            for n in range(7):
+                x=left_edge+n*(right_edge-left_edge)/7;end=x+(right_edge-left_edge)/7-.006
+                f.panel(x,end,z+.09 if drop>.9 else t-.75,t-.09,-.213,'Rideau gris' if n%3 else 'Rideau lin')
+    for lo,hi,width,n in glass_steps:
+        a,b=(f.L-width,f.L) if f is left else (0,width)
+        curtain(f,a,b,base+lo*pitch,base+hi*pitch,n,2*(hi-lo))
+    if loggia:
+        for i in range(7):
+            z=base+i*pitch+.20;a=.17;b=1.90;h=2.86;depth=.95
+            f.panel(a,b,z,z+h,-depth,'Sous-face')
+            for x in (a,b):
+                k.face([f.p(x,z),f.p(x,z+h),f.p(x,z+h,-depth),f.p(x,z,-depth)],'Calcaire')
+            for level in (z,z+h):
+                k.face([f.p(a,level),f.p(b,level),f.p(b,level,-depth),f.p(a,level,-depth)],'Pierre sciée')
+            f.panel(a+.14,b-.23,z+.04,z+2.30,-depth+.027,'Verre ombré')
+            for off in (.30,.54,.79):f.box(a,b,z+off,z+off+.026,-.14,-.10,'Aluminium')
+            for j in range(5):
+                x=a+.12+j*.34;f.box(x,x+.02,z,z+.80,-.15,-.12,'Aluminium')
+            if i in (0,1,2,5,6):
+                x=a+.43;w=.80
+                f.box(x,x+w,z+.10,z+.64,-.56,-.11,'Boîtier')
+                center=(x+.31,z+.38)
+                for j in range(16):
+                    def around(n):
+                        ang=math.tau*n/16
+                        return f.p(center[0]+.186*math.cos(ang),center[1]+.186*math.sin(ang),-.092)
+                    tube(around(j),around(j+1),.019,'Pales',5)
+                for line in range(4):f.panel(x+.54,x+.73,z+.24+line*.071,z+.26+line*.071,-.099,'Pales')
+
+# Layered storefronts retain a sheen while exposing the frames and warm recesses behind them.
+for name,tint,alpha in [('Vitrine fumée',(.115,.20,.225),.33),('Vitrine bronze',(.23,.135,.064),.36)]:
+    k.couleur(name,tint,.12,metal=.16,coat=.36)
+    mat=k.mats[name][0];mat.node_tree.nodes['Principled BSDF'].inputs['Alpha'].default_value=alpha
+k.couleur('Plafond du hall',(.59,.43,.22),.78)
+k.couleur('Fond de boutique',(.16,.103,.057),.78)
+k.couleur('Lumière chaude',(.95,.74,.34),.6)
+def interior(f,l,r,h,shop):
+    # All geometry remains within the building footprint.
+    back=-1.52
+    f.panel(l,r,0,h,back,'Fond de boutique' if shop else 'Plafond du hall')
+    for x in (l,r):
+        k.face([f.p(x,0,-.34),f.p(x,h,-.34),f.p(x,h,back),f.p(x,0,back)],'Sous-face')
+    for z,mat in [(0,'Pierre sciée'),(h,'Plafond du hall')]:
+        k.face([f.p(l,z,-.20),f.p(r,z,-.20),f.p(r,z,back),f.p(l,z,back)],mat)
+    for i in range(3):
+        a=l+(r-l)*(i+.12)/3;b=l+(r-l)*(i+.84)/3
+        f.panel(a,b,.12,h*.76,back+.015,'Fond de boutique')
+        f.box(a,a+.037,.13,h*.78,back+.02,back+.06,'Menuiserie dorée')
+        f.panel(a+.04,b,h*.85,h*.88,back+.025,'Lumière chaude')
+
+labels=[]
+def signage(f,c,z,available):
+    curve=bpy.data.curves.new('Lettres le Back','FONT')
+    curve.body='le Back';curve.align_x='CENTER';curve.align_y='CENTER'
+    curve.extrude=.010;curve.bevel_depth=.003;curve.resolution_u=6
+    ob=bpy.data.objects.new('Enseigne le Back',curve);bpy.context.scene.collection.objects.link(ob)
+    curve.materials.append(k.mats['Blanc'][0]);bpy.context.view_layer.update()
+    w=max(v[0] for v in ob.bound_box)-min(v[0] for v in ob.bound_box)
+    scale=min(.72,available/w)
+    dx,dy=f.d
+    ob.matrix_world=Matrix(((dx,0,dy,0),(dy,0,-dx,0),(0,1,0,0),(0,0,0,1)))
+    ob.location=f.p(c,z,.045);ob.scale=(scale,scale,scale);labels.append(ob)
+
+def retail(f,a,b,shop):
+    # Inset storefronts behind stone jambs. Upper gridded transoms and doors share the brass finish.
+    z=5.53;length=b-a;n=max(1,round(length/(3.0 if shop else 3.8)));pitch=length/n
+    mat='Pierre noire' if shop else 'Calcaire'
+    for i in range(n):
+        low=a+i*pitch;hi=low+pitch
+        jamb=min(.18,.07*pitch)
+        f.box(low,low+jamb,0,z,-.11,0,mat)
+        f.box(hi-jamb,hi,0,z,-.11,0,mat)
+        l=low+jamb;r=hi-jamb
+        if shop:
+            interior(f,l,r,2.64,True)
+            for bot,top,nv,nh in [(0.06,2.62,3,2),(3.48,5.08,4,2)]:
+                f.opening(l,r,bot,top,mat,'Vitrine bronze' if bot<1 else 'Verre ambré',frame='Menuiserie dorée',bars=nv,cross=nh,depth=.20,ep=.078,sill=False)
+            f.box(l,r,0,.06,-.22,.014,'Pierre sciée')
+            f.box(l,r,2.62,3.48,-.18,.025,'Noir boutique')
+            f.box(l,r,5.08,z,-.12,.01,'Pierre noire')
+        else:
+            interior(f,l,r,3.81,False)
+            f.opening(l,r,0,3.81,mat,'Vitrine fumée',bars=2,cross=1,depth=.33,sill=False)
+            f.box(l,r,3.81,4.0,-.32,.08,'Pierre sciée')
+            f.box(low+.003,hi-.003,4,z,-.14,.11,'Pierre noire')
+
+def projection_corner(px,roof_y):
+    return Vector(((px-767)*25.7/(912-roof_y),1650*25.7/(912-roof_y)-50))
+A,B,C,D=[projection_corner(x,y) for x,y in [(250,229),(370,98),(841,60),(1238,135)]]
+path=[A,B,C,D,D+Vector((0,12.6)),A+Vector((0,12.6))]
+faces=[Face(a,b) for a,b in zip(path,path[1:]+path[:1])]
+left,front,right=faces[:3]
+def measured(f,pairs):return [((f.u(a)+f.u(b))/2,f.u(b)-f.u(a)) for a,b in pairs]
+left_steps=[(0,2,left.L-left.u(314),2),(2,4,left.L-left.u(340),2),(4,6,left.L-left.u(367),1)]
+front_steps=[(0,2,front.u(718),11),(2,4,front.u(612),8),(4,6,front.u(478),4)]
+offices(left,measured(left,[(257,271),(277,291),(301,317),(325,341),(349,366)]),left_steps)
+offices(front,measured(front,[(394,461),(509,580),(629,700),(740,813)]),front_steps)
+offices(right,measured(right,[(913,981),(1002,1063),(1080,1144),(1167,1222)]),loggia=True)
+retail(left,0,left.L,False)
+retail(front,0,front.u(758),False);retail(front,front.u(758),front.L,True)
+retail(right,0,right.L,True)
+signage(front,(front.u(758)+front.L)/2,3.04,2.11)
+signage(right,right.L*.38,3.04,2.54)
+for i,f in enumerate(faces[3:]):
+    if i==1:back_windows(f,0,27.8,'Calcaire')
+    else:f.wall(0,27.8,[],'Calcaire')
+close_shell(path,faces,27.8,'Pierre sciée',True)
+main=finish('01 Le Back',C)
+# Keep the raised letters in the same mesh as their storefront for individual placement.
+bpy.ops.object.select_all(action='DESELECT')
+for ob in labels:ob.select_set(True)
+bpy.context.view_layer.objects.active=labels[0];bpy.ops.object.convert(target='MESH')
+main.select_set(True);bpy.context.view_layer.objects.active=main;bpy.ops.object.join()
+
+def neighbors_edge(start,px,axis):
+    plane=Face(start,start+Vector(axis))
+    return start+plane.d*plane.u(px)
+
+def railing(f,l,r,z,projection):
+    f.box(l,r,z+.90,z+.94,projection-.032,projection+.022,'Métal blanc')
+    f.box(l,r,z+.21,z+.24,projection-.029,projection+.019,'Métal blanc')
+    count=max(1,round((r-l)/.17))
+    for i in range(count+1):
+        u=l+(r-l)*i/count;f.box(u-.011,u+.011,z+.20,z+.93,projection-.018,projection+.018,'Métal blanc')
+    for x in (l,r):tube(f.p(x,z+.92,.02),f.p(x,z+.92,projection),.024,'Métal blanc')
+
+def neighbor(a,b,depth,height,name,style):
+    # Each volume has its own shopfront, upper storeys, returns, roof and rear elevation.
+    dz=Vector((0,depth))
+    path=[a,b,b+dz,a+dz];edges=[Face(p,q) for p,q in zip(path,path[1:]+path[:1])]
+    f=edges[0];L=f.L;wall={'jaune':'Ocre pâle','balcons':'Ivoire'}.get(style,'Blanc')
+    levels={'jaune':7,'verriere':7,'blanc':8,'balcons':6}[style]
+    plinth=3.35;pitch=(height-plinth-.23)/levels
+    cols=max(2,round(L/3.6))
+    apertures=[]
+    strip=(L*.22,L*.67) if style=='verriere' else None
+    if strip:apertures.append((strip[0],plinth+.20,strip[1],height-2.85))
+    windows=[]
+    for row in range(levels):
+        for i in range(cols):
+            u=(i+.5)*L/cols
+            if strip and strip[0]-.85<u<strip[1]+.85 and row<levels-1:continue
+            half=L/cols*(.29 if style=='blanc' else .26)
+            bottom=plinth+pitch*row+.63;top=bottom+min(1.47,pitch-.83)
+            apertures.append((u-half,bottom,u+half,top))
+            windows.append((u-half,u+half,bottom,top,row,i))
+    f.wall(plinth,height,apertures,wall)
+    for l,r,z,t,row,i in windows:
+        f.opening(l,r,z,t,wall,'Verre clair',frame='Métal blanc',cross=int(style=='blanc' and row>=levels-2))
+        if style=='blanc' and row<levels-2 and (row+i)%4!=1:
+            shutter=t-.35 if (row+i)%3==1 else z+.10
+            f.panel(l+.065,r-.065,shutter,t-.06,-.17,'Volet blanc')
+            for j in range(int((t-.06-shutter)/.10)):
+                zz=shutter+j*.10
+                f.panel(l+.068,r-.068,zz,zz+.012,-.163,'Rideau gris')
+        if style in ('balcons','jaune') and (i%2==0 or style=='balcons'):
+            span=min(.48,L/cols*.09)
+            reach=.88 if style=='balcons' else .46
+            f.box(l-span,r+span,z-.40,z-.26,-.04,reach+.04,wall)
+            railing(f,l-span,r+span,z-.26,reach)
+    if strip:curtain(f,*strip,plinth+.20,height-2.85,4,levels*2-2,wall)
+    for i in range(cols):
+        l=i*L/cols;r=(i+1)*L/cols
+        f.box(l,l+.14,0,plinth,-.19,.01,wall)
+        f.box(r-.14,r,0,plinth,-.19,.01,wall)
+        if style=='blanc' and i%3!=2:
+            f.opening(l+.14,r-.14,0,2.66,wall,'Rideau gris',bars=0,depth=.21,sill=False)
+            for j in range(20):
+                f.panel(l+.21,r-.21,.10+j*.12,.12+j*.12,-.188,'Volet blanc')
+        else:f.opening(l+.14,r-.14,0,2.66,wall,'Verre baie',bars=2,cross=1,sill=False)
+        f.box(l+.14,r-.14,2.66,plinth,-.17,.03,wall)
+    for i,side in enumerate(edges[1:]):
+        if i==1:back_windows(side,0,height,wall)
+        else:side.wall(0,height,[],wall)
+    close_shell(path,edges,height,wall,style in ('blanc','balcons','verriere'))
+    if style=='blanc':
+        p=[Vector(f.p(.46*L,0,-2.25)[:2]),Vector(f.p(L-.2,0,-2.25)[:2])]
+        p +=[p[1]+Vector((0,depth-4)),p[0]+Vector((0,depth-4))]
+        k.prisme(p,height,height+3.45,wall,nom_haut='Terrasse')
+    finish(name,a)
+# The photograph crops the two ends of the block. Close both buildings at their last bay.
+step=Vector((.009,0))
+far=neighbors_edge(A,173,(1,-.82));yellow=neighbors_edge(far,81,(1,-.70));end=neighbors_edge(yellow,-42,(1,-.68))
+neighbor(far,A-step,12.6,25.9,'02 Maison à verrière verticale','verriere')
+neighbor(yellow,far-step,12.6,25.0,'03 Immeuble ocre à balcons','jaune')
+neighbor(end,yellow-step,12.6,21.6,'04 Résidence à balcons blancs','balcons')
+last=neighbors_edge(D,1565,(1,.32))
+neighbor(D+step,last,12.6,27.5,'05 Immeuble blanc à persiennes','blanc')
+bpy.ops.export_scene.gltf(filepath=str(OUT/'ilot_le_back.glb'),export_format='GLB',export_yup=True,export_animations=False,export_tangents=False,export_image_format='AUTO')
+

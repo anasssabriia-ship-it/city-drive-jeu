@@ -1,0 +1,109 @@
+OBJECTIF : rapprocher le graphisme du jeu de l’image de référence GTA IV, sans modifier la lumière.
+
+Référence : /home/videtics/Téléchargements/gta-iv-dlss-iv-mod.jpg
+
+Le travail doit surtout porter sur les surfaces et les détails des décors. Le code possède déjà des textures avec relief, de la rugosité et de l’anticrénelage : la base technique existe.
+
+À FAIRE, PAR PRIORITÉ
+
+1. Route et marquages
+   - Obtenir un asphalte au grain fin, avec des variations discrètes et des réparations localisées.
+   - Vérifier l’échelle des textures et réduire les répétitions visibles.
+   - Ajouter une usure légère et irrégulière aux bandes blanches, actuellement définies avec une couleur uniforme.
+
+2. Façades à hauteur du joueur
+   - Ajouter de vraies embrasures de fenêtres, des encadrements, des portes en retrait, des vitrines et des corniches.
+   - Donner du volume aux détails importants : une texture détaillée sur une surface plate reste plate quand on passe devant.
+   - Prioriser les commerces et les hôtels d’Aïn Diab.
+
+3. Murs et trottoirs
+   - Donner une petite épaisseur aux couronnements et adoucir les arêtes trop parfaites.
+   - Soigner les joints et les raccords.
+   - Ajouter des traces localisées : salissures au pied des murs, coulures et petits éclats sur les bordures.
+
+4. Cohérence des matériaux
+   - Différencier la finesse et la rugosité du béton, du crépi, du bitume, du verre et de la peinture.
+   - Régler les mécanismes déjà présents et choisir des textures cohérentes entre elles.
+
+5. Détails de rue
+   - Placer des grilles d’évacuation, plaques d’égout, panneaux, poubelles, enseignes et mobilier.
+   - Utiliser ces éléments pour donner une échelle crédible et rendre les espaces moins vides.
+
+6. Véhicules proches
+   - Soigner les proportions des roues, les joints de carrosserie, les phares et l’intérieur visible.
+   - Porter une attention particulière aux véhicules qui occupent une grande partie de l’écran.
+
+MISE EN ŒUVRE PROPOSÉE
+
+Commencer par une portion témoin de 100 mètres sur le tronçon Mégarama → Val d’Anfa : route, marquages, bordures et façades proches.
+Une fois le niveau visuel validé, l’étendre au reste avec des textures partagées et des modèles simplifiés à distance pour conserver de bonnes performances.
+
+BASE DE L’ANALYSE
+
+Ces recommandations reposent sur le code du projet et l’image de référence. Une comparaison avec une capture actuelle du jeu permettrait de préciser les défauts visuels les plus importants.
+
+AVANCEMENT — 9 NOVEMBRE 2026
+
+Demande : privilégier les améliorations peu coûteuses et conserver les couleurs actuelles.
+
+RÉALISÉ
+- Marquages : usure fine et irrégulière, accent de rugosité dans les zones usées ; peinture toujours opaque, sans couche de transparence supplémentaire.
+- Routes : grain fin à courte distance, réparations rectangulaires rares et discrètes, rugosité différenciée des réparations. Coordonnées mondiales continues aux intersections et limites de tuiles.
+- Bordures de trottoir : grain et petites marques neutres, sans nouvelle texture.
+- Matériaux : les métaux peints conservent leur rugosité et leur métallicité d'origine ; les vitrages ordinaires sans masque métallique cessent d'être forcés en métal.
+- Palette conservée : aucune modification des couleurs de base, de l'étalonnage ou de la lumière. L'usure ajoute uniquement de petites variations locales de luminosité et de rugosité.
+
+COÛT ET CONTRÔLES
+- Aucun modèle, triangle, appel de dessin ou fichier texture ajouté au rendu du jeu pour cette passe.
+- Quelques calculs supplémentaires dans les shaders ; les détails fins disparaissent progressivement quand ils deviennent plus petits que les pixels pour limiter le scintillement.
+- Continuité des UV et tests des matériaux/surfaces vérifiés ; compilation et rendu des shaders de surfaces vérifiés dans GLES sur un échantillon synthétique, à sec et sous la pluie.
+- Comparatif : render-backups/graphics_budget_20261109/comparaison.jpg.
+- FPS et aspect de la scène complète dans Electron non mesurés ici.
+
+RESTANT À TRAITER PAR ASSET
+- Embrasures, vitrines, portes et corniches supplémentaires en géométrie.
+- Biseaux et retouches de maillage des murs et trottoirs.
+- Mobilier de rue supplémentaire et amélioration des modèles de véhicules.
+Ces travaux restent au programme : ils demandent une passe spécifique sur les modèles et leur budget de rendu.
+
+DEUXIÈME PASSE — RELIEF 3D (9 NOVEMBRE 2026)
+
+RÉALISÉ EN PLUS
+- Vrais encadrements et appuis sur les fenêtres des façades générées, alignés sur leurs textures et leurs décalages UV. Teinte des bordures existantes conservée.
+- Petits biseaux sur les bandeaux au-dessus des commerces et sur les couronnements déjà présents.
+- Grilles d'évacuation avec cadre et neuf barreaux en géométrie ; véritables ouvertures entre les barreaux.
+- Préparation coopérative au chargement ; modèles et matériaux partagés entre tuiles.
+
+BUDGET
+- Fenêtres : maximum 192 ensembles et 8 lots de dessin par tuile, sans nouvelle texture.
+- Détails de fenêtres limités à la partie basse des façades générées, masqués au loin, sans projection d'ombres supplémentaire.
+- Bandeaux et grilles : davantage de triangles, sans nouveau lot de dessin par rapport à ces accessoires existants.
+- FPS dans Electron toujours à mesurer.
+
+Les ouvertures des façades photographiées, les portes/seuils et les modèles de véhicules nécessitent encore une passe spécifique par asset. La deuxième passe ne constitue pas une reconstruction de toutes les façades de la carte.
+Aperçu de géométrie : render-backups/graphics_relief_20261109/after_facade.png.
+Détails et limites : tools/graphics_relief/README.md.
+
+TROISIÈME PASSE — PHOTOGRAPHIES, VÉHICULES ET STABILITÉ (9 NOVEMBRE 2026)
+
+- Extension du relief aux photographies utilisées dans la ville : 29 ouvertures repérées sur six textures de commerces/façades. Les photographies et les couleurs d'origine restent partagées sur les encadrements extrudés.
+- Regroupement de plusieurs ouvertures photographiques en un lot par matériau/cellule ; budget partagé avec les fenêtres procédurales de la deuxième passe.
+- Correction de la finition des voitures lointaines : pneus, plastiques et chromes conservent leur rugosité/métallicité au lieu d'une finition unique. Deux octets par sommet concerné, sans nouveau dessin ni texture.
+- BMW : vernis de peinture, vitrage non métallique et pneus mats, sans changement de couleur.
+- BMW : normales de carrosserie corrigées en conservant les plis à 45°, positions/UV et 3 390 triangles identiques. Davantage de sommets pour porter les normales distinctes ; calcul unique au chargement.
+- Trafic et bâtiments instanciés : marge aux seuils de détail pour limiter les oscillations ; pas de fondu entre niveaux.
+- Source et limites de validation : tools/graphics_deep/README.md. Aperçus isolés dans render-backups/graphics_deep_20261109/.
+- FPS et rendu complet Electron restent à mesurer. Les façades photographiques non repérées et les intérieurs ne sont pas reconstruits par cette passe.
+
+PASSE CIBLÉE SUR LES DEUX IMAGES DE L'AVENUE — 9 NOVEMBRE 2026
+
+- Marges UV corrigées sur les atlas du café Aria et de l'immeuble marocain : empêche le noir inutilisé des textures de déborder dans les surfaces à distance. Pixels protégés, géométrie, UV et matériaux sources préservés ; variantes KTX2 régénérées.
+- Palmiers du terre-plein améliorés avec le modèle texturé des Canaries existant, aux positions et hauteurs d'origine, et trois niveaux de détail cohérents.
+- Matériaux de végétation non métalliques ; réponse des feuilles affinée sans changer l'éclairage global ou les couleurs de base.
+- Herbe courte 3D sur la bande centrale, dans le pool et la capacité existants ; suppression des touffes de terrain recouvertes par le terre-plein.
+- Le budget de détails de façade suit désormais le joueur au lieu d'être consommé par les premiers murs de la tuile. Buffers réutilisés, plafond de 192 ouvertures et huit lots par tuile conservé.
+- Reflets du vitrage de la voiture procédurale corrigés (verre non métallique).
+- Comparatif des modèles de palmiers : render-backups/scene_quality_20261109/comparatif_palmiers.jpg.
+- Rapports et limites : tools/scene_quality/README.md.
+
+La qualité de l'image cible n'est pas encore atteinte sur tous les modèles. Les ombres peintes dans la terrasse du café et les petits détails des scans demandent encore un travail sur les assets eux-mêmes. Les FPS et le rendu complet restent à contrôler dans Electron après redémarrage.

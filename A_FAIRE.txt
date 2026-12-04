@@ -1,0 +1,249 @@
+À FAIRE PLUS TARD (City Drive) — mis à jour le 2026-10-24
+=========================================================
+
+Promenade Hassan II — À REFAIRE (l'utilisateur, 2026-11-21)
+- Refaire la promenade pour qu'elle ressemble vraiment aux images de l'utilisateur (resultats_codex/a61d0d83-….png vue
+  réelle, c11abccf-….png image retouchée recalée sur la carte x -724..27 ; photos 1694018627211.jpeg, 48372754_….jpg,
+  5de3ab95-….png) : dallages (damiers gris/beige des places et allées transversales), pelouses, piste cyclable, belvédère,
+  pergolas blanches, lampadaires, bancs ; la partie ouest (x < -724, vers El Hank) n'a pas d'image de référence.
+- État au 21/11 : tools/promenade_hassan2 (niveau 0,21, palmiers seuls, garde-corps de la photo, marquage 3 voies + 6
+  passages à plateau rouge, asphalte entre les sens, tracé x >= -724 relevé sur l'image, dallage beige rosé) ;
+  HISTORIQUE.md 2026-11-21. En attente : bande d'asphalte entre les sens éclaircie (terre_plein.glb, à réimporter),
+  « trottoir avec les palmiers à la sortie du souterrain » (l'utilisateur doit indiquer l'endroit sur la carte).
+- Le jeu « lague un peu » depuis les ajouts du 21/11 : mesurer (CasaValidation) avant la refonte. Suspects : instances
+  ajoutées dans les villas (haies bombées 243 000 x 8 000 tri, lierre 204 000 x 3 200 tri, murets en 3 couleurs = 3 fois
+  plus de groupes), complexe balnéaire 325 000 tri sans Nanite, marquage du boulevard (15 000 tri) ; cf. game-perf.
+
+Unreal — ce qu'on reprend de City Sample (liste du 2026-11-13, détail : comparaisons/city_sample_20261113/POSSIBILITES.md)
+- 1. FAIT 2026-11-13 — Entrée / sortie de voiture comme la vidéo : animations Vehicle_HeroCar_Enter_C / Exit / Loop + montages,
+  alignement Motion Warping (AnimNotify_MotionWarp_Car, CAS_HeroCar), portière et mains au volant pilotées par les courbes
+  des animations ; logique d'Epic BP_CarEntryInteraction / BP_CarExitInteraction.
+- 2. FAIT (entrée ; la S600 n'a pas de portière passager découpée, sortie passager = ancienne) — Côté passager (Vehicle_HeroCar_Enter_C_Passenger) et camionnette (VehTruck_Vehicle04_*).
+- 3. FAIT sur les repères (208 vitres ; reste : les façades peintes des immeubles-boîtes) — Fenêtres avec intérieurs (Material/Window : M_Window + InteriorCubemap, pièces capturées hall / salon / chambre) sur
+  nos immeubles aux vitres plates : le gain le plus visible pour les bâtiments.
+- 4. FAIT (bancs de rue) — S'asseoir sur les bancs (Bench_Enter_L/C/R, Loop, Exit), par ex. sur la corniche.
+- 5. FAIT (MetaSounds moteur d'Epic pas branchés : Codex a son propre son de moteur) — Sons : pneus (dérapage, frein à main, bosses), passages de vitesse, retours de flamme, MetaSounds moteur ; ambiance de
+  ville (foule, cris, sirènes) selon le quartier.
+- 6. FAIT sauf les 13 voitures (copiées, pas jouables : leurs Blueprints dépendent du C++ de City Sample) — Effets de voiture : feux stop / recul qui s'allument, étincelles et fumée (Niagara) ; 13 voitures Chaos avec dégâts.
+- 7. Matériaux de façade (calcaire beige, pierre peinte, enduit, métal peint, granit) + autocollants de vitrines et
+  salissures ; décals de route pour l'usure des rues.
+- 8. PREMIÈRE VERSION 2026-11-13 (boulevard Mohammed V : tools/generateur ; à étendre aux autres quartiers, vitres à intérieurs sur le kit Art déco, cours intérieures) — Générateur de bâtiments casablancais sur la méthode d'Epic (volume bas / corps / couronnement + kit de façade + règles
+  par étage), sans Houdini : PCG d'Unreal (déjà activé) ou Python / Blender, à partir de nos emprises et de notre kit
+  marocain (façades v3, Art déco, hanout, café). Pièces Art déco « Chicago » (corniches, colonnes, rotondes) retexturées
+  en blanc pour le boulevard Mohammed V. (Fichiers Houdini fournis : CitySample_HoudiniFiles.zip, si on prend Houdini.)
+- 9. Avec Codex (piétons) : 123 animations de marche / attente (homme / femme, 3 corpulences), gestes avec objets (téléphone,
+  gobelet, sac), réactions de bousculade ; piétons MetaHuman habillés « à la marocaine » ; foule lointaine en textures
+  d'animation (Crowd/VAT) ; éventuellement le système Mass (foule et trafic) de Matrix Awakens.
+- 10. Référence performances : réglages World Partition / HLOD / Lumen de la ville.
+
+Graphismes — RESTE À FAIRE
+- Reflets à l'écran (SSR, étape 3) sur l'asphalte mouillé et les vitres : coûteux (3–8 fps estimés), à réserver à la pluie
+  ou à un réglage « qualité haute » ; mesurer les fps avant de le garder.
+- Balcons en relief sur les immeubles-boîtes, alignés sur les fenêtres dessinées des façades v3 (chaque pièce a ses
+  fenêtres ailleurs : il faudra noter leurs positions dans tools/build_facade_kit.py).
+- Climatiseurs 3D des façades (src/props.js buildFacadeProps) : posés au hasard, ils flottent devant les fenêtres
+  dessinées des façades v3 (qui ont déjà leurs climatiseurs) : en mettre moins, ou les poser entre les fenêtres.
+- Rez-de-chaussée des façades v3 assez sombres côté ombre (rideaux métalliques gris, café) : les éclaircir un peu ?
+- Tours : gardent encore les photos v2 (fenêtres noires « New York ») ; une seule pièce marocaine (t_moderne).
+  Chercher d'autres façades de tours dans les scans (Bloc Moyen-Orientale, immeuble moderne).
+- Façades v3 floues écartées (balcons de l'immeuble résidentiel-commercial, magasins de l'immeuble urbain mixte) :
+  la texture du scan est trop faible ; à refaire si les scans sont régénérés avec la nouvelle version de Hi3D.
+- Bouches d'égout : près des carrefours la chaussée s'élargit et fausse le centre des voies : certaines tombent un
+  peu à côté de la voie (src/retexture.js, attribut fxStreet).
+- Effet d'intérieur des fenêtres : marche sur certains bâtiments seulement, à étendre / corriger sur les autres
+  (src/surfaceFx.js interiorGlass, src/landmarkLook.js : tri par nom de matériau).
+- Villa Haris : la toile du toit (matériau vh_sail) brille la nuit (émission du modèle) : l'éteindre la nuit ?
+- Bâtiment du McDo : matériau générique (standardSurface1), pas traité par landmarkLook (verre / murs).
+- Sol des grandes places et terrains : flou et étiré.
+- Rayons de soleil : réglage à affiner si besoin (game.graphics.shafts.strength, 0.55).
+
+Graphismes — FAIT (pour mémoire)
+- Étapes 1 à 3 du rendu « GTA » (lumière, matériaux PBR, rayons de soleil, intérieurs) : 2026-10-23.
+- Changement de version selon la distance des blocs Hi3D (assets/godot_far) : essayé, pas de gain de fps : désactivé.
+- Étape 4, 2026-10-24 :
+  - façades marocaines des immeubles-boîtes : assets/textures/v3, découpées dans les scans Hi3D
+    (tools/scan_facade_views.py + tools/build_facade_kit.py) ;
+  - dalle au-dessus des boutiques + corniche du toit (src/props.js buildFacadeBands, ?off=bands pour comparer) ;
+  - bouches d'égout et taches d'huile dans le shader de la chaussée (src/surfaceFx.js 'street'), grilles d'avaloir
+    et poussière le long des bordures (src/props.js buildCurbDetails, ?off=curbs).
+  Coût en fps : aucun mesurable. Anciennes versions : old/src_20261024.
+
+Carte / modèles
+- Mosquée Hassan II (nouvelle) : les zones beiges en chevron et en demi-cercle autour (dalles d'esplanade de la carte) sont restées ; esplanade à refaire autour du nouveau modèle ?
+- models8 : immeuble d'angle et Megarama à placer à la main (Godot, A_placer).
+- Rectangle à supprimer (capture 2026-10-22_23-49.png) : jamais identifié, me redonner son emplacement.
+- Clôture en béton : restes de l'ancien mur blanc des villas (coin droit) et murs fleuris (coin gauche) à enlever ?
+- Terrasse du McDo : manquent les panneaux publicitaires, les chaises et la bâche rouge de la photo.
+- Cabestan : mur végétal à finir à la main dans Godot (par l'utilisateur).
+- Anfaplace et Cascade : fidélité moyenne, à reprendre.
+- Garde-corps (assets/models6/garde_corps.glb, tools/build_garde_corps.py) : gardé pour plus tard.
+- Modèles Hi3D : régénérer avec la dernière version de Hi3D (voir la discussion du 2026-10-23).
+
+Ville
+- Régénération des tuiles (~1 h, fermer Brave, lancer avec nohup) pour appliquer la correction des trous de route (road_gaps).
+- Quartier des villas : retours de l'utilisateur à traiter.
+
+Sauvegardes du rendu : assets/old/rendu_gta_20261023 (étapes 1-2), assets/old/rendu_gta_20261023_etape3 (rayons + intérieurs).
+
+État au 2026-10-25 (fin de session Claude)
+- Faits ce jour : mur de soutènement (mur_soutenement_loop), talus (talus_mound), rond-point Megarama (rond_point_megarama),
+  immeuble d'angle courbé (immeuble_angle_courbe), garde-corps arboré (garde_corps_arbres_rue), corniche d'Ain Diab avec
+  paillotes (corniche_ain_diab). Chacun : script tools/build_*.py ou tools/place_*.py, glb dans assets/, branché dans src/main.js,
+  nœud sous Landmarks dans ~/mygame/main.tscn. Pièces de 60 m à placer à la main : ~/mygame/models9 (nœud A_placer).
+- Essais Hunyuan3D des 9 bâtiments (Snack orange, Bab Atlas, Azur, commissariat, Pershing, Calypso, Eurolux, Bellevue, Suisse) :
+  assets/old/essais_20261025/hunyuan_batiments (b1..b9.glb, planche_grande.png). Utilisables : 1, 4, 6, 7, 9 (hauteur à corriger,
+  trottoir collé à couper) ; ratés : 2, 3, 5, 8. Non ajoutés au jeu.
+- Script de paillote fourni par l'utilisateur : assets/old/essais_20261025/paillote_script (non ajouté au jeu).
+- Lancer le jeu à un endroit : CITY_DRIVE_SPAWN="x,z" ~/mygame/tools/play.sh
+- Piège : une valeur NaN dans un fichier assets/*.props.json bloque le jeu sur « Chargement de la ville… ».
+- Ne pas modifier ~/mygame/main.tscn quand Godot est ouvert.
+
+Fluidité : blocages en jeu (repris et en grande partie corrigé les 9-10 novembre : voir plus bas)
+- Constat de l'utilisateur : ça bloque encore à plusieurs endroits sur le trajet mosquée → corniche d'Aïn Diab → hôtel Val d'Anfa,
+  pas de différence ressentie après les corrections ci-dessous. Machine en prime-select nvidia.
+- Mesures : outil tools/diagnostics/drive_route.mjs (trajet de 6,3 km « sur rail », piétons et circulation normaux,
+  ROUTE_PROFILE=1 pour le profil CPU, AUDIT_PROFILE_DIR pour garder un profil de jeu entre deux essais).
+  Résultats : render-backups/trajet_valanfa_20261102/. Piétons et voitures : PAS la cause (2–5 ms par image).
+- Faits :
+  - tiles.js : libération des bâtiments (cache mémoire) qui reparcourait tout ce qui était chargé (0,2–0,44 s) → réglé.
+  - main.js CITY.precompile : shaders compilés pendant le chargement, avec une cible de rendu (le jeu dessine dans celle du
+    post-traitement ; compilés pour l'écran, ils ne servaient à rien) + première utilisation étalée. Après le départ,
+    les saccades de shaders au rendu passent de 7 à 2 sur le trajet.
+  - main.js CITY.upload : une texture par image affichée (au lieu de plusieurs dans la même image).
+  - Textures 4096 → 2048 : garde_corps_arbres_rue, talus_mound, corniche_mall/chunk_*, anfa_place_enterre/fosse
+    (originaux : assets/old/tex4096_20261102 ; reconstruire la corniche du mall remet du 4096). elhank_light laissé en 4096.
+  - Essayé puis retiré : envoi anticipé de la géométrie (3 fois plus de saccades).
+  - Sauvegardes du code avant changements : old/src_20261102_blocages/.
+- Reste mesuré : saccades au départ (premiers affichages), ~26 saccades côté carte graphique (< 190 ms), ~10 pendant la
+  lecture/préparation des modèles (100–260 ms). Mémoire : jeu 6–8 Go, swap déjà 5–6 Go utilisés (Brave ouvert) → suspect
+  pour les gros blocages, non prouvé.
+- Prochaine étape : enregistreur de blocages en place. En jouant (play.sh), chaque image > 150 ms est écrite dans
+  render-backups/accrocs/accrocs_<date>.jsonl (position, vitesse, temps par partie du jeu, chargement, mémoire libre, swap).
+  Jouer, noter où/quand ça bloque et comment (gel de l'image ? combien de temps ?), puis analyser ce fichier.
+
+2026-11-06 — Fluidité : analyse partie par partie (trajet mosquée -> corniche -> Val d'Anfa, 5,7 km, pilote sur rail,
+missions coupées dans les outils de test, Brave fermé). Outils : tools/diagnostics/analyse_trajet.py (cause de chaque image lente),
+census.mjs (appels de dessin par objet), scene_count.mjs, post_cost.mjs. Résultats : render-backups/trajet_valanfa_20261102/*_20261106.
+- Les gros gels de 3-4 s du fichier render-backups/accrocs (3 nov., minuit-1 h) : la carte graphique prise par des rendus Blender
+  lancés en même temps -> pas le jeu. Gros facteur réel : Brave 7 Go + jeu 6-7 Go sur 15 Go -> swap presque plein (7,7/8 Go).
+- Le jeu est limité par le processeur (three.js par dessin), pas par la carte graphique (demi-résolution / sans ombres : pas plus rapide).
+- Rendu GTA IV vs classique, même trajet : 41,5 vs 34,9 images/s ; images > 50 ms : 546 vs 1247.
+- Corrigé : bâtiments à deux niveaux de détail jamais regroupés (buildingLods.js : 682 rochers d'El Hank dessinés un par un,
+  terrasse du McDo) -> appels de dessin corniche 1365 -> 658 ; ombres refaites une image sur deux (rendu GTA IV) ; mobilier/arbres
+  regroupés par cases de 400 m (props.js PROP_CELL). Trajet : appels de dessin médiane 1459 -> 1025, préparation du rendu 16,7 -> 15,8 ms.
+- Reste : ~65 à-coups > 100 ms par trajet quand un quartier apparaît (envoi de textures/formes à la carte graphique, premiers
+  dessins au départ). Piste : textures compressées KTX2 (envoi quasi gratuit, 4-6x moins de mémoire graphique).
+2026-11-06 — Textures KTX2 (compressées) : tools/glb_to_ktx2.py (un modèle, toktx UASTC + zstd + mipmaps, outil
+~/tools/ktx), tools/ktx2_build.py (copies <nom>.k.glb des 257 modèles de tools/ktx2_list.json, liste faite par
+tools/diagnostics/list_glbs.mjs ; index assets/ktx2_index.json). Le jeu charge la copie si le modèle est dans l'index
+(main.js ; ?ktx2=0 pour comparer). Les originaux restent pour Blender / Godot ; sync.sh refait les copies à la fin.
+APRÈS AVOIR CHANGÉ UN MODÈLE HORS GODOT : python3 tools/ktx2_build.py (sinon l'ancienne copie n'est plus dans l'index :
+le jeu reprend l'original, sans erreur). Nouveaux modèles : relancer list_glbs.mjs puis ktx2_build.py.
+Trajet (même parcours) : 41 -> 52 images/s ; images > 50 ms 656 -> 168 ; > 100 ms 74 -> 50 ; mémoire du jeu -1 Go.
+Reste : à-coups au départ (premières secondes) et à l'apparition de nouvelles formes / shaders.
+2026-11-06 (soir) — Blocages restants, suite :
+- Voitures du trafic : shaders + textures préparés pendant le chargement (traffic.warmGroup) ; la 1re voiture de chaque modèle
+  bloquait jusqu'à 0,95 s.
+- mergeStatic rend la main au jeu toutes les 6 ms (meshUtils.mergeOptions.budget) : effet neutre mesuré.
+- Essayé puis retiré : précompiler un shader à la fois -> pire (une compilation seule dépasse 100 ms sous ANGLE/OpenGL).
+- Les trajets de test partent d'un profil vierge (pas de cache des shaders) : en jeu réel, à partir de la 2e partie, les
+  shaders viennent du cache disque. Mesure 2 trajets même profil : blocages au départ 19 -> 13, pire image 0,77 -> 0,35 s.
+- MESURES FAUSSÉES : Malwarebytes (mbdaemon, root) tournait à ~93 % d'un cœur (analyse des 1,5 Go de .k.glb ?) ; les
+  trajets varient de 42 à 52 images/s selon lui. Gain de vitesse de KTX2 à remesurer quand il est calme ; acquis : -1 Go
+  de mémoire, beaucoup moins d'à-coups « nouvelles textures ».
+- Restent : compilations de shaders (1re partie), envoi des formes, lecture des modèles (GLTFLoader) et préparation des
+  quartiers sur le fil principal (city.js : contours, découpes, mobilier).
+2026-11-06 nuit — Mesure propre (Malwarebytes calme, 0 % pendant les trajets ; tools/diagnostics/attendre_calme.sh +
+comparer_ktx2.sh, 2 paires alternées) : KTX2 54,0 / 53,6 images/s contre 52,9 / 52,3 sans ; blocages > 100 ms en route 35-40
+dans les deux cas ; à-coups « nouvelles textures » 1 contre 6-7. KTX2 = petit gain (+2 %, -1 Go, moins d'à-coups de textures).
+GROS CONSTAT : Malwarebytes occupé (analyse de fichiers) = ~42 images/s et ~600 images > 50 ms au lieu de ~53 et ~125.
+Restent ~35 blocages > 100 ms par trajet (1re partie : shaders ; envoi des formes ; lecture des modèles et préparation des quartiers).
+2026-11-06 nuit (suite) — city.js : zones d'arbres filtrées une fois par partie (nearTreeZones) ; emprises des bâtiments
+(footprint) construites dans le fil des collisions (collisionBuilder). Mesure propre (Malwarebytes calme, 2 trajets) : blocages
+> 100 ms en route 35-40 -> 24-30, temps bloqué 5,3-5,8 s -> 3,6-4,2 s ; images/s inchangées (~53).
+Restent : shaders (CITY.precompile, 60-110 ms chacun, 1re partie surtout), lecture des modèles (GLTFLoader recopie les données :
+modifier three.js serait écrasé par npm install ; piste : textures KTX2 en ETC1S, 3-5x plus petites), départ (15-17 blocages).
+
+2026-11-09/10 — Fluidité et mémoire : étude de Codex (etude_blocages_codex.md) puis corrections de Claude (détail dans HISTORIQUE.md)
+- Fait : verre sans réfraction, shaders tous préparés au chargement (lumières créées avant, parties cachées, façades, mobilier
+  renversé, foule, ombres), trafic de loin simplifié, herbe indexée, mini-carte en tuiles, géométries envoyées après fusion,
+  grands ensembles du centre découpés, KTX2 jardin Nassa / clubs, fuite mémoire des monuments (tas 3 Go -> 1,5-2 Go),
+  découpage du sol (cutHoles) 3x plus rapide.
+- Mesure : Mégarama 1er passage pire image 750 -> 150 ms ; trajet continu 4,5 km : 47-50 i/s, aucune tâche JS > 150 ms.
+- À FAIRE :
+  - tester en jouant pour de vrai (play.sh) et regarder render-backups/accrocs/accrocs_<date>.jsonl ;
+  - libérer les copies de géométrie déjà envoyées à la carte graphique (~600 Mo) : délicat, relues par les piétons
+    (zones où marcher) et par le cache mémoire ;
+  - convertir les dernières textures en KTX2 (moins d'attente de la carte graphique quand un quartier se charge) ;
+  - réduire l'empreinte des monuments gardée en mémoire pour le découpage des tuiles (~270 Mo de BVH) ;
+  - premiers passages juste après une téléportation lointaine (outil de test, retour au départ) : encore 400-800 ms ;
+  - versions de loin refaites des 9 bâtiments de Codex : à commiter avec ses sources ;
+  - machine : swap de 8 Go plein ; fermer les gros programmes (processus Python ~2 Go, Brave, Slack) en jouant.
+- Outils : tools/diagnose_driving.mjs (AUDIT_ZONES=…), comptage de mémoire / profils / attribution des shaders :
+  méthode notée dans HISTORIQUE.md (2026-11-09/10).
+
+Propositions de Claude du 2026-11-09 (à décider / à faire)
+---------------------------------------------------------
+Rapprocher le jeu de l'image IA « Avenue marocaine vers la grande mosquée » (~/Téléchargements), sur une portion
+témoin de ~150 m de l'avenue du départ (vers la mosquée), puis l'étendre aux zones clés (corniche, Aïn Diab) :
+1. Rapide :
+   - bordures de trottoir peintes rouge et blanc le long de l'avenue ;
+   - bougainvilliers roses sur le mur, bacs à plantes, potelets noirs, lampadaires ornés ;
+   - vraie terrasse du café du départ : chaises, tables, gens assis, parasols beiges, store festonné
+     (réutiliser le mobilier du café Les Vagues, tools/cafe_vagues/build.py) ;
+   - plus de piétons sur les trottoirs et la place ;
+   - silhouette de la ville au loin.
+2. Avec un coût :
+   - ciel plus bleu, soleil plus chaud, contraste : toucher à l'étalonnage et à la lumière (à décider par l'utilisateur) ;
+   - reflets de la rue et des palmiers sur les voitures : image de l'environnement mise à jour de temps en temps ;
+   - relief des façades proches du départ : balcons, fenêtres en creux, moucharabiehs en volume ;
+   - palmiers plus fidèles : troncs texturés, palmes plus fournies.
+3. Image retouchée par IA -> 3D :
+   - projeter l'image retouchée sur les façades / la route depuis la même caméra pour en faire des textures
+     (essai sur l'avenue de la mosquée ; limites : ombres figées, faces cachées, plusieurs vues par bâtiment) ;
+   - repérer ce que l'image ajoute et le modéliser (voir 1).
+   - FAIT puis désactivé : table de couleurs tirée de l'image (tools/lut_reference, src/colorLut.js, touche L) :
+     l'utilisateur la trouve pire. Désactivée par défaut (L pour la réactiver) ; à retirer si elle ne sert plus.
+4. Netteté : l'image du jeu est un peu moins nette que celle de référence ; mesurer le réglage J (netteté / FSR) et
+   O (résolution) qui la rapproche, et son coût en images/s.
+5. Travail à deux avec Codex :
+   - FAIT le 2026-11-09 : git local + GitHub privé (voir HISTORIQUE.md). (Avant : rien n était versionné, un fichier modifié en même temps par
+     Codex et Claude peut être écrasé sans trace) ;
+   - se répartir les fichiers : Codex = rendu des façades / tuiles / voitures (city.js, tiles.js, facadeRelief.js…),
+     Claude = lieux construits, carte, Godot ; main.js et graphics.js jamais modifiés en même temps ;
+   - ne pas lancer le jeu en mode test (port 9251) en même temps.
+6. Restes du café Les Vagues / Tío Paco / murs (2026-11-09) :
+   - mur végétal : le prolonger au-delà de x -3999,9 (le trait jaune s'arrêtait au bord de la vue) ?
+   - vieux mur blanc d'Eurolux : la suite du mur du jardin (2,6 m) fait une marche avec le mur de 4 m : le monter ?
+   - banc de la ville resté au coin de la terrasse du café Les Vagues : le retirer ?
+   - entrée du Tahiti n°6 : en attente de la décision de l'utilisateur.
+   - voiture noire garée sur le toit de la tour en briques de la rangée « Restaurant le » (devant l Opéra) : la retirer.
+7. Générateur de villas pour les quartiers qui se ressemblent (proposé le 2026-11-09, après examen de Matrix-Game 2.0 :
+   écarté, il génère seulement de la vidéo, sans 3D ni collisions, et demande un GPU de 24 Go ou plus) :
+   - script qui prend une parcelle (contour sur la carte) et compose une villa en tirant au hasard : étages, forme,
+     couleur d'enduit, toit, mur d'enceinte, portail, palmiers / ficus du jardin ;
+   - à partir de ce qui existe : kit de la villa côtière (tools/villa_cotiere), villas d'Anfa en rangées sans trou
+     (assets/villas/anfa2), murs, portails, plantes du jeu ;
+   - pièces partagées entre les villas (performances) ; collisions gardées ;
+   - variantes définies à partir de 3 ou 4 planches de villas typiques fournies par l'utilisateur ;
+   - commencer par un quartier témoin choisi par l'utilisateur (1 à 2 sessions).
+
+À faire plus tard (demandé le 2026-11-13) : intérieurs derrière les fenêtres (Unreal)
+- L'effet City Sample (pièces en parallaxe derrière les vitres, MI_Casa_Fenetre) est désactivé : les 85 bâtiments
+  ont retrouvé leurs vitres d'origine (CASA_FENETRES_ANNULER=1 avec tools/unreal/city_sample_fenetres.py).
+- Pour le remettre : relancer city_sample_fenetres.py sans la variable (originaux dans export_unreal/fenetres_avant.json),
+  puis reconstruire la version autonome (construire_windows.ps1, avec cuisson).
+- À revoir avant de le remettre : réglage jour/nuit, choix des bâtiments, façades peintes sans vraies vitres.
+
+À faire (2026-11-14) : arbres des parcs dans Unreal
+- Le jeu three.js sème des arbres sur les pelouses des parcs (src/vegetation.js scatterPlants, city.js) autour du joueur ;
+  l'export Unreal (2026-11-12) ne les a pas : grands parcs vides entre Val d'Anfa et le mall
+  (comparaisons/val_anfa_mall_20261113/cote_a_cote/). À faire : exporter ces semis pour toutes les tuiles (comme les
+  instances), puis instances_bin.py.
+- Le mur blanc à gradins et sa forêt (tools/mur_foret) n'existent que dans Unreal ; la végétation de la clôture de
+  l'hôtel aussi (le glb n'a plus l'Ixora agrandi).
+
+Tram dans Unreal (2026-11-16, à faire plus tard, version « complète » choisie) :
+  porter src/tram.js + assets/tram.json + assets/tram.glb (7 modules, +X = avant, centrés ; extras center/length) :
+  voies + rails + poteaux/caténaire + 215 quais (atlas des panneaux) en GLB par carré de 2 km (hauteurs y de tram.json, en cm),
+  et un acteur C++ ACasaTrams (rames d'arrêt en arrêt, 20 s en station, 45 s au terminus, freinage devant joueur/voitures).

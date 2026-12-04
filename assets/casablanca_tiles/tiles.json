@@ -1,0 +1,4295 @@
+{
+ "tileSize": 1000.0,
+ "tiles": [
+  {
+   "file": "tile_-10_-14.glb",
+   "props": "tile_-10_-14.props.json",
+   "minX": -10000.0,
+   "maxX": -9000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.009999999776482582
+  },
+  {
+   "file": "tile_-10_-13.glb",
+   "props": "tile_-10_-13.props.json",
+   "minX": -10000.0,
+   "maxX": -9000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-10_-12.glb",
+   "props": "tile_-10_-12.props.json",
+   "minX": -10000.0,
+   "maxX": -9000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-10_-11.glb",
+   "props": "tile_-10_-11.props.json",
+   "minX": -10000.0,
+   "maxX": -9000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.009999999776482582
+  },
+  {
+   "file": "tile_-10_-10.glb",
+   "props": "tile_-10_-10.props.json",
+   "minX": -10000.0,
+   "maxX": -9000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-10_-9.glb",
+   "props": "tile_-10_-9.props.json",
+   "minX": -10000.0,
+   "maxX": -9000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-10_-8.glb",
+   "props": "tile_-10_-8.props.json",
+   "minX": -10000.0,
+   "maxX": -9000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.009999999776482582
+  },
+  {
+   "file": "tile_-10_-7.glb",
+   "props": "tile_-10_-7.props.json",
+   "minX": -10000.0,
+   "maxX": -9000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.009999999776482582
+  },
+  {
+   "file": "tile_-10_-6.glb",
+   "props": "tile_-10_-6.props.json",
+   "minX": -10000.0,
+   "maxX": -9000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.009999999776482582
+  },
+  {
+   "file": "tile_-9_-14.glb",
+   "props": "tile_-9_-14.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-9_-13.glb",
+   "props": "tile_-9_-13.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.5,
+   "maxY": 21.670516967773438
+  },
+  {
+   "file": "tile_-9_-12.glb",
+   "props": "tile_-9_-12.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.5,
+   "maxY": 21.596771240234375
+  },
+  {
+   "file": "tile_-9_-11.glb",
+   "props": "tile_-9_-11.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-9_-10.glb",
+   "props": "tile_-9_-10.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-9_-9.glb",
+   "props": "tile_-9_-9.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.5,
+   "maxY": 16.847793579101562
+  },
+  {
+   "file": "tile_-9_-8.glb",
+   "props": "tile_-9_-8.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 19.184799194335938
+  },
+  {
+   "file": "tile_-9_-7.glb",
+   "props": "tile_-9_-7.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-9_-6.glb",
+   "props": "tile_-9_-6.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 18.98540496826172
+  },
+  {
+   "file": "tile_-9_-5.glb",
+   "props": "tile_-9_-5.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 20.296524047851562
+  },
+  {
+   "file": "tile_-9_-4.glb",
+   "props": "tile_-9_-4.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.009999999776482582
+  },
+  {
+   "file": "tile_-9_-3.glb",
+   "props": "tile_-9_-3.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-9_-2.glb",
+   "props": "tile_-9_-2.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-9_-1.glb",
+   "props": "tile_-9_-1.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-9_0.glb",
+   "props": "tile_-9_0.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-9_1.glb",
+   "props": "tile_-9_1.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-9_2.glb",
+   "props": "tile_-9_2.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-9_3.glb",
+   "props": "tile_-9_3.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-9_4.glb",
+   "props": "tile_-9_4.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-9_5.glb",
+   "props": "tile_-9_5.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-9_6.glb",
+   "props": "tile_-9_6.props.json",
+   "minX": -9000.0,
+   "maxX": -8000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-8_-14.glb",
+   "props": "tile_-8_-14.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-8_-13.glb",
+   "props": "tile_-8_-13.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.5,
+   "maxY": 15.623870849609375
+  },
+  {
+   "file": "tile_-8_-12.glb",
+   "props": "tile_-8_-12.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.5,
+   "maxY": 16.344345092773438
+  },
+  {
+   "file": "tile_-8_-11.glb",
+   "props": "tile_-8_-11.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.5,
+   "maxY": 19.292694091796875
+  },
+  {
+   "file": "tile_-8_-10.glb",
+   "props": "tile_-8_-10.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-8_-9.glb",
+   "props": "tile_-8_-9.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-8_-8.glb",
+   "props": "tile_-8_-8.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 14.193801879882812
+  },
+  {
+   "file": "tile_-8_-7.glb",
+   "props": "tile_-8_-7.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-8_-6.glb",
+   "props": "tile_-8_-6.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-8_-5.glb",
+   "props": "tile_-8_-5.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 19.00782012939453
+  },
+  {
+   "file": "tile_-8_-4.glb",
+   "props": "tile_-8_-4.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 21.800094604492188
+  },
+  {
+   "file": "tile_-8_-3.glb",
+   "props": "tile_-8_-3.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-8_-2.glb",
+   "props": "tile_-8_-2.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-8_-1.glb",
+   "props": "tile_-8_-1.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-8_0.glb",
+   "props": "tile_-8_0.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-8_1.glb",
+   "props": "tile_-8_1.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-8_2.glb",
+   "props": "tile_-8_2.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-8_3.glb",
+   "props": "tile_-8_3.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-8_4.glb",
+   "props": "tile_-8_4.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-8_5.glb",
+   "props": "tile_-8_5.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-8_6.glb",
+   "props": "tile_-8_6.props.json",
+   "minX": -8000.0,
+   "maxX": -7000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-7_-14.glb",
+   "props": "tile_-7_-14.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-7_-13.glb",
+   "props": "tile_-7_-13.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-7_-12.glb",
+   "props": "tile_-7_-12.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.5,
+   "maxY": 21.5992431640625
+  },
+  {
+   "file": "tile_-7_-11.glb",
+   "props": "tile_-7_-11.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.5,
+   "maxY": 23.572509765625
+  },
+  {
+   "file": "tile_-7_-10.glb",
+   "props": "tile_-7_-10.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-7_-9.glb",
+   "props": "tile_-7_-9.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-7_-8.glb",
+   "props": "tile_-7_-8.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 15.716567993164062
+  },
+  {
+   "file": "tile_-7_-7.glb",
+   "props": "tile_-7_-7.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 21.71251678466797
+  },
+  {
+   "file": "tile_-7_-6.glb",
+   "props": "tile_-7_-6.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 25.6195068359375
+  },
+  {
+   "file": "tile_-7_-5.glb",
+   "props": "tile_-7_-5.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 22.969093322753906
+  },
+  {
+   "file": "tile_-7_-4.glb",
+   "props": "tile_-7_-4.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 22.896697998046875
+  },
+  {
+   "file": "tile_-7_-3.glb",
+   "props": "tile_-7_-3.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 19.614273071289062
+  },
+  {
+   "file": "tile_-7_-2.glb",
+   "props": "tile_-7_-2.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-7_-1.glb",
+   "props": "tile_-7_-1.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-7_0.glb",
+   "props": "tile_-7_0.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-7_1.glb",
+   "props": "tile_-7_1.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-7_2.glb",
+   "props": "tile_-7_2.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-7_3.glb",
+   "props": "tile_-7_3.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-7_4.glb",
+   "props": "tile_-7_4.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-7_5.glb",
+   "props": "tile_-7_5.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-7_6.glb",
+   "props": "tile_-7_6.props.json",
+   "minX": -7000.0,
+   "maxX": -6000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-6_-14.glb",
+   "props": "tile_-6_-14.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-6_-13.glb",
+   "props": "tile_-6_-13.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.5,
+   "maxY": 5.6278076171875
+  },
+  {
+   "file": "tile_-6_-12.glb",
+   "props": "tile_-6_-12.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.5,
+   "maxY": 16.263198852539062
+  },
+  {
+   "file": "tile_-6_-11.glb",
+   "props": "tile_-6_-11.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.5,
+   "maxY": 16.930770874023438
+  },
+  {
+   "file": "tile_-6_-10.glb",
+   "props": "tile_-6_-10.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.5,
+   "maxY": 22.639633178710938
+  },
+  {
+   "file": "tile_-6_-9.glb",
+   "props": "tile_-6_-9.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.5,
+   "maxY": 18.531890869140625
+  },
+  {
+   "file": "tile_-6_-8.glb",
+   "props": "tile_-6_-8.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 21.406829833984375
+  },
+  {
+   "file": "tile_-6_-7.glb",
+   "props": "tile_-6_-7.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 25.151931762695312
+  },
+  {
+   "file": "tile_-6_-6.glb",
+   "props": "tile_-6_-6.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 23.615829467773438
+  },
+  {
+   "file": "tile_-6_-5.glb",
+   "props": "tile_-6_-5.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 21.352584838867188
+  },
+  {
+   "file": "tile_-6_-4.glb",
+   "props": "tile_-6_-4.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 21.858810424804688
+  },
+  {
+   "file": "tile_-6_-3.glb",
+   "props": "tile_-6_-3.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 22.795562744140625
+  },
+  {
+   "file": "tile_-6_-2.glb",
+   "props": "tile_-6_-2.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-6_-1.glb",
+   "props": "tile_-6_-1.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-6_0.glb",
+   "props": "tile_-6_0.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-6_1.glb",
+   "props": "tile_-6_1.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-6_2.glb",
+   "props": "tile_-6_2.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-6_3.glb",
+   "props": "tile_-6_3.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-6_4.glb",
+   "props": "tile_-6_4.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-6_5.glb",
+   "props": "tile_-6_5.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-6_6.glb",
+   "props": "tile_-6_6.props.json",
+   "minX": -6000.0,
+   "maxX": -5000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-5_-14.glb",
+   "props": "tile_-5_-14.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-5_-13.glb",
+   "props": "tile_-5_-13.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-5_-12.glb",
+   "props": "tile_-5_-12.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-5_-11.glb",
+   "props": "tile_-5_-11.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-5_-10.glb",
+   "props": "tile_-5_-10.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.5,
+   "maxY": 28.160003662109375
+  },
+  {
+   "file": "tile_-5_-9.glb",
+   "props": "tile_-5_-9.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.5,
+   "maxY": 21.346847534179688
+  },
+  {
+   "file": "tile_-5_-8.glb",
+   "props": "tile_-5_-8.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 22.207916259765625
+  },
+  {
+   "file": "tile_-5_-7.glb",
+   "props": "tile_-5_-7.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 22.85791015625
+  },
+  {
+   "file": "tile_-5_-6.glb",
+   "props": "tile_-5_-6.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 22.949127197265625
+  },
+  {
+   "file": "tile_-5_-5.glb",
+   "props": "tile_-5_-5.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 23.055511474609375
+  },
+  {
+   "file": "tile_-5_-4.glb",
+   "props": "tile_-5_-4.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 23.318603515625
+  },
+  {
+   "file": "tile_-5_-3.glb",
+   "props": "tile_-5_-3.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 31.754920959472656
+  },
+  {
+   "file": "tile_-5_-2.glb",
+   "props": "tile_-5_-2.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.5,
+   "maxY": 22.978858947753906
+  },
+  {
+   "file": "tile_-5_-1.glb",
+   "props": "tile_-5_-1.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.5,
+   "maxY": 17.88097381591797
+  },
+  {
+   "file": "tile_-5_0.glb",
+   "props": "tile_-5_0.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-5_1.glb",
+   "props": "tile_-5_1.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-5_2.glb",
+   "props": "tile_-5_2.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-5_3.glb",
+   "props": "tile_-5_3.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-5_4.glb",
+   "props": "tile_-5_4.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-5_5.glb",
+   "props": "tile_-5_5.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-5_6.glb",
+   "props": "tile_-5_6.props.json",
+   "minX": -5000.0,
+   "maxX": -4000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-4_-14.glb",
+   "props": "tile_-4_-14.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-4_-13.glb",
+   "props": "tile_-4_-13.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-4_-12.glb",
+   "props": "tile_-4_-12.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.5,
+   "maxY": 16.494033813476562
+  },
+  {
+   "file": "tile_-4_-11.glb",
+   "props": "tile_-4_-11.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.5,
+   "maxY": 22.056991577148438
+  },
+  {
+   "file": "tile_-4_-10.glb",
+   "props": "tile_-4_-10.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.5,
+   "maxY": 18.170516967773438
+  },
+  {
+   "file": "tile_-4_-9.glb",
+   "props": "tile_-4_-9.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.5,
+   "maxY": 23.351287841796875
+  },
+  {
+   "file": "tile_-4_-8.glb",
+   "props": "tile_-4_-8.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 21.846160888671875
+  },
+  {
+   "file": "tile_-4_-7.glb",
+   "props": "tile_-4_-7.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 21.365264892578125
+  },
+  {
+   "file": "tile_-4_-6.glb",
+   "props": "tile_-4_-6.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 29.396652221679688
+  },
+  {
+   "file": "tile_-4_-5.glb",
+   "props": "tile_-4_-5.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 22.671463012695312
+  },
+  {
+   "file": "tile_-4_-4.glb",
+   "props": "tile_-4_-4.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 22.882659912109375
+  },
+  {
+   "file": "tile_-4_-3.glb",
+   "props": "tile_-4_-3.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 23.435699462890625
+  },
+  {
+   "file": "tile_-4_-2.glb",
+   "props": "tile_-4_-2.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.5,
+   "maxY": 22.741294860839844
+  },
+  {
+   "file": "tile_-4_-1.glb",
+   "props": "tile_-4_-1.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.5,
+   "maxY": 19.64850616455078
+  },
+  {
+   "file": "tile_-4_0.glb",
+   "props": "tile_-4_0.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-4_1.glb",
+   "props": "tile_-4_1.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-4_2.glb",
+   "props": "tile_-4_2.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-4_3.glb",
+   "props": "tile_-4_3.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-4_4.glb",
+   "props": "tile_-4_4.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-4_5.glb",
+   "props": "tile_-4_5.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-4_6.glb",
+   "props": "tile_-4_6.props.json",
+   "minX": -4000.0,
+   "maxX": -3000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-3_-14.glb",
+   "props": "tile_-3_-14.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-3_-13.glb",
+   "props": "tile_-3_-13.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-3_-12.glb",
+   "props": "tile_-3_-12.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.5,
+   "maxY": 21.158432006835938
+  },
+  {
+   "file": "tile_-3_-11.glb",
+   "props": "tile_-3_-11.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.5,
+   "maxY": 22.53851318359375
+  },
+  {
+   "file": "tile_-3_-10.glb",
+   "props": "tile_-3_-10.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.5,
+   "maxY": 24.304824829101562
+  },
+  {
+   "file": "tile_-3_-9.glb",
+   "props": "tile_-3_-9.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.5,
+   "maxY": 23.351287841796875
+  },
+  {
+   "file": "tile_-3_-8.glb",
+   "props": "tile_-3_-8.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 21.718841552734375
+  },
+  {
+   "file": "tile_-3_-7.glb",
+   "props": "tile_-3_-7.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 22.317840576171875
+  },
+  {
+   "file": "tile_-3_-6.glb",
+   "props": "tile_-3_-6.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 20.804649353027344
+  },
+  {
+   "file": "tile_-3_-5.glb",
+   "props": "tile_-3_-5.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 122.74612426757812
+  },
+  {
+   "file": "tile_-3_-4.glb",
+   "props": "tile_-3_-4.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 22.190650939941406
+  },
+  {
+   "file": "tile_-3_-3.glb",
+   "props": "tile_-3_-3.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 23.234039306640625
+  },
+  {
+   "file": "tile_-3_-2.glb",
+   "props": "tile_-3_-2.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.5,
+   "maxY": 23.75353240966797
+  },
+  {
+   "file": "tile_-3_-1.glb",
+   "props": "tile_-3_-1.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.5,
+   "maxY": 22.522254943847656
+  },
+  {
+   "file": "tile_-3_0.glb",
+   "props": "tile_-3_0.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.5,
+   "maxY": 19.860855102539062
+  },
+  {
+   "file": "tile_-3_1.glb",
+   "props": "tile_-3_1.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-3_2.glb",
+   "props": "tile_-3_2.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-3_3.glb",
+   "props": "tile_-3_3.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-3_4.glb",
+   "props": "tile_-3_4.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-3_5.glb",
+   "props": "tile_-3_5.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-3_6.glb",
+   "props": "tile_-3_6.props.json",
+   "minX": -3000.0,
+   "maxX": -2000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-2_-14.glb",
+   "props": "tile_-2_-14.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.5,
+   "maxY": 8.677078247070312
+  },
+  {
+   "file": "tile_-2_-13.glb",
+   "props": "tile_-2_-13.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.5,
+   "maxY": 16.34893798828125
+  },
+  {
+   "file": "tile_-2_-12.glb",
+   "props": "tile_-2_-12.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.5,
+   "maxY": 8.53375244140625
+  },
+  {
+   "file": "tile_-2_-11.glb",
+   "props": "tile_-2_-11.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.5,
+   "maxY": 19.360366821289062
+  },
+  {
+   "file": "tile_-2_-10.glb",
+   "props": "tile_-2_-10.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.5,
+   "maxY": 24.030136108398438
+  },
+  {
+   "file": "tile_-2_-9.glb",
+   "props": "tile_-2_-9.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.5,
+   "maxY": 22.991424560546875
+  },
+  {
+   "file": "tile_-2_-8.glb",
+   "props": "tile_-2_-8.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 22.112564086914062
+  },
+  {
+   "file": "tile_-2_-7.glb",
+   "props": "tile_-2_-7.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 41.54069519042969
+  },
+  {
+   "file": "tile_-2_-6.glb",
+   "props": "tile_-2_-6.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 49.36376953125
+  },
+  {
+   "file": "tile_-2_-5.glb",
+   "props": "tile_-2_-5.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 49.38655090332031
+  },
+  {
+   "file": "tile_-2_-4.glb",
+   "props": "tile_-2_-4.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 25.84490203857422
+  },
+  {
+   "file": "tile_-2_-3.glb",
+   "props": "tile_-2_-3.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 55.77973937988281
+  },
+  {
+   "file": "tile_-2_-2.glb",
+   "props": "tile_-2_-2.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.5,
+   "maxY": 49.331451416015625
+  },
+  {
+   "file": "tile_-2_-1.glb",
+   "props": "tile_-2_-1.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.5,
+   "maxY": 23.617660522460938
+  },
+  {
+   "file": "tile_-2_0.glb",
+   "props": "tile_-2_0.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.5,
+   "maxY": 24.08989715576172
+  },
+  {
+   "file": "tile_-2_1.glb",
+   "props": "tile_-2_1.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-2_2.glb",
+   "props": "tile_-2_2.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-2_3.glb",
+   "props": "tile_-2_3.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-2_4.glb",
+   "props": "tile_-2_4.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-2_5.glb",
+   "props": "tile_-2_5.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-2_6.glb",
+   "props": "tile_-2_6.props.json",
+   "minX": -2000.0,
+   "maxX": -1000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-1_-14.glb",
+   "props": "tile_-1_-14.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.5,
+   "maxY": 12.103729248046875
+  },
+  {
+   "file": "tile_-1_-13.glb",
+   "props": "tile_-1_-13.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.5,
+   "maxY": 18.986526489257812
+  },
+  {
+   "file": "tile_-1_-12.glb",
+   "props": "tile_-1_-12.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-1_-11.glb",
+   "props": "tile_-1_-11.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_-1_-10.glb",
+   "props": "tile_-1_-10.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.5,
+   "maxY": 24.7601318359375
+  },
+  {
+   "file": "tile_-1_-9.glb",
+   "props": "tile_-1_-9.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.5,
+   "maxY": 22.6649169921875
+  },
+  {
+   "file": "tile_-1_-8.glb",
+   "props": "tile_-1_-8.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 24.185821533203125
+  },
+  {
+   "file": "tile_-1_-7.glb",
+   "props": "tile_-1_-7.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 22.232940673828125
+  },
+  {
+   "file": "tile_-1_-6.glb",
+   "props": "tile_-1_-6.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 21.21521759033203
+  },
+  {
+   "file": "tile_-1_-5.glb",
+   "props": "tile_-1_-5.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 23.362327575683594
+  },
+  {
+   "file": "tile_-1_-4.glb",
+   "props": "tile_-1_-4.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 29.383262634277344
+  },
+  {
+   "file": "tile_-1_-3.glb",
+   "props": "tile_-1_-3.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 55.130767822265625
+  },
+  {
+   "file": "tile_-1_-2.glb",
+   "props": "tile_-1_-2.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.5,
+   "maxY": 55.48554992675781
+  },
+  {
+   "file": "tile_-1_-1.glb",
+   "props": "tile_-1_-1.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.5,
+   "maxY": 26.174850463867188
+  },
+  {
+   "file": "tile_-1_0.glb",
+   "props": "tile_-1_0.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.5,
+   "maxY": 39.578643798828125
+  },
+  {
+   "file": "tile_-1_1.glb",
+   "props": "tile_-1_1.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-1_2.glb",
+   "props": "tile_-1_2.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-1_3.glb",
+   "props": "tile_-1_3.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-1_4.glb",
+   "props": "tile_-1_4.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-1_5.glb",
+   "props": "tile_-1_5.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_-1_6.glb",
+   "props": "tile_-1_6.props.json",
+   "minX": -1000.0,
+   "maxX": 0.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_0_-14.glb",
+   "props": "tile_0_-14.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_0_-13.glb",
+   "props": "tile_0_-13.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.5,
+   "maxY": 15.531539916992188
+  },
+  {
+   "file": "tile_0_-12.glb",
+   "props": "tile_0_-12.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.5,
+   "maxY": 23.828018188476562
+  },
+  {
+   "file": "tile_0_-11.glb",
+   "props": "tile_0_-11.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.5,
+   "maxY": 22.375701904296875
+  },
+  {
+   "file": "tile_0_-10.glb",
+   "props": "tile_0_-10.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.5,
+   "maxY": 21.3194580078125
+  },
+  {
+   "file": "tile_0_-9.glb",
+   "props": "tile_0_-9.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.5,
+   "maxY": 23.291015625
+  },
+  {
+   "file": "tile_0_-8.glb",
+   "props": "tile_0_-8.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 26.408981323242188
+  },
+  {
+   "file": "tile_0_-7.glb",
+   "props": "tile_0_-7.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 23.30230712890625
+  },
+  {
+   "file": "tile_0_-6.glb",
+   "props": "tile_0_-6.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 28.748672485351562
+  },
+  {
+   "file": "tile_0_-5.glb",
+   "props": "tile_0_-5.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 21.76409912109375
+  },
+  {
+   "file": "tile_0_-4.glb",
+   "props": "tile_0_-4.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 22.78447723388672
+  },
+  {
+   "file": "tile_0_-3.glb",
+   "props": "tile_0_-3.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -3.059967041015625,
+   "maxY": 64.11376953125
+  },
+  {
+   "file": "tile_0_-2.glb",
+   "props": "tile_0_-2.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -3.059967041015625,
+   "maxY": 118.8431396484375
+  },
+  {
+   "file": "tile_0_-1.glb",
+   "props": "tile_0_-1.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.5,
+   "maxY": 26.599998474121094
+  },
+  {
+   "file": "tile_0_0.glb",
+   "props": "tile_0_0.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.5,
+   "maxY": 202.9028778076172
+  },
+  {
+   "file": "tile_0_1.glb",
+   "props": "tile_0_1.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_0_2.glb",
+   "props": "tile_0_2.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_0_3.glb",
+   "props": "tile_0_3.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_0_4.glb",
+   "props": "tile_0_4.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_0_5.glb",
+   "props": "tile_0_5.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_0_6.glb",
+   "props": "tile_0_6.props.json",
+   "minX": 0.0,
+   "maxX": 1000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_1_-14.glb",
+   "props": "tile_1_-14.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_1_-13.glb",
+   "props": "tile_1_-13.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.5,
+   "maxY": 9.072891235351562
+  },
+  {
+   "file": "tile_1_-12.glb",
+   "props": "tile_1_-12.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.5,
+   "maxY": 9.212310791015625
+  },
+  {
+   "file": "tile_1_-11.glb",
+   "props": "tile_1_-11.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.5,
+   "maxY": 8.146453857421875
+  },
+  {
+   "file": "tile_1_-10.glb",
+   "props": "tile_1_-10.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.5,
+   "maxY": 21.35406494140625
+  },
+  {
+   "file": "tile_1_-9.glb",
+   "props": "tile_1_-9.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.5,
+   "maxY": 24.552337646484375
+  },
+  {
+   "file": "tile_1_-8.glb",
+   "props": "tile_1_-8.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 23.578903198242188
+  },
+  {
+   "file": "tile_1_-7.glb",
+   "props": "tile_1_-7.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 23.261886596679688
+  },
+  {
+   "file": "tile_1_-6.glb",
+   "props": "tile_1_-6.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 35.07075500488281
+  },
+  {
+   "file": "tile_1_-5.glb",
+   "props": "tile_1_-5.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 21.48963165283203
+  },
+  {
+   "file": "tile_1_-4.glb",
+   "props": "tile_1_-4.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 25.29474639892578
+  },
+  {
+   "file": "tile_1_-3.glb",
+   "props": "tile_1_-3.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 24.34400177001953
+  },
+  {
+   "file": "tile_1_-2.glb",
+   "props": "tile_1_-2.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.5,
+   "maxY": 23.68792724609375
+  },
+  {
+   "file": "tile_1_-1.glb",
+   "props": "tile_1_-1.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.5,
+   "maxY": 106.78208923339844
+  },
+  {
+   "file": "tile_1_0.glb",
+   "props": "tile_1_0.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.5,
+   "maxY": 22.88721466064453
+  },
+  {
+   "file": "tile_1_1.glb",
+   "props": "tile_1_1.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_1_2.glb",
+   "props": "tile_1_2.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_1_3.glb",
+   "props": "tile_1_3.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_1_4.glb",
+   "props": "tile_1_4.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_1_5.glb",
+   "props": "tile_1_5.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_1_6.glb",
+   "props": "tile_1_6.props.json",
+   "minX": 1000.0,
+   "maxX": 2000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_2_-14.glb",
+   "props": "tile_2_-14.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.5,
+   "maxY": 18.741119384765625
+  },
+  {
+   "file": "tile_2_-13.glb",
+   "props": "tile_2_-13.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.5,
+   "maxY": 22.954299926757812
+  },
+  {
+   "file": "tile_2_-12.glb",
+   "props": "tile_2_-12.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_2_-11.glb",
+   "props": "tile_2_-11.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.5,
+   "maxY": 20.943344116210938
+  },
+  {
+   "file": "tile_2_-10.glb",
+   "props": "tile_2_-10.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.5,
+   "maxY": 18.415847778320312
+  },
+  {
+   "file": "tile_2_-9.glb",
+   "props": "tile_2_-9.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.5,
+   "maxY": 23.19451904296875
+  },
+  {
+   "file": "tile_2_-8.glb",
+   "props": "tile_2_-8.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 22.27069091796875
+  },
+  {
+   "file": "tile_2_-7.glb",
+   "props": "tile_2_-7.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 24.314590454101562
+  },
+  {
+   "file": "tile_2_-6.glb",
+   "props": "tile_2_-6.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 23.200164794921875
+  },
+  {
+   "file": "tile_2_-5.glb",
+   "props": "tile_2_-5.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 29.260299682617188
+  },
+  {
+   "file": "tile_2_-4.glb",
+   "props": "tile_2_-4.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 22.94042205810547
+  },
+  {
+   "file": "tile_2_-3.glb",
+   "props": "tile_2_-3.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 69.663818359375
+  },
+  {
+   "file": "tile_2_-2.glb",
+   "props": "tile_2_-2.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.5,
+   "maxY": 65.40602111816406
+  },
+  {
+   "file": "tile_2_-1.glb",
+   "props": "tile_2_-1.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.5,
+   "maxY": 52.831520080566406
+  },
+  {
+   "file": "tile_2_0.glb",
+   "props": "tile_2_0.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.5,
+   "maxY": 20.584373474121094
+  },
+  {
+   "file": "tile_2_1.glb",
+   "props": "tile_2_1.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.5,
+   "maxY": 19.441650390625
+  },
+  {
+   "file": "tile_2_2.glb",
+   "props": "tile_2_2.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_2_3.glb",
+   "props": "tile_2_3.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_2_4.glb",
+   "props": "tile_2_4.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_2_5.glb",
+   "props": "tile_2_5.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_2_6.glb",
+   "props": "tile_2_6.props.json",
+   "minX": 2000.0,
+   "maxX": 3000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_3_-14.glb",
+   "props": "tile_3_-14.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.5,
+   "maxY": 19.947830200195312
+  },
+  {
+   "file": "tile_3_-13.glb",
+   "props": "tile_3_-13.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.5,
+   "maxY": 21.872955322265625
+  },
+  {
+   "file": "tile_3_-12.glb",
+   "props": "tile_3_-12.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_3_-11.glb",
+   "props": "tile_3_-11.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_3_-10.glb",
+   "props": "tile_3_-10.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.5,
+   "maxY": 16.77069091796875
+  },
+  {
+   "file": "tile_3_-9.glb",
+   "props": "tile_3_-9.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.5,
+   "maxY": 22.03564453125
+  },
+  {
+   "file": "tile_3_-8.glb",
+   "props": "tile_3_-8.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 23.419036865234375
+  },
+  {
+   "file": "tile_3_-7.glb",
+   "props": "tile_3_-7.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 22.167373657226562
+  },
+  {
+   "file": "tile_3_-6.glb",
+   "props": "tile_3_-6.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 25.35980224609375
+  },
+  {
+   "file": "tile_3_-5.glb",
+   "props": "tile_3_-5.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 26.695083618164062
+  },
+  {
+   "file": "tile_3_-4.glb",
+   "props": "tile_3_-4.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 23.195213317871094
+  },
+  {
+   "file": "tile_3_-3.glb",
+   "props": "tile_3_-3.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 24.357582092285156
+  },
+  {
+   "file": "tile_3_-2.glb",
+   "props": "tile_3_-2.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.5,
+   "maxY": 56.93641662597656
+  },
+  {
+   "file": "tile_3_-1.glb",
+   "props": "tile_3_-1.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.5,
+   "maxY": 24.21595001220703
+  },
+  {
+   "file": "tile_3_0.glb",
+   "props": "tile_3_0.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_3_1.glb",
+   "props": "tile_3_1.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.5,
+   "maxY": 19.441619873046875
+  },
+  {
+   "file": "tile_3_2.glb",
+   "props": "tile_3_2.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_3_3.glb",
+   "props": "tile_3_3.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_3_4.glb",
+   "props": "tile_3_4.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_3_5.glb",
+   "props": "tile_3_5.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_3_6.glb",
+   "props": "tile_3_6.props.json",
+   "minX": 3000.0,
+   "maxX": 4000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_4_-14.glb",
+   "props": "tile_4_-14.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.5,
+   "maxY": 22.814483642578125
+  },
+  {
+   "file": "tile_4_-13.glb",
+   "props": "tile_4_-13.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.5,
+   "maxY": 21.345794677734375
+  },
+  {
+   "file": "tile_4_-12.glb",
+   "props": "tile_4_-12.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_4_-11.glb",
+   "props": "tile_4_-11.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_4_-10.glb",
+   "props": "tile_4_-10.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_4_-9.glb",
+   "props": "tile_4_-9.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.5,
+   "maxY": 22.390274047851562
+  },
+  {
+   "file": "tile_4_-8.glb",
+   "props": "tile_4_-8.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 28.418426513671875
+  },
+  {
+   "file": "tile_4_-7.glb",
+   "props": "tile_4_-7.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 22.765792846679688
+  },
+  {
+   "file": "tile_4_-6.glb",
+   "props": "tile_4_-6.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 23.323394775390625
+  },
+  {
+   "file": "tile_4_-5.glb",
+   "props": "tile_4_-5.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 24.2900390625
+  },
+  {
+   "file": "tile_4_-4.glb",
+   "props": "tile_4_-4.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 24.957443237304688
+  },
+  {
+   "file": "tile_4_-3.glb",
+   "props": "tile_4_-3.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 25.2135009765625
+  },
+  {
+   "file": "tile_4_-2.glb",
+   "props": "tile_4_-2.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.5,
+   "maxY": 22.51268768310547
+  },
+  {
+   "file": "tile_4_-1.glb",
+   "props": "tile_4_-1.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.5,
+   "maxY": 21.913833618164062
+  },
+  {
+   "file": "tile_4_0.glb",
+   "props": "tile_4_0.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.5,
+   "maxY": 18.710105895996094
+  },
+  {
+   "file": "tile_4_1.glb",
+   "props": "tile_4_1.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_4_2.glb",
+   "props": "tile_4_2.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_4_3.glb",
+   "props": "tile_4_3.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_4_4.glb",
+   "props": "tile_4_4.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_4_5.glb",
+   "props": "tile_4_5.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_4_6.glb",
+   "props": "tile_4_6.props.json",
+   "minX": 4000.0,
+   "maxX": 5000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_5_-14.glb",
+   "props": "tile_5_-14.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_5_-13.glb",
+   "props": "tile_5_-13.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_5_-12.glb",
+   "props": "tile_5_-12.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_5_-11.glb",
+   "props": "tile_5_-11.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.5,
+   "maxY": 16.958511352539062
+  },
+  {
+   "file": "tile_5_-10.glb",
+   "props": "tile_5_-10.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.5,
+   "maxY": 15.020584106445312
+  },
+  {
+   "file": "tile_5_-9.glb",
+   "props": "tile_5_-9.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_5_-8.glb",
+   "props": "tile_5_-8.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 35.55711364746094
+  },
+  {
+   "file": "tile_5_-7.glb",
+   "props": "tile_5_-7.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 24.2568359375
+  },
+  {
+   "file": "tile_5_-6.glb",
+   "props": "tile_5_-6.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 22.3447265625
+  },
+  {
+   "file": "tile_5_-5.glb",
+   "props": "tile_5_-5.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 22.060394287109375
+  },
+  {
+   "file": "tile_5_-4.glb",
+   "props": "tile_5_-4.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 22.781936645507812
+  },
+  {
+   "file": "tile_5_-3.glb",
+   "props": "tile_5_-3.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 23.669967651367188
+  },
+  {
+   "file": "tile_5_-2.glb",
+   "props": "tile_5_-2.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.5,
+   "maxY": 24.289077758789062
+  },
+  {
+   "file": "tile_5_-1.glb",
+   "props": "tile_5_-1.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.5,
+   "maxY": 25.401832580566406
+  },
+  {
+   "file": "tile_5_0.glb",
+   "props": "tile_5_0.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.5,
+   "maxY": 21.48015594482422
+  },
+  {
+   "file": "tile_5_1.glb",
+   "props": "tile_5_1.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_5_2.glb",
+   "props": "tile_5_2.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_5_3.glb",
+   "props": "tile_5_3.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_5_4.glb",
+   "props": "tile_5_4.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_5_5.glb",
+   "props": "tile_5_5.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_5_6.glb",
+   "props": "tile_5_6.props.json",
+   "minX": 5000.0,
+   "maxX": 6000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_6_-14.glb",
+   "props": "tile_6_-14.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_6_-13.glb",
+   "props": "tile_6_-13.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_6_-12.glb",
+   "props": "tile_6_-12.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_6_-11.glb",
+   "props": "tile_6_-11.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_6_-10.glb",
+   "props": "tile_6_-10.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.5,
+   "maxY": 22.00701904296875
+  },
+  {
+   "file": "tile_6_-9.glb",
+   "props": "tile_6_-9.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.5,
+   "maxY": 19.381317138671875
+  },
+  {
+   "file": "tile_6_-8.glb",
+   "props": "tile_6_-8.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 22.535842895507812
+  },
+  {
+   "file": "tile_6_-7.glb",
+   "props": "tile_6_-7.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 22.851608276367188
+  },
+  {
+   "file": "tile_6_-6.glb",
+   "props": "tile_6_-6.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 25.143539428710938
+  },
+  {
+   "file": "tile_6_-5.glb",
+   "props": "tile_6_-5.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 23.1143798828125
+  },
+  {
+   "file": "tile_6_-4.glb",
+   "props": "tile_6_-4.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 26.030563354492188
+  },
+  {
+   "file": "tile_6_-3.glb",
+   "props": "tile_6_-3.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 22.960418701171875
+  },
+  {
+   "file": "tile_6_-2.glb",
+   "props": "tile_6_-2.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.5,
+   "maxY": 22.327178955078125
+  },
+  {
+   "file": "tile_6_-1.glb",
+   "props": "tile_6_-1.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.5,
+   "maxY": 23.44042205810547
+  },
+  {
+   "file": "tile_6_0.glb",
+   "props": "tile_6_0.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.5,
+   "maxY": 21.41064453125
+  },
+  {
+   "file": "tile_6_1.glb",
+   "props": "tile_6_1.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.5,
+   "maxY": 19.169113159179688
+  },
+  {
+   "file": "tile_6_2.glb",
+   "props": "tile_6_2.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_6_3.glb",
+   "props": "tile_6_3.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_6_4.glb",
+   "props": "tile_6_4.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_6_5.glb",
+   "props": "tile_6_5.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_6_6.glb",
+   "props": "tile_6_6.props.json",
+   "minX": 6000.0,
+   "maxX": 7000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_7_-14.glb",
+   "props": "tile_7_-14.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_7_-13.glb",
+   "props": "tile_7_-13.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_7_-12.glb",
+   "props": "tile_7_-12.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_7_-11.glb",
+   "props": "tile_7_-11.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.5,
+   "maxY": 20.163909912109375
+  },
+  {
+   "file": "tile_7_-10.glb",
+   "props": "tile_7_-10.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.5,
+   "maxY": 19.183517456054688
+  },
+  {
+   "file": "tile_7_-9.glb",
+   "props": "tile_7_-9.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.5,
+   "maxY": 14.847915649414062
+  },
+  {
+   "file": "tile_7_-8.glb",
+   "props": "tile_7_-8.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 24.575271606445312
+  },
+  {
+   "file": "tile_7_-7.glb",
+   "props": "tile_7_-7.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 22.91943359375
+  },
+  {
+   "file": "tile_7_-6.glb",
+   "props": "tile_7_-6.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 21.026901245117188
+  },
+  {
+   "file": "tile_7_-5.glb",
+   "props": "tile_7_-5.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 22.236404418945312
+  },
+  {
+   "file": "tile_7_-4.glb",
+   "props": "tile_7_-4.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 29.135406494140625
+  },
+  {
+   "file": "tile_7_-3.glb",
+   "props": "tile_7_-3.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 20.823257446289062
+  },
+  {
+   "file": "tile_7_-2.glb",
+   "props": "tile_7_-2.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.5,
+   "maxY": 22.327178955078125
+  },
+  {
+   "file": "tile_7_-1.glb",
+   "props": "tile_7_-1.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.5,
+   "maxY": 26.25147247314453
+  },
+  {
+   "file": "tile_7_0.glb",
+   "props": "tile_7_0.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.5,
+   "maxY": 20.410797119140625
+  },
+  {
+   "file": "tile_7_1.glb",
+   "props": "tile_7_1.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.5,
+   "maxY": 23.231483459472656
+  },
+  {
+   "file": "tile_7_2.glb",
+   "props": "tile_7_2.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_7_3.glb",
+   "props": "tile_7_3.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_7_4.glb",
+   "props": "tile_7_4.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_7_5.glb",
+   "props": "tile_7_5.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_7_6.glb",
+   "props": "tile_7_6.props.json",
+   "minX": 7000.0,
+   "maxX": 8000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_8_-14.glb",
+   "props": "tile_8_-14.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_8_-13.glb",
+   "props": "tile_8_-13.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.5,
+   "maxY": 17.476898193359375
+  },
+  {
+   "file": "tile_8_-12.glb",
+   "props": "tile_8_-12.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.5,
+   "maxY": 18.938766479492188
+  },
+  {
+   "file": "tile_8_-11.glb",
+   "props": "tile_8_-11.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.5,
+   "maxY": 20.228424072265625
+  },
+  {
+   "file": "tile_8_-10.glb",
+   "props": "tile_8_-10.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_8_-9.glb",
+   "props": "tile_8_-9.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_8_-8.glb",
+   "props": "tile_8_-8.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 23.1971435546875
+  },
+  {
+   "file": "tile_8_-7.glb",
+   "props": "tile_8_-7.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 5.5320587158203125
+  },
+  {
+   "file": "tile_8_-6.glb",
+   "props": "tile_8_-6.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 18.071426391601562
+  },
+  {
+   "file": "tile_8_-5.glb",
+   "props": "tile_8_-5.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 21.136993408203125
+  },
+  {
+   "file": "tile_8_-4.glb",
+   "props": "tile_8_-4.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 25.69354248046875
+  },
+  {
+   "file": "tile_8_-3.glb",
+   "props": "tile_8_-3.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 23.209228515625
+  },
+  {
+   "file": "tile_8_-2.glb",
+   "props": "tile_8_-2.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.5,
+   "maxY": 24.981163024902344
+  },
+  {
+   "file": "tile_8_-1.glb",
+   "props": "tile_8_-1.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.5,
+   "maxY": 26.25147247314453
+  },
+  {
+   "file": "tile_8_0.glb",
+   "props": "tile_8_0.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.5,
+   "maxY": 22.6517333984375
+  },
+  {
+   "file": "tile_8_1.glb",
+   "props": "tile_8_1.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.5,
+   "maxY": 21.354644775390625
+  },
+  {
+   "file": "tile_8_2.glb",
+   "props": "tile_8_2.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_8_3.glb",
+   "props": "tile_8_3.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_8_4.glb",
+   "props": "tile_8_4.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_8_5.glb",
+   "props": "tile_8_5.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_8_6.glb",
+   "props": "tile_8_6.props.json",
+   "minX": 8000.0,
+   "maxX": 9000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_9_-14.glb",
+   "props": "tile_9_-14.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_9_-13.glb",
+   "props": "tile_9_-13.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_9_-12.glb",
+   "props": "tile_9_-12.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_9_-11.glb",
+   "props": "tile_9_-11.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_9_-10.glb",
+   "props": "tile_9_-10.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_9_-9.glb",
+   "props": "tile_9_-9.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.5,
+   "maxY": 20.363540649414062
+  },
+  {
+   "file": "tile_9_-8.glb",
+   "props": "tile_9_-8.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_9_-7.glb",
+   "props": "tile_9_-7.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.5,
+   "maxY": 14.666122436523438
+  },
+  {
+   "file": "tile_9_-6.glb",
+   "props": "tile_9_-6.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.5,
+   "maxY": 23.970611572265625
+  },
+  {
+   "file": "tile_9_-5.glb",
+   "props": "tile_9_-5.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 23.221099853515625
+  },
+  {
+   "file": "tile_9_-4.glb",
+   "props": "tile_9_-4.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 21.575759887695312
+  },
+  {
+   "file": "tile_9_-3.glb",
+   "props": "tile_9_-3.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 21.030746459960938
+  },
+  {
+   "file": "tile_9_-2.glb",
+   "props": "tile_9_-2.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.5,
+   "maxY": 25.700057983398438
+  },
+  {
+   "file": "tile_9_-1.glb",
+   "props": "tile_9_-1.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.5,
+   "maxY": 36.424827575683594
+  },
+  {
+   "file": "tile_9_0.glb",
+   "props": "tile_9_0.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.5,
+   "maxY": 23.67285919189453
+  },
+  {
+   "file": "tile_9_1.glb",
+   "props": "tile_9_1.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.5,
+   "maxY": 23.01848602294922
+  },
+  {
+   "file": "tile_9_2.glb",
+   "props": "tile_9_2.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.5,
+   "maxY": 20.04022216796875
+  },
+  {
+   "file": "tile_9_3.glb",
+   "props": "tile_9_3.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_9_4.glb",
+   "props": "tile_9_4.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_9_5.glb",
+   "props": "tile_9_5.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_9_6.glb",
+   "props": "tile_9_6.props.json",
+   "minX": 9000.0,
+   "maxX": 10000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_10_-14.glb",
+   "props": "tile_10_-14.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": 13000.0,
+   "maxZ": 14000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_10_-13.glb",
+   "props": "tile_10_-13.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": 12000.0,
+   "maxZ": 13000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_10_-12.glb",
+   "props": "tile_10_-12.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": 11000.0,
+   "maxZ": 12000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_10_-11.glb",
+   "props": "tile_10_-11.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": 10000.0,
+   "maxZ": 11000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_10_-10.glb",
+   "props": "tile_10_-10.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": 9000.0,
+   "maxZ": 10000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_10_-9.glb",
+   "props": "tile_10_-9.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": 8000.0,
+   "maxZ": 9000.0,
+   "minY": -0.5,
+   "maxY": 20.322891235351562
+  },
+  {
+   "file": "tile_10_-8.glb",
+   "props": "tile_10_-8.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": 7000.0,
+   "maxZ": 8000.0,
+   "minY": -0.5,
+   "maxY": 14.965591430664062
+  },
+  {
+   "file": "tile_10_-7.glb",
+   "props": "tile_10_-7.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": 6000.0,
+   "maxZ": 7000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_10_-6.glb",
+   "props": "tile_10_-6.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": 5000.0,
+   "maxZ": 6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": 0.20000000298023224
+  },
+  {
+   "file": "tile_10_-5.glb",
+   "props": "tile_10_-5.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": 4000.0,
+   "maxZ": 5000.0,
+   "minY": -0.5,
+   "maxY": 24.177871704101562
+  },
+  {
+   "file": "tile_10_-4.glb",
+   "props": "tile_10_-4.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": 3000.0,
+   "maxZ": 4000.0,
+   "minY": -0.5,
+   "maxY": 24.020614624023438
+  },
+  {
+   "file": "tile_10_-3.glb",
+   "props": "tile_10_-3.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": 2000.0,
+   "maxZ": 3000.0,
+   "minY": -0.5,
+   "maxY": 19.726638793945312
+  },
+  {
+   "file": "tile_10_-2.glb",
+   "props": "tile_10_-2.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": 1000.0,
+   "maxZ": 2000.0,
+   "minY": -0.5,
+   "maxY": 23.502761840820312
+  },
+  {
+   "file": "tile_10_-1.glb",
+   "props": "tile_10_-1.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": 0.0,
+   "maxZ": 1000.0,
+   "minY": -0.5,
+   "maxY": 37.90966033935547
+  },
+  {
+   "file": "tile_10_0.glb",
+   "props": "tile_10_0.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": -1000.0,
+   "maxZ": 0.0,
+   "minY": -0.5,
+   "maxY": 23.532928466796875
+  },
+  {
+   "file": "tile_10_1.glb",
+   "props": "tile_10_1.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": -2000.0,
+   "maxZ": -1000.0,
+   "minY": -0.5,
+   "maxY": 25.405044555664062
+  },
+  {
+   "file": "tile_10_2.glb",
+   "props": "tile_10_2.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": -3000.0,
+   "maxZ": -2000.0,
+   "minY": -0.5,
+   "maxY": 40.83251953125
+  },
+  {
+   "file": "tile_10_3.glb",
+   "props": "tile_10_3.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": -4000.0,
+   "maxZ": -3000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_10_4.glb",
+   "props": "tile_10_4.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": -5000.0,
+   "maxZ": -4000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_10_5.glb",
+   "props": "tile_10_5.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": -6000.0,
+   "maxZ": -5000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  },
+  {
+   "file": "tile_10_6.glb",
+   "props": "tile_10_6.props.json",
+   "minX": 10000.0,
+   "maxX": 11000.0,
+   "minZ": -7000.0,
+   "maxZ": -6000.0,
+   "minY": -0.019999999552965164,
+   "maxY": -0.019999999552965164
+  }
+ ]
+}

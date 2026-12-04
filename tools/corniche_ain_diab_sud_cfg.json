@@ -1,0 +1,97 @@
+{
+ "_doc": "tools/build_corniche_ain_diab.py's settings for the corniche's continuation around the corner (CORNICHE_CFG; plan: tools/plan_corniche_ain_diab_sud.py). u in m along the trimmed plan, from the old corniche's end by the commissariat. Beach, railing and clubs up to beach_end (the coast turns away there); past it the promenade only, side m wide, a low curb and a hedge on its sea edge; nothing where a road crosses (gaps). Past promenade_end (the street south of the hotel Bellevue: the hotel Val d'Anfa there) the sidewalk's palms, balls, lamps only. side_knots: its width along u (7 m by the hotel Bellevue's corner).",
+ "plan": "tools/corniche_ain_diab_sud_plan_final.json",
+ "trim": [
+  12,
+  18
+ ],
+ "smooth": 12,
+ "side": 12.0,
+ "club_u": [
+  145.0,
+  225.0,
+  275.0
+ ],
+ "low": [
+  6.0,
+  50.0,
+  300.0,
+  330.0
+ ],
+ "beach_end": 361.5,
+ "villa_wall": false,
+ "seed": 26,
+ "cycle_lane": false,
+ "hook": 330.0,
+ "ignore_gaps_before": 10.0,
+ "promenade_end": 509.0,
+ "replace_step": 5.0,
+ "side_knots": [
+  [
+   0,
+   12.0
+  ],
+  [
+   488,
+   12.0
+  ],
+  [
+   497,
+   7.0
+  ],
+  [
+   600,
+   7.0
+  ]
+ ],
+ "prom_override": [
+  [
+   285.0,
+   15.5
+  ],
+  [
+   290.8,
+   18.56
+  ],
+  [
+   308.2,
+   21.76
+  ],
+  [
+   315.4,
+   24.87
+  ],
+  [
+   323.3,
+   28.2
+  ],
+  [
+   331.5,
+   32.23
+  ],
+  [
+   338.6,
+   37.49
+  ],
+  [
+   346.7,
+   43.32
+  ],
+  [
+   352.6,
+   47.73
+  ],
+  [
+   361.5,
+   42.2
+  ]
+ ],
+ "_doc_prom_override": "2026-11-09 : la largeur de la promenade (son garde-corps) suit la ligne rouge de l'utilisateur (tools/maison_blanche/garde_corps_trait.json) de u 285 jusqu'au mur du commissariat ; beach_end à son bout",
+ "sans_haie": [
+  [
+   355.0,
+   512.0
+  ]
+ ],
+ "_doc_sans_haie": "2026-11-09 : pas de haie (le « mur végétal » de l'utilisateur) devant l'Hôtel Nassa et l'Hôtel Bellevue, la bordure reste"
+}

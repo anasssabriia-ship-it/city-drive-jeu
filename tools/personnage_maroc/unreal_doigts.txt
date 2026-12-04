@@ -1,0 +1,11 @@
+LeftThumb <- None
+LeftIndex <- None
+LeftMiddle <- None
+LeftRing <- None
+LeftPinky <- None
+RightThumb <- None
+RightIndex <- None
+RightMiddle <- None
+RightRing <- None
+RightPinky <- None
+refaites 4

@@ -1,0 +1,70 @@
+{
+  "key": "grillage_vert_paysager",
+  "description": "Grillage à barreaux vert RAL 6005 sur soubassement béton, têtes recourbées, poteaux 60 x 60 sur platines boulonnées, prairie arbustive.",
+  "dimensions_metres": [
+    30.0,
+    3.4,
+    2.8499999999999996
+  ],
+  "bounds_blender": [
+    [
+      -0.20000000298023224,
+      -1.8899999856948853,
+      0.0
+    ],
+    [
+      30.200000762939453,
+      3.200000047683716,
+      2.6410000324249268
+    ]
+  ],
+  "triangles": 26940,
+  "vertices": 41048,
+  "mesh_objects": 15,
+  "materials": 13,
+  "bytes": 1796240,
+  "features": {
+    "length_m": 30.0,
+    "height_m": 2.65,
+    "bar_spacing_m": 0.11,
+    "bent_tops": true,
+    "post_section_mm": 60,
+    "colour": "RAL 6005",
+    "plinth_m": 0.5
+  },
+  "ray_checks": [
+    {
+      "name": "entre_barreaux",
+      "origin": [
+        1.3,
+        -1,
+        1.5
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 0.3,
+      "expect": "clear_structure",
+      "only_group": "Barreaux"
+    },
+    {
+      "name": "soubassement",
+      "origin": [
+        1.3,
+        -1,
+        0.25
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 1.5,
+      "expect": "hit_structure",
+      "only_group": "Soubassement"
+    }
+  ],
+  "limits": "Dimensions approximate from reference; hidden connections and construction details interpreted. No full habitable interiors. Not automatically placed in the city."
+}

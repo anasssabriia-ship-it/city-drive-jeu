@@ -1,0 +1,14 @@
+import { readFile } from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+const file = process.argv[2] ?? '/tmp/codex_saintsreborn_audit_20261029/addon-test.glb';
+const bytes = await readFile(file);
+const gltf = await new GLTFLoader().parseAsync(bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength), '');
+const markers = [];
+gltf.scene.traverse((o) => { if (o.userData.sr_type) markers.push({ type: o.userData.sr_type, value: o.userData.sr_value, position: o.position.toArray() }); });
+assert.equal(markers.length, 3);
+assert.deepEqual(markers.find((m) => m.type === 'spawn').position, [2, 4, -3]);
+assert.equal(markers.find((m) => m.type === 'weapon').value, 'ak47');
+assert.equal(markers.find((m) => m.type === 'vehicle').value, 'fixture_car');
+console.log('PASS actual Three.js GLTFLoader preserves exported node extras as userData');
+console.log(JSON.stringify(markers));

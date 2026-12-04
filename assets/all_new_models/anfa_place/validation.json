@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "baie_longue_percee": true,
+    "mur_aveugle_solide": true,
+    "entree_percee": true,
+    "ouverture_verriere": true,
+    "dalle_toiture_solide": true,
+    "textures_embarquees": true,
+    "sans_extension_obligatoire": true,
+    "chevrons_geometriques": true,
+    "palmiers_geometriques": true,
+    "totem_present": true,
+    "lettres_en_relief": true
+  },
+  "bytes": 35257560,
+  "sha256": "14ba3011e4dcca73a53a0faa3ec4d68f46c61a5bf386bbd112013c12b4e11c90",
+  "images": 11
+}

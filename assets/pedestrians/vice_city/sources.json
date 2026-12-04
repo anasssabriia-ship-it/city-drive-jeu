@@ -1,0 +1,49 @@
+{
+  "source_archive": "/home/videtics/T\u00e9l\u00e9chargements/game.tar.gz",
+  "order": [
+    "wmyst",
+    "bmybu",
+    "bmybb",
+    "hmybe",
+    "wmobe",
+    "bmybe",
+    "wfybe",
+    "hfobe"
+  ],
+  "adaptation": "Per-person original DFF UVs and TXD pixels reprojected by nearest surface samples onto existing crowd geometry",
+  "owner": "Rockstar Games / Take-Two; user-supplied local game data; no licence granted by the reVC source code",
+  "textures": {
+    "wmyst": {
+      "archive_member": "vcsky/fetched/models/gta3.img/wmyst.txd",
+      "txd_sha256": "6238ebf7b6f19bdbf22d480c88db3ea9f9f0dfd14a39262fd85ce5caca20e7e6"
+    },
+    "wmobe": {
+      "archive_member": "vcsky/fetched/models/gta3.img/wmobe.txd",
+      "txd_sha256": "338b64080a429502a23bc3544f22e06e519e12eef45910eb84621dfdbfaf370a"
+    },
+    "wfybe": {
+      "archive_member": "vcsky/fetched/models/gta3.img/wfybe.txd",
+      "txd_sha256": "9396bccc3273df13d0df13b0d88360a4526336432d664395608dbd78af179936"
+    },
+    "hfobe": {
+      "archive_member": "vcsky/fetched/models/gta3.img/hfobe.txd",
+      "txd_sha256": "68854023de3af3c89fa35df6b1a703036664ee1165fd45aa6a5b4ce6ffcd78f4"
+    },
+    "bmybu": {
+      "archive_member": "vcsky/fetched/models/gta3.img/bmybu.txd",
+      "txd_sha256": "1b729c5c7d3754fbad9e87b699152f26fbe08ac4a39c729113dbc4a7098e05bf"
+    },
+    "bmybb": {
+      "archive_member": "vcsky/fetched/models/gta3.img/bmybb.txd",
+      "txd_sha256": "c8b1a8dd02caff61c7e890ce2d6d40fe904c702c0d56f66f340647a06b1a93ce"
+    },
+    "bmybe": {
+      "archive_member": "vcsky/fetched/models/gta3.img/bmybe.txd",
+      "txd_sha256": "1e5bb6df29f6da0c8554810a2ae7c3ddf964d2fcbffe771d52b76db4ae658ef4"
+    },
+    "hmybe": {
+      "archive_member": "vcsky/fetched/models/gta3.img/hmybe.txd",
+      "txd_sha256": "d640141a6f92e24c3656b33adacf54b96cb91a3067b417b8215ef680400a695f"
+    }
+  }
+}

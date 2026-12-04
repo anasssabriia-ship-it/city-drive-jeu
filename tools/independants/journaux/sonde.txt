@@ -1,0 +1,2 @@
+['ALL', 'DO_NOT_COMBINE', 'VISIBLE_ONLY']
+props mesh_pipeline: ['build_nanite', 'collision', 'combine_skeletal_meshes_behavior', 'combine_static_meshes', 'combine_static_meshes_behavior', 'fallback_collision_type', 'force_collision_primitive_generation', 'import_collision', 'import_collision_according_to_mesh_name', 'nanite_triangle_threshold']

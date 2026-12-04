@@ -1,0 +1,788 @@
+Blueprint /Game/UnrealDrive_CitySample/Blueprint/Bollard.Bollard
+InteractiveToolsPresetCollectionAsset /Game/UnrealDrive_CitySample/Blueprint/CitySample_ToolsPreset.CitySample_ToolsPreset
+Blueprint /Game/UnrealDrive_CitySample/Blueprint/Cone.Cone
+NON CHARGE /Game/UnrealDrive_CitySample/Blueprint/RoadAttributes/Bollard.Bollard
+NON CHARGE /Game/UnrealDrive_CitySample/Blueprint/RoadAttributes/Concrete.Concrete
+NON CHARGE /Game/UnrealDrive_CitySample/Blueprint/RoadAttributes/Cone.Cone
+NON CHARGE /Game/UnrealDrive_CitySample/Blueprint/RoadAttributes/RailGuard.RailGuard
+StaticMesh /Game/UnrealDrive_CitySample/Maps/Meshes/RoadCurbs_068CECEB.RoadCurbs_068CECEB
+StaticMesh /Game/UnrealDrive_CitySample/Maps/Meshes/RoadCurbs_4386666F.RoadCurbs_4386666F
+StaticMesh /Game/UnrealDrive_CitySample/Maps/Meshes/RoadCurbs_70B74C7E.RoadCurbs_70B74C7E
+StaticMesh /Game/UnrealDrive_CitySample/Maps/Meshes/RoadCurbs_7B890846.RoadCurbs_7B890846
+StaticMesh /Game/UnrealDrive_CitySample/Maps/Meshes/RoadCurbs_882CE92E.RoadCurbs_882CE92E
+StaticMesh /Game/UnrealDrive_CitySample/Maps/Meshes/RoadCurbs_EE2DFF06.RoadCurbs_EE2DFF06
+StaticMesh /Game/UnrealDrive_CitySample/Maps/Meshes/RoadMarks_2A62EDC9.RoadMarks_2A62EDC9
+StaticMesh /Game/UnrealDrive_CitySample/Maps/Meshes/RoadMarks_54A14E37.RoadMarks_54A14E37
+StaticMesh /Game/UnrealDrive_CitySample/Maps/Meshes/RoadMarks_79665A13.RoadMarks_79665A13
+StaticMesh /Game/UnrealDrive_CitySample/Maps/Meshes/RoadMarks_A7305FD9.RoadMarks_A7305FD9
+StaticMesh /Game/UnrealDrive_CitySample/Maps/Meshes/RoadMarks_ABC7D503.RoadMarks_ABC7D503
+StaticMesh /Game/UnrealDrive_CitySample/Maps/Meshes/RoadMarks_EC2DC638.RoadMarks_EC2DC638
+StaticMesh /Game/UnrealDrive_CitySample/Maps/Meshes/RoadSidewalks_357E3447.RoadSidewalks_357E3447
+StaticMesh /Game/UnrealDrive_CitySample/Maps/Meshes/RoadSidewalks_D8D98D05.RoadSidewalks_D8D98D05
+StaticMesh /Game/UnrealDrive_CitySample/Maps/Meshes/RoadSurface_10587D3C.RoadSurface_10587D3C
+World /Game/UnrealDrive_CitySample/Maps/Overview.Overview
+M /Game/UnrealDrive_CitySample/MasterMaterials/M_C-AORM-N_Simple.M_C-AORM-N_Simple
+MI /Game/UnrealDrive_CitySample/MasterMaterials/M_Curb.M_Curb parent=/Game/UnrealDrive_CitySample/Materials/MI_Concrete/M_roadcurb_master_concrete_instance.M_roadcurb_master_concrete_instance
+   s RefractionDepthBias=0.000
+   t AOMRD=/Game/UnrealDrive_CitySample/Textures/Curb/T_Sidewalk_A_Straight_01_AOMR.T_Sidewalk_A_Straight_01_AOMR
+   t Color=/Game/UnrealDrive_CitySample/Textures/Curb/T_Curb.T_Curb
+   t Normal=/Game/UnrealDrive_CitySample/Textures/Curb/T_Sidewalk_A_Straight_01_N.T_Sidewalk_A_Straight_01_N
+M /Game/UnrealDrive_CitySample/MasterMaterials/M_Decal.M_Decal
+M /Game/UnrealDrive_CitySample/MasterMaterials/M_Freeway_Asphalt.M_Freeway_Asphalt
+M /Game/UnrealDrive_CitySample/MasterMaterials/M_Freeway_Concrete_CU.M_Freeway_Concrete_CU
+M /Game/UnrealDrive_CitySample/MasterMaterials/M_Freeway_Underside.M_Freeway_Underside
+M /Game/UnrealDrive_CitySample/MasterMaterials/M_Mark.M_Mark
+M /Game/UnrealDrive_CitySample/MasterMaterials/M_Sidewalk.M_Sidewalk
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MatLayerBlend_CRN.MatLayerBlend_CRN
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MatLayerBlend_OverrideOpacity_Max.MatLayerBlend_OverrideOpacity_Max
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MF_Destruction_Hairlines.MF_Destruction_Hairlines
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MF_DetailTexturing_Road.MF_DetailTexturing_Road
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MF_DetailTexturing_Road1.MF_DetailTexturing_Road1
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MF_MaskEdge.MF_MaskEdge
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MF_NormalBlend_Whiteout.MF_NormalBlend_Whiteout
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MF_NormalStrength.MF_NormalStrength
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MF_PostMA_Road.MF_PostMA_Road
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MF_Puddle.MF_Puddle
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MF_Puddle_v2.MF_Puddle_v2
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MF_TextureCellBombing.MF_TextureCellBombing
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MF_TriplanarNormal_Whiteout_Offset.MF_TriplanarNormal_Whiteout_Offset
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MF_TriplanarNormal_Whiteout_OffsetBias.MF_TriplanarNormal_Whiteout_OffsetBias
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MF_WorldAlignedTexture_Offset.MF_WorldAlignedTexture_Offset
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MF_WorldAlignedTexture_OffsetBias.MF_WorldAlignedTexture_OffsetBias
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MF_WorldNoise.MF_WorldNoise
+MaterialFunctionInstance /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/MFI_Puddle_Ground.MFI_Puddle_Ground
+MaterialFunction /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/RGBtoHSV_v2.RGBtoHSV_v2
+T /Game/UnrealDrive_CitySample/MasterMaterials/MaterialFunction/Voronoi_Perturbed_2k_RGBA8_nonVT.Voronoi_Perturbed_2k_RGBA8_nonVT 2048x2048
+M /Game/UnrealDrive_CitySample/MasterMaterials/MS_DefaultMaterial.MS_DefaultMaterial
+PhysicalMaterial /Game/UnrealDrive_CitySample/MasterMaterials/PhysMaterial/PM_Ground_Surface.PM_Ground_Surface
+PhysicalMaterial /Game/UnrealDrive_CitySample/MasterMaterials/PhysMaterial/PM_Road_Surface.PM_Road_Surface
+PhysicalMaterial /Game/UnrealDrive_CitySample/MasterMaterials/PhysMaterial/PM_Sidewalk_Surface.PM_Sidewalk_Surface
+MI /Game/UnrealDrive_CitySample/Materials/MI_Asphalt/M_Asphalt_Master_Inst.M_Asphalt_Master_Inst parent=/Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_FreewayAsphalt_RoadDark.MI_FreewayAsphalt_RoadDark
+   s Roughness 3O=0.220
+   s TCB ScaleGlobal 3O=0.050
+   s TCB ScaleGlobal 4G=0.001
+   s MV_LargeScale=0.000
+   s UV Scale 7C=2.000
+   s LM_Mask_XScale=1.000
+   s LM_Mask_YScale=1.000
+   s Edge Height MFPD=0.500
+   s EP_Color_FadeToBlackAmt=0.500
+   s RefractionDepthBias=0.000
+MI /Game/UnrealDrive_CitySample/Materials/MI_Asphalt/M_Asphalt_Master_Inst_BufferIntersection.M_Asphalt_Master_Inst_BufferIntersection parent=/Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_FreewayAsphalt_RoadDark.MI_FreewayAsphalt_RoadDark
+   s Puddle Height Intersection MFPD=0.600
+   s Roughness 3O=0.220
+   s TCB ScaleGlobal 3O=0.050
+   s TCB ScaleGlobal 4G=0.001
+   s MV_LargeScale=0.000
+   s UV Scale 7C=2.000
+   s LM_Mask_XScale=1.000
+   s LM_Mask_YScale=1.000
+   s Edge Height MFPD=0.500
+   s Crosswalk Ramp 92EP=4.000
+   s EP_Color_FadeToBlackAmt=0.500
+   s RefractionDepthBias=0.000
+MI /Game/UnrealDrive_CitySample/Materials/MI_Asphalt/M_Asphalt_Master_Inst_Crosswalk.M_Asphalt_Master_Inst_Crosswalk parent=/Game/UnrealDrive_CitySample/Materials/MI_Asphalt/M_Asphalt_Master_Inst.M_Asphalt_Master_Inst
+   s Crosswalk=1.000
+   s Road Section End Mask Low=0.000
+   s New Ramp=1.000
+   s Crosswalk Ramp 92EP=1.000
+   s RefractionDepthBias=0.000
+MI /Game/UnrealDrive_CitySample/Materials/MI_Asphalt/M_Asphalt_Master_Inst_Intersection.M_Asphalt_Master_Inst_Intersection parent=/Game/UnrealDrive_CitySample/Materials/MI_Asphalt/M_Asphalt_Master_Inst.M_Asphalt_Master_Inst
+   s Patch Mask Mult 0I=4.000
+   s Patch Mask Pow 0I=5.000
+   s puddle_IntersectionMask_mult=3.000
+   s puddle_IntersectionMask_PowerExp=1.000
+   s Roughness 3O=0.220
+   s TCB ScaleGlobal 3O=0.050
+   s Rough Mult 4G=0.800
+   s TCB ScaleGlobal 4G=0.001
+   s MV_LargeScale=0.000
+   s UV Scale 6P=0.350
+   s LM_Mask_XScale=1.000
+   s LM_Mask_YScale=1.000
+   s Puddle Height MFPD=0.330
+   s Color Mult MFPD=0.800
+   s Color Mask Power MFPD=5.000
+   s RefractionDepthBias=0.000
+MI /Game/UnrealDrive_CitySample/Materials/MI_Asphalt/M_Asphalt_Master_Inst_ParkingLots.M_Asphalt_Master_Inst_ParkingLots parent=/Game/UnrealDrive_CitySample/Materials/MI_Asphalt/M_Asphalt_Master_Inst.M_Asphalt_Master_Inst
+   s Patch Mask Mult 0I=4.000
+   s Patch Mask Pow 0I=5.000
+   s puddle_IntersectionMask_mult=3.000
+   s puddle_IntersectionMask_PowerExp=1.000
+   s BaseRoughnessMult=0.650
+   s Roughness 3O=0.220
+   s TCB ScaleGlobal 3O=0.050
+   s Rough Mult 4G=0.800
+   s TCB ScaleGlobal 4G=0.001
+   s MV_LargeScale=0.000
+   s Color Tex Scale 6P=0.001
+   s Edge Col Mult 6P=2.000
+   s P1 Col Mult 6P=1.000
+   s P2 Col Mult 6P=0.600
+   s Seam Roughness 6P=0.250
+   s UV Offset X 6P=0.286
+   s UV Offset Y 6P=0.229
+   s UV Scale 6P=0.200
+   s ShoulderWSPNoise_Scale=0.010
+   s ShoulderDust_MaskMult=10.000
+   s ShoulderDust_PowerExp=1.000
+   s ShoulderDust_MaskScale=0.020
+   s Edge Mask Opacity MFPD=0.700
+   s Color Mask Power MFPD=1.000
+   s PL TireMark Amt=0.600
+   s PL TireMark TCB ScalePattern=30.000
+   s Roughness MFPD=0.075
+   s Specular MFPD=0.100
+   s RefractionDepthBias=0.000
+   t ShoulderTrash_C=/Game/UnrealDrive_CitySample/Textures/Debris_Manmade/8K_Albedo.8K_Albedo
+   t ShoulderTrash_Mask=/Game/UnrealDrive_CitySample/Textures/Debris_Manmade/8K_Opacity.8K_Opacity
+   t gradientLines_packed=/Game/UnrealDrive_CitySample/Textures/Base/T_Black_Mask_VT.T_Black_Mask_VT
+   t gradientLines_packed_manyLines=/Game/UnrealDrive_CitySample/Textures/Base/T_Black_Mask_VT.T_Black_Mask_VT
+MI /Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_Asphalt_Decals.MI_Asphalt_Decals parent=/Game/UnrealDrive_CitySample/MasterMaterials/M_Decal.M_Decal
+   s Freeway Vertex Color Con=0.000
+   s Freeway Vertex Color Mask=1.000
+   s Freeway Vertex Color Puddle Height Offset=0.000
+   s Freeway Vertex Color Puddle Mask=0.700
+   s MV_LargeScale=0.000
+   s MV_NoisePower=2.000
+   s MV_DetailIntensity=0.500
+   s MV_DetailScale=1.500
+   s MV_PatchMult=0.500
+   s MV_PatchScale=0.020
+   s MV_TintAmount=0.600
+   s Col Var Bias Pow 6P=0.750
+   s Col Var Max 6P=2.000
+   s Col Var Min 6P=0.100
+   s Edge Col Mult 6P=1.500
+   s P1 Col Mult 6P=1.000
+   s P2 Col Mult 6P=0.600
+   s Seam Roughness 6P=0.250
+   s UV Offset X 6P=0.286
+   s UV Offset Y 6P=0.229
+   s Col Mult 7C=2.000
+   s Flat Color Amt 7C=0.500
+   s UV Scale 7C=0.800
+   s LM_Mask_XScale=1.000
+   s LM_Mask_YScale=0.500
+   s LM_UVwobble_NoiseAmount=0.060
+   s LM_UVwobble_NoiseScale=0.050
+   s WM_maskMult=1.000
+   s WM_MaskPowerExp=5.000
+   s Puddle Height MFPD=0.400
+   s Edge Height MFPD=0.500
+   s Breakup Amt PD=1.500
+   s Breakup Pow PD=4.000
+   s Breakup WS Tiling PD=0.001
+   s roadLaneMasks LaneScaleForBlueChannel UV1=0.250
+   s roadLaneMasks OffsetX UV1=0.250
+   s Roughness Mask Power MFPD=0.500
+   s Wetness Road Edge Amt MFPD=0.800
+   s Wetness Tire Lane Amt MFPD=0.500
+   s RefractionDepthBias=0.000
+   t Tex Color 7C=/Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_CrackTileLarge_C.T_CrackTileLarge_C
+   t Tex Normal 7C=/Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_CrackTileLarge_N.T_CrackTileLarge_N
+   t gradientLines_packed=/Game/UnrealDrive_CitySample/Textures/freeway_gradientLines_packed_v03a_v03_circleAlpha.freeway_gradientLines_packed_v03a_v03_circleAlpha
+MI /Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_Asphalt_Raw.MI_Asphalt_Raw parent=/Game/UnrealDrive_CitySample/MasterMaterials/M_Freeway_Asphalt.M_Freeway_Asphalt
+   s Freeway Vertex Color Con=0.000
+   s Freeway Vertex Color Mask=1.000
+   s Freeway Vertex Color Puddle Height Offset=0.000
+   s Freeway Vertex Color Puddle Mask=0.700
+   s BaseRoughnessMult=0.700
+   s Roughness 3O=0.150
+   s TCB ScaleGlobal 3O=0.050
+   s MV_LargeScale=0.000
+   s MV_NoisePower=2.000
+   s MV_DetailIntensity=0.500
+   s MV_DetailScale=1.500
+   s MV_PatchMult=0.500
+   s MV_PatchScale=0.020
+   s MV_TintAmount=0.600
+   s Col Var Bias Pow 6P=0.750
+   s Col Var Max 6P=2.000
+   s Col Var Min 6P=0.100
+   s Edge Col Mult 6P=1.500
+   s P1 Col Mult 6P=1.000
+   s P2 Col Mult 6P=0.600
+   s Seam Roughness 6P=0.250
+   s UV Offset X 6P=0.286
+   s UV Offset Y 6P=0.229
+   s Col Mult 7C=2.000
+   s Flat Color Amt 7C=0.500
+   s UV Scale 7C=0.800
+   s LM_Mask_XScale=1.000
+   s LM_Mask_YScale=0.500
+   s LM_UVwobble_NoiseAmount=0.060
+   s LM_UVwobble_NoiseScale=0.050
+   s WM_maskMult=1.000
+   s WM_MaskPowerExp=5.000
+   s Puddle Height MFPD=0.400
+   s Edge Height MFPD=0.500
+   s Breakup Amt PD=1.500
+   s Breakup Pow PD=4.000
+   s Breakup WS Tiling PD=0.001
+   s roadLaneMasks LaneScaleForBlueChannel UV1=0.250
+   s roadLaneMasks OffsetX UV1=0.250
+   s Roughness Mask Power MFPD=0.500
+   s Wetness Road Edge Amt MFPD=0.800
+   s Wetness Tire Lane Amt MFPD=0.500
+   s RefractionDepthBias=0.000
+   t Base_Albedo=/Game/UnrealDrive_CitySample/Textures/Asphalt_Road/8K_Albedo.8K_Albedo
+   t Tex Color 7C=/Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_CrackTileLarge_C.T_CrackTileLarge_C
+   t Tex Normal 7C=/Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_CrackTileLarge_N.T_CrackTileLarge_N
+   t gradientLines_packed=/Game/UnrealDrive_CitySample/Textures/freeway_gradientLines_packed_v03a_v03_circleAlpha.freeway_gradientLines_packed_v03a_v03_circleAlpha
+MI /Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_FreewayAsphalt_Bus.MI_FreewayAsphalt_Bus parent=/Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_FreewayAsphalt_Road.MI_FreewayAsphalt_Road
+   s BaseColorMul=2.000
+   s RefractionDepthBias=0.000
+MI /Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_FreewayAsphalt_Mark.MI_FreewayAsphalt_Mark parent=/Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_FreewayAsphalt_Road.MI_FreewayAsphalt_Road
+   s RefractionDepthBias=0.000
+   t Brush Mask=/Engine/EditorLandscapeResources/WhiteSquareTexture.WhiteSquareTexture
+MI /Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_FreewayAsphalt_Restricted.MI_FreewayAsphalt_Restricted parent=/Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_FreewayAsphalt_Road.MI_FreewayAsphalt_Road
+   s Brush Rotate=0.125
+   s Brush Tex Mul=2.000
+   s RefractionDepthBias=0.000
+   t Brush Mask=None
+MI /Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_FreewayAsphalt_Road.MI_FreewayAsphalt_Road parent=/Game/UnrealDrive_CitySample/MasterMaterials/M_Freeway_Asphalt.M_Freeway_Asphalt
+   s Freeway Vertex Color Con=0.000
+   s Freeway Vertex Color Mask=1.000
+   s Freeway Vertex Color Puddle Height Offset=0.000
+   s Freeway Vertex Color Puddle Mask=0.700
+   s BaseRoughnessMult=0.700
+   s Roughness 3O=0.150
+   s TCB ScaleGlobal 3O=0.050
+   s MV_LargeScale=0.000
+   s MV_NoisePower=2.000
+   s MV_DetailIntensity=0.500
+   s MV_DetailScale=1.500
+   s MV_PatchMult=0.500
+   s MV_PatchScale=0.020
+   s MV_TintAmount=0.600
+   s Col Var Bias Pow 6P=0.750
+   s Col Var Max 6P=2.000
+   s Col Var Min 6P=0.100
+   s Edge Col Mult 6P=1.500
+   s P1 Col Mult 6P=1.000
+   s P2 Col Mult 6P=0.600
+   s Seam Roughness 6P=0.250
+   s UV Offset X 6P=0.286
+   s UV Offset Y 6P=0.229
+   s Col Mult 7C=2.000
+   s Flat Color Amt 7C=0.500
+   s UV Scale 7C=0.800
+   s LM_Mask_XScale=1.000
+   s LM_Mask_YScale=0.500
+   s LM_UVwobble_NoiseAmount=0.060
+   s LM_UVwobble_NoiseScale=0.050
+   s WM_maskMult=1.000
+   s WM_MaskPowerExp=5.000
+   s Puddle Height MFPD=0.400
+   s Edge Height MFPD=0.500
+   s Breakup Amt PD=1.500
+   s Breakup Pow PD=4.000
+   s Breakup WS Tiling PD=0.001
+   s roadLaneMasks LaneScaleForBlueChannel UV1=0.250
+   s roadLaneMasks OffsetX UV1=0.250
+   s Roughness Mask Power MFPD=0.500
+   s Wetness Road Edge Amt MFPD=0.800
+   s Wetness Tire Lane Amt MFPD=0.500
+   s RefractionDepthBias=0.000
+   t Base_Albedo=/Game/UnrealDrive_CitySample/Textures/Asphalt_Road/8K_Albedo.8K_Albedo
+   t Tex Color 7C=/Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_CrackTileLarge_C.T_CrackTileLarge_C
+   t Tex Normal 7C=/Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_CrackTileLarge_N.T_CrackTileLarge_N
+   t gradientLines_packed=/Game/UnrealDrive_CitySample/Textures/freeway_gradientLines_packed_v03a_v03_circleAlpha.freeway_gradientLines_packed_v03a_v03_circleAlpha
+MI /Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_FreewayAsphalt_RoadDark.MI_FreewayAsphalt_RoadDark parent=/Game/UnrealDrive_CitySample/MasterMaterials/M_Freeway_Asphalt.M_Freeway_Asphalt
+   s BaseRoughnessMult=0.580
+   s Roughness 3O=0.500
+   s Rough Mult 4G=0.800
+   s MV_LargeScale=0.000
+   s MV_NoisePower=2.000
+   s MV_DetailIntensity=0.500
+   s MV_DetailScale=1.500
+   s MV_PatchMult=0.500
+   s MV_PatchScale=0.020
+   s MV_TintAmount=0.600
+   s Col Var Bias Pow 6P=1.000
+   s Col Var Max 6P=1.000
+   s Col Var Min 6P=1.000
+   s Color Tex Scale 6P=0.001
+   s Edge Col Mult 6P=0.500
+   s P1 Col Mult 6P=1.000
+   s P2 Col Mult 6P=0.600
+   s Seam Roughness 6P=0.250
+   s UV Offset X 6P=0.470
+   s UV Offset Y 6P=0.229
+   s UV Scale 6P=0.200
+   s UV Variation 6P=1.000
+   s Col Mult 7C=0.800
+   s UV Scale 7C=1.200
+   s LM_Mask_XScale=1.000
+   s LM_Mask_YScale=2.500
+   s LM_UVwobble_NoiseAmount=0.060
+   s LM_UVwobble_NoiseScale=0.050
+   s Puddle Height MFPD=0.400
+   s Edge Height MFPD=0.600
+   s Breakup Amt PD=0.100
+   s Height Tire Lane Amt MFPD=0.900
+   s Road Section End Mask High=1.000
+   s Road Section End Mask Low=0.500
+   s roadLaneMasks LaneScaleForBlueChannel UV0=1.000
+   s roadLaneMasks LaneScaleForBlueChannel UV1=0.270
+   s roadLaneMasks OffsetX UV1=0.242
+   s roadLaneMasks OffsetY UV1=0.805
+   s roadLaneMasks SectionSeam V Slice UV1=0.332
+   s Roughness Mask Power MFPD=1.000
+   s Wetness Road Edge Amt MFPD=1.000
+   s EP_Mask_ME_halfWidth=0.250
+   s EP_Mask_ME_NoiseAmt=0.500
+   s EP_Mask_ME_posHigh=0.850
+   s EP_Mask_ME_posLow=0.600
+   s EP_Mask_ME_Pow=4.000
+   s EP_Mask_Noise=0.000
+   s EP_Mask_WetCreep=0.000
+   s RefractionDepthBias=0.000
+   t Base_Albedo=/Game/UnrealDrive_CitySample/Textures/Asphalt_Road/8K_Albedo.8K_Albedo
+   t Tex Color 7C=/Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_CrackTileLarge_C.T_CrackTileLarge_C
+   t Tex Normal 7C=/Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_CrackTileLarge_N.T_CrackTileLarge_N
+   t gradientLines_packed=/Game/UnrealDrive_CitySample/Textures/freeway_gradientLines_packed_v03a_v03b_circleAlpha.freeway_gradientLines_packed_v03a_v03b_circleAlpha
+MI /Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_FreewayAsphalt_Shoulder.MI_FreewayAsphalt_Shoulder parent=/Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_FreewayAsphalt_Road.MI_FreewayAsphalt_Road
+   s ShoulderTrash_MultAmt=0.700
+   s EP_Color_FadeToBlackAmt=0.800
+   s EP_Mask_ME_halfWidth=0.100
+   s EP_Mask_ME_posHigh=1.500
+   s EP_Mask_ME_posLow=-0.300
+   s EP_Mask_Noise=0.500
+   s EP_Mask_WetCreep=1.000
+   s EP_Roughness=0.050
+   s RefractionDepthBias=0.000
+   t ShoulderTrash_C=/Game/UnrealDrive_CitySample/Textures/Debris_Manmade/8K_Albedo.8K_Albedo
+   t ShoulderTrash_Mask=/Game/UnrealDrive_CitySample/Textures/Debris_Manmade/8K_Opacity.8K_Opacity
+MI /Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_FreewayAsphalt_Tram.MI_FreewayAsphalt_Tram parent=/Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_FreewayAsphalt_Road.MI_FreewayAsphalt_Road
+   s RefractionDepthBias=0.000
+MI /Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_FreewayAsphalt_Tram2.MI_FreewayAsphalt_Tram2 parent=/Game/UnrealDrive_CitySample/Materials/MI_Asphalt/MI_FreewayAsphalt_Road.MI_FreewayAsphalt_Road
+   s RefractionDepthBias=0.000
+   t Overlay Alpha=/Game/UnrealDrive_CitySample/Textures/Tram/TCom_Road_Railway2_2K_alpha_rails_only2.TCom_Road_Railway2_2K_alpha_rails_only2
+MI /Game/UnrealDrive_CitySample/Materials/MI_Concrete/M_roadcurb_master_concrete_instance.M_roadcurb_master_concrete_instance parent=/Game/UnrealDrive_CitySample/MasterMaterials/M_C-AORM-N_Simple.M_C-AORM-N_Simple
+MI /Game/UnrealDrive_CitySample/Materials/MI_Concrete/MI_Freeway_Underside.MI_Freeway_Underside parent=/Game/UnrealDrive_CitySample/MasterMaterials/M_Freeway_Underside.M_Freeway_Underside
+MI /Game/UnrealDrive_CitySample/Materials/MI_Concrete/MI_Freeway_Underside_Ramp.MI_Freeway_Underside_Ramp parent=/Game/UnrealDrive_CitySample/MasterMaterials/M_Freeway_Underside.M_Freeway_Underside
+   s Dirt_Tile=1.000
+   s Grunge01_WA_size=1000.000
+   s Grunge02_WA_size=5000.000
+   s Mat_01_Tile=2.000
+   s Mat_02_Tile=1.000
+   s RefractionDepthBias=0.000
+MI /Game/UnrealDrive_CitySample/Materials/MI_Concrete/MI_FreewayConcrete_Side.MI_FreewayConcrete_Side parent=/Game/UnrealDrive_CitySample/MasterMaterials/M_Freeway_Concrete_CU.M_Freeway_Concrete_CU
+   s Base WSP ProjCon=0.000
+   s axisDir_Bottom_BleedEdge=0.020
+   s axisDir_Bottom_powerExp=1.000
+   s axisDir_Top_EdgeBleed=0.020
+   s axisDir_Top_powerExp=1.000
+   s axisMask_multamt=1.000
+   s axisMask_powerExp=0.500
+   s BaseUV_Scale=0.400
+   s BaseUV_Scale_U=0.450
+   s BaseUV_Scale_V=0.450
+   s Base_NormalFlattenAmt=-1.000
+   s BaseUV_rotation=0.250
+   s RepairMask_Scale=0.020
+   s RepairMask_Scale_U=0.050
+   s RepairMask_Scale_V=0.500
+   s D1_MultAmt=2.000
+   s D1_PowerExp=3.000
+   s Dirt01_Scale_WSP=500.000
+   s D1_scale=0.400
+   s D1Macro_ScalePattern=600.000
+   s DDMask_scale=0.100
+   s DDMask_rotation=0.250
+   s DDMask_Scale_WSP=1000.000
+   s DDMask_ScaleBase_U=0.100
+   s DDMask_ScaleBase_V=1.500
+   s DDMaskMacro_Scale=0.050
+   s DDMasks_MultAmt=1.500
+   s DDMasks_PowerExp=2.000
+   s DLMask_Detail_Intensity=0.100
+   s DLMask_Detail_Scale=1.000
+   s DLMask_scale=1.000
+   s DLMask_UV_rotation=0.250
+   s DLMaskMacro_MultAmt=1.000
+   s DLMaskMacro_PowerExp=1.200
+   s DLMaskMacro_ScalePattern=400.000
+   s DLMaskMacro_topAxis_MultAmt=1.600
+   s DLMaskMacro_topAxis_PowerExp=0.800
+   s DLMaskMacro_Scale_WSP=412.000
+   s wetness_RoughMult=0.200
+   s wetnessMacro_Scale=1100.000
+   s RefractionDepthBias=0.000
+   t packedNoise_Streaks=/Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_DripFeatures.T_DripFeatures
+   t Base_Color=/Game/UnrealDrive_CitySample/Textures/Concrete_Castinsitu/4K_Albedo.4K_Albedo
+   t Base_N=/Game/UnrealDrive_CitySample/Textures/Concrete_Castinsitu/4K_Normal.4K_Normal
+   t Base_Packed=/Game/UnrealDrive_CitySample/Textures/Concrete_Castinsitu/4K_Roughness.4K_Roughness
+   t DLMask_DetailTex=/Game/UnrealDrive_CitySample/Textures/T_tile_packedGrime02_r90.T_tile_packedGrime02_r90
+   t DLMaskMacro_uniqueTex=/Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_GrimeLeaks.T_GrimeLeaks
+   t wetnessMacro_unique=/Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_grunge_VertStreaks.T_grunge_VertStreaks
+MI /Game/UnrealDrive_CitySample/Materials/MI_Concrete/MI_FreewayConcrete_SideProps.MI_FreewayConcrete_SideProps parent=/Game/UnrealDrive_CitySample/Materials/MI_Concrete/MI_FreewayConcrete_Side.MI_FreewayConcrete_Side
+   s Base WSP ProjCon=0.200
+   s axisDir_Bottom_BleedEdge=0.020
+   s axisDir_Top_EdgeBleed=0.020
+   s axisMask_multamt=1.000
+   s axisMask_powerExp=50.000
+   s BaseUV_Scale=0.600
+   s Base_NormalFlattenAmt=-1.000
+   s BaseUV_rotation=0.000
+   s D1_ColorNoise_DetailIntensity=2.000
+   s D1_ColorNoise_DetailScale=100.000
+   s D1_colorNoiseMultAmt=0.500
+   s D1_MultAmt=1.500
+   s D1_PowerExp=3.000
+   s D1_scale=0.400
+   s D1Macro_ScalePattern=600.000
+   s DD_flattenNormalAmt=0.500
+   s DDMask_Detail_Scale=100.000
+   s DDMask_Scale_WSP=600.000
+   s DDMaskMacro_MultAmt=2.000
+   s DDMaskMacro_PowerExp=10.000
+   s DDMaskMacro_Scale=2000.000
+   s DDTint_MaskMult_Amt=0.900
+   s DLMask_Detail_Intensity=0.500
+   s DLMask_Detail_Scale=3.000
+   s DLMask_scale=50.000
+   s DLMask_Scale_WSP=800.000
+   s DLMask_UV_rotation=0.250
+   s DLMaskMacro_MultAmt=1.000
+   s DLMaskMacro_PowerExp=1.000
+   s DLMaskMacro_scale=0.300
+   s DLMaskMacro_Scale_WSP=800.000
+   s DLMaskMacro_ScalePattern=200.000
+   s DLMaskMacro_topAxis_MultAmt=1.000
+   s DLMaskMacro_topAxis_PowerExp=0.250
+   s DLTint_NoiseMultAmt=1.000
+   s RefractionDepthBias=0.000
+   t DDMask_uniqueTex=/Game/UnrealDrive_CitySample/Textures/underpassConcrete_damageTile_v07.underpassConcrete_damageTile_v07
+   t DLMask_DetailTex=/Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_GrimeLeaks.T_GrimeLeaks
+MI /Game/UnrealDrive_CitySample/Materials/MI_Concrete/MI_FreewayConcrete_Under.MI_FreewayConcrete_Under parent=/Game/UnrealDrive_CitySample/MasterMaterials/M_Freeway_Concrete_CU.M_Freeway_Concrete_CU
+   s RepairMask_Scale=0.080
+   s D1_scale=0.500
+   s DDMask_scale=0.500
+   s DDMask_rotation=0.500
+   s DDMask_Scale_WSP=500.000
+   s RefractionDepthBias=0.000
+MI /Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/M_Sidewalk_Master_Inst.M_Sidewalk_Master_Inst parent=/Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk.MI_Sidewalk
+   s Position Variation Scale=3970.688
+   s BaseScale_UVScale=4.000
+   s RefractionDepthBias=0.000
+MI /Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/M_Sidewalk_Master_Inst_2.M_Sidewalk_Master_Inst_2 parent=/Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk.MI_Sidewalk
+   s Position Variation Scale=3970.688
+   s BaseScale_UVScale=4.000
+   s BaseNormal_FlattenAmt=-1.500
+   s RefractionDepthBias=0.000
+   t baseColor=/Game/UnrealDrive_CitySample/Textures/Sidewalks/T_sidewalk_largeSquareTile_pebble_Color.T_sidewalk_largeSquareTile_pebble_Color
+   t baseNormal=/Game/UnrealDrive_CitySample/Textures/Sidewalks/T_sidewalk_largeSquareTile_pebble_Normal.T_sidewalk_largeSquareTile_pebble_Normal
+   t basePacked=/Game/UnrealDrive_CitySample/Textures/Sidewalks/T_sidewalk_largeSquareTile_pebble_AOR.T_sidewalk_largeSquareTile_pebble_AOR
+MI /Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/M_Sidewalk_Master_Inst_3.M_Sidewalk_Master_Inst_3 parent=/Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk.MI_Sidewalk
+   s Position Variation Scale=3970.688
+   s BaseScale_UVScale=8.000
+   s BaseNormal_FlattenAmt=2.500
+   s BaseRough_MultAmt=0.800
+   s CracklScale=0.001
+   s Cracks_ColorMaskMult=0.000
+   s cracks_RoughnessVal=0.900
+   s cracksMult_Amt=1.000
+   s RefractionDepthBias=0.000
+   t baseColor=/Game/UnrealDrive_CitySample/Textures/Sidewalks/T_sidewalk_concreteNoLines_Color.T_sidewalk_concreteNoLines_Color
+   t baseNormal=/Game/UnrealDrive_CitySample/Textures/Sidewalks/T_sidewalk_concreteNoLines_Normal.T_sidewalk_concreteNoLines_Normal
+   t basePacked=/Game/UnrealDrive_CitySample/Textures/Sidewalks/T_sidewalk_concreteNoLines_AOR.T_sidewalk_concreteNoLines_AOR
+MI /Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/M_Sidewalk_Master_Inst_4.M_Sidewalk_Master_Inst_4 parent=/Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk.MI_Sidewalk
+   s Position Variation Scale=3970.688
+   s BaseScale_UVScale=4.000
+   s BaseNormal_FlattenAmt=-1.000
+   s RefractionDepthBias=0.000
+   t baseAO=/Game/UnrealDrive_CitySample/Textures/Tile_Sidewalk/4K_AO.4K_AO
+   t baseColor=/Game/UnrealDrive_CitySample/Textures/Tile_Sidewalk/8K_Albedo.8K_Albedo
+   t baseNormal=/Game/UnrealDrive_CitySample/Textures/Tile_Sidewalk/4K_Normal.4K_Normal
+   t baseRough=/Game/UnrealDrive_CitySample/Textures/Tile_Sidewalk/4K_Roughness.4K_Roughness
+MI /Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/M_Sidewalk_Master_Inst_5.M_Sidewalk_Master_Inst_5 parent=/Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk.MI_Sidewalk
+   s Position Variation Scale=3970.688
+   s BaseScale_UVScale=4.000
+   s RefractionDepthBias=0.000
+   t baseAO=/Game/UnrealDrive_CitySample/Textures/Patterned_Stone_Tiles/4K_AO.4K_AO
+   t baseColor=/Game/UnrealDrive_CitySample/Textures/Sidewalks/8K_Albedo.8K_Albedo
+   t baseNormal=/Game/UnrealDrive_CitySample/Textures/Sidewalks/2K_Normal.2K_Normal
+   t baseRough=/Game/UnrealDrive_CitySample/Textures/Patterned_Stone_Tiles/4K_Roughness.4K_Roughness
+MI /Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/M_Sidewalk_Master_Inst_6.M_Sidewalk_Master_Inst_6 parent=/Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk.MI_Sidewalk
+   s Position Variation Scale=3970.688
+   s BaseScale_UVScale=4.000
+   s BaseNormal_FlattenAmt=-1.000
+   s RefractionDepthBias=0.000
+   t baseAO=/Game/UnrealDrive_CitySample/Textures/Tile_Sidewalk/4K_AO.4K_AO
+   t baseColor=/Game/UnrealDrive_CitySample/Textures/Tile_Sidewalk/8K_Albedo.8K_Albedo
+   t baseNormal=/Game/UnrealDrive_CitySample/Textures/Tile_Sidewalk/4K_Normal.4K_Normal
+   t baseRough=/Game/UnrealDrive_CitySample/Textures/Tile_Sidewalk/4K_Roughness.4K_Roughness
+MI /Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk.MI_Sidewalk parent=/Game/UnrealDrive_CitySample/MasterMaterials/M_Sidewalk.M_Sidewalk
+   s BaseScale_UVScale=4.000
+   s BaseNormal_FlattenAmt=-1.000
+   s MacroTex_Mult=1.000
+   s Albedo_Mult=2.500
+   s Albedo_Power=2.000
+   s ColorMult_BlendAmt=0.100
+   s detailScale=10.000
+   s RoughMult_BlendAmt=0.000
+   s Puddle Height MFPD=0.450
+   s RefractionDepthBias=0.000
+   t Puddle Height Tex MFPD=/Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_RooftopPuddle.T_RooftopPuddle
+MI /Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk_Plaza.MI_Sidewalk_Plaza parent=/Game/UnrealDrive_CitySample/MasterMaterials/M_Sidewalk.M_Sidewalk
+   s BaseScale_UVScale=4.000
+   s BaseNormal_FlattenAmt=-1.000
+   s MacroTex_Mult=1.000
+   s Albedo_Mult=2.500
+   s Albedo_Power=2.000
+   s ColorMult_BlendAmt=0.100
+   s RoughMult_BlendAmt=0.000
+   s RefractionDepthBias=0.000
+MI /Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk_Plaza_A.MI_Sidewalk_Plaza_A parent=/Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk_Plaza.MI_Sidewalk_Plaza
+   s BaseScale_UVScale=2.000
+   s BaseNormal_FlattenAmt=-0.500
+   s Mask Mult 2GR=2.000
+   s Cracks_ColorMaskMult=0.300
+   s cracks_RoughnessVal=0.600
+   s Albedo_Mult=2.500
+   s Albedo_Power=1.500
+   s ColorMult_BlendAmt=0.200
+   s RoughMult_BlendAmt=0.000
+   s RefractionDepthBias=0.000
+   t baseAO=/Game/UnrealDrive_CitySample/Textures/Plaza/Floors_Stone/8K_AO.8K_AO
+   t baseColor=/Game/UnrealDrive_CitySample/Textures/Plaza/Floors_Stone/8K_Albedo.8K_Albedo
+   t baseNormal=/Game/UnrealDrive_CitySample/Textures/Plaza/Floors_Stone/2K_Normal.2K_Normal
+   t baseRough=/Game/UnrealDrive_CitySample/Textures/Plaza/Floors_Stone/8K_Roughness.8K_Roughness
+MI /Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk_Plaza_B.MI_Sidewalk_Plaza_B parent=/Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk_Plaza.MI_Sidewalk_Plaza
+   s BaseScale_UVScale=4.000
+   s BaseNormal_FlattenAmt=-1.000
+   s RefractionDepthBias=0.000
+   t baseAO=/Game/UnrealDrive_CitySample/Textures/Plaza/marble_pattern/plaza_marblePattern_AO.plaza_marblePattern_AO
+   t baseColor=/Game/UnrealDrive_CitySample/Textures/Plaza/marble_pattern/plaza_marblePattern_color_v02.plaza_marblePattern_color_v02
+   t baseNormal=/Game/UnrealDrive_CitySample/Textures/Plaza/marble_pattern/plaza_marblePattern_normal.plaza_marblePattern_normal
+   t baseRough=/Game/UnrealDrive_CitySample/Textures/Plaza/marble_pattern/plaza_marblePattern_rough.plaza_marblePattern_rough
+MI /Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk_Plaza_C.MI_Sidewalk_Plaza_C parent=/Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk_Plaza.MI_Sidewalk_Plaza
+   s BaseScale_UVScale=2.000
+   s CracklScale=0.006
+   s Cracks_ColorMaskMult=0.100
+   s RefractionDepthBias=0.000
+   t baseAO=/Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Floor_02/8K_AO.8K_AO
+   t baseColor=/Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Floor_02/8K_Albedo_v02.8K_Albedo_v02
+   t baseNormal=/Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Floor_02/2K_Normal.2K_Normal
+   t baseRough=/Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Floor_02/8K_Roughness.8K_Roughness
+MI /Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk_Plaza_D.MI_Sidewalk_Plaza_D parent=/Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk_Plaza.MI_Sidewalk_Plaza
+   s BaseScale_UVScale=4.000
+   s Cracks_ColorMaskMult=0.300
+   s Detail Amt MFPD=1.000
+   s RefractionDepthBias=0.000
+   t baseAO=/Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Tile/8K_AO.8K_AO
+   t baseColor=/Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Tile/8K_Albedo.8K_Albedo
+   t baseNormal=/Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Tile/2K_Normal.2K_Normal
+   t baseRough=/Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Tile/8K_Roughness.8K_Roughness
+MI /Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk_Plaza_E.MI_Sidewalk_Plaza_E parent=/Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk_Plaza.MI_Sidewalk_Plaza
+   s BaseScale_WSPScale=300.000
+   s CracklScale=0.002
+   s Cracks_ColorMaskMult=0.300
+   s cracks_flatColorAmt=0.000
+   s RefractionDepthBias=0.000
+   t baseAO=/Game/UnrealDrive_CitySample/Textures/Plaza/Street_Sidewalk/8K_AO.8K_AO
+   t baseColor=/Game/UnrealDrive_CitySample/Textures/Plaza/Street_Sidewalk/8K_Albedo.8K_Albedo
+   t baseNormal=/Game/UnrealDrive_CitySample/Textures/Plaza/Street_Sidewalk/8K_Normal.8K_Normal
+   t baseRough=/Game/UnrealDrive_CitySample/Textures/Plaza/Street_Sidewalk/8K_Roughness.8K_Roughness
+MI /Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk_Plaza_F.MI_Sidewalk_Plaza_F parent=/Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk_Plaza.MI_Sidewalk_Plaza
+   s BaseScale_WSPScale=200.000
+   s BaseNormal_FlattenAmt=-0.500
+   s CracklScale=0.001
+   s Cracks_ColorMaskMult=0.200
+   s cracks_flatColorAmt=0.000
+   s RefractionDepthBias=0.000
+   t baseAO=/Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Floor_01/8K_AO.8K_AO
+   t baseColor=/Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Floor_01/8K_Albedo.8K_Albedo
+   t baseNormal=/Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Floor_01/2K_Normal.2K_Normal
+   t baseRough=/Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Floor_01/8K_Roughness.8K_Roughness
+MI /Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk_Plaza_G.MI_Sidewalk_Plaza_G parent=/Game/UnrealDrive_CitySample/Materials/MI_Sidewalks/MI_Sidewalk_Plaza.MI_Sidewalk_Plaza
+   s BaseScale_WSPScale=400.000
+   s CracklScale=0.002
+   s Cracks_ColorMaskMult=0.400
+   s cracks_flatColorAmt=0.000
+   s RefractionDepthBias=0.000
+   t baseAO=/Game/UnrealDrive_CitySample/Textures/Plaza/Tile_Pavestone/8K_AO.8K_AO
+   t baseColor=/Game/UnrealDrive_CitySample/Textures/Plaza/Tile_Pavestone/plaza_pattern_ugfnfifo_color_v02.plaza_pattern_ugfnfifo_color_v02
+   t baseNormal=/Game/UnrealDrive_CitySample/Textures/Plaza/Tile_Pavestone/2K_Normal.2K_Normal
+   t baseRough=/Game/UnrealDrive_CitySample/Textures/Plaza/Tile_Pavestone/8K_Roughness.8K_Roughness
+T /Game/UnrealDrive_CitySample/Meshes/Concrete_Barrier/Concrete_Barrier_Albedo_2K.Concrete_Barrier_Albedo_2K 2048x2048
+MI /Game/UnrealDrive_CitySample/Meshes/Concrete_Barrier/Concrete_Barrier_inst.Concrete_Barrier_inst parent=/Game/UnrealDrive_CitySample/MasterMaterials/MS_DefaultMaterial.MS_DefaultMaterial
+   t albedo=/Game/UnrealDrive_CitySample/Meshes/Concrete_Barrier/Concrete_Barrier_Albedo_2K.Concrete_Barrier_Albedo_2K
+   t normal=/Game/UnrealDrive_CitySample/Meshes/Concrete_Barrier/Concrete_Barrier_Normal_2K_LOD0.Concrete_Barrier_Normal_2K_LOD0
+   t roughness=/Game/UnrealDrive_CitySample/Meshes/Concrete_Barrier/Concrete_Barrier_Roughness.Concrete_Barrier_Roughness
+StaticMesh /Game/UnrealDrive_CitySample/Meshes/Concrete_Barrier/Concrete_Barrier_LOD0.Concrete_Barrier_LOD0
+T /Game/UnrealDrive_CitySample/Meshes/Concrete_Barrier/Concrete_Barrier_Normal_2K_LOD0.Concrete_Barrier_Normal_2K_LOD0 2048x2048
+T /Game/UnrealDrive_CitySample/Meshes/Concrete_Barrier/Concrete_Barrier_Roughness.Concrete_Barrier_Roughness 1024x1024
+T /Game/UnrealDrive_CitySample/Meshes/Metal_Bollard/Metal_Bollard_Albedo.Metal_Bollard_Albedo 1024x1024
+MI /Game/UnrealDrive_CitySample/Meshes/Metal_Bollard/Metal_Bollard_inst.Metal_Bollard_inst parent=/Game/UnrealDrive_CitySample/MasterMaterials/MS_DefaultMaterial.MS_DefaultMaterial
+   t albedo=/Game/UnrealDrive_CitySample/Meshes/Metal_Bollard/Metal_Bollard_Albedo.Metal_Bollard_Albedo
+   t normal=/Game/UnrealDrive_CitySample/Meshes/Metal_Bollard/Metal_Bollard_NormalLOD0.Metal_Bollard_NormalLOD0
+   t roughness=/Game/UnrealDrive_CitySample/Meshes/Metal_Bollard/Metal_Bollard_Roughness.Metal_Bollard_Roughness
+StaticMesh /Game/UnrealDrive_CitySample/Meshes/Metal_Bollard/Metal_Bollard_LOD0.Metal_Bollard_LOD0
+T /Game/UnrealDrive_CitySample/Meshes/Metal_Bollard/Metal_Bollard_NormalLOD0.Metal_Bollard_NormalLOD0 1024x1024
+T /Game/UnrealDrive_CitySample/Meshes/Metal_Bollard/Metal_Bollard_Roughness.Metal_Bollard_Roughness 512x512
+T /Game/UnrealDrive_CitySample/Meshes/Rail_Guard/Modular_Rail_Albedo_2K.Modular_Rail_Albedo_2K 2048x2048
+MI /Game/UnrealDrive_CitySample/Meshes/Rail_Guard/Modular_Rail_Guard_4m_00_inst.Modular_Rail_Guard_4m_00_inst parent=/Game/UnrealDrive_CitySample/MasterMaterials/MS_DefaultMaterial.MS_DefaultMaterial
+   t albedo=/Game/UnrealDrive_CitySample/Meshes/Rail_Guard/Modular_Rail_Albedo_2K.Modular_Rail_Albedo_2K
+   t normal=/Game/UnrealDrive_CitySample/Meshes/Rail_Guard/Modular_Rail_Normal_2K_LOD0.Modular_Rail_Normal_2K_LOD0
+   t roughness=/Game/UnrealDrive_CitySample/Meshes/Rail_Guard/Modular_Rail_Roughness.Modular_Rail_Roughness
+StaticMesh /Game/UnrealDrive_CitySample/Meshes/Rail_Guard/Modular_Rail_Guard_4m_LOD0.Modular_Rail_Guard_4m_LOD0
+T /Game/UnrealDrive_CitySample/Meshes/Rail_Guard/Modular_Rail_Normal_2K_LOD0.Modular_Rail_Normal_2K_LOD0 2048x2048
+T /Game/UnrealDrive_CitySample/Meshes/Rail_Guard/Modular_Rail_Roughness.Modular_Rail_Roughness 512x512
+MI /Game/UnrealDrive_CitySample/Meshes/Traffic_Cone/Traffic_Cone_01_inst.Traffic_Cone_01_inst parent=/Game/UnrealDrive_CitySample/MasterMaterials/MS_DefaultMaterial.MS_DefaultMaterial
+   s RefractionDepthBias=0.000
+   t Albedo=/Game/UnrealDrive_CitySample/Meshes/Traffic_Cone/Traffic_Cone_Albedo.Traffic_Cone_Albedo
+   t Normal=/Game/UnrealDrive_CitySample/Meshes/Traffic_Cone/Traffic_Cone_NormalLOD0.Traffic_Cone_NormalLOD0
+   t Roughness=/Game/UnrealDrive_CitySample/Meshes/Traffic_Cone/Traffic_Cone_Roughness.Traffic_Cone_Roughness
+T /Game/UnrealDrive_CitySample/Meshes/Traffic_Cone/Traffic_Cone_Albedo.Traffic_Cone_Albedo 1024x1024
+StaticMesh /Game/UnrealDrive_CitySample/Meshes/Traffic_Cone/Traffic_Cone_LOD0.Traffic_Cone_LOD0
+T /Game/UnrealDrive_CitySample/Meshes/Traffic_Cone/Traffic_Cone_NormalLOD0.Traffic_Cone_NormalLOD0 1024x1024
+T /Game/UnrealDrive_CitySample/Meshes/Traffic_Cone/Traffic_Cone_Roughness.Traffic_Cone_Roughness 512x512
+Blueprint /Game/UnrealDrive_CitySample/Profiles/Bollard.Bollard
+NON CHARGE /Game/UnrealDrive_CitySample/Profiles/BuildPresets/CitySample.CitySample
+Blueprint /Game/UnrealDrive_CitySample/Profiles/Cone.Cone
+NON CHARGE /Game/UnrealDrive_CitySample/Profiles/RoadAttributes/Bollard.Bollard
+NON CHARGE /Game/UnrealDrive_CitySample/Profiles/RoadAttributes/Concrete.Concrete
+NON CHARGE /Game/UnrealDrive_CitySample/Profiles/RoadAttributes/Cone.Cone
+NON CHARGE /Game/UnrealDrive_CitySample/Profiles/RoadAttributes/RailGuard.RailGuard
+T /Game/UnrealDrive_CitySample/Textures/45deg.45deg 735x735
+T /Game/UnrealDrive_CitySample/Textures/8K_Albedo.8K_Albedo 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Asphalt_Road/4K_Normal.4K_Normal 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Asphalt_Road/8K_Albedo.8K_Albedo 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Asphalt_Road/8K_AO.8K_AO 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Asphalt_Road/8K_Roughness.8K_Roughness 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Base/Default_3or4Channel_Linear_BC7_VT.Default_3or4Channel_Linear_BC7_VT 128x128
+T /Game/UnrealDrive_CitySample/Textures/Base/Default_Color_sRGB_BC7_VT.Default_Color_sRGB_BC7_VT 1024x1024
+T /Game/UnrealDrive_CitySample/Textures/Base/Default_Normal_BC5_VT.Default_Normal_BC5_VT 1024x1024
+T /Game/UnrealDrive_CitySample/Textures/Base/T_Black_Mask_VT.T_Black_Mask_VT 128x128
+T /Game/UnrealDrive_CitySample/Textures/Base/T_UVCheck.T_UVCheck 512x512
+T /Game/UnrealDrive_CitySample/Textures/Base/T_UVCheck_VT.T_UVCheck_VT 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Cast_In_Situ_Concrete_Wall/T_Cast_In_Situ_Concrete_Wall_4K_D.T_Cast_In_Situ_Concrete_Wall_4K_D 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Cast_In_Situ_Concrete_Wall/T_Cast_In_Situ_Concrete_Wall_N.T_Cast_In_Situ_Concrete_Wall_N 1024x1024
+T /Game/UnrealDrive_CitySample/Textures/Cast_In_Situ_Concrete_Wall/T_CastInSituConcreteWall_4K_ORDp.T_CastInSituConcreteWall_4K_ORDp 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Concrete_Castinsitu/4K_Albedo.4K_Albedo 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Concrete_Castinsitu/4K_Normal.4K_Normal 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Concrete_Castinsitu/4K_Roughness.4K_Roughness 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Concrete_Damaged/2K_Normal.2K_Normal 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Concrete_Damaged/4K_Albedo.4K_Albedo 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Concrete_Damaged/4K_Roughness.4K_Roughness 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Concrete_DamageTile/underpass_02_AOR.underpass_02_AOR 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Concrete_DamageTile/underpass_02_C.underpass_02_C 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Concrete_DamageTile/underpass_02_N.underpass_02_N 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Concrete_Painted/4K_Albedo.4K_Albedo 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Concrete_Painted/4K_Normal.4K_Normal 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/CrackHairline_normal.CrackHairline_normal 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Cracks_AOMRD.Cracks_AOMRD 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Curb/T_Curb.T_Curb 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Curb/T_Sidewalk_A_Straight_01_AOMR.T_Sidewalk_A_Straight_01_AOMR 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Curb/T_Sidewalk_A_Straight_01_N.T_Sidewalk_A_Straight_01_N 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Debris_Manmade/8K_Albedo.8K_Albedo 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Debris_Manmade/8K_Opacity.8K_Opacity 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Dirty_Sidewalk/2K_Normal.2K_Normal 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Dirty_Sidewalk/4K_Albedo.4K_Albedo 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Dirty_Sidewalk/4K_Albedo_noEdge.4K_Albedo_noEdge 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Dirty_Sidewalk/4K_AO.4K_AO 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Dirty_Sidewalk/4K_Roughness.4K_Roughness 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/freeway_gradient_mark.freeway_gradient_mark 512x512
+T /Game/UnrealDrive_CitySample/Textures/freeway_gradient_packed_v02.freeway_gradient_packed_v02 512x512
+T /Game/UnrealDrive_CitySample/Textures/freeway_gradientLines_packed_v03a_v02_circleAlpha.freeway_gradientLines_packed_v03a_v02_circleAlpha 512x512
+T /Game/UnrealDrive_CitySample/Textures/freeway_gradientLines_packed_v03a_v03_circleAlpha.freeway_gradientLines_packed_v03a_v03_circleAlpha 512x512
+T /Game/UnrealDrive_CitySample/Textures/freeway_gradientLines_packed_v03a_v03b_circleAlpha.freeway_gradientLines_packed_v03a_v03b_circleAlpha 512x512
+T /Game/UnrealDrive_CitySample/Textures/freeway_tireLines_blurred.freeway_tireLines_blurred 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Frost/4K_Mask.4K_Mask 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Frost/4K_Roughness.4K_Roughness 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/ground_trash_01_basecolor.ground_trash_01_basecolor 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/ground_trash_mask95_trashMask.ground_trash_mask95_trashMask 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Metal_Painted_vdpncdn/2K_AOMRD.2K_AOMRD 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Metal_Painted_vdpncdn/2K_C_desat.2K_C_desat 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Metal_Painted_vdpncdn/2K_N.2K_N 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Metal_Painted_vdpncdn/AO.AO 256x256
+T /Game/UnrealDrive_CitySample/Textures/Patch.Patch 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/patch_04.patch_04 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Patterned_Stone_Tiles/4K_AO.4K_AO 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Patterned_Stone_Tiles/4K_Roughness.4K_Roughness 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Floors_Stone/2K_Normal.2K_Normal 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Floors_Stone/8K_Albedo.8K_Albedo 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Floors_Stone/8K_AO.8K_AO 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Floors_Stone/8K_Roughness.8K_Roughness 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/marble_pattern/plaza_marblePattern_AO.plaza_marblePattern_AO 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/marble_pattern/plaza_marblePattern_color_v02.plaza_marblePattern_color_v02 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/marble_pattern/plaza_marblePattern_normal.plaza_marblePattern_normal 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Plaza/marble_pattern/plaza_marblePattern_rough.plaza_marblePattern_rough 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Floor_01/2K_Normal.2K_Normal 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Floor_01/8K_Albedo.8K_Albedo 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Floor_01/8K_AO.8K_AO 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Floor_01/8K_Roughness.8K_Roughness 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Floor_02/2K_Normal.2K_Normal 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Floor_02/8K_Albedo_v02.8K_Albedo_v02 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Floor_02/8K_AO.8K_AO 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Floor_02/8K_Roughness.8K_Roughness 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Tile/2K_Normal.2K_Normal 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Tile/8K_Albedo.8K_Albedo 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Tile/8K_AO.8K_AO 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Stone_Tile/8K_Roughness.8K_Roughness 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Street_Sidewalk/8K_Albedo.8K_Albedo 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Street_Sidewalk/8K_AO.8K_AO 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Street_Sidewalk/8K_Normal.8K_Normal 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Street_Sidewalk/8K_Roughness.8K_Roughness 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Tile_Pavestone/2K_Normal.2K_Normal 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Tile_Pavestone/8K_AO.8K_AO 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Tile_Pavestone/8K_Roughness.8K_Roughness 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Plaza/Tile_Pavestone/plaza_pattern_ugfnfifo_color_v02.plaza_pattern_ugfnfifo_color_v02 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Road_Debris/4K_Normal.4K_Normal 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Road_Debris/8K_AlbedoOpacity.8K_AlbedoOpacity 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/RoadLine_plusReflectors.RoadLine_plusReflectors 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Rough_Concrete_Floor/Rough_Concrete_Floor_2x2_C.Rough_Concrete_Floor_2x2_C 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Rough_Concrete_Floor/Rough_Concrete_Floor_2x2_N.Rough_Concrete_Floor_2x2_N 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Sidewalks/2K_Normal.2K_Normal 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Sidewalks/8K_Albedo.8K_Albedo 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Sidewalks/T_sidewalk_concreteNoLines_AOR.T_sidewalk_concreteNoLines_AOR 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Sidewalks/T_sidewalk_concreteNoLines_Color.T_sidewalk_concreteNoLines_Color 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Sidewalks/T_sidewalk_concreteNoLines_Normal.T_sidewalk_concreteNoLines_Normal 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Sidewalks/T_sidewalk_largeSquareTile_pebble_AOR.T_sidewalk_largeSquareTile_pebble_AOR 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Sidewalks/T_sidewalk_largeSquareTile_pebble_Color.T_sidewalk_largeSquareTile_pebble_Color 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Sidewalks/T_sidewalk_largeSquareTile_pebble_Normal.T_sidewalk_largeSquareTile_pebble_Normal 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Stucco_Wall/Stucco_Wall_2x2_M_4K_Albedo.Stucco_Wall_2x2_M_4K_Albedo 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Stucco_Wall/Stucco_Wall_2x2_M_4K_Normal.Stucco_Wall_2x2_M_4K_Normal 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Stucco_Wall/Stucco_Wall_2x2_M_4K_RAODM.Stucco_Wall_2x2_M_4K_RAODM 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_AsphaltNoise_packedA.T_AsphaltNoise_packedA 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_AsphaltNoise_packedB.T_AsphaltNoise_packedB 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_CrackTileLarge_C.T_CrackTileLarge_C 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_CrackTileLarge_N.T_CrackTileLarge_N 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_DripFeatures.T_DripFeatures 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_GrimeDrip_Breakup_Mask.T_GrimeDrip_Breakup_Mask 512x512
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_GrimeDrip_Detail_Mask.T_GrimeDrip_Detail_Mask 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_GrimeLeaks.T_GrimeLeaks 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_GrimeScratched.T_GrimeScratched 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_Grunge_Masks_01.T_Grunge_Masks_01 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_grunge_VertStreaks.T_grunge_VertStreaks 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_Imperfection_4K.T_Imperfection_4K 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_Puddles_4k.T_Puddles_4k 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_puddleVarMask.T_puddleVarMask 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_RooftopPuddle.T_RooftopPuddle 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_ScratchDirtNoise_Packed.T_ScratchDirtNoise_Packed 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/SurfaceFeature/T_tiled_shoeprints_random.T_tiled_shoeprints_random 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/T_grunge_plasterDamaged.T_grunge_plasterDamaged 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/T_grunge_roughPlaster.T_grunge_roughPlaster 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/T_tile_packedGrime02_r90.T_tile_packedGrime02_r90 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Tile_Sidewalk/4K_AO.4K_AO 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Tile_Sidewalk/4K_Normal.4K_Normal 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Tile_Sidewalk/4K_Roughness.4K_Roughness 4096x4096
+T /Game/UnrealDrive_CitySample/Textures/Tile_Sidewalk/8K_Albedo.8K_Albedo 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/Tram/TCom_Road_Railway2_2K_albedo.TCom_Road_Railway2_2K_albedo 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Tram/TCom_Road_Railway2_2K_alpha_rails_only.TCom_Road_Railway2_2K_alpha_rails_only 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Tram/TCom_Road_Railway2_2K_alpha_rails_only2.TCom_Road_Railway2_2K_alpha_rails_only2 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Tram/TCom_Road_Railway2_2K_ao.TCom_Road_Railway2_2K_ao 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Tram/TCom_Road_Railway2_2K_height.TCom_Road_Railway2_2K_height 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Tram/TCom_Road_Railway2_2K_metallic.TCom_Road_Railway2_2K_metallic 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Tram/TCom_Road_Railway2_2K_normal.TCom_Road_Railway2_2K_normal 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/Tram/TCom_Road_Railway2_2K_roughness.TCom_Road_Railway2_2K_roughness 2048x2048
+T /Game/UnrealDrive_CitySample/Textures/underpassConcrete_damageTile_v02.underpassConcrete_damageTile_v02 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/underpassConcrete_damageTile_v07.underpassConcrete_damageTile_v07 8192x8192
+T /Game/UnrealDrive_CitySample/Textures/underpassConcrete_scrapesMask_N_v04.underpassConcrete_scrapesMask_N_v04 4096x4096
+CASA M_102865n MaterialInstanceConstant /Game/Casa/Materiaux/M_Casa_Asphalte.M_Casa_Asphalte
+CASA M_8i8j9i MaterialInstanceConstant /Game/Casa/Materiaux/M_Casa_Maitre.M_Casa_Maitre
+CASA M_ihuu3v MaterialInstanceConstant /Game/Casa/PresqueGratuit/M_Bordure.M_Bordure

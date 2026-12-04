@@ -1,0 +1,113 @@
+{
+ "ground": [
+  {
+   "file": "shop_0.jpg",
+   "size": [
+    4.77,
+    4.2
+   ]
+  },
+  {
+   "file": "shop_1.jpg",
+   "size": [
+    6.76,
+    4.2
+   ]
+  },
+  {
+   "file": "shop_2.jpg",
+   "size": [
+    6.76,
+    4.2
+   ]
+  },
+  {
+   "file": "shop_3.jpg",
+   "size": [
+    18.7,
+    4.2
+   ]
+  }
+ ],
+ "upper": [
+  {
+   "file": "floors_0.jpg",
+   "size": [
+    5.71,
+    3.2
+   ]
+  },
+  {
+   "file": "floors_1.jpg",
+   "size": [
+    7.25,
+    3.2
+   ]
+  },
+  {
+   "file": "floors_2.jpg",
+   "size": [
+    14.5,
+    6.4
+   ]
+  },
+  {
+   "file": "floors_3.jpg",
+   "size": [
+    17.81,
+    3.2
+   ]
+  },
+  {
+   "file": "upper_0.jpg",
+   "size": [
+    7.32,
+    3.2
+   ]
+  },
+  {
+   "file": "upper_1.jpg",
+   "size": [
+    7.32,
+    3.2
+   ]
+  },
+  {
+   "file": "upper_2.jpg",
+   "size": [
+    8.5,
+    12.8
+   ]
+  },
+  {
+   "file": "upper_3.jpg",
+   "size": [
+    6.57,
+    9.600000000000001
+   ]
+  }
+ ],
+ "tower": [
+  {
+   "file": "tower_4.jpg",
+   "size": [
+    9.75,
+    6.4
+   ]
+  },
+  {
+   "file": "tower_5.jpg",
+   "size": [
+    12.24,
+    6.4
+   ]
+  },
+  {
+   "file": "tower_6.jpg",
+   "size": [
+    9.77,
+    12.8
+   ]
+  }
+ ]
+}

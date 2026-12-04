@@ -1,0 +1,170 @@
+{
+  "key": "go_deep_chantier",
+  "description": "Bâtiment commercial en chantier (v2) : tour d angle noire, trois H d isolant, deux étages de fenêtres, grand caisson GO DEEP, partie droite en ossature avec poutre diagonale, arrière béton avec rideau métallique. — refinement Codex sur la version Claude.",
+  "dimensions_metres": [
+    57,
+    17,
+    12.3
+  ],
+  "bounds_blender": [
+    [
+      -27.350000381469727,
+      -0.8280003070831299,
+      0.0
+    ],
+    [
+      30.0,
+      17.299999237060547,
+      13.0
+    ]
+  ],
+  "triangles": 28272,
+  "vertices": 37048,
+  "mesh_objects": 73,
+  "materials": 16,
+  "bytes": 1919244,
+  "features": {
+    "storeys": 3,
+    "shopfront_bays": 13,
+    "insulation_H": 3,
+    "sign": "GO DEEP.",
+    "raised_letters": true,
+    "corner_tower": true,
+    "open_construction_bays": true,
+    "diagonal_brace": true,
+    "pallets_bags_blocks_ladder": true,
+    "insulation_print_cleaned": true,
+    "windows_aligned_inside_H": 6,
+    "diagonal_I_section_beams": 2,
+    "bolted_splices": true,
+    "sign_fasteners": true,
+    "rear_louvres": true,
+    "glazing_variations": true
+  },
+  "ray_checks": [
+    {
+      "name": "travee_ouverte_droite",
+      "origin": [
+        28.3,
+        -2,
+        2.0
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 3.0,
+      "expect": "clear_structure"
+    },
+    {
+      "name": "mur_arriere_beton",
+      "origin": [
+        -15,
+        18,
+        7.0
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "max_distance": 2,
+      "expect": "hit_structure"
+    },
+    {
+      "name": "fenetre_H_0_5.35",
+      "origin": [
+        -20.616666666666667,
+        -0.5,
+        6.525
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 1.0,
+      "expect": "clear_structure"
+    },
+    {
+      "name": "fenetre_H_0_8.7",
+      "origin": [
+        -20.616666666666667,
+        -0.5,
+        9.875
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 1.0,
+      "expect": "clear_structure"
+    },
+    {
+      "name": "fenetre_H_1_5.35",
+      "origin": [
+        -16.25,
+        -0.5,
+        6.525
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 1.0,
+      "expect": "clear_structure"
+    },
+    {
+      "name": "fenetre_H_1_8.7",
+      "origin": [
+        -16.25,
+        -0.5,
+        9.875
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 1.0,
+      "expect": "clear_structure"
+    },
+    {
+      "name": "fenetre_H_2_5.35",
+      "origin": [
+        -11.883333333333336,
+        -0.5,
+        6.525
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 1.0,
+      "expect": "clear_structure"
+    },
+    {
+      "name": "fenetre_H_2_8.7",
+      "origin": [
+        -11.883333333333336,
+        -0.5,
+        9.875
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "max_distance": 1.0,
+      "expect": "clear_structure"
+    }
+  ],
+  "limits": "Dimensions approximate from reference; hidden connections and construction details interpreted. No full habitable interiors. Not automatically placed in the city.",
+  "source_claude_sha256": "62fbf3afea623f4a39369bfc7010b502f073e0b0341e18c73456f276b255d84d",
+  "source_claude_bytes": 1822516,
+  "source_preserved": true
+}

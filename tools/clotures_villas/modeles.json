@@ -1,0 +1,416 @@
+[
+ {
+  "name": "SM_ClotureJardin_Entree_01",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_01.glb",
+  "kind": "entree",
+  "triangles": 475
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_02",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_02.glb",
+  "kind": "entree",
+  "triangles": 314
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_03",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_03.glb",
+  "kind": "entree",
+  "triangles": 182
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_04",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_04.glb",
+  "kind": "entree",
+  "triangles": 470
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_05",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_05.glb",
+  "kind": "entree",
+  "triangles": 418
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_06",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_06.glb",
+  "kind": "entree",
+  "triangles": 881
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_07",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_07.glb",
+  "kind": "entree",
+  "triangles": 494
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_08",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_08.glb",
+  "kind": "entree",
+  "triangles": 295
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_09",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_09.glb",
+  "kind": "entree",
+  "triangles": 182
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_10",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_10.glb",
+  "kind": "entree",
+  "triangles": 451
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_11",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_11.glb",
+  "kind": "entree",
+  "triangles": 436
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_12",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_12.glb",
+  "kind": "entree",
+  "triangles": 900
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_13",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_13.glb",
+  "kind": "entree",
+  "triangles": 494
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_14",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_14.glb",
+  "kind": "entree",
+  "triangles": 296
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_15",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_15.glb",
+  "kind": "entree",
+  "triangles": 163
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_16",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_16.glb",
+  "kind": "entree",
+  "triangles": 470
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_17",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_17.glb",
+  "kind": "entree",
+  "triangles": 417
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_18",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_18.glb",
+  "kind": "entree",
+  "triangles": 900
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_19",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_19.glb",
+  "kind": "entree",
+  "triangles": 475
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_20",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_20.glb",
+  "kind": "entree",
+  "triangles": 314
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_21",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_21.glb",
+  "kind": "entree",
+  "triangles": 182
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_22",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_22.glb",
+  "kind": "entree",
+  "triangles": 470
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_23",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_23.glb",
+  "kind": "entree",
+  "triangles": 418
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_24",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_24.glb",
+  "kind": "entree",
+  "triangles": 881
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_25",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_25.glb",
+  "kind": "entree",
+  "triangles": 476
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_26",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_26.glb",
+  "kind": "entree",
+  "triangles": 295
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_27",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_27.glb",
+  "kind": "entree",
+  "triangles": 182
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_28",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_28.glb",
+  "kind": "entree",
+  "triangles": 451
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_29",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_29.glb",
+  "kind": "entree",
+  "triangles": 436
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_30",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_30.glb",
+  "kind": "entree",
+  "triangles": 900
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_31",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_31.glb",
+  "kind": "entree",
+  "triangles": 494
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_32",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_32.glb",
+  "kind": "entree",
+  "triangles": 296
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_33",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_33.glb",
+  "kind": "entree",
+  "triangles": 182
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_34",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_34.glb",
+  "kind": "entree",
+  "triangles": 452
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_35",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_35.glb",
+  "kind": "entree",
+  "triangles": 417
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_36",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_36.glb",
+  "kind": "entree",
+  "triangles": 900
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_37",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_37.glb",
+  "kind": "entree",
+  "triangles": 475
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_38",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_38.glb",
+  "kind": "entree",
+  "triangles": 314
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_39",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_39.glb",
+  "kind": "entree",
+  "triangles": 182
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_40",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_40.glb",
+  "kind": "entree",
+  "triangles": 470
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_41",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_41.glb",
+  "kind": "entree",
+  "triangles": 436
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_42",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_42.glb",
+  "kind": "entree",
+  "triangles": 900
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_43",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_43.glb",
+  "kind": "entree",
+  "triangles": 476
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_44",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_44.glb",
+  "kind": "entree",
+  "triangles": 295
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_45",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_45.glb",
+  "kind": "entree",
+  "triangles": 182
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_46",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_46.glb",
+  "kind": "entree",
+  "triangles": 451
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_47",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_47.glb",
+  "kind": "entree",
+  "triangles": 436
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_48",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_48.glb",
+  "kind": "entree",
+  "triangles": 900
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_49",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_49.glb",
+  "kind": "entree",
+  "triangles": 494
+ },
+ {
+  "name": "SM_ClotureJardin_Entree_50",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Entree_50.glb",
+  "kind": "entree",
+  "triangles": 314
+ },
+ {
+  "name": "SM_ClotureJardin_MurBas",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\MurBas.glb",
+  "kind": "mur",
+  "triangles": 36
+ },
+ {
+  "name": "SM_ClotureJardin_PilierChapeau",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\PilierChapeau.glb",
+  "kind": "mur",
+  "triangles": 36
+ },
+ {
+  "name": "SM_ClotureJardin_CrotonA",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\CrotonA.glb",
+  "kind": "vegetation",
+  "triangles": 4729
+ },
+ {
+  "name": "SM_ClotureJardin_CrotonB",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\CrotonB.glb",
+  "kind": "vegetation",
+  "triangles": 4729
+ },
+ {
+  "name": "SM_ClotureJardin_CrotonC",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\CrotonC.glb",
+  "kind": "vegetation",
+  "triangles": 4729
+ },
+ {
+  "name": "SM_ClotureJardin_Agave",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\Agave.glb",
+  "kind": "vegetation",
+  "triangles": 384
+ },
+ {
+  "name": "SM_ClotureJardin_FleursRetombee",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\FleursRetombee.glb",
+  "kind": "vegetation",
+  "triangles": 11960
+ },
+ {
+  "name": "SM_ClotureJardin_FleursCouronne",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\FleursCouronne.glb",
+  "kind": "vegetation",
+  "triangles": 8280
+ },
+ {
+  "name": "SM_ClotureJardin_HaieTaillee",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\HaieTaillee.glb",
+  "kind": "vegetation",
+  "triangles": 9610
+ },
+ {
+  "name": "SM_ClotureJardin_BuissonDore",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\BuissonDore.glb",
+  "kind": "vegetation",
+  "triangles": 4729
+ },
+ {
+  "name": "SM_ClotureJardin_FleursRetombeeRose",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\FleursRetombeeRose.glb",
+  "kind": "vegetation",
+  "triangles": 13800
+ },
+ {
+  "name": "SM_ClotureJardin_FleursCouronneRose",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\FleursCouronneRose.glb",
+  "kind": "vegetation",
+  "triangles": 9200
+ },
+ {
+  "name": "SM_ClotureJardin_MurBrique",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\MurBrique.glb",
+  "kind": "mur",
+  "triangles": 12
+ },
+ {
+  "name": "SM_ClotureJardin_PinNorfolk",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\PinNorfolk.glb",
+  "kind": "vegetation",
+  "triangles": 6480
+ },
+ {
+  "name": "SM_ClotureJardin_PalmierCanaries",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\PalmierCanaries.glb",
+  "kind": "vegetation",
+  "triangles": 3048
+ },
+ {
+  "name": "SM_ClotureJardin_HaieBombee",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\HaieBombee.glb",
+  "kind": "vegetation",
+  "triangles": 8036
+ },
+ {
+  "name": "SM_ClotureJardin_LierreA",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\LierreA.glb",
+  "kind": "vegetation",
+  "triangles": 3200
+ },
+ {
+  "name": "SM_ClotureJardin_LierreB",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\LierreB.glb",
+  "kind": "vegetation",
+  "triangles": 3200
+ },
+ {
+  "name": "SM_GardeCorps_Corniche",
+  "source": "C:\\dev\\game\\tools\\clotures_villas\\modeles\\GardeCorpsCorniche.glb",
+  "kind": "mur",
+  "triangles": 76
+ }
+]

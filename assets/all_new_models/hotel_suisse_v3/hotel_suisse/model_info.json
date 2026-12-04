@@ -1,0 +1,114 @@
+{
+  "model": "hotel_suisse",
+  "dimensions_metres": [
+    57.805,
+    19.855,
+    29.178
+  ],
+  "views": {
+    "direction": [
+      -0.5,
+      -1,
+      0.32
+    ],
+    "detail": [
+      36.669189453125,
+      -6.0,
+      6.4013166427612305
+    ],
+    "detail_width": 21
+  },
+  "description": "V3.0: camera calibree, profils de facade mesures, loggias percees et profondes, acroteres courbes, aile restaurant en porte-a-faux, cage escalier, vitrages et details photo locaux.",
+  "vertices": 41110,
+  "triangles": 58412,
+  "geometry_groups": [
+    "Murs",
+    "Huisseries",
+    "Vitrages",
+    "Planchers",
+    "Separatifs_balcons",
+    "Garde_corps_balcons",
+    "Luminaires",
+    "Ailettes_toiture",
+    "Encadrements_loggias",
+    "Toiture",
+    "Equipements_toiture",
+    "Bande_rouge",
+    "Entree",
+    "Cage_escalier",
+    "Terrasses",
+    "Fondations",
+    "Garde_corps",
+    "Parasols",
+    "Enseigne_hotel",
+    "Voirie",
+    "Panneau_rue",
+    "Cloture",
+    "Mobilier_urbain",
+    "Drapeau",
+    "Palmiers"
+  ],
+  "ray_checks": [
+    {
+      "name": "loggia_ouverte_sur_1m",
+      "origin": [
+        12.577884674072266,
+        -0.399993896484375,
+        19.442995071411133
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 1.2,
+      "hit": false
+    },
+    {
+      "name": "fond_loggia_en_retrait",
+      "origin": [
+        12.577884674072266,
+        -0.399993896484375,
+        19.442995071411133
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "length": 2.8,
+      "hit": true
+    }
+  ],
+  "hidden_elevations": "Reconstructed with simpler real openings; estimated from a single image.",
+  "pipeline_version": "3.0",
+  "glb_filename": "hotel_suisse_3d_v3.glb",
+  "reference_camera": "camera_reference.json",
+  "revision": "3.0",
+  "dimensions_main_block_estimated": [
+    46.12802696228027,
+    21.074644538158285,
+    26.24305534362793
+  ],
+  "building_bounds_blender": {
+    "min": [
+      -0.2416534423828125,
+      -6.650001525878906,
+      -0.7378556728363037
+    ],
+    "max": [
+      57.56288528442383,
+      13.204644203186035,
+      28.44012451171875
+    ],
+    "excludes": [
+      "Cloture",
+      "Drapeau",
+      "Mobilier_urbain",
+      "Palmiers",
+      "Panneau_rue",
+      "Voirie"
+    ]
+  },
+  "reference_limitations": "Single synthetic view; depth and hidden elevations estimated. Facade outlines follow measured image points."
+}

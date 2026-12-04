@@ -1,0 +1,5 @@
+TEST retabli : RÉUSSI
+OK     A revenu à sa place
+OK     B revenu à sa place
+OK     R revenu à sa place
+OK     ajout de test enlevé

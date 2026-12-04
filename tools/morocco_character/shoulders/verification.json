@@ -1,0 +1,33 @@
+{
+  "bytes": 2688360,
+  "beforeBytes": 2688232,
+  "changedSkinVertices": 1025,
+  "changedRunBones": [
+    "LeftArm",
+    "LeftForeArm",
+    "LeftHand",
+    "LeftShoulder",
+    "RightArm",
+    "RightForeArm",
+    "RightHand",
+    "RightShoulder"
+  ],
+  "unchanged": [
+    "mesh positions",
+    "normals",
+    "UV",
+    "textures",
+    "materials",
+    "skeleton",
+    "Run legs and torso tracks",
+    "Walk tracks",
+    "Idle tracks",
+    "Jump tracks",
+    "GIFReference tracks"
+  ],
+  "skinScope": "upper torso only, 4 influences, normalized",
+  "beforeSha256": "63707c7110d3c67458a2f8f6e68f5e808eaef24226d47ad49d282e29f42f7c35",
+  "afterSha256": "318b28451c1a4d494da86132eeb7ee1b32f1ea3e1864dc2c35b9301212bfdd70",
+  "electronLaunched": false,
+  "renderScope": "Paired Blender renders of the actual exported GLBs"
+}

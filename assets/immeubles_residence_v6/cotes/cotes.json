@@ -1,0 +1,93 @@
+{
+ "9fd5_g": {
+  "front": 0,
+  "taille": [
+   820,
+   916
+  ]
+ },
+ "9fd5_d": {
+  "front": 0,
+  "taille": [
+   856,
+   1008
+  ]
+ },
+ "9fd5_arriere": {
+  "front": 1,
+  "taille": [
+   816,
+   1480
+  ]
+ },
+ "atlas_g": {
+  "front": 0,
+  "taille": [
+   752,
+   1036
+  ]
+ },
+ "atlas_d": {
+  "front": 0,
+  "taille": [
+   792,
+   1036
+  ]
+ },
+ "atlas_arriere": {
+  "front": 0,
+  "taille": [
+   792,
+   1500
+  ]
+ },
+ "974a_d": {
+  "front": 0,
+  "taille": [
+   696,
+   780
+  ]
+ },
+ "974a_g": {
+  "front": 0,
+  "taille": [
+   636,
+   820
+  ]
+ },
+ "974a_arriere": {
+  "front": 0,
+  "taille": [
+   760,
+   1536
+  ]
+ },
+ "bbc_g": {
+  "front": 0,
+  "taille": [
+   912,
+   2100
+  ]
+ },
+ "bbc_arriere": {
+  "front": 1,
+  "taille": [
+   928,
+   2164
+  ]
+ },
+ "14f6_g": {
+  "front": 0,
+  "taille": [
+   1028,
+   1228
+  ]
+ },
+ "14f6_arriere": {
+  "front": 0,
+  "taille": [
+   1340,
+   1328
+  ]
+ }
+}

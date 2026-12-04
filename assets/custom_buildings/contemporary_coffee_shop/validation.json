@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "glb_imported": true,
+    "finite_vertices": true,
+    "textures_embedded": true,
+    "width": true,
+    "glass_exported": true
+  },
+  "bytes": 2880592,
+  "sha256": "341c25afcbcb1f8ba39f858323a6d83b111b29f71d68559764773a2b49f80e64",
+  "bounds_min": [
+    -14.300000190734863,
+    -2.5374319553375244,
+    0.0
+  ],
+  "bounds_max": [
+    14.300000190734863,
+    9.875,
+    6.455540657043457
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "key": "hotel_suisse_v3",
+  "method": "revision_locale_reference",
+  "source": "assets/all_new_models/hotel_suisse_v3/hotel_suisse/hotel_suisse_3d_v3.glb",
+  "source_sha256": "c6cd739035f3c935f3cda833dbfaabb3315e38fccdb5bf5f57177c94c13705e3",
+  "glb": "hotel_suisse_3d_v3.glb",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/tools/reality/sources/models8/hotel_suisse.jpeg",
+  "patches": [
+    {
+      "name": "loggia_00",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_01",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_02",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_03",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_04",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_05",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_06",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_07",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_08",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_09",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_10",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_11",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_12",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_13",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_14",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_15",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_16",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_17",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_18",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_19",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_20",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_21",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_22",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_23",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_24",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_25",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_26",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_27",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_28",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_29",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_30",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_31",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_32",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_33",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_34",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_35",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_36",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_37",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_38",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_39",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_40",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_41",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_42",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_43",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "loggia_44",
+      "faces": 2,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    }
+  ],
+  "bevelled_groups": [
+    "Huisseries"
+  ],
+  "ground_translation": 0,
+  "preserved_source_groups": [
+    "Murs",
+    "Huisseries",
+    "Vitrages",
+    "Planchers",
+    "Separatifs_balcons",
+    "Garde_corps_balcons",
+    "Luminaires",
+    "Ailettes_toiture",
+    "Encadrements_loggias",
+    "Toiture",
+    "Equipements_toiture",
+    "Bande_rouge",
+    "Entree",
+    "Cage_escalier",
+    "Terrasses",
+    "Fondations",
+    "Garde_corps",
+    "Parasols",
+    "Enseigne_hotel",
+    "Voirie",
+    "Panneau_rue",
+    "Cloture",
+    "Mobilier_urbain",
+    "Drapeau",
+    "Palmiers"
+  ],
+  "note": "Vitrages des 45 loggias recalés : extractions locales de verre sans les garde-corps peints ; zones occultées estimées à partir d’une baie visible. Profils mesurés conservés.",
+  "limits": "Les volumes cachés restent estimés. Les vitrages photographiques sont opaques ; les cadres, ouvertures et volumes conservent leur relief réel. Fidélité non garantie pixel pour pixel."
+}

@@ -1,0 +1,373 @@
+{
+  "key": "dome_contemporain_v2",
+  "image_size": [
+    1448,
+    1086
+  ],
+  "direction": [
+    -1.5,
+    -1,
+    0.8
+  ],
+  "patches": [
+    {
+      "name": "baie_pignon_00",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -55.82,
+      "bounds": [
+        -19.96,
+        -16.04,
+        0.24,
+        5.51
+      ],
+      "quad": [
+        [
+          114.0,
+          974
+        ],
+        [
+          138.0,
+          974
+        ],
+        [
+          138.0,
+          1005
+        ],
+        [
+          114.0,
+          1005
+        ]
+      ],
+      "texture": "textures/baie_pignon_00.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "baie_pignon_01",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -55.82,
+      "bounds": [
+        -15.96,
+        -12.040000000000001,
+        0.24,
+        5.51
+      ],
+      "quad": [
+        [
+          139.1,
+          974
+        ],
+        [
+          163.1,
+          974
+        ],
+        [
+          163.1,
+          1005
+        ],
+        [
+          139.1,
+          1005
+        ]
+      ],
+      "texture": "textures/baie_pignon_01.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "baie_pignon_02",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -55.82,
+      "bounds": [
+        -11.96,
+        -8.040000000000001,
+        0.24,
+        5.51
+      ],
+      "quad": [
+        [
+          164.2,
+          974
+        ],
+        [
+          188.2,
+          974
+        ],
+        [
+          188.2,
+          1005
+        ],
+        [
+          164.2,
+          1005
+        ]
+      ],
+      "texture": "textures/baie_pignon_02.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "baie_pignon_03",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -55.82,
+      "bounds": [
+        -7.960000000000001,
+        -4.040000000000001,
+        0.24,
+        5.51
+      ],
+      "quad": [
+        [
+          189.3,
+          974
+        ],
+        [
+          213.3,
+          974
+        ],
+        [
+          213.3,
+          1005
+        ],
+        [
+          189.3,
+          1005
+        ]
+      ],
+      "texture": "textures/baie_pignon_03.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "baie_pignon_04",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -55.82,
+      "bounds": [
+        -3.960000000000001,
+        -0.040000000000000924,
+        0.24,
+        5.51
+      ],
+      "quad": [
+        [
+          214.4,
+          974
+        ],
+        [
+          238.4,
+          974
+        ],
+        [
+          238.4,
+          1005
+        ],
+        [
+          214.4,
+          1005
+        ]
+      ],
+      "texture": "textures/baie_pignon_04.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "baie_pignon_05",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -55.82,
+      "bounds": [
+        0.03999999999999915,
+        3.959999999999999,
+        0.24,
+        5.51
+      ],
+      "quad": [
+        [
+          239.5,
+          974
+        ],
+        [
+          263.5,
+          974
+        ],
+        [
+          263.5,
+          1005
+        ],
+        [
+          239.5,
+          1005
+        ]
+      ],
+      "texture": "textures/baie_pignon_05.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "baie_pignon_06",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -55.82,
+      "bounds": [
+        4.039999999999999,
+        7.959999999999999,
+        0.24,
+        5.51
+      ],
+      "quad": [
+        [
+          264.6,
+          974
+        ],
+        [
+          288.6,
+          974
+        ],
+        [
+          288.6,
+          1005
+        ],
+        [
+          264.6,
+          1005
+        ]
+      ],
+      "texture": "textures/baie_pignon_06.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "baie_pignon_07",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -55.82,
+      "bounds": [
+        8.04,
+        11.959999999999999,
+        0.24,
+        5.51
+      ],
+      "quad": [
+        [
+          289.70000000000005,
+          974
+        ],
+        [
+          313.70000000000005,
+          974
+        ],
+        [
+          313.70000000000005,
+          1005
+        ],
+        [
+          289.70000000000005,
+          1005
+        ]
+      ],
+      "texture": "textures/baie_pignon_07.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "baie_pignon_08",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -55.82,
+      "bounds": [
+        12.04,
+        15.959999999999999,
+        0.24,
+        5.51
+      ],
+      "quad": [
+        [
+          314.8,
+          974
+        ],
+        [
+          338.8,
+          974
+        ],
+        [
+          338.8,
+          1005
+        ],
+        [
+          314.8,
+          1005
+        ]
+      ],
+      "texture": "textures/baie_pignon_08.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "baie_pignon_09",
+      "group": "Vitrages",
+      "axis": 0,
+      "fixed": -55.82,
+      "bounds": [
+        16.04,
+        19.96,
+        0.24,
+        5.51
+      ],
+      "quad": [
+        [
+          339.9,
+          974
+        ],
+        [
+          363.9,
+          974
+        ],
+        [
+          363.9,
+          1005
+        ],
+        [
+          339.9,
+          1005
+        ]
+      ],
+      "texture": "textures/baie_pignon_09.jpg",
+      "texture_size": [
+        64,
+        64
+      ]
+    }
+  ],
+  "note": "Dix vitrages frontaux individualisés et consoles de marquise corrigées ; toiture percée et oculus conservés.",
+  "geometry_fixes": [
+    "dome_consoles"
+  ],
+  "source": "assets/all_new_models/dome_contemporain_v2/dome_contemporain_v2_3d_v2.glb",
+  "source_sha256": "5a95b7a26254840b2371de643b187823d482b0136110286409c7100643c98641",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/all_new_models/dome_contemporain_v2/reference.png",
+  "reference_sha256": "6b5513c623bfacca2a951b3f6d770cf0dc41b69c1cf72ce009becc1cbe872565",
+  "glb": "dome_contemporain_v2_3d_v2.glb"
+}

@@ -1,0 +1,50 @@
+{
+ "z_bas_m": 0.974,
+ "t_manche": {
+  "Left": 0.559,
+  "Right": 0.556
+ },
+ "ilots_retires": 3,
+ "boucles": [
+  101.6,
+  53.9,
+  49.2,
+  41.9,
+  20.5
+ ],
+ "bords": {
+  "bas": {
+   "perimetre_cm": 101.6,
+   "dentele_mm": 4.55
+  },
+  "col": {
+   "perimetre_cm": 53.9,
+   "dentele_mm": 5.11,
+   "perimetre_lisse_cm": 51.0,
+   "dentele_lisse_mm": 1.44
+  },
+  "manche_g": {
+   "perimetre_cm": 49.2,
+   "dentele_mm": 3.05
+  },
+  "manche_d": {
+   "perimetre_cm": 41.9,
+   "dentele_mm": 3.71
+  }
+ },
+ "faces_uv_corrigees": 339,
+ "liser\u00e9_texel": {
+  "part_verte": 1.0,
+  "vert": 0.415
+ },
+ "liseres": 490,
+ "col_vert": 68,
+ "retouche_faces": [
+  278,
+  174
+ ],
+ "faces_doublure": 761,
+ "faces_ourlet": 562,
+ "faces": 6162,
+ "sommets": 3829
+}

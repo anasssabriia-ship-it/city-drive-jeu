@@ -1,0 +1,15 @@
+{
+ "note": "camera of tools/reality/sources/models8/immeuble_angle.jpeg solved from 8 vertical correspondences (ground + top band) with the corner at 90 deg and wings 45/55 m (~/.cache/ia/solve.py); world z up, apex foot at the origin, camera looking +y",
+ "W": 3168,
+ "H": 1344,
+ "C": [
+  -0.5891940396041203,
+  -36.54317885063216,
+  5.331592894664473
+ ],
+ "yaw": 1.568897848579598,
+ "pitch": 0.018897240345949265,
+ "f_px": 2870.784662322875,
+ "aL": 2.3695897627339497,
+ "aR": 0.8275257855151064
+}

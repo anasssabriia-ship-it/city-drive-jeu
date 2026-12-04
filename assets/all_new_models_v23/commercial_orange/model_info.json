@@ -1,0 +1,97 @@
+{
+  "key": "commercial_orange",
+  "method": "reconstruction_native",
+  "source": "assets/all_new_models/commercial_orange/commercial_orange_3d_v3.glb",
+  "source_sha256": "5e6785de6f3d7ffc8338d0fe5a24fc5ca14ce0b74351cbc075b2d1ee7d4e7ba3",
+  "glb": "commercial_orange_3d_v3.glb",
+  "reference": "/home/videtics/Documents/videtics/gitlab/game/assets/image_models_20261026/commercial_orange_v3/reference/commercial_orange.png",
+  "patches": [
+    {
+      "name": "orange_rdc_0",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "orange_rdc_1",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "orange_rdc_2",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "orange_rdc_3",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "orange_rdc_4",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "orange_haut_0",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "orange_haut_1",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "orange_haut_2",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "orange_haut_3",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "orange_haut_4",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "orange_haut_5",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    },
+    {
+      "name": "orange_haut_6",
+      "faces": 4,
+      "method": "UV_sur_vitrage_existant",
+      "group": "Vitrages"
+    }
+  ],
+  "bevelled_groups": [
+    "Huisseries"
+  ],
+  "ground_translation": 0,
+  "preserved_source_groups": [
+    "Murs",
+    "Vitrages",
+    "Huisseries",
+    "Joints",
+    "Bandeaux",
+    "Toiture",
+    "Enseignes"
+  ],
+  "note": "Deux niveaux reconstruits conformément à l’image, douze baies et portes avec textures propres, enseignes et bandeaux orange en relief.",
+  "limits": "Les volumes cachés restent estimés. Les vitrages photographiques sont opaques ; les cadres, ouvertures et volumes conservent leur relief réel. Fidélité non garantie pixel pour pixel."
+}

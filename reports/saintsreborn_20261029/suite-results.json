@@ -1,0 +1,44 @@
+[
+  {
+    "suite": "world",
+    "seed": 12345,
+    "exit": 0,
+    "pass_lines": 60,
+    "fail_lines": 0
+  },
+  {
+    "suite": "world",
+    "seed": 7,
+    "exit": 0,
+    "pass_lines": 60,
+    "fail_lines": 0
+  },
+  {
+    "suite": "world",
+    "seed": 42,
+    "exit": 0,
+    "pass_lines": 60,
+    "fail_lines": 0
+  },
+  {
+    "suite": "net",
+    "seed": 12345,
+    "exit": 0,
+    "pass_lines": 27,
+    "fail_lines": 0
+  },
+  {
+    "suite": "net",
+    "seed": 7,
+    "exit": 0,
+    "pass_lines": 27,
+    "fail_lines": 0
+  },
+  {
+    "suite": "net",
+    "seed": 42,
+    "exit": 0,
+    "pass_lines": 27,
+    "fail_lines": 0
+  }
+]
